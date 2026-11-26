@@ -4783,6 +4783,68 @@ window.manualData.padecimientos = [
     "safetyNote": "Todo suplemento tras cirugía bariátrica debe ajustarse a tus análisis de laboratorio y contar con el visto bueno de tu cirujano o nutriólogo bariátrico."
   },
   {
+    "id": "post_cirugia_general",
+    "name": "Recuperación Post-Cirugía General (Cicatrización y Tejidos)",
+    "emoji": "🩹",
+    "color": "gray",
+    "description": "Después de una cirugía (ortopédica, abdominal, cesárea u otra operación programada) el cuerpo necesita más proteína, colágeno, vitamina C y zinc para cicatrizar tejidos y recuperar fuerza, además de cuidar la flora intestinal tras los antibióticos.",
+    "safetyNote": "Todo suplemento después de una cirugía requiere autorización previa de tu cirujano. Evita productos que fluidifican la sangre (como omega-3, ajo, ginkgo o cúrcuma en dosis altas) hasta que el médico confirme que no hay riesgo de sangrado. Acude a urgencias si la herida presenta enrojecimiento que avanza, calor, pus, fiebre o dolor intenso.",
+    "symptomsTitle": "Situaciones frecuentes tras una cirugía:",
+    "symptoms": [
+      "Cicatrización lenta de heridas o tejidos tras una operación",
+      "Pérdida de fuerza o masa muscular durante los días de reposo",
+      "Malestar estomacal o diarrea por los antibióticos quirúrgicos",
+      "Cansancio marcado en las primeras semanas de recuperación"
+    ],
+    "comboPrincipal": [
+      {
+        "id": 125,
+        "serving": "10 g (1 cuchara)",
+        "usage": "Disolver 10 g al día en agua, jugo cítrico o licuado cuando el médico autorice dieta normal.",
+        "rationale": "Aporta péptidos de colágeno puro con glicina y prolina, los bloques básicos que el cuerpo usa para cerrar heridas y reparar piel y tejidos."
+      },
+      {
+        "id": 113,
+        "serving": "1 scoop (34 g)",
+        "usage": "Disolver 1 scoop en agua entre comidas para alcanzar la meta diaria de proteína durante la recuperación.",
+        "rationale": "Proteína de suero muy limpia y fácil de digerir que ayuda a reparar tejidos y evitar pérdida de músculo mientras guardas reposo."
+      },
+      {
+        "id": 153,
+        "serving": "1 cápsula (20 mg)",
+        "usage": "Tomar 1 cápsula al día con alimentos, separada 2 a 3 horas de antibióticos (no combinar de rutina con L-Glutamine + NAG).",
+        "rationale": "Mineral esencial para que las células se regeneren rápido, cierren la cicatriz y mantengan activas las defensas."
+      }
+    ],
+    "comboSecundario": [
+      {
+        "id": 129,
+        "serving": "1 cápsula (500 mg)",
+        "usage": "Tomar 1 cápsula al día con agua al tiempo, separada 2 a 3 horas de los antibióticos (refrigerar después de abrir).",
+        "rationale": "Aporta 60 billones de lactobacilos para recuperar la flora intestinal afectada por los antibióticos usados antes o después de la cirugía."
+      },
+      {
+        "id": 246,
+        "serving": "1 medida (6 g)",
+        "usage": "Disolver 1 medida en agua por la mañana (ya aporta 21 mg de zinc; no combinar de rutina con Zinc Zennatura).",
+        "rationale": "Combina L-glutamina y zinc L-carnosina para apoyar la recuperación del intestino y el mantenimiento muscular tras el estrés quirúrgico."
+      },
+      {
+        "id": 108,
+        "serving": "1 cápsula (aprox. 1 g)",
+        "usage": "Tomar 1 cápsula al día con alimentos solo con visto bueno del cirujano (evitar en antecedentes de piedras de oxalato).",
+        "rationale": "La vitamina C es indispensable para que el cuerpo fabrique colágeno nuevo y dé firmeza a la cicatriz."
+      }
+    ],
+    "protocolTitle": "Cuidados clave en casa:",
+    "lifestyleTips": [
+      "Seguir al pie de la letra las indicaciones de tu cirujano sobre dieta, reposo y curación de la herida.",
+      "Priorizar proteína suficiente en cada comida junto con frutas ricas en vitamina C y buena hidratación.",
+      "Separar probióticos y zinc al menos 2 a 3 horas de los antibióticos recetados tras la operación.",
+      "No aplicar aceites, pomadas ni geles sobre heridas abiertas o puntos de sutura recientes sin indicación médica."
+    ]
+  },
+  {
     "id": "deficiencia_magnesio",
     "name": "Deficiencia de Magnesio (Evaluación y Apoyo)",
     "emoji": "🧩",

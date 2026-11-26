@@ -72,6 +72,7 @@
     "control_peso",
     "piel_antienvejecimiento",
     "post_cirugia_bariatrica",
+    "post_cirugia_general",
     "deficiencia_magnesio",
     "dismenorrea",
     "diarrea_antibioticos",
@@ -3099,6 +3100,42 @@
       "group": "comboSecundario",
       "productId": 250,
       "rationale": "Tónico líquido con hierro quelado y complejo B que no irrita el estómago reducido y eleva los niveles de hemoglobina y energía de inmediato."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboPrincipal",
+      "productId": 125,
+      "rationale": "Aporta péptidos de colágeno puro con glicina y prolina, los bloques básicos que el cuerpo usa para cerrar heridas y reparar piel y tejidos."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboPrincipal",
+      "productId": 113,
+      "rationale": "Proteína de suero muy limpia y fácil de digerir que ayuda a reparar tejidos y evitar pérdida de músculo mientras guardas reposo."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboPrincipal",
+      "productId": 153,
+      "rationale": "Mineral esencial para que las células se regeneren rápido, cierren la cicatriz y mantengan activas las defensas."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
+      "productId": 129,
+      "rationale": "Aporta 60 billones de lactobacilos para recuperar la flora intestinal afectada por los antibióticos usados antes o después de la cirugía."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
+      "productId": 246,
+      "rationale": "Combina L-glutamina y zinc L-carnosina para apoyar la recuperación del intestino y el mantenimiento muscular tras el estrés quirúrgico."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
+      "productId": 108,
+      "rationale": "La vitamina C es indispensable para que el cuerpo fabrique colágeno nuevo y dé firmeza a la cicatriz."
     },
     {
       "guideId": "deficiencia_magnesio",

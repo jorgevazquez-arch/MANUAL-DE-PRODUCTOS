@@ -379,7 +379,7 @@
         'hipertension', 'calculos_renales', 'inflamacion_edema', 'anemia', 'infecciones_urinarias', 'varices_circulacion',
         'ansiedad', 'insomnio', 'depresion_apoyo', 'migrana', 'fibromialgia', 'fatiga_cronica', 'hipotiroidismo', 'hipertiroidismo', 'neuropatia_periferica', 'tdah', 'epilepsia', 'crisis_nerviosismo_panico',
         'artritis_reumatoide', 'osteoporosis', 'sarcopenia_fragilidad', 'fijacion_calcio_oseo', 'ciatica',
-        'psoriasis_vitiligo', 'post_cirugia_bariatrica', 'urticaria', 'defensas_bajas',
+        'psoriasis_vitiligo', 'post_cirugia_bariatrica', 'post_cirugia_general', 'urticaria', 'defensas_bajas',
         'quistes_miomas', 'caida_cabello_fem', 'caida_cabello_masc', 'disfuncion_libido', 'prostata', 'menopausia', 'irregularidad_menstrual', 'somp', 'dismenorrea', 'lactancia_produccion_leche', 'matriz_fria_dismenorrea'
     ]);
     padecimientos.forEach(guide => {
@@ -415,6 +415,7 @@
         parkinson: ['parkinson', 'temblores'],
         piel_antienvejecimiento: ['antienvejecimiento', 'arrugas', 'piel firme'],
         post_cirugia_bariatrica: ['cirugia bariatrica', 'manga gastrica', 'bypass gastrico'],
+        post_cirugia_general: ['post cirugia', 'despues de una cirugia', 'recuperacion cirugia', 'cicatrizacion cirugia', 'cesarea', 'operacion', 'postoperatorio'],
         quistes_miomas: ['quistes ovaricos', 'miomas', 'quistes'],
         caida_cabello_fem: ['caida de cabello mujer', 'alopecia femenina'],
         caida_cabello_masc: ['caida de cabello hombre', 'calvicie'],
