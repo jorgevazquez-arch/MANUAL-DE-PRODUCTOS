@@ -4830,6 +4830,24 @@ window.manualData.padecimientos = [
         "rationale": "Combina L-glutamina y zinc L-carnosina para apoyar la recuperación del intestino y el mantenimiento muscular tras el estrés quirúrgico."
       },
       {
+        "id": 91,
+        "serving": "1 cápsula (aprox. 500 mg)",
+        "usage": "Tomar 1 cápsula al día con alimentos para relajar músculos y tensión por el reposo (sin riesgo de sangrado).",
+        "rationale": "Aporta magnesio para soltar contracturas y molestias musculares causadas por la inmovilidad tras la operación."
+      },
+      {
+        "id": 54,
+        "serving": "3 cápsulas (1.5 g)",
+        "usage": "Tomar con alimentos que contengan grasas SOLO cuando el cirujano confirme que ya no hay riesgo de sangrado ni toma anticoagulantes.",
+        "rationale": "Curcumina concentrada con pimienta negra y vitamina C para desinflamar tejidos en la etapa posterior de recuperación."
+      },
+      {
+        "id": 171,
+        "serving": "1 sobre (2 g)",
+        "usage": "Preparar 1 taza caliente al día SOLO tras autorización médica y sin riesgo de sangrado o alergia a Asteraceae.",
+        "rationale": "Infusión tradicional suave de árnica para acompañar el alivio de molestias musculares e inflamación leve."
+      },
+      {
         "id": 108,
         "serving": "1 cápsula (aprox. 1 g)",
         "usage": "Tomar 1 cápsula al día con alimentos solo con visto bueno del cirujano (evitar en antecedentes de piedras de oxalato).",

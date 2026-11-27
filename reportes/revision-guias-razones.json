@@ -3134,6 +3134,24 @@
     {
       "guideId": "post_cirugia_general",
       "group": "comboSecundario",
+      "productId": 91,
+      "rationale": "Aporta magnesio para soltar contracturas y molestias musculares causadas por la inmovilidad tras la operación."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
+      "productId": 54,
+      "rationale": "Curcumina concentrada con pimienta negra y vitamina C para desinflamar tejidos en la etapa posterior de recuperación."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
+      "productId": 171,
+      "rationale": "Infusión tradicional suave de árnica para acompañar el alivio de molestias musculares e inflamación leve."
+    },
+    {
+      "guideId": "post_cirugia_general",
+      "group": "comboSecundario",
       "productId": 108,
       "rationale": "La vitamina C es indispensable para que el cuerpo fabrique colágeno nuevo y dé firmeza a la cicatriz."
     },
