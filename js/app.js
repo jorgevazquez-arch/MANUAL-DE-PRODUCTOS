@@ -611,6 +611,310 @@
                 .slice(0, 5);
         }
 
+        // Catálogo anatómico y visual de sistemas para las tarjetas de módulos (web y PDF)
+        const guideAnatomyData = {
+            purple: {
+                organs: 'Cerebro · Nervios · Descanso y Sueño',
+                desc: 'Apoyo para el estado de ánimo, calma ante el estrés, concentración y descanso reparador.',
+                accent: '#9333ea',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Nervioso - Cerebro y sinapsis">
+                    <defs>
+                        <linearGradient id="anat-purp-base" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#9333ea"/>
+                            <stop offset="1" stop-color="#581c87"/>
+                        </linearGradient>
+                        <linearGradient id="anat-purp-glow" x1="18" y1="14" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f3e8ff"/>
+                            <stop offset="1" stop-color="#c084fc"/>
+                        </linearGradient>
+                        <filter id="anat-glow-p" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="1.5" result="blur"/>
+                            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                        </filter>
+                    </defs>
+                    <path d="M32 12c-7.5 0-14 4.5-16.5 11-2.5 6.5-1 14 3.5 19 1.5 1.7 2 3.8 1.5 6-.8 3.5 1 6.5 4 8 2 1 4.5 1 7 .5.8 2.5 3 4.5 5.5 4.5s4.7-2 5.5-4.5c2.5.5 5 0 7-.5 3-1.5 4.8-4.5 4-8-.5-2.2 0-4.3 1.5-6 4.5-5 6-12.5 3.5-19C56 16.5 49.5 12 42 12c-3.1 0-6.1 1-8.5 2.8-2.4-1.8-5.4-2.8-8.5-2.8z" fill="url(#anat-purp-base)" opacity="0.95"/>
+                    <path d="M32 14v16m0 4v16" stroke="url(#anat-purp-glow)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M22 20c-3 2.5-4 7-2 11m-2 7c2 2.5 6 3 9 1.5M42 20c3 2.5 4 7 2 11m2 7c-2 2.5-6 3-9 1.5M26 28c3 1.5 4 4.5 3 8m9-8c-3 1.5-4 4.5-3 8" stroke="url(#anat-purp-glow)" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="32" cy="30" r="3" fill="#ffffff" filter="url(#anat-glow-p)"/>
+                    <circle cx="21" cy="24" r="2" fill="#e9d5ff"/>
+                    <circle cx="43" cy="24" r="2" fill="#e9d5ff"/>
+                    <circle cx="25" cy="40" r="1.8" fill="#e9d5ff"/>
+                    <circle cx="39" cy="40" r="1.8" fill="#e9d5ff"/>
+                    <path d="M21 24l11 6 11-6m-21 16l10-10 10 10" stroke="#f5d0fe" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
+                </svg>`
+            },
+            green: {
+                organs: 'Estómago · Hígado · Vesícula · Flora Intestinal',
+                desc: 'Digestión ligera, alivio de gastritis o reflujo, limpieza del hígado y cuidado intestinal.',
+                accent: '#059669',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Digestivo - Estómago e hígado">
+                    <defs>
+                        <linearGradient id="anat-grn-liver" x1="16" y1="14" x2="42" y2="34" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#059669"/>
+                            <stop offset="1" stop-color="#064e3b"/>
+                        </linearGradient>
+                        <linearGradient id="anat-grn-stomach" x1="26" y1="20" x2="52" y2="44" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#10b981"/>
+                            <stop offset="1" stop-color="#047857"/>
+                        </linearGradient>
+                        <linearGradient id="anat-grn-glow" x1="20" y1="20" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#a7f3d0"/>
+                            <stop offset="1" stop-color="#34d399"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M14 24c0-5 5-9 12-10 8-1.2 16 1 18 5 2.5 5 1 12-4 15-6 3.5-15 4-21 1-3.5-1.8-5-6-5-11z" fill="url(#anat-grn-liver)" opacity="0.95"/>
+                    <ellipse cx="28" cy="34" rx="4" ry="2.8" transform="rotate(-20 28 34)" fill="#34d399"/>
+                    <path d="M33 22c0-4 3-7 5-8 3-1.5 5 0 5 3 0 2-1 4-1 6 3 2 8 6 9 12s-2 11-7 14c-6 3.5-14 2-18-2-3-3-3-8 0-12 2-2.5 5-4 7-6v-7z" fill="url(#anat-grn-stomach)" opacity="0.95"/>
+                    <path d="M37 28c3 2 5 6 4 10s-4 7-8 8m6-12c2 2 3 5 2 8" stroke="url(#anat-grn-glow)" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M26 48c-3 0-5 2-5 4 0 3 3 5 7 5 5 0 8-2 8-5s-3-4-7-4zm9 2c3 0 6 2 6 4s-3 4-7 4" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="24" cy="52" r="1.5" fill="#ecfdf5"/>
+                    <circle cx="38" cy="53" r="1.5" fill="#ecfdf5"/>
+                    <circle cx="31" cy="49" r="1.2" fill="#a7f3d0"/>
+                </svg>`
+            },
+            orange: {
+                organs: 'Páncreas · Azúcar en Sangre · Control de Peso',
+                desc: 'Aprovechamiento saludable de azúcares y grasas, energía diaria y control de peso.',
+                accent: '#ea580c',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Metabolismo - Páncreas y glucosa">
+                    <defs>
+                        <linearGradient id="anat-org-panc" x1="12" y1="20" x2="52" y2="44" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f97316"/>
+                            <stop offset="1" stop-color="#c2410c"/>
+                        </linearGradient>
+                        <linearGradient id="anat-org-energy" x1="20" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#fef08a"/>
+                            <stop offset="1" stop-color="#fb923c"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M20 18c-5 0-9 4-9 9v10c0 5 4 9 9 9h5" stroke="#fdba74" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M22 24c4-3 9-2 11 0l16 8c4 2 5 6 3 9-2 3-6 4-10 2l-15-7c-3-1.5-5 0-7 2-3 3-8 2-9-2s1-8 6-10l5-2z" fill="url(#anat-org-panc)" opacity="0.95"/>
+                    <path d="M19 33c3-1 8 0 12 2l14 7m-18-8l3-3m5 5l2-3m5 5l2-3" stroke="url(#anat-org-energy)" stroke-width="1.8" stroke-linecap="round"/>
+                    <polygon points="46,14 52,17.5 52,24.5 46,28 40,24.5 40,17.5" stroke="#facc15" stroke-width="2" fill="#fef3c7" fill-opacity="0.25"/>
+                    <circle cx="46" cy="21" r="2.5" fill="#fef08a"/>
+                    <path d="M46 10v2m0 18v2m-8-11h2m12 0h2" stroke="#fde047" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="16" cy="27" r="1.5" fill="#ffedd5"/>
+                    <circle cx="28" cy="30" r="1.5" fill="#ffedd5"/>
+                </svg>`
+            },
+            pink: {
+                organs: 'Balance Hormonal · Salud Íntima · Vitalidad',
+                desc: 'Apoyo hormonal en cada etapa de la vida, bienestar masculino y femenino y vitalidad.',
+                accent: '#db2777',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Salud Hormonal - Sistema endocrino">
+                    <defs>
+                        <linearGradient id="anat-pnk-base" x1="14" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#ec4899"/>
+                            <stop offset="1" stop-color="#9d174d"/>
+                        </linearGradient>
+                        <linearGradient id="anat-pnk-glow" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#fdf2f8"/>
+                            <stop offset="1" stop-color="#f472b6"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 10c7 3 14 3 20 1 0 16 2 31-20 43C10 42 12 27 12 11c6 2 13 2 20-1z" fill="url(#anat-pnk-base)" opacity="0.9"/>
+                    <circle cx="32" cy="26" r="9" stroke="url(#anat-pnk-glow)" stroke-width="2.5" fill="#fce7f3" fill-opacity="0.2"/>
+                    <circle cx="32" cy="26" r="3" fill="#ffffff"/>
+                    <path d="M32 35v11m-4-4h8" stroke="url(#anat-pnk-glow)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M38 20l7-7m0 0h-5m5 0v5" stroke="url(#anat-pnk-glow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M22 22c-2 2-3 5-2 8m22-8c2 2 3 5 2 8" stroke="#fbcfe8" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="32" cy="17" r="1.5" fill="#ffffff"/>
+                </svg>`
+            },
+            red: {
+                organs: 'Corazón · Circulación · Venas · Riñones',
+                desc: 'Cuidado del corazón, circulación en piernas y várices, presión arterial y vías urinarias.',
+                accent: '#dc2626',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Salud Cardiovascular - Corazón y circulación">
+                    <defs>
+                        <linearGradient id="anat-red-heart" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#ef4444"/>
+                            <stop offset="1" stop-color="#991b1b"/>
+                        </linearGradient>
+                        <linearGradient id="anat-red-vessels" x1="20" y1="8" x2="44" y2="30" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#fca5a5"/>
+                            <stop offset="1" stop-color="#f87171"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M28 16c0-6 4-8 8-8s8 2 8 8v4h-6v-4c0-2-1-3-2-3s-2 1-2 3v4h-6v-4z" fill="#f87171"/>
+                    <path d="M33 8V5m4 3V5m4 4V6" stroke="#fecaca" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M22 14v8h6v-8h-6zm24 4v5h-6v-5h6z" fill="#dc2626"/>
+                    <path d="M32 20c-7-5-16-1-17 7-1 7 4 14 9 19l8 9 8-9c5-5 10-12 9-19-1-8-10-12-17-7z" fill="url(#anat-red-heart)" opacity="0.95"/>
+                    <path d="M31 24c1 4 0 9-3 13l-4 6m8-14c2 3 5 7 4 11m-3-7l3 2m-8 2l-2 2" stroke="url(#anat-red-vessels)" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M16 35h5l2-4 3 8 3-6 2 2h5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+                </svg>`
+            },
+            blue: {
+                organs: 'Pulmones · Garganta · Vías Aéreas · Defensas',
+                desc: 'Respiración libre, confort de garganta y fortalecimiento natural de las defensas.',
+                accent: '#2563eb',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Respiratorio e Inmune - Pulmones y defensas">
+                    <defs>
+                        <linearGradient id="anat-blu-lungs" x1="14" y1="14" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#3b82f6"/>
+                            <stop offset="1" stop-color="#1e3a8a"/>
+                        </linearGradient>
+                        <linearGradient id="anat-blu-glow" x1="22" y1="12" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#dbeafe"/>
+                            <stop offset="1" stop-color="#93c5fd"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 6c8 4 16 4 23 1 0 20 2 35-23 49C7 42 9 27 9 7c7 3 15 3 23-1z" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="3 2" fill="#eff6ff" fill-opacity="0.12"/>
+                    <path d="M32 10v12" stroke="url(#anat-blu-glow)" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M30 13h4m-4 3h4m-4 3h4" stroke="#1d4ed8" stroke-width="1.2"/>
+                    <path d="M30 22c-3-2-7-2-10 1-5 4-7 12-5 19 1.5 5 6 8 11 7 2-.5 4-3 4-6V22z" fill="url(#anat-blu-lungs)" opacity="0.92"/>
+                    <path d="M34 22c3-2 7-2 10 1 5 4 7 12 5 19-1.5 5-6 8-11 7-2-.5-4-3-4-6V22z" fill="url(#anat-blu-lungs)" opacity="0.92"/>
+                    <path d="M32 22l-6 6m0 0l-4 4m4-4l-1 5m7-11l6 6m0 0l4 4m-4-4l1 5" stroke="url(#anat-blu-glow)" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="19" cy="36" r="1.8" fill="#ffffff"/>
+                    <circle cx="45" cy="36" r="1.8" fill="#ffffff"/>
+                    <circle cx="24" cy="42" r="1.5" fill="#bfdbfe"/>
+                    <circle cx="40" cy="42" r="1.5" fill="#bfdbfe"/>
+                </svg>`
+            },
+            yellow: {
+                organs: 'Huesos · Articulaciones · Músculos · Deporte',
+                desc: 'Movilidad articular, cuidado de huesos y cartílagos, recuperación muscular y rendimiento.',
+                accent: '#ca8a04',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Locomotor - Articulación y hueso">
+                    <defs>
+                        <linearGradient id="anat-yel-bone" x1="16" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#eab308"/>
+                            <stop offset="1" stop-color="#a16207"/>
+                        </linearGradient>
+                        <linearGradient id="anat-yel-joint" x1="22" y1="20" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#fef08a"/>
+                            <stop offset="1" stop-color="#facc15"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 10v12m-6-12c2 1 4 3 4 5v7c0 3-3 6-5 7-2 1-3 3-2 5 1 2 4 3 7 2 2-.5 4-2 4-5v-4h0c0 3 2 4.5 4 5 3 1 6 0 7-2 1-2 0-4-2-5-2-1-5-4-5-7v-7c0-2 2-4 4-5" stroke="url(#anat-yel-bone)" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="32" cy="34" rx="11" ry="3.5" fill="#fef9c3" stroke="url(#anat-yel-joint)" stroke-width="2"/>
+                    <path d="M22 37c2 2 6 4 10 4s8-2 10-4v7c0 3-2 6-4 8v6h-12v-6c-2-2-4-5-4-8v-7z" fill="url(#anat-yel-bone)" opacity="0.9"/>
+                    <path d="M14 22c2-2 4-2 6 0m-6 8c2-2 4-2 6 0m-6 8c2-2 4-2 6 0" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M50 22c-2-2-4-2-6 0m6 8c-2-2-4-2-6 0m6 8c-2-2-4-2-6 0" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="32" cy="34" r="2" fill="#ffffff"/>
+                    <circle cx="26" cy="34" r="1.5" fill="#fef08a"/>
+                    <circle cx="38" cy="34" r="1.5" fill="#fef08a"/>
+                </svg>`
+            },
+            teal: {
+                organs: 'Piel · Cabello · Cuero Cabelludo · Cicatrización',
+                desc: 'Hidratación profunda, manchas, acné, caspa, firmeza de la piel y cuidado dérmico diario.',
+                accent: '#0d9488',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Piel y Cuidado Dérmico">
+                    <defs>
+                        <linearGradient id="anat-teal-base" x1="14" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#14b8a6"/>
+                            <stop offset="1" stop-color="#0f766e"/>
+                        </linearGradient>
+                        <linearGradient id="anat-teal-glow" x1="20" y1="14" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f0fdfa"/>
+                            <stop offset="1" stop-color="#5eead4"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 10c9 11 16 20 16 29a16 16 0 11-32 0c0-9 7-18 16-29z" fill="url(#anat-teal-base)" opacity="0.95"/>
+                    <path d="M25 36c0-4 3-7 7-7" stroke="url(#anat-teal-glow)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M16 44c5 3 11 4 16 4s11-1 16-4" stroke="#99f6e4" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="32" cy="24" r="2.2" fill="#ffffff"/>
+                    <circle cx="39" cy="34" r="1.8" fill="#ccfbf1"/>
+                </svg>`
+            },
+            gray: {
+                organs: 'Oncología · Neurología · Cirugía · Longevidad Celular',
+                desc: 'Apoyo nutricional especializado en procesos médicos complejos, recuperación quirúrgica y reparación celular.',
+                accent: '#475569',
+                svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Apoyo Clínico Especializado - Célula y ADN">
+                    <defs>
+                        <linearGradient id="anat-gry-dna" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#64748b"/>
+                            <stop offset="1" stop-color="#334155"/>
+                        </linearGradient>
+                        <linearGradient id="anat-gry-glow" x1="20" y1="14" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f8fafc"/>
+                            <stop offset="1" stop-color="#94a3b8"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="32" cy="32" r="23" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" fill="#f1f5f9" fill-opacity="0.15"/>
+                    <path d="M22 14c4 4 16 8 20 18s-16 14-20 18" stroke="url(#anat-gry-dna)" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M42 14c-4 4-16 8-20 18s16 14 20 18" stroke="url(#anat-gry-glow)" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="24" y1="18" x2="40" y2="18" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="27" y1="24" x2="37" y2="24" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="32" cy="32" r="3" fill="#ffffff"/>
+                    <line x1="27" y1="40" x2="37" y2="40" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="24" y1="46" x2="40" y2="46" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="16" cy="28" r="2" fill="#94a3b8"/>
+                    <circle cx="48" cy="36" r="2" fill="#94a3b8"/>
+                    <circle cx="32" cy="11" r="1.5" fill="#e2e8f0"/>
+                    <circle cx="32" cy="53" r="1.5" fill="#e2e8f0"/>
+                </svg>`
+            }
+        };
+
+        function renderGuideEditorialProductItem(item, { interactive = true } = {}) {
+            const product = productos.find(p => p.id === item.id);
+            if (!product) return '';
+            const serving = getGuideServing(item, product);
+            const inner = `
+                <span class="padecimiento-editorial-product-left">
+                    ${renderGuideProductImage(product)}
+                    <span class="padecimiento-editorial-product-info">
+                        <span class="padecimiento-editorial-product-name">${product.name}</span>
+                        ${product.brand === 'Zennatura' ? '<span class="padecimiento-editorial-product-meta"><strong>Zennatura</strong></span>' : ''}
+                        <span class="padecimiento-editorial-product-meta"><strong>Porción sugerida:</strong> ${serving}</span>
+                        <span class="padecimiento-editorial-product-meta padecimiento-editorial-product-function"><strong>Función en este padecimiento:</strong> ${escapeGuideAttribute(item.rationale || product.benefitSummary || '')}</span>
+                        ${item.usage ? `<span class="padecimiento-editorial-product-meta padecimiento-editorial-product-usage"><strong>Cómo usar y precauciones:</strong> ${escapeGuideAttribute(item.usage)}</span>` : ''}
+                    </span>
+                </span>`;
+            return interactive
+                ? `<li><button type="button" class="padecimiento-editorial-product-card" data-guide-preview-product="${product.id}" aria-label="Abrir ficha de ${escapeGuideAttribute(product.name)}">${inner}</button></li>`
+                : `<li><div class="padecimiento-editorial-product-card">${inner}</div></li>`;
+        }
+
+        function renderGuideProtocolBodyHtml(pad, { interactive = true } = {}) {
+            const sympList = (pad.symptoms || []).map((s, index) => `<li><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>${s}</li>`).join('');
+            const safetyBox = pad.safetyNote ? `
+                <div class="padecimiento-safety-note" role="note">
+                    <span class="padecimiento-editorial-eyebrow">Regla del protocolo y precauciones</span>
+                    <p>${escapeGuideAttribute(pad.safetyNote)}</p>
+                </div>` : '';
+            const tipsBox = pad.lifestyleTips && pad.lifestyleTips.length ? `
+                <div class="padecimiento-questions">
+                    <span class="padecimiento-editorial-eyebrow padecimiento-questions-kicker">Protocolo en casa</span>
+                    <h5>Hábitos y seguimiento</h5>
+                    <ul>
+                        ${pad.lifestyleTips.map((tip, index) => `<li class="flex items-start"><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><span>${escapeGuideAttribute(tip)}</span></li>`).join('')}
+                    </ul>
+                </div>` : '';
+            const principalItems = (pad.comboPrincipal || []).map(item => renderGuideEditorialProductItem(item, { interactive })).join('');
+            const secundarioItems = (pad.comboSecundario || []).map(item => renderGuideEditorialProductItem(item, { interactive })).join('');
+
+            return `
+                <div class="padecimiento-overview">
+                    <span class="padecimiento-editorial-eyebrow">Comprender el padecimiento</span><h4>Qué está ocurriendo</h4>
+                    <p class="padecimiento-description text-sm text-gray-500 italic mb-4" data-original-text="${escapeGuideAttribute(pad.description)}">${pad.description}</p>
+                </div>
+                <div class="padecimiento-layout grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="padecimiento-assessment">
+                        <div class="padecimiento-symptoms">
+                            <span class="padecimiento-editorial-eyebrow">Señales de conversación</span>
+                            <h4 class="padecimiento-symptoms-title font-bold text-gray-700 mb-2">${pad.symptomsTitle || 'Síntomas a Identificar:'}</h4>
+                            <ul class="padecimiento-symptoms-list list-disc list-inside text-sm text-gray-600 space-y-1.5 pl-2">${sympList}</ul>
+                        </div>${safetyBox}${tipsBox}
+                    </div>
+                    <div class="padecimiento-combos">
+                        <div class="padecimiento-combo-principal">
+                            <span class="padecimiento-editorial-eyebrow">${pad.primaryOptionsLabel ? 'Elegir una opción' : 'Lo esencial'}</span>
+                            <h4>${pad.primaryOptionsLabel || 'Opciones principales para elegir'}</h4>
+                            <ul class="padecimiento-editorial-product-list">${principalItems}</ul>
+                        </div>
+                        <div class="padecimiento-combo-secundario">
+                            <span class="padecimiento-editorial-eyebrow">Opciones adicionales</span>
+                            <h4>Otras opciones de la guía</h4>
+                            <ul class="padecimiento-editorial-product-list secondary">${secundarioItems}</ul>
+                        </div>
+                    </div>
+                </div>`;
+        }
+
         function renderPadecimientosWeb() {
             const container = document.getElementById('padecimientosGuideWeb');
             if (!container) return;
@@ -639,222 +943,6 @@
                     <p id="padColorEmptyMsg" class="hidden text-center text-gray-500 italic mb-6">No hay padecimientos registrados para este color.</p>
                     <div class="pad-modules-grid grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
             `;
-
-            // Catálogo anatómico y visual de sistemas para las tarjetas de módulos
-            const guideAnatomyData = {
-                purple: {
-                    organs: 'Cerebro · Nervios · Descanso y Sueño',
-                    desc: 'Apoyo para el estado de ánimo, calma ante el estrés, concentración y descanso reparador.',
-                    accent: '#9333ea',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Nervioso - Cerebro y sinapsis">
-                        <defs>
-                            <linearGradient id="anat-purp-base" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#9333ea"/>
-                                <stop offset="1" stop-color="#581c87"/>
-                            </linearGradient>
-                            <linearGradient id="anat-purp-glow" x1="18" y1="14" x2="46" y2="46" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#f3e8ff"/>
-                                <stop offset="1" stop-color="#c084fc"/>
-                            </linearGradient>
-                            <filter id="anat-glow-p" x="-20%" y="-20%" width="140%" height="140%">
-                                <feGaussianBlur stdDeviation="1.5" result="blur"/>
-                                <feComposite in="SourceGraphic" in2="blur" operator="over"/>
-                            </filter>
-                        </defs>
-                        <path d="M32 12c-7.5 0-14 4.5-16.5 11-2.5 6.5-1 14 3.5 19 1.5 1.7 2 3.8 1.5 6-.8 3.5 1 6.5 4 8 2 1 4.5 1 7 .5.8 2.5 3 4.5 5.5 4.5s4.7-2 5.5-4.5c2.5.5 5 0 7-.5 3-1.5 4.8-4.5 4-8-.5-2.2 0-4.3 1.5-6 4.5-5 6-12.5 3.5-19C56 16.5 49.5 12 42 12c-3.1 0-6.1 1-8.5 2.8-2.4-1.8-5.4-2.8-8.5-2.8z" fill="url(#anat-purp-base)" opacity="0.95"/>
-                        <path d="M32 14v16m0 4v16" stroke="url(#anat-purp-glow)" stroke-width="2.5" stroke-linecap="round"/>
-                        <path d="M22 20c-3 2.5-4 7-2 11m-2 7c2 2.5 6 3 9 1.5M42 20c3 2.5 4 7 2 11m2 7c-2 2.5-6 3-9 1.5M26 28c3 1.5 4 4.5 3 8m9-8c-3 1.5-4 4.5-3 8" stroke="url(#anat-purp-glow)" stroke-width="2" stroke-linecap="round"/>
-                        <circle cx="32" cy="30" r="3" fill="#ffffff" filter="url(#anat-glow-p)"/>
-                        <circle cx="21" cy="24" r="2" fill="#e9d5ff"/>
-                        <circle cx="43" cy="24" r="2" fill="#e9d5ff"/>
-                        <circle cx="25" cy="40" r="1.8" fill="#e9d5ff"/>
-                        <circle cx="39" cy="40" r="1.8" fill="#e9d5ff"/>
-                        <path d="M21 24l11 6 11-6m-21 16l10-10 10 10" stroke="#f5d0fe" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
-                    </svg>`
-                },
-                green: {
-                    organs: 'Estómago · Hígado · Vesícula · Flora Intestinal',
-                    desc: 'Digestión ligera, alivio de gastritis o reflujo, limpieza del hígado y cuidado intestinal.',
-                    accent: '#059669',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Digestivo - Estómago e hígado">
-                        <defs>
-                            <linearGradient id="anat-grn-liver" x1="16" y1="14" x2="42" y2="34" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#059669"/>
-                                <stop offset="1" stop-color="#064e3b"/>
-                            </linearGradient>
-                            <linearGradient id="anat-grn-stomach" x1="26" y1="20" x2="52" y2="44" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#10b981"/>
-                                <stop offset="1" stop-color="#047857"/>
-                            </linearGradient>
-                            <linearGradient id="anat-grn-glow" x1="20" y1="20" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#a7f3d0"/>
-                                <stop offset="1" stop-color="#34d399"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M14 24c0-5 5-9 12-10 8-1.2 16 1 18 5 2.5 5 1 12-4 15-6 3.5-15 4-21 1-3.5-1.8-5-6-5-11z" fill="url(#anat-grn-liver)" opacity="0.95"/>
-                        <ellipse cx="28" cy="34" rx="4" ry="2.8" transform="rotate(-20 28 34)" fill="#34d399"/>
-                        <path d="M33 22c0-4 3-7 5-8 3-1.5 5 0 5 3 0 2-1 4-1 6 3 2 8 6 9 12s-2 11-7 14c-6 3.5-14 2-18-2-3-3-3-8 0-12 2-2.5 5-4 7-6v-7z" fill="url(#anat-grn-stomach)" opacity="0.95"/>
-                        <path d="M37 28c3 2 5 6 4 10s-4 7-8 8m6-12c2 2 3 5 2 8" stroke="url(#anat-grn-glow)" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M26 48c-3 0-5 2-5 4 0 3 3 5 7 5 5 0 8-2 8-5s-3-4-7-4zm9 2c3 0 6 2 6 4s-3 4-7 4" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round"/>
-                        <circle cx="24" cy="52" r="1.5" fill="#ecfdf5"/>
-                        <circle cx="38" cy="53" r="1.5" fill="#ecfdf5"/>
-                        <circle cx="31" cy="49" r="1.2" fill="#a7f3d0"/>
-                    </svg>`
-                },
-                orange: {
-                    organs: 'Páncreas · Azúcar en Sangre · Control de Peso',
-                    desc: 'Aprovechamiento saludable de azúcares y grasas, energía diaria y control de peso.',
-                    accent: '#ea580c',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Metabolismo - Páncreas y glucosa">
-                        <defs>
-                            <linearGradient id="anat-org-panc" x1="12" y1="20" x2="52" y2="44" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#f97316"/>
-                                <stop offset="1" stop-color="#c2410c"/>
-                            </linearGradient>
-                            <linearGradient id="anat-org-energy" x1="20" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#fef08a"/>
-                                <stop offset="1" stop-color="#fb923c"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M20 18c-5 0-9 4-9 9v10c0 5 4 9 9 9h5" stroke="#fdba74" stroke-width="3" stroke-linecap="round"/>
-                        <path d="M22 24c4-3 9-2 11 0l16 8c4 2 5 6 3 9-2 3-6 4-10 2l-15-7c-3-1.5-5 0-7 2-3 3-8 2-9-2s1-8 6-10l5-2z" fill="url(#anat-org-panc)" opacity="0.95"/>
-                        <path d="M19 33c3-1 8 0 12 2l14 7m-18-8l3-3m5 5l2-3m5 5l2-3" stroke="url(#anat-org-energy)" stroke-width="1.8" stroke-linecap="round"/>
-                        <polygon points="46,14 52,17.5 52,24.5 46,28 40,24.5 40,17.5" stroke="#facc15" stroke-width="2" fill="#fef3c7" fill-opacity="0.25"/>
-                        <circle cx="46" cy="21" r="2.5" fill="#fef08a"/>
-                        <path d="M46 10v2m0 18v2m-8-11h2m12 0h2" stroke="#fde047" stroke-width="1.5" stroke-linecap="round"/>
-                        <circle cx="16" cy="27" r="1.5" fill="#ffedd5"/>
-                        <circle cx="28" cy="30" r="1.5" fill="#ffedd5"/>
-                    </svg>`
-                },
-                pink: {
-                    organs: 'Balance Hormonal · Salud Íntima · Vitalidad',
-                    desc: 'Apoyo hormonal en cada etapa de la vida, bienestar masculino y femenino y vitalidad.',
-                    accent: '#db2777',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Salud Hormonal - Sistema endocrino">
-                        <defs>
-                            <linearGradient id="anat-pnk-base" x1="14" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#ec4899"/>
-                                <stop offset="1" stop-color="#9d174d"/>
-                            </linearGradient>
-                            <linearGradient id="anat-pnk-glow" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#fdf2f8"/>
-                                <stop offset="1" stop-color="#f472b6"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M32 10c7 3 14 3 20 1 0 16 2 31-20 43C10 42 12 27 12 11c6 2 13 2 20-1z" fill="url(#anat-pnk-base)" opacity="0.9"/>
-                        <circle cx="32" cy="26" r="9" stroke="url(#anat-pnk-glow)" stroke-width="2.5" fill="#fce7f3" fill-opacity="0.2"/>
-                        <circle cx="32" cy="26" r="3" fill="#ffffff"/>
-                        <path d="M32 35v11m-4-4h8" stroke="url(#anat-pnk-glow)" stroke-width="2.5" stroke-linecap="round"/>
-                        <path d="M38 20l7-7m0 0h-5m5 0v5" stroke="url(#anat-pnk-glow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M22 22c-2 2-3 5-2 8m22-8c2 2 3 5 2 8" stroke="#fbcfe8" stroke-width="1.8" stroke-linecap="round"/>
-                        <circle cx="32" cy="17" r="1.5" fill="#ffffff"/>
-                    </svg>`
-                },
-                red: {
-                    organs: 'Corazón · Circulación · Venas · Riñones',
-                    desc: 'Cuidado del corazón, circulación en piernas y várices, presión arterial y vías urinarias.',
-                    accent: '#dc2626',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Salud Cardiovascular - Corazón y circulación">
-                        <defs>
-                            <linearGradient id="anat-red-heart" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#ef4444"/>
-                                <stop offset="1" stop-color="#991b1b"/>
-                            </linearGradient>
-                            <linearGradient id="anat-red-vessels" x1="20" y1="8" x2="44" y2="30" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#fca5a5"/>
-                                <stop offset="1" stop-color="#f87171"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M28 16c0-6 4-8 8-8s8 2 8 8v4h-6v-4c0-2-1-3-2-3s-2 1-2 3v4h-6v-4z" fill="#f87171"/>
-                        <path d="M33 8V5m4 3V5m4 4V6" stroke="#fecaca" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M22 14v8h6v-8h-6zm24 4v5h-6v-5h6z" fill="#dc2626"/>
-                        <path d="M32 20c-7-5-16-1-17 7-1 7 4 14 9 19l8 9 8-9c5-5 10-12 9-19-1-8-10-12-17-7z" fill="url(#anat-red-heart)" opacity="0.95"/>
-                        <path d="M31 24c1 4 0 9-3 13l-4 6m8-14c2 3 5 7 4 11m-3-7l3 2m-8 2l-2 2" stroke="url(#anat-red-vessels)" stroke-width="1.8" stroke-linecap="round"/>
-                        <path d="M16 35h5l2-4 3 8 3-6 2 2h5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-                    </svg>`
-                },
-                blue: {
-                    organs: 'Pulmones · Garganta · Vías Aéreas · Defensas',
-                    desc: 'Respiración libre, confort de garganta y fortalecimiento natural de las defensas.',
-                    accent: '#2563eb',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Respiratorio e Inmune - Pulmones y defensas">
-                        <defs>
-                            <linearGradient id="anat-blu-lungs" x1="14" y1="14" x2="50" y2="52" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#3b82f6"/>
-                                <stop offset="1" stop-color="#1e3a8a"/>
-                            </linearGradient>
-                            <linearGradient id="anat-blu-glow" x1="22" y1="12" x2="42" y2="44" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#dbeafe"/>
-                                <stop offset="1" stop-color="#93c5fd"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M32 6c8 4 16 4 23 1 0 20 2 35-23 49C7 42 9 27 9 7c7 3 15 3 23-1z" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="3 2" fill="#eff6ff" fill-opacity="0.12"/>
-                        <path d="M32 10v12" stroke="url(#anat-blu-glow)" stroke-width="3.5" stroke-linecap="round"/>
-                        <path d="M30 13h4m-4 3h4m-4 3h4" stroke="#1d4ed8" stroke-width="1.2"/>
-                        <path d="M30 22c-3-2-7-2-10 1-5 4-7 12-5 19 1.5 5 6 8 11 7 2-.5 4-3 4-6V22z" fill="url(#anat-blu-lungs)" opacity="0.92"/>
-                        <path d="M34 22c3-2 7-2 10 1 5 4 7 12 5 19-1.5 5-6 8-11 7-2-.5-4-3-4-6V22z" fill="url(#anat-blu-lungs)" opacity="0.92"/>
-                        <path d="M32 22l-6 6m0 0l-4 4m4-4l-1 5m7-11l6 6m0 0l4 4m-4-4l1 5" stroke="url(#anat-blu-glow)" stroke-width="1.8" stroke-linecap="round"/>
-                        <circle cx="19" cy="36" r="1.8" fill="#ffffff"/>
-                        <circle cx="45" cy="36" r="1.8" fill="#ffffff"/>
-                        <circle cx="24" cy="42" r="1.5" fill="#bfdbfe"/>
-                        <circle cx="40" cy="42" r="1.5" fill="#bfdbfe"/>
-                    </svg>`
-                },
-                yellow: {
-                    organs: 'Huesos · Articulaciones · Músculos · Deporte',
-                    desc: 'Movilidad articular, cuidado de huesos y cartílagos, recuperación muscular y rendimiento.',
-                    accent: '#ca8a04',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Sistema Locomotor - Articulación y hueso">
-                        <defs>
-                            <linearGradient id="anat-yel-bone" x1="16" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#eab308"/>
-                                <stop offset="1" stop-color="#a16207"/>
-                            </linearGradient>
-                            <linearGradient id="anat-yel-joint" x1="22" y1="20" x2="42" y2="44" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#fef08a"/>
-                                <stop offset="1" stop-color="#facc15"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M32 10v12m-6-12c2 1 4 3 4 5v7c0 3-3 6-5 7-2 1-3 3-2 5 1 2 4 3 7 2 2-.5 4-2 4-5v-4h0c0 3 2 4.5 4 5 3 1 6 0 7-2 1-2 0-4-2-5-2-1-5-4-5-7v-7c0-2 2-4 4-5" stroke="url(#anat-yel-bone)" stroke-width="3" stroke-linecap="round"/>
-                        <ellipse cx="32" cy="34" rx="11" ry="3.5" fill="#fef9c3" stroke="url(#anat-yel-joint)" stroke-width="2"/>
-                        <path d="M22 37c2 2 6 4 10 4s8-2 10-4v7c0 3-2 6-4 8v6h-12v-6c-2-2-4-5-4-8v-7z" fill="url(#anat-yel-bone)" opacity="0.9"/>
-                        <path d="M14 22c2-2 4-2 6 0m-6 8c2-2 4-2 6 0m-6 8c2-2 4-2 6 0" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M50 22c-2-2-4-2-6 0m6 8c-2-2-4-2-6 0m6 8c-2-2-4-2-6 0" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
-                        <circle cx="32" cy="34" r="2" fill="#ffffff"/>
-                        <circle cx="26" cy="34" r="1.5" fill="#fef08a"/>
-                        <circle cx="38" cy="34" r="1.5" fill="#fef08a"/>
-                    </svg>`
-                },
-                gray: {
-                    organs: 'Piel · Cabello · Renovación Celular · Cuidado Especial',
-                    desc: 'Cuidado profundo de la piel y el cabello, energía celular y apoyo en padecimientos crónicos.',
-                    accent: '#475569',
-                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Condiciones Complejas - Célula y ADN">
-                        <defs>
-                            <linearGradient id="anat-gry-dna" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#64748b"/>
-                                <stop offset="1" stop-color="#334155"/>
-                            </linearGradient>
-                            <linearGradient id="anat-gry-glow" x1="20" y1="14" x2="44" y2="48" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#f8fafc"/>
-                                <stop offset="1" stop-color="#94a3b8"/>
-                            </linearGradient>
-                        </defs>
-                        <circle cx="32" cy="32" r="23" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3" fill="#f1f5f9" fill-opacity="0.15"/>
-                        <path d="M22 14c4 4 16 8 20 18s-16 14-20 18" stroke="url(#anat-gry-dna)" stroke-width="2.5" stroke-linecap="round"/>
-                        <path d="M42 14c-4 4-16 8-20 18s16 14 20 18" stroke="url(#anat-gry-glow)" stroke-width="2.5" stroke-linecap="round"/>
-                        <line x1="24" y1="18" x2="40" y2="18" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
-                        <line x1="27" y1="24" x2="37" y2="24" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
-                        <circle cx="32" cy="32" r="3" fill="#ffffff"/>
-                        <line x1="27" y1="40" x2="37" y2="40" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
-                        <line x1="24" y1="46" x2="40" y2="46" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
-                        <circle cx="16" cy="28" r="2" fill="#94a3b8"/>
-                        <circle cx="48" cy="36" r="2" fill="#94a3b8"/>
-                        <circle cx="32" cy="11" r="1.5" fill="#e2e8f0"/>
-                        <circle cx="32" cy="53" r="1.5" fill="#e2e8f0"/>
-                    </svg>`
-                }
-            };
 
             // Agrupar padecimientos por clasificación (color)
             guideColorGroups.forEach(group => {
@@ -937,80 +1025,7 @@
                             </span>
                         </summary>
                         <div class="padecimiento-body p-6 border-t border-gray-200">
-                            <div class="padecimiento-overview">
-                                <span class="padecimiento-editorial-eyebrow">Comprender el padecimiento</span><h4>Qué está ocurriendo</h4>
-                                <p class="padecimiento-description text-sm text-gray-500 italic mb-4" data-original-text="${escapeGuideAttribute(pad.description)}">${pad.description}</p>
-                            </div>
-                            
-                            <div class="padecimiento-layout grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <div class="padecimiento-assessment">
-                                    <div class="padecimiento-symptoms">
-                                        <span class="padecimiento-editorial-eyebrow">Señales de conversación</span>
-                                        <h4 class="padecimiento-symptoms-title font-bold text-gray-700 mb-2">${pad.symptomsTitle || 'Síntomas a Identificar:'}</h4>
-                                     <ul class="padecimiento-symptoms-list list-disc list-inside text-sm text-gray-600 space-y-1.5 pl-2">
-                                         ${pad.symptoms.map((s, index) => `<li><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>${s}</li>`).join('')}
-                                     </ul>
-                                    </div>${pad.safetyNote ? `
-                                    <div class="padecimiento-safety-note" role="note">
-                                        <span class="padecimiento-editorial-eyebrow">Regla del protocolo y precauciones</span>
-                                        <p>${escapeGuideAttribute(pad.safetyNote)}</p>
-                                    </div>` : ''}${pad.lifestyleTips && pad.lifestyleTips.length ? `
-                                    <div class="padecimiento-questions">
-                                        <span class="padecimiento-editorial-eyebrow padecimiento-questions-kicker">Protocolo en casa</span>
-                                        <h5>Hábitos y seguimiento</h5>
-                                        <ul>
-                                            ${pad.lifestyleTips.map((tip, index) => `<li class="flex items-start"><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><span>${escapeGuideAttribute(tip)}</span></li>`).join('')}
-                                        </ul>
-                                    </div>` : ''}`;
-
-                html += `
-                                </div>`;
-
-                const renderGuideEditorialProductItem = (item) => {
-                    const product = productos.find(p => p.id === item.id);
-                    if (!product) return '';
-                    const serving = getGuideServing(item, product);
-                    return `
-                                            <li>
-                                                <button type="button" class="padecimiento-editorial-product-card" data-guide-preview-product="${product.id}" aria-label="Abrir ficha de ${escapeGuideAttribute(product.name)}">
-                                                    <span class="padecimiento-editorial-product-left">
-                                                        ${renderGuideProductImage(product)}
-                                                        <span class="padecimiento-editorial-product-info">
-                                                            <span class="padecimiento-editorial-product-name">${product.name}</span>
-                                                            ${product.brand === 'Zennatura' ? '<span class="padecimiento-editorial-product-meta"><strong>Zennatura</strong></span>' : ''}
-                                                            <span class="padecimiento-editorial-product-meta"><strong>Porción sugerida:</strong> ${serving}</span>
-                                                            <span class="padecimiento-editorial-product-meta padecimiento-editorial-product-function"><strong>Función en este padecimiento:</strong> ${escapeGuideAttribute(item.rationale)}</span>
-                                                            ${item.usage ? `<span class="padecimiento-editorial-product-meta padecimiento-editorial-product-usage"><strong>Cómo usar y precauciones:</strong> ${escapeGuideAttribute(item.usage)}</span>` : ''}
-                                                        </span>
-                                                    </span>
-                                                </button>
-                                            </li>`;
-                };
-
-                // Combo Principal
-                html += `
-                                <div class="padecimiento-combos">
-                                    <div class="padecimiento-combo-principal">
-                                        <span class="padecimiento-editorial-eyebrow">${pad.primaryOptionsLabel ? 'Elegir una opción' : 'Lo esencial'}</span>
-                                        <h4>${pad.primaryOptionsLabel || 'Opciones principales para elegir'}</h4>
-                                        <ul class="padecimiento-editorial-product-list">`;
-                pad.comboPrincipal.forEach(item => { html += renderGuideEditorialProductItem(item); });
-                html += `
-                                        </ul>
-                                    </div>`;
-
-                // Combo Secundario
-                html += `
-                                    <div class="padecimiento-combo-secundario">
-                                        <span class="padecimiento-editorial-eyebrow">Opciones adicionales</span>
-                                        <h4>Otras opciones de la guía</h4>
-                                        <ul class="padecimiento-editorial-product-list secondary">`;
-                pad.comboSecundario.forEach(item => { html += renderGuideEditorialProductItem(item); });
-                html += `
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
+                            ${renderGuideProtocolBodyHtml(pad, { interactive: true })}
                         </div>
                     </details>
                 `;
@@ -1185,43 +1200,46 @@
             if (!container) return;
 
             let html = `
-                <h1 class="text-4xl font-black text-girasol-green-900 mb-8 border-b-4 border-girasol-yellow-500 pb-4">SECCIÓN 4: GUÍA DE APOYO POR PADECIMIENTO</h1>
-                <div class="mb-8 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
-                    <strong>Importante:</strong> los productos de cada guía son opciones para individualizar la recomendación; no se indica tomarlos todos juntos. Evitar duplicar ingredientes o mecanismos.
+                <h1 class="text-4xl font-black text-girasol-green-900 mb-6 border-b-4 border-girasol-yellow-500 pb-4">SECCIÓN 4: GUÍA DE APOYO POR PADECIMIENTO</h1>
+                <div class="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
+                    <strong>Prioriza Zennatura:</strong> recomienda primero sus fórmulas cuando se ajusten a la necesidad y usa otras marcas como alternativas. Los productos de cada guía son opciones para individualizar la recomendación; no se indica tomarlos todos juntos.
                 </div>`;
 
-            padecimientos.forEach(pad => {
-                const renderPdfProductRow = (item) => {
-                    const p = productos.find(prod => prod.id === item.id);
-                    if (!p) return '';
-                    const rationale = escapeGuideAttribute(item.rationale || p.benefitSummary || '');
-                    const usage = item.usage ? `<div class="mt-1 text-xs text-amber-800"><strong>Uso y precauciones:</strong> ${escapeGuideAttribute(item.usage)}</div>` : '';
-                    return `<tr><td class="border p-2"><div class="padecimiento-pdf-product">${renderGuideProductImage(p, 'w-10 h-10')}<span>${p.name}</span></div></td><td class="border p-2">${getGuideServing(item, p)}</td><td class="border p-2"><div>${rationale}</div>${usage}</td></tr>`;
+            guideColorGroups.forEach(group => {
+                const groupPads = padecimientos.filter(pad => pad.color === group.key);
+                if (!groupPads.length) return;
+                const anatomy = guideAnatomyData[group.key] || {
+                    organs: 'Apoyo Orgánico Especializado',
+                    desc: 'Protocolos de apoyo nutricional específico para este sistema biológico.',
+                    svg: ''
                 };
+
                 html += `
-                    <section class="padecimiento-pdf-item">
-                         <h2 class="padecimiento-pdf-title">${pad.emoji} ${pad.name}</h2>
-                         <p class="padecimiento-pdf-desc">${pad.description}</p>
-                         ${pad.safetyNote ? `<div class="mb-3 rounded border border-amber-300 bg-amber-50 p-2.5 text-xs text-amber-950"><strong>Regla del protocolo:</strong> ${escapeGuideAttribute(pad.safetyNote)}</div>` : ''}
-                        <table class="w-full border-collapse mb-4">
-                            <thead>
-                                <tr class="bg-gray-50">
-                                     <th class="border p-2 text-left font-semibold text-gray-700">Suplemento</th>
-                                     <th class="border p-2 text-left font-semibold text-gray-700">Porción Sugerida</th>
-                                     <th class="border p-2 text-left font-semibold text-gray-700">Función en la Guía y Uso</th>
-                                 </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td colspan="3" class="pt-2 font-bold text-girasol-green-800">${pad.primaryOptionsLabel || 'Opciones para valorar'}</td></tr>
-                                 ${pad.comboPrincipal.map(renderPdfProductRow).join('')}
-                                 ${pad.comboSecundario.length > 0 ? `
-                                <tr><td colspan="3" class="pt-2 font-bold text-girasol-green-800">Apoyo Adicional</td></tr>
-                                 ${pad.comboSecundario.map(renderPdfProductRow).join('')}` : ''}
-                            </tbody>
-                        </table>
-                        ${pad.lifestyleTips && pad.lifestyleTips.length ? `<div class="text-xs text-gray-700"><strong>Hábitos y seguimiento:</strong> ${pad.lifestyleTips.map(t => escapeGuideAttribute(t)).join(' · ')}</div>` : ''}
-                    </section>
-                `;
+                    <section class="padecimiento-pdf-module">
+                        <header class="padecimiento-pdf-module-header" data-color="${group.key}">
+                            <div class="padecimiento-pdf-module-badge" aria-hidden="true">${anatomy.svg}</div>
+                            <div class="padecimiento-pdf-module-info">
+                                <span class="padecimiento-pdf-module-scope">${anatomy.organs}</span>
+                                <h2 class="padecimiento-pdf-module-title">${group.emoji} ${group.name}</h2>
+                                <p class="padecimiento-pdf-module-desc">${anatomy.desc}</p>
+                            </div>
+                            <span class="padecimiento-pdf-module-count">${groupPads.length} ${groupPads.length === 1 ? 'protocolo' : 'protocolos'}</span>
+                        </header>`;
+
+                groupPads.forEach(pad => {
+                    html += `
+                        <article class="padecimiento-editorial padecimiento-pdf-card" data-color="${pad.color}">
+                            <header class="padecimiento-pdf-header">
+                                <span class="padecimiento-editorial-kicker"><span aria-hidden="true">${group.emoji}</span> ${group.name}</span>
+                                <h3 class="padecimiento-pdf-title">${pad.emoji} ${pad.name}</h3>
+                            </header>
+                            <div class="padecimiento-body">
+                                ${renderGuideProtocolBodyHtml(pad, { interactive: false })}
+                            </div>
+                        </article>`;
+                });
+
+                html += `</section>`;
             });
 
             container.innerHTML = html;

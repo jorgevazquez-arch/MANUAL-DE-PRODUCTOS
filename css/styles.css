@@ -823,27 +823,236 @@
                 border: 1px solid #e5e7eb !important;
                 box-shadow: none !important;
             }
-            #padecimientosGuidePdf > section > h2 {
+            #padecimientosGuidePdf {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-module {
+                margin-bottom: 1.5rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-module-header {
+                display: flex;
+                align-items: center;
+                gap: 0.9rem;
+                padding: 0.85rem 1rem;
+                margin: 1.25rem 0 0.85rem;
+                border-radius: 1rem;
+                border: 1.5px solid var(--guide-border);
+                border-left: 5px solid var(--guide-accent);
+                background: linear-gradient(135deg, #ffffff 55%, var(--guide-soft) 100%);
+                break-inside: avoid;
+                page-break-inside: avoid;
+                break-after: avoid;
                 page-break-after: avoid;
             }
-            .padecimiento-pdf-item {
-                page-break-inside: avoid;
-                margin-bottom: 1rem; /* Reducido para compactar y evitar saltos innecesarios */
-                padding-left: 1rem;
+            #padecimientosGuidePdf .padecimiento-pdf-module-badge {
+                width: 44px;
+                height: 44px;
+                flex-shrink: 0;
+                padding: 6px;
+                border-radius: 12px;
+                background: var(--guide-soft);
+                border: 1px solid var(--guide-border);
             }
-            .padecimiento-pdf-title {
-                font-size: 1.25rem;
+            #padecimientosGuidePdf .padecimiento-pdf-module-info {
+                flex: 1;
+                min-width: 0;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-module-scope {
+                display: block;
+                font-size: 0.65rem;
                 font-weight: 800;
-                margin-bottom: 0.5rem;
+                text-transform: uppercase;
+                letter-spacing: 0.06em;
+                color: var(--guide-accent);
             }
-            .padecimiento-pdf-desc {
-                font-size: 0.8rem;
-                font-style: italic;
-                color: #4b5563;
-                margin-bottom: 0.75rem;
+            #padecimientosGuidePdf .padecimiento-pdf-module-title {
+                margin: 0.1rem 0;
+                font-size: 1.15rem;
+                font-weight: 900;
+                color: var(--guide-deep);
             }
-            #padecimientosGuidePdf table { font-size: 0.7rem; line-height: 1.3; }
-            #padecimientosGuidePdf th, #padecimientosGuidePdf td { padding: 0.3rem 0.5rem; vertical-align: top; }
+            #padecimientosGuidePdf .padecimiento-pdf-module-desc {
+                margin: 0;
+                font-size: 0.72rem;
+                color: #475569;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-module-count {
+                padding: 0.25rem 0.65rem;
+                border-radius: 9999px;
+                background: var(--guide-soft);
+                border: 1px solid var(--guide-border);
+                font-size: 0.68rem;
+                font-weight: 800;
+                color: var(--guide-deep);
+                white-space: nowrap;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card {
+                margin-bottom: 1.15rem;
+                border-radius: 1.25rem !important;
+                box-shadow: none !important;
+                background: #ffffff !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-header {
+                padding: 0.75rem 1rem;
+                background: linear-gradient(135deg, var(--guide-soft) 0%, #ffffff 75%);
+                border-bottom: 1px solid var(--guide-border);
+                break-inside: avoid;
+                page-break-inside: avoid;
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-title {
+                margin: 0.2rem 0 0;
+                font-size: 1.12rem;
+                font-weight: 900;
+                color: var(--guide-deep);
+                line-height: 1.25;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-body {
+                padding: 0.85rem 1rem !important;
+                border-top: 0 !important;
+                background: #ffffff !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-overview {
+                padding: 0 0 0.65rem !important;
+                margin-bottom: 0.65rem;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-overview h4 {
+                font-size: 0.92rem;
+                margin: 0.15rem 0 0.3rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-description {
+                font-size: 0.76rem !important;
+                line-height: 1.45 !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-layout {
+                display: grid !important;
+                grid-template-columns: 0.88fr 1.12fr !important;
+                gap: 0.85rem !important;
+                align-items: start;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms,
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-safety-note,
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions,
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms {
+                padding: 0 !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms-title {
+                font-size: 0.88rem;
+                margin: 0.15rem 0 0.4rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms-list {
+                grid-template-columns: 1fr !important;
+                gap: 0.25rem !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms-list li {
+                padding: 0.28rem 0 !important;
+                font-size: 0.72rem !important;
+                line-height: 1.35 !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-symptoms-list li > span {
+                width: 1.25rem;
+                height: 1.25rem;
+                flex: 0 0 1.25rem;
+                font-size: 0.62rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-safety-note {
+                padding: 0.65rem 0.8rem;
+                border-radius: 0.75rem;
+                border: 1px solid #fcd34d;
+                border-left: 3px solid #d97706;
+                background: #fffbeb;
+                color: #78350f;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-safety-note .padecimiento-editorial-eyebrow {
+                color: #b45309;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-safety-note p {
+                margin: 0.2rem 0 0;
+                font-size: 0.7rem;
+                line-height: 1.38;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions {
+                padding: 0.8rem 0.9rem !important;
+                border-radius: 0.9rem !important;
+                box-shadow: none !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions h5 {
+                font-size: 0.88rem !important;
+                margin: 0.2rem 0 0.5rem !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions ul {
+                gap: 0.4rem !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions li {
+                font-size: 0.7rem !important;
+                line-height: 1.35 !important;
+                gap: 0.45rem !important;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-questions li > span:first-child {
+                width: 1.25rem;
+                height: 1.25rem;
+                flex: 0 0 1.25rem;
+                font-size: 0.62rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-combos {
+                gap: 0.85rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-combos h4 {
+                font-size: 0.86rem;
+                margin: 0.15rem 0 0.45rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-list {
+                gap: 0.45rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-card {
+                padding: 0.55rem 0.65rem;
+                border-radius: 0.7rem;
+                box-shadow: none !important;
+                cursor: default;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-left {
+                grid-template-columns: 44px minmax(0, 1fr);
+                gap: 0.6rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-left > .guide-product-image {
+                width: 44px;
+                height: 44px;
+                padding: 3px;
+                border-radius: 0.5rem;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-info {
+                gap: 2px;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-name {
+                padding: 3px 7px;
+                font-size: 0.74rem;
+                border-radius: 5px;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-meta,
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-function {
+                font-size: 0.68rem;
+                line-height: 1.32;
+                margin-top: 1px;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-usage {
+                margin-top: 2px;
+                padding-top: 3px;
+                border-top: 1px dashed rgba(var(--guide-accent-rgb), 0.25);
+                font-size: 0.66rem;
+                line-height: 1.32;
+                color: #475569;
+            }
+            #padecimientosGuidePdf .padecimiento-pdf-card .padecimiento-editorial-product-usage strong {
+                color: #b45309;
+            }
             #glosarioPdfTable {
                 font-size: 0.8rem;
                 line-height: 1.4;
@@ -1613,13 +1822,17 @@
         .pad-card .pad-body { animation: fadeInUp 0.4s var(--ease-organic); }
 
         /* Sistema editorial para todas las guías por padecimiento */
-        .padecimiento-editorial {
+        .padecimiento-editorial,
+        .padecimiento-pdf-module-header {
             --guide-accent: #7c3aed;
             --guide-accent-rgb: 124, 58, 237;
             --guide-soft: #f5f3ff;
             --guide-deep: #4c1d95;
             --guide-on-dark: #c4b5fd;
             --guide-border: #ddd6fe;
+        }
+
+        .padecimiento-editorial {
             container-name: editorial-guide;
             container-type: inline-size;
             overflow: hidden;
@@ -1630,7 +1843,8 @@
             box-shadow: 0 22px 45px -36px rgba(var(--guide-accent-rgb), 0.7);
         }
 
-        .padecimiento-editorial[data-color="green"] {
+        [data-color="green"].padecimiento-editorial,
+        [data-color="green"].padecimiento-pdf-module-header {
             --guide-accent: #16a34a;
             --guide-accent-rgb: 22, 163, 74;
             --guide-soft: #f0fdf4;
@@ -1639,7 +1853,8 @@
             --guide-border: #bbf7d0;
         }
 
-        .padecimiento-editorial[data-color="orange"] {
+        [data-color="orange"].padecimiento-editorial,
+        [data-color="orange"].padecimiento-pdf-module-header {
             --guide-accent: #ea580c;
             --guide-accent-rgb: 234, 88, 12;
             --guide-soft: #fff7ed;
@@ -1648,7 +1863,8 @@
             --guide-border: #fed7aa;
         }
 
-        .padecimiento-editorial[data-color="pink"] {
+        [data-color="pink"].padecimiento-editorial,
+        [data-color="pink"].padecimiento-pdf-module-header {
             --guide-accent: #db2777;
             --guide-accent-rgb: 219, 39, 119;
             --guide-soft: #fdf2f8;
@@ -1657,7 +1873,8 @@
             --guide-border: #fbcfe8;
         }
 
-        .padecimiento-editorial[data-color="red"] {
+        [data-color="red"].padecimiento-editorial,
+        [data-color="red"].padecimiento-pdf-module-header {
             --guide-accent: #dc2626;
             --guide-accent-rgb: 220, 38, 38;
             --guide-soft: #fef2f2;
@@ -1666,7 +1883,8 @@
             --guide-border: #fecaca;
         }
 
-        .padecimiento-editorial[data-color="blue"] {
+        [data-color="blue"].padecimiento-editorial,
+        [data-color="blue"].padecimiento-pdf-module-header {
             --guide-accent: #2563eb;
             --guide-accent-rgb: 37, 99, 235;
             --guide-soft: #eff6ff;
@@ -1675,7 +1893,8 @@
             --guide-border: #bfdbfe;
         }
 
-        .padecimiento-editorial[data-color="yellow"] {
+        [data-color="yellow"].padecimiento-editorial,
+        [data-color="yellow"].padecimiento-pdf-module-header {
             --guide-accent: #ca8a04;
             --guide-accent-rgb: 202, 138, 4;
             --guide-soft: #fefce8;
@@ -1684,7 +1903,8 @@
             --guide-border: #fef08a;
         }
 
-        .padecimiento-editorial[data-color="teal"] {
+        [data-color="teal"].padecimiento-editorial,
+        [data-color="teal"].padecimiento-pdf-module-header {
             --guide-accent: #0d9488;
             --guide-accent-rgb: 13, 148, 136;
             --guide-soft: #f0fdfa;
@@ -1693,7 +1913,8 @@
             --guide-border: #99f6e4;
         }
 
-        .padecimiento-editorial[data-color="gray"] {
+        [data-color="gray"].padecimiento-editorial,
+        [data-color="gray"].padecimiento-pdf-module-header {
             --guide-accent: #64748b;
             --guide-accent-rgb: 100, 116, 139;
             --guide-soft: #f8fafc;
@@ -3395,6 +3616,25 @@
         --module-count-bg: #fefce8;
         --module-count-border: rgba(202, 138, 4, 0.2);
         --module-count-text: #854d0e;
+    }
+
+    #padecimientosCatalog .pad-module-card[data-classification="teal"] {
+        --module-accent: #0d9488;
+        --module-border: rgba(13, 148, 136, 0.22);
+        --module-border-hover: rgba(13, 148, 136, 0.5);
+        --module-border-light: rgba(13, 148, 136, 0.12);
+        --module-header-bg: linear-gradient(135deg, #ffffff 60%, #f0fdfa 100%);
+        --module-header-bg-open: linear-gradient(135deg, #f0fdfa 0%, #ffffff 100%);
+        --module-header-hover: #f5fefc;
+        --module-badge-bg: linear-gradient(145deg, #ccfbf1, #99f6e4);
+        --module-badge-border: rgba(13, 148, 136, 0.28);
+        --module-glow: rgba(13, 148, 136, 0.22);
+        --module-tag-bg: rgba(13, 148, 136, 0.09);
+        --module-tag-text: #0f766e;
+        --module-title-color: #115e59;
+        --module-count-bg: #f0fdfa;
+        --module-count-border: rgba(13, 148, 136, 0.22);
+        --module-count-text: #0f766e;
     }
 
     #padecimientosCatalog .pad-module-card[data-classification="gray"] {
