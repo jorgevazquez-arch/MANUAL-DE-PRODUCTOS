@@ -90,7 +90,8 @@
     271,
     272,
     273,
-    274
+    274,
+    275
   ],
   "reviews": [
     {
@@ -1271,6 +1272,19 @@
       ],
       "confidence": "medium",
       "status": "keep"
+    },
+    {
+      "id": 275,
+      "name": "VALERIANA COMPUESTA PROSA",
+      "from": "nervioso",
+      "to": "nervioso",
+      "reason": "Fórmula herbolaria de valeriana, pasiflora, tila, zapote blanco y yoloxóchitl destinada al descanso nocturno y calma ante tensión nerviosa; corresponde a nervioso.",
+      "evidence": [
+        "Guía Informativa | VALERIANA COMPUESTA - El Girasol (PROSA®, código 7501734412709)",
+        "data/productos.js — producto id 275: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1292,7 +1306,8 @@
         271,
         272,
         273,
-        274
+        274,
+        275
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

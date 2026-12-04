@@ -271,7 +271,8 @@
     271,
     272,
     273,
-    274
+    274,
+    275
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7730,6 +7731,19 @@
           }
         ]
       }
+    },
+    {
+      "id": 275,
+      "ingredients": "Mezcla herbolaria de polvo de planta sin estandarizar (800 mg por porción de 2 cápsulas; 2,400 mg en 6 cápsulas al día) en orden decreciente: raíz y rizoma de valeriana (Valeriana officinalis), partes aéreas de pasiflora (Passiflora incarnata), flor y brácteas de tila (Tilia cordata), semilla y hojas de zapote blanco (Casimiroa edulis) y flor y corteza de yoloxóchitl (Talauma mexicana). Excipiente: cápsula de gelatina (~65 mg por porción).",
+      "benefits": [
+        "Conciliación del sueño y descanso más continuo: la raíz de valeriana apoya el relajamiento nocturno para conciliar el sueño con mayor facilidad y reducir los despertares durante la noche.",
+        "Calma mental sin aturdimiento diurno: la pasiflora favorece la serenidad ante preocupaciones, estrés cotidiano y mente acelerada.",
+        "Relajación muscular y digestiva por estrés: la flor de tila ayuda a soltar la tensión acumulada en hombros, cuello y estómago nervioso.",
+        "Apoyo físico y relajación periférica: el zapote blanco acompaña el descanso y favorece una sensación de soltura corporal cuando la tensión nerviosa eleva el ritmo diario.",
+        "Acompañamiento herbolario para palpitaciones por nervios: el yoloxóchitl forma parte de las fórmulas tradicionales mexicanas para reconfortar el pecho agitado y el pulso acelerado por estrés."
+      ],
+      "benefitSummary": "Mezcla herbolaria de valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para calma nerviosa y descanso",
+      "shortDesc": "Cápsulas de mezcla herbolaria mexicana con raíz de valeriana, pasiflora, tila, zapote blanco y flor de yoloxóchitl. Pensada para personas con tensión nerviosa, dificultad para conciliar el sueño, inquietud diurna o palpitaciones leves asociadas al estrés cotidiano."
     }
   ]
 }

@@ -272,7 +272,8 @@
         271: "ALBIZIA + BACOPA (60 cápsulas): sinergia herbal y mineral con flor de albizia, bacopa, L-teanina y magnesio orientada a calmar la mente y cuidar la retención y la memoria. Recomendada para personas que experimentan distracción, nerviosismo o fatiga cognitiva por sobrecarga mental. A diferencia de fórmulas con estimulantes, apoya la concentración diurna manteniendo un estado de serenidad lúcida.",
         272: "ALBIZIA + RHODIOLA (60 cápsulas): fórmula adaptógena integral que combate la fatiga por estrés crónico combinando rhodiola energizante con albizia, teanina y magnesio para rendir con claridad mental.",
         273: "Cohosh Negro con Isoflavonas (90 cápsulas): la terapia natural más efectiva y directa para apagar en seco los bochornos repentinos y las sudoraciones nocturnas de la menopausia. Estabiliza el centro térmico cerebral y devuelve la calma emocional sin hormonas sintéticas.",
-        274: "Extracto Líquido de Guanábana con Vitamina C (1 L): hojas de Annona muricata con 60 mg de vitamina C en botella bebible de 1 Litro; tónico herbal refrescante para protección celular y defensas."
+        274: "Extracto Líquido de Guanábana con Vitamina C (1 L): hojas de Annona muricata con 60 mg de vitamina C en botella bebible de 1 Litro; tónico herbal refrescante para protección celular y defensas.",
+        275: "VALERIANA COMPUESTA PROSA (150 cápsulas de 400 mg): mezcla herbolaria clásica en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para tensión nerviosa, inquietud y descanso nocturno. Alternativa en cápsulas frente a TÉ 7 AZAHARES en infusión y frente a las perlas sublinguales PASIFLORINA de rescate."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -331,7 +332,7 @@
         [6, 27],
         [26, 250],
         [205, 241],
-        [68, 150, 169, 256],
+        [68, 150, 169, 256, 275],
         [58, 143, 267],
         [70, 98],
         [87, 142]
@@ -369,7 +370,8 @@
         [26, 108], [26, 225],
         [182, 44], [183, 44], [182, 51], [183, 51], [44, 108],
         [181, 123], [181, 101], [181, 23], [10, 123],
-        [6, 130], [6, 129], [47, 139], [47, 177]
+        [6, 130], [6, 129], [47, 139], [47, 177],
+        [275, 181], [275, 4]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -570,7 +572,8 @@
         225: ['vitamina b12', 'b12 masticable', 'metilcobalamina'],
         226: ['carsyl green jarabe', 'carsyl jarabe', 'carsyl extracto'],
         253: ['hojas de guayaba'],
-        264: ['vitamina b5', 'pantotenato de calcio']
+        264: ['vitamina b5', 'pantotenato de calcio'],
+        275: ['valeriana compuesta', 'valeriana prosa', 'prosa valeriana', 'zapote blanco tila', 'yoloxochitl']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

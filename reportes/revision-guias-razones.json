@@ -4294,6 +4294,30 @@
       "group": "comboSecundario",
       "productId": 209,
       "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (~523 mg), potasio (~175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
+    },
+    {
+      "guideId": "ansiedad",
+      "group": "comboSecundario",
+      "productId": 275,
+      "rationale": "Cinco plantas calmantes tradicionales (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) que atenúan el nerviosismo diurno, la tensión física y las palpitaciones ligeras por estrés cotidiano."
+    },
+    {
+      "guideId": "insomnio",
+      "group": "comboSecundario",
+      "productId": 275,
+      "rationale": "Mezcla herbolaria clásica con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl en cápsulas para quienes buscan un apoyo botánico integral sin sabor a infusión que calme la inquietud nocturna y favorezca un sueño continuo."
+    },
+    {
+      "guideId": "crisis_nerviosismo_panico",
+      "group": "comboSecundario",
+      "productId": 275,
+      "rationale": "Alternativa en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para dar continuidad al control de la agitación nerviosa, opresión en el pecho y taquicardia emocional leve."
+    },
+    {
+      "guideId": "dolor_cabeza_tensional",
+      "group": "comboSecundario",
+      "productId": 275,
+      "rationale": "Fórmula herbolaria tradicional con valeriana, tila, pasiflora, zapote blanco y yoloxóchitl que ayuda a soltar la tensión muscular y nerviosa acumulada tras jornadas estresantes."
     }
   ],
   "notes": [

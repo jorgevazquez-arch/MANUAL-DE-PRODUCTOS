@@ -58,6 +58,12 @@ window.manualData.padecimientos = [
         "serving": "2 cápsulas",
         "usage": "Tomar esta porción por la mañana o al mediodía con alimentos. Consultar antes si toma antidepresivos o sedantes.",
         "rationale": "Sinergia botánica que modula los receptores serotoninérgicos y GABAérgicos, ayudando a frenar los patrones de pensamientos repetitivos y la rumia ansiosa, promoviendo claridad cognitiva y estabilidad emocional."
+      },
+      {
+        "id": 275,
+        "serving": "2 cápsulas (800 mg)",
+        "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día.",
+        "rationale": "Cinco plantas calmantes tradicionales (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) que atenúan el nerviosismo diurno, la tensión física y las palpitaciones ligeras por estrés cotidiano."
       }
     ],
     "lifestyleTips": [
@@ -209,6 +215,12 @@ window.manualData.padecimientos = [
         "serving": "3 cápsulas",
         "usage": "Tomar esta porción por la mañana. Con alimentos.",
         "rationale": "Las vitaminas B6 y B12 actúan como cofactores enzimáticos indispensables en la descarboxilación del triptófano a serotonina y melatonina, estabilizando la continuidad del descanso y evitando despertares nocturnos por hiperexcitabilidad nerviosa."
+      },
+      {
+        "id": 275,
+        "serving": "2 a 4 cápsulas (800 a 1,600 mg)",
+        "usage": "Tomar 2 cápsulas antes de cenar y 2 a 4 cápsulas 45 minutos antes de dormir (máximo 6 cápsulas al día). Descansar 2 a 3 semanas tras 12 semanas continuas.",
+        "rationale": "Mezcla herbolaria clásica con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl en cápsulas para quienes buscan un apoyo botánico integral sin sabor a infusión que calme la inquietud nocturna y favorezca un sueño continuo."
       }
     ],
     "lifestyleTips": [
@@ -5835,6 +5847,12 @@ window.manualData.padecimientos = [
         "serving": "1 taza de infusión",
         "usage": "Preparar una taza con agua bien caliente y beber tibia a sorbos despacio.",
         "rationale": "Infusión fitoterapéutica que combina flores sedantes y zapote blanco para modular el sistema nervioso autónomo simpático, disminuyendo la tensión epigástrica y los espasmos por angustia, devolviendo la calma fisiológica general."
+      },
+      {
+        "id": 275,
+        "serving": "2 cápsulas (800 mg)",
+        "usage": "Tomar 2 cápsulas hasta tres veces al día según indicación de etiqueta como esquema botánico de sostén (evitar alcohol y revisar sedantes o medicamentos para la presión).",
+        "rationale": "Alternativa en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para dar continuidad al control de la agitación nerviosa, opresión en el pecho y taquicardia emocional leve."
       }
     ],
     "lifestyleTips": [
@@ -6452,6 +6470,12 @@ window.manualData.padecimientos = [
         "serving": "Aplicación tópica en cuello y nuca",
         "usage": "Aplicar con masaje suave en base de cuello y espalda alta (evitar cara y ojos).",
         "rationale": "Calor local con alcanfor, árnica y garra del diablo para destrabar espasmos cervicales que suben hacia la cabeza."
+      },
+      {
+        "id": 275,
+        "serving": "2 cápsulas (800 mg)",
+        "usage": "Tomar 2 cápsulas con agua antes de comer (o por la tarde-noche; máximo 6 al día) si prefiere cápsulas en lugar de infusión.",
+        "rationale": "Fórmula herbolaria tradicional con valeriana, tila, pasiflora, zapote blanco y yoloxóchitl que ayuda a soltar la tensión muscular y nerviosa acumulada tras jornadas estresantes."
       }
     ],
     "lifestyleTips": [

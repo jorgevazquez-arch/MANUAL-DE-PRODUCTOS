@@ -7804,5 +7804,68 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "1 L"
+  },
+  {
+    "id": 275,
+    "code": "7501734412709",
+    "name": "VALERIANA COMPUESTA PROSA",
+    "benefitSummary": "Mezcla herbolaria de valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para calma nerviosa y descanso",
+    "category": "nervioso",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/VALERIANA-PROSA.webp",
+    "shortDesc": "Cápsulas de mezcla herbolaria mexicana con raíz de valeriana, pasiflora, tila, zapote blanco y flor de yoloxóchitl. Pensada para personas con tensión nerviosa, dificultad para conciliar el sueño, inquietud diurna o palpitaciones leves asociadas al estrés cotidiano.",
+    "ingredients": "Mezcla herbolaria de polvo de planta sin estandarizar (800 mg por porción de 2 cápsulas; 2,400 mg en 6 cápsulas al día) en orden decreciente: raíz y rizoma de valeriana (Valeriana officinalis), partes aéreas de pasiflora (Passiflora incarnata), flor y brácteas de tila (Tilia cordata), semilla y hojas de zapote blanco (Casimiroa edulis) y flor y corteza de yoloxóchitl (Talauma mexicana). Excipiente: cápsula de gelatina (~65 mg por porción).",
+    "serving": "2 cápsulas (800 mg)",
+    "timing": "3 veces al día, 15 a 20 minutos antes de los alimentos; o por la tarde-noche para descanso",
+    "intakeInstructions": "Tomar 2 cápsulas (800 mg) tres veces al día, 15 a 20 minutos antes de cada comida con 250 mL de agua (si hay gastritis o sensibilidad gástrica, tomar justo después de comer). Para apoyar el descanso nocturno, puede tomarse 2 cápsulas antes de cenar y 2 a 4 cápsulas 45 minutos antes de dormir, sin exceder 6 cápsulas al día (2,400 mg). Se sugiere descansar de 2 a 3 semanas tras 12 semanas continuas.",
+    "yieldInfo": {
+      "servingsPerContainer": 75,
+      "servingsPerDay": 3,
+      "note": "Rendimiento de 25 días: 75 porciones de 2 cápsulas (800 mg), a 3 tomas al día (6 cápsulas diarias; hasta 37 a 75 noches si se usa solo por la tarde-noche)."
+    },
+    "benefits": [
+      "Conciliación del sueño y descanso más continuo: la raíz de valeriana apoya el relajamiento nocturno para conciliar el sueño con mayor facilidad y reducir los despertares durante la noche.",
+      "Calma mental sin aturdimiento diurno: la pasiflora favorece la serenidad ante preocupaciones, estrés cotidiano y mente acelerada.",
+      "Relajación muscular y digestiva por estrés: la flor de tila ayuda a soltar la tensión acumulada en hombros, cuello y estómago nervioso.",
+      "Apoyo físico y relajación periférica: el zapote blanco acompaña el descanso y favorece una sensación de soltura corporal cuando la tensión nerviosa eleva el ritmo diario.",
+      "Acompañamiento herbolario para palpitaciones por nervios: el yoloxóchitl forma parte de las fórmulas tradicionales mexicanas para reconfortar el pecho agitado y el pulso acelerado por estrés."
+    ],
+    "contraindications": "No usar durante el embarazo, la lactancia ni en menores de 18 años. Contraindicado en insuficiencia hepática moderada a severa, presión arterial baja sintomática o frecuencia cardíaca muy lenta (bradicardia). Evitar manejar vehículos o maquinaria pesada si provoca somnolencia y suspender al menos 14 días antes de una cirugía programada.",
+    "foodInteractions": "Tomar 15 a 20 minutos antes de los alimentos con agua natural; en personas con gastritis o reflujo, tomar inmediatamente después de comer para mejor tolerancia estomacal. Evitar alcohol durante su uso.",
+    "interactions": "Consultar con el médico antes de usar si toma benzodiacepinas, inductores del sueño, antidepresivos sedantes, antihistamínicos con sueño, analgésicos opioides o medicamentos para bajar la presión arterial (IECA, ARA-II, betabloqueadores o bloqueadores de calcio), por posible suma de efecto sedante o hipotensor. Separar al menos 2 horas de otros fármacos (incluidos medicamentos como warfarina, ciclosporina o tacrolimus).",
+    "researchNote": {
+      "focus": "Mezcla herbolaria tradicional de 5 plantas para calma nerviosa y descanso",
+      "text": "Sinergia botánica para la calma y el sueño: la raíz de valeriana (Valeriana officinalis) y la pasiflora (Passiflora incarnata) cuentan con revisiones sistemáticas sobre su apoyo para reducir el tiempo para conciliar el sueño y el nerviosismo cotidiano. La tila (Tilia cordata) cuenta con monografía europea de uso tradicional en estrés leve, mientras que el zapote blanco (Casimiroa edulis) y el yoloxóchitl (Talauma mexicana) aportan respaldo preclínico y tradicional mexicano para la relajación física y la respuesta ante la tensión nerviosa.",
+      "sources": [
+        {
+          "title": "PubMed Central (Shinjyo et al., 2020): revisión sistemática de raíz de valeriana en descanso y sueño",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de raíz de valeriana para tensión nerviosa leve y sueño",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/valerianae-radix"
+        },
+        {
+          "title": "PubMed Central (Janda et al., 2020): revisión sistemática de pasiflora en nerviosismo y descanso",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7766837/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de flor de tila (Tilia cordata) para alivio de estrés leve",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/tiliae-flos"
+        },
+        {
+          "title": "PubMed NIH: actividad calmante y de apoyo al sueño de zapote blanco (Casimiroa edulis)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15707751/"
+        },
+        {
+          "title": "PubMed NIH (2025): efectos vasorrelajantes de hojas de Casimiroa edulis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39966363/"
+        },
+        {
+          "title": "UTEP Herbal Safety: yoloxóchitl (Magnolia / Talauma mexicana), usos tradicionales y precauciones",
+          "url": "https://www.utep.edu/herbal-safety/hechos-herbarios/hojas-de-datos-a-base-de-hierbas/yoloxochitl.html"
+        }
+      ]
+    },
+    "packageContent": "150 cápsulas de 400 mg (60 g)"
   }
 ];

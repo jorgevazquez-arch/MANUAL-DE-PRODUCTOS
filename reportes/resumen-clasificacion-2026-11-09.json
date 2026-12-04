@@ -1,14 +1,15 @@
 {
   "date": "2026-11-09",
-  "totalProducts": 271,
+  "totalProducts": 272,
   "changed": 67,
-  "kept": 204,
+  "kept": 205,
   "originalHtmlProducts": 267,
   "catalogOnlyProductIds": [
     271,
     272,
     273,
-    274
+    274,
+    275
   ],
   "before": {
     "metabolismo": 59,
@@ -33,7 +34,7 @@
     "inmune": 31,
     "hormonal": 15,
     "locomotor": 14,
-    "nervioso": 22,
+    "nervioso": 23,
     "laxantes": 5,
     "otros": 1
   },
