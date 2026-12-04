@@ -478,43 +478,6 @@
             `;
         }
 
-        function renderAnexosPdf() {
-            const anexoContainer = document.createElement('section');
-            anexoContainer.id = 'seccion6_anexos';
-            anexoContainer.className = 'hidden print:block';
-            anexoContainer.style.pageBreakBefore = 'always';
-
-            // Clone the content to avoid removing it from the web view
-            const interactionsContent = document.getElementById('interactions_guide_web').cloneNode(true);
-            const glosarioSource = document.querySelector('#glosarioContainer .hidden');
-            const glosarioContent = glosarioSource ? glosarioSource.cloneNode(true) : document.createElement('div');
-
-            anexoContainer.innerHTML = `
-                <h1 class="text-4xl font-black text-girasol-green-900 mb-8 border-b-4 border-girasol-yellow-500 pb-4">SECCIÓN 6: ANEXOS</h1>
-                
-                <div class="mb-12">
-                    ${interactionsContent.innerHTML}
-                </div>
-
-                <div class="mb-6">
-                    ${glosarioContent.innerHTML}
-                </div>
-
-                <div class="mb-12">
-                    <h2 class="text-2xl font-bold text-girasol-green-800 mb-3">Advertencias Generales (COFEPRIS)</h2>
-                    <div class="bg-yellow-50 border-l-4 border-yellow-400 text-yellow-800 p-4 rounded-r-lg text-sm">
-                        <p class="font-bold">⚠️ AVISO IMPORTANTE</p>
-                        <div class="mt-2 space-y-1">
-                            <p>ESTE PRODUCTO NO ES UN MEDICAMENTO. SU CONSUMO ES RESPONSABILIDAD DE QUIEN LO RECOMIENDA Y DE QUIEN LO CONSUME.</p>
-                            <p>CONSULTE A SU MÉDICO ANTES DE INICIAR CUALQUIER SUPLEMENTACIÓN, ESPECIALMENTE SI ESTÁ EMBARAZADA, EN LACTANCIA, O BAJO TRATAMIENTO MÉDICO.</p>
-                            <p>ESTOS PRODUCTOS NO ESTÁN DESTINADOS A DIAGNOSTICAR, TRATAR, CURAR O PREVENIR NINGUNA ENFERMEDAD.</p>
-                        </div>
-                    </div>
-                </div>
-            `;
-            document.body.appendChild(anexoContainer);
-        }
-
         function scrollToPadecimiento(padecimientoId) {
             selectManualTab('guias');
             const guide = document.getElementById('padecimientosCatalog');
@@ -1333,37 +1296,8 @@
                         </div>
                     `).join('')}
                 </div>
-
-                <!-- Versión para PDF -->
-                <div class="hidden">
-                    <h2 class="text-2xl font-bold text-girasol-green-800 mb-3">Glosario de Términos</h2>
-                    <p class="text-sm text-gray-600 my-4">Entender estos conceptos es fundamental para una recomendación precisa y profesional.</p>
-
-                    <table id="glosarioPdfTable" class="w-full border-collapse border border-gray-300">
-                        <thead>
-                            <tr class="bg-gray-100">
-                                <th class="border border-gray-300 p-2 text-left font-bold w-1/4">Término</th>
-                                <th class="border border-gray-300 p-2 text-left font-bold w-3/4">Definición</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            ${glosarioData.map(item => `
-                                <tr>
-                                    <td class="border border-gray-300 p-2 font-semibold align-top">${item.term}</td>
-                                    <td class="border border-gray-300 p-2 align-top">${item.definition}</td>
-                                </tr>
-                            `).join('')}
-                        </tbody>
-                    </table>
-                </div>
             `;
             container.innerHTML = html;
-
-            // Inyectar solo la tabla en la sección de Anexos del PDF
-            const pdfGlosarioContainer = document.getElementById('glosario_pdf_container');
-            if(pdfGlosarioContainer) {
-                pdfGlosarioContainer.innerHTML = container.querySelector('.hidden').innerHTML;
-            }
         }
 
         // ================================================================
@@ -1746,7 +1680,6 @@
                     <li>Guía de Apoyo Nutricional por Sistema</li>
                     <li>Guía de Apoyo por Padecimiento</li>
                     <li>Preguntas Frecuentes de Clientes</li>
-                    <li>Anexos (Glosario y Referencias)</li>
                 </ol>
             `;
 
@@ -2515,7 +2448,6 @@
         renderPadecimientosPdf();
         renderFaqWeb();
         renderGlosario();
-        renderAnexosPdf();
         updateCompareBar();
         initSidebarInteractiveFeatures();
 

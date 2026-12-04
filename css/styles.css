@@ -827,7 +827,7 @@
                 margin: 0 !important;
             }
 
-            /* Secciones editoriales 1, 2, 5 y 6 compactas */
+            /* Secciones editoriales 1, 2 y 5 compactas */
             #printProductSections,
             #padecimientosGuidePdf,
             #seccion5_faq {
@@ -835,8 +835,7 @@
             }
             #seccion1_intro,
             #seccion2_protocolos_venta,
-            #seccion5_faq,
-            #seccion6_anexos {
+            #seccion5_faq {
                 font-size: 8.5px !important;
                 line-height: 1.28 !important;
             }
@@ -844,8 +843,7 @@
             #seccion2_protocolos_venta > h1,
             #printProductSections > h1,
             #padecimientosGuidePdf > h1,
-            #seccion5_faq > h1,
-            #seccion6_anexos > h1 {
+            #seccion5_faq > h1 {
                 font-size: 1.18rem !important;
                 line-height: 1.18 !important;
                 margin-bottom: 0.4rem !important;
@@ -853,39 +851,33 @@
                 border-bottom-width: 2px !important;
             }
             #seccion1_intro h2,
-            #seccion2_protocolos_venta h2,
-            #seccion6_anexos h2 {
+            #seccion2_protocolos_venta h2 {
                 font-size: 0.92rem !important;
                 line-height: 1.22 !important;
                 margin: 0.4rem 0 0.22rem !important;
             }
             #seccion1_intro h3,
-            #seccion2_protocolos_venta h3,
-            #seccion6_anexos h3 {
+            #seccion2_protocolos_venta h3 {
                 font-size: 0.82rem !important;
                 line-height: 1.22 !important;
                 margin: 0.24rem 0 0.12rem !important;
             }
             #seccion1_intro p, #seccion1_intro li,
-            #seccion2_protocolos_venta p, #seccion2_protocolos_venta li,
-            #seccion6_anexos p, #seccion6_anexos li {
+            #seccion2_protocolos_venta p, #seccion2_protocolos_venta li {
                 font-size: 8.2px !important;
                 line-height: 1.26 !important;
             }
             #seccion1_intro .space-y-8 > * + *,
             #seccion2_protocolos_venta .space-y-6 > * + *,
-            #seccion2_protocolos_venta .space-y-4 > * + *,
-            #seccion6_anexos .space-y-4 > * + * {
+            #seccion2_protocolos_venta .space-y-4 > * + * {
                 margin-top: 0.3rem !important;
             }
             #seccion1_intro .mb-8, #seccion1_intro .mb-6,
-            #seccion2_protocolos_venta .mb-12, #seccion2_protocolos_venta .mb-8, #seccion2_protocolos_venta .mb-6,
-            #seccion6_anexos .mb-12, #seccion6_anexos .mb-8, #seccion6_anexos .mb-6 {
+            #seccion2_protocolos_venta .mb-12, #seccion2_protocolos_venta .mb-8, #seccion2_protocolos_venta .mb-6 {
                 margin-bottom: 0.42rem !important;
             }
             #seccion1_intro .p-6, #seccion1_intro .p-4,
-            #seccion2_protocolos_venta .p-6, #seccion2_protocolos_venta .p-4,
-            #seccion6_anexos .p-6, #seccion6_anexos .p-4 {
+            #seccion2_protocolos_venta .p-6, #seccion2_protocolos_venta .p-4 {
                 padding: 0.35rem 0.5rem !important;
             }
             #seccion2_protocolos_venta .grid,
@@ -913,18 +905,6 @@
                 font-size: 7.6px !important;
                 line-height: 1.22 !important;
             }
-            #seccion6_anexos table,
-            #glosarioPdfTable {
-                font-size: 7.4px !important;
-                line-height: 1.22 !important;
-                page-break-inside: auto;
-                width: 100% !important;
-            }
-            #seccion6_anexos th,
-            #seccion6_anexos td {
-                padding: 2.5px 5px !important;
-            }
-            #glosarioPdfTable tr { page-break-inside: avoid; }
 
             /* Sección 3: Fichas vademécum de 271 productos en 3 columnas */
             #printProductSections h2 {
