@@ -496,7 +496,7 @@
                     ${interactionsContent.innerHTML}
                 </div>
 
-                <div class="mb-12" style="page-break-before: always;">
+                <div class="mb-6">
                     ${glosarioContent.innerHTML}
                 </div>
 
@@ -849,19 +849,22 @@
             }
         };
 
-        function renderGuideEditorialProductItem(item, { interactive = true } = {}) {
+        function renderGuideEditorialProductItem(item, { interactive = true, showImage = true } = {}) {
             const product = productos.find(p => p.id === item.id);
             if (!product) return '';
             const serving = getGuideServing(item, product);
+            const znBadge = !showImage && product.brand === 'Zennatura'
+                ? ' <span class="pdf-zn-pill">Zennatura</span>'
+                : '';
             const inner = `
-                <span class="padecimiento-editorial-product-left">
-                    ${renderGuideProductImage(product)}
+                <span class="padecimiento-editorial-product-left${showImage ? '' : ' no-image'}">
+                    ${showImage ? renderGuideProductImage(product) : ''}
                     <span class="padecimiento-editorial-product-info">
-                        <span class="padecimiento-editorial-product-name">${product.name}</span>
-                        ${product.brand === 'Zennatura' ? '<span class="padecimiento-editorial-product-meta"><strong>Zennatura</strong></span>' : ''}
-                        <span class="padecimiento-editorial-product-meta"><strong>Porción sugerida:</strong> ${serving}</span>
-                        <span class="padecimiento-editorial-product-meta padecimiento-editorial-product-function"><strong>Función en este padecimiento:</strong> ${escapeGuideAttribute(item.rationale || product.benefitSummary || '')}</span>
-                        ${item.usage ? `<span class="padecimiento-editorial-product-meta padecimiento-editorial-product-usage"><strong>Cómo usar y precauciones:</strong> ${escapeGuideAttribute(item.usage)}</span>` : ''}
+                        <span class="padecimiento-editorial-product-name">${product.name}${znBadge}</span>
+                        ${showImage && product.brand === 'Zennatura' ? '<span class="padecimiento-editorial-product-meta"><strong>Zennatura</strong></span>' : ''}
+                        <span class="padecimiento-editorial-product-meta"><strong>${showImage ? 'Porción sugerida:' : 'Porción:'}</strong> ${serving}</span>
+                        <span class="padecimiento-editorial-product-meta padecimiento-editorial-product-function"><strong>${showImage ? 'Función en este padecimiento:' : 'Función:'}</strong> ${escapeGuideAttribute(item.rationale || product.benefitSummary || '')}</span>
+                        ${item.usage ? `<span class="padecimiento-editorial-product-meta padecimiento-editorial-product-usage"><strong>${showImage ? 'Cómo usar y precauciones:' : 'Uso:'}</strong> ${escapeGuideAttribute(item.usage)}</span>` : ''}
                     </span>
                 </span>`;
             return interactive
@@ -869,7 +872,7 @@
                 : `<li><div class="padecimiento-editorial-product-card">${inner}</div></li>`;
         }
 
-        function renderGuideProtocolBodyHtml(pad, { interactive = true } = {}) {
+        function renderGuideProtocolBodyHtml(pad, { interactive = true, showImage = true, pdfCompact = false } = {}) {
             const sympList = (pad.symptoms || []).map((s, index) => `<li><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>${s}</li>`).join('');
             const safetyBox = pad.safetyNote ? `
                 <div class="padecimiento-safety-note" role="note">
@@ -884,8 +887,40 @@
                         ${pad.lifestyleTips.map((tip, index) => `<li class="flex items-start"><span aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><span>${escapeGuideAttribute(tip)}</span></li>`).join('')}
                     </ul>
                 </div>` : '';
-            const principalItems = (pad.comboPrincipal || []).map(item => renderGuideEditorialProductItem(item, { interactive })).join('');
-            const secundarioItems = (pad.comboSecundario || []).map(item => renderGuideEditorialProductItem(item, { interactive })).join('');
+            const principalItems = (pad.comboPrincipal || []).map(item => renderGuideEditorialProductItem(item, { interactive, showImage })).join('');
+            const secundarioItems = (pad.comboSecundario || []).map(item => renderGuideEditorialProductItem(item, { interactive, showImage })).join('');
+
+            if (pdfCompact) {
+                const pCount = (pad.comboPrincipal || []).length;
+                const sCount = (pad.comboSecundario || []).length;
+                const useStacked = sCount >= 4 || Math.abs(pCount - sCount) >= 2;
+                const pListCls = useStacked && pCount >= 2 ? ' pdf-prod-subgrid-2' : '';
+                const sListCls = useStacked ? (sCount >= 5 ? ' pdf-prod-subgrid-3' : (sCount >= 2 ? ' pdf-prod-subgrid-2' : '')) : '';
+                return `
+                    <div class="padecimiento-pdf-top-band">
+                        <div class="padecimiento-pdf-top-left">
+                            <div class="padecimiento-symptoms">
+                                <span class="padecimiento-editorial-eyebrow">${escapeGuideAttribute(pad.symptomsTitle || 'Señales clave')}</span>
+                                <ul class="padecimiento-symptoms-list">${sympList}</ul>
+                            </div>
+                            ${safetyBox}
+                        </div>
+                        <div class="padecimiento-pdf-top-right">${tipsBox}</div>
+                    </div>
+                    <div class="padecimiento-pdf-combos-band${useStacked ? ' padecimiento-pdf-combos-stacked' : ''}">
+                        <div class="padecimiento-combo-principal">
+                            <span class="padecimiento-editorial-eyebrow">${pad.primaryOptionsLabel ? 'Elegir una opción' : 'Lo esencial'}</span>
+                            <h4>${pad.primaryOptionsLabel || 'Opciones principales'}</h4>
+                            <ul class="padecimiento-editorial-product-list${pListCls}">${principalItems}</ul>
+                        </div>
+                        ${sCount ? `
+                        <div class="padecimiento-combo-secundario">
+                            <span class="padecimiento-editorial-eyebrow">Opciones adicionales</span>
+                            <h4>Otras opciones de la guía</h4>
+                            <ul class="padecimiento-editorial-product-list secondary${sListCls}">${secundarioItems}</ul>
+                        </div>` : ''}
+                    </div>`;
+            }
 
             return `
                 <div class="padecimiento-overview">
@@ -1227,14 +1262,19 @@
                         </header>`;
 
                 groupPads.forEach(pad => {
+                    const totalItems = (pad.comboPrincipal || []).length + (pad.comboSecundario || []).length;
+                    const flowClass = totalItems > 6 ? ' padecimiento-pdf-card-flow' : '';
                     html += `
-                        <article class="padecimiento-editorial padecimiento-pdf-card" data-color="${pad.color}">
+                        <article class="padecimiento-editorial padecimiento-pdf-card${flowClass}" data-color="${pad.color}">
                             <header class="padecimiento-pdf-header">
-                                <span class="padecimiento-editorial-kicker"><span aria-hidden="true">${group.emoji}</span> ${group.name}</span>
-                                <h3 class="padecimiento-pdf-title">${pad.emoji} ${pad.name}</h3>
+                                <div class="padecimiento-pdf-header-top">
+                                    <span class="padecimiento-editorial-kicker"><span aria-hidden="true">${group.emoji}</span> ${group.name}</span>
+                                    <h3 class="padecimiento-pdf-title">${pad.emoji} ${pad.name}</h3>
+                                </div>
+                                <p class="padecimiento-pdf-header-desc">${pad.description}</p>
                             </header>
                             <div class="padecimiento-body">
-                                ${renderGuideProtocolBodyHtml(pad, { interactive: false })}
+                                ${renderGuideProtocolBodyHtml(pad, { interactive: false, showImage: false, pdfCompact: true })}
                             </div>
                         </article>`;
                 });
@@ -1663,62 +1703,28 @@
                     
                     productsInCategory.sort((a, b) => a.name.localeCompare(b.name));
 
-                    // NUEVO DISEÑO DE TARJETA ESTILO REVISTA/MOODBOARD
-                    html += productsInCategory.map(p => `
+                    // Tarjeta compacta estilo vademécum (3 columnas en PDF)
+                    html += productsInCategory.map(p => {
+                        const precautions = [p.contraindications, p.interactions].filter(Boolean).join(' · ');
+                        return `
                         <div class="product-card-magazine">
-                            <!-- CABECERA: Imagen y Título -->
-                            <div class="flex items-center gap-4 mb-4">
-                                <div class="w-28 h-28 flex-shrink-0 bg-gray-50 rounded-xl flex items-center justify-center p-2">
-                                    <img src="${p.image}" alt="${p.name}" class="max-h-full max-w-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x200/e2e8f0/475569?text=${encodeURIComponent(p.name)}'">
+                            <div class="pdf-prod-head">
+                                <div class="pdf-prod-img-wrap">
+                                    <img src="${p.image}" alt="${escapeGuideAttribute(p.name)}" class="max-h-full max-w-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x100/e2e8f0/475569?text=IMG'">
                                 </div>
-                                <div class="flex-1">
-                                    <h4 class="text-xl font-black text-girasol-green-900 leading-tight">${p.name}</h4>
-                                    <p class="text-sm text-gray-700 leading-relaxed mt-1">${p.shortDesc}</p>
-                                </div>
-                            </div>
-
-                            <!-- BLOQUE DE BENEFICIOS (Caja de color) -->
-                            <div class="bg-emerald-50/70 p-4 rounded-xl mb-4">
-                                <h5 class="text-sm font-bold text-emerald-800 uppercase tracking-wider mb-2">Beneficios Clave</h5>
-                                <ul class="space-y-1.5">
-                                    ${(p.benefits || []).map(b => `
-                                        <li class="flex items-start gap-2">
-                                            <span class="text-emerald-500 mt-0.5">✔️</span>
-                                            <span class="text-sm text-gray-800 leading-snug">${escapeGuideAttribute(b)}</span>
-                                        </li>
-                                    `).join('')}
-                                </ul>
-                                ${renderProductSources(p)}
-                            </div>
-
-                            <!-- FICHA DE ESPECIFICACIONES (Lista limpia) -->
-                            <div class="text-sm text-gray-800 space-y-2 mb-4">
-                                <div class="flex flex-col">
-                                    <span class="font-bold text-gray-500 uppercase tracking-wider text-xs">Ingredientes:</span>
-                                    <span class="text-gray-700 leading-relaxed">${p.ingredients || 'No especificado.'}</span>
-                                </div>
-                                <div class="flex flex-col">
-                                    <span class="font-bold text-gray-500 uppercase tracking-wider text-xs">Porción y Uso:</span>
-                                    <span class="text-gray-700 leading-relaxed">${p.serving || 'No especificado.'} ${p.timing ? `(${p.timing})` : ''} ${p.intakeInstructions ? `- ${p.intakeInstructions}` : ''}</span>
+                                <div class="pdf-prod-title-wrap">
+                                    <h4>${p.name}${p.brand === 'Zennatura' ? ' <span class="pdf-zn-pill">Zennatura</span>' : ''}</h4>
+                                    <p>${escapeGuideAttribute(p.benefitSummary || p.shortDesc || '')}</p>
                                 </div>
                             </div>
-
-                            <!-- ZONA DE ALERTAS (Caja de color sutil) -->
-                            <div class="mt-auto bg-red-50/60 p-4 rounded-xl text-sm space-y-2">
-                                <div class="flex flex-col">
-                                    <span class="font-bold text-red-700 uppercase tracking-wider text-xs">Contraindicaciones:</span>
-                                    <span class="text-red-800/90 leading-relaxed">${p.contraindications || 'No especificadas.'}</span>
-                                </div>
-                                <div class="flex flex-col">
-                                    <span class="font-bold text-red-700 uppercase tracking-wider text-xs">Interacciones:</span>
-                                    <span class="text-red-800/90 leading-relaxed">
-                                        ${p.interactions || 'No especificadas.'} 
-                                        ${p.foodInteractions && p.foodInteractions !== 'No significativas.' ? `(Alimentos: ${p.foodInteractions})` : ''}
-                                    </span>
-                                </div>
+                            <div class="pdf-prod-meta">
+                                <div><strong>Ingredientes:</strong> ${escapeGuideAttribute(p.ingredients || 'No especificado.')}</div>
+                                <div><strong>Porción:</strong> ${escapeGuideAttribute(p.serving || 'No especificado.')}${p.timing ? ` (${escapeGuideAttribute(p.timing)})` : ''}</div>
                             </div>
-                        </div>
-                    `).join('');
+                            ${precautions ? `<div class="pdf-prod-alerts"><strong>Precauciones:</strong> ${escapeGuideAttribute(precautions)}</div>` : ''}
+                            ${renderProductSources(p)}
+                        </div>`;
+                    }).join('');
                     html += `</div></section>`;
                 }
             }
