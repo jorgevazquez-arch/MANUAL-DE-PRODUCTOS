@@ -7867,5 +7867,277 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "150 cápsulas de 400 mg (60 g)"
+  },
+  {
+    "id": 276,
+    "code": "7503016797146",
+    "name": "COLÁGENO HIDROLIZADO CÁPSULAS",
+    "benefitSummary": "Colágeno hidrolizado en cápsulas con MSM, queratina, té verde y vitaminas A, C, D, E y grupo B para piel, cabello y uñas",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/COLAGENO-CAPSULAS.jpg",
+    "shortDesc": "Fórmula nutricosmética en cápsulas con colágeno hidrolizado (2,400 mg diarios), MSM, queratina, té verde y vitaminas A, C, D, E, zinc, selenio, calcio, inositol y complejo B. Pensada para elasticidad de la piel, firmeza, cabello y uñas en quien prefiere cápsulas frente a polvos solubles.",
+    "ingredients": "Por porción diaria de 6 cápsulas (3,000 mg): colágeno hidrolizado (2,400 mg), calcio de carbonato de calcio (105 mg), vitamina C / ácido ascórbico (99.9 mg), MSM / metilsulfonilmetano (49.8 mg), queratina (30 mg), hoja de té verde / Camellia sinensis (30 mg), vitamina E / acetato de DL-alfa-tocoferilo (30 mg), vitamina B3 / niacina (19.8 mg), mio-inositol (19.8 mg), zinc (15 mg), vitamina B5 / pantotenato de calcio (9.9 mg), vitamina B6 / piridoxina (1.98 mg), vitamina B2 / riboflavina (1.68 mg), vitamina B1 / tiamina (1.5 mg), vitamina A / acetato de retinilo (999 mcg ER), ácido fólico / vitamina B9 (198 mcg), selenio (39 mcg), vitamina D3 / colecalciferol (4.98 mcg / ~200 UI). Excipiente: cápsula de gelatina (la tabla nutrimental sugiere fibra celulósica o estearato de magnesio como auxiliares de llenado).",
+    "serving": "6 cápsulas (3,000 mg) al día (3 tomas de 2 cápsulas)",
+    "timing": "3 veces al día, junto o antes de cada comida principal (desayuno, comida y cena)",
+    "intakeInstructions": "Tomar 2 cápsulas antes o junto con desayuno, comida y cena (6 cápsulas al día en total según la tabla nutrimental; la etiqueta impresa presenta texto ambiguo, por lo que debe seguirse la porción oficial de 6 cápsulas). Ingerir con comidas que incluyan grasas saludables y agua suficiente; descansar 4 semanas cada 3 a 4 meses de uso continuo.",
+    "yieldInfo": {
+      "servingsPerContainer": 30,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 30 días: 30 porciones diarias de 6 cápsulas (180 cápsulas de 500 mg; 2 cápsulas en cada comida)."
+    },
+    "benefits": [
+      "Estructura y firmeza de piel, cabello y uñas: el colágeno hidrolizado junto con el MSM y la queratina aportan aminoácidos y azufre para elasticidad dérmica, uñas más resistentes y tejido conectivo.",
+      "Formación de colágeno y soporte óseo: la vitamina C ayuda a ensamblar el colágeno nuevo, mientras el calcio y la vitamina D3 acompañan la renovación de piel y huesos.",
+      "Defensa celular y cuidado frente al sol: el té verde, la vitamina E, la vitamina A, el selenio y el zinc protegen las células de la piel del desgaste diario y ayudan a su reparación.",
+      "Nutrición folicular y energía celular: el complejo B completo (B1, B2, B3, B5, B6 y ácido fólico) junto con el inositol alimentan la raíz del cabello y el recambio normal de la piel."
+    ],
+    "contraindications": "No usar durante el embarazo ni la lactancia (aporta 999 mcg ER de vitamina A preformada al día). Evitar en menores de 18 años, enfermedad hepática crónica, daño renal moderado a severo, antecedentes de piedras renales de oxalato o alergia a proteínas bovinas, porcinas o marinas. No exceder 6 cápsulas diarias ni sumar otros suplementos con vitamina A o retinoides.",
+    "foodInteractions": "Tomar siempre con alimentos que contengan algo de grasa (huevo, aguacate, aceite de oliva o nueces) para aprovechar las vitaminas A, D3 y E y evitar náuseas gástricas por el zinc o los polifenoles del té verde.",
+    "interactions": "Separar mínimo 2 a 4 horas de antibióticos (tetraciclinas y fluoroquinolonas) y al menos 4 horas de levotiroxina o bifosfonatos (como alendronato) por su contenido de calcio y zinc. Contraindicado junto con retinoides médicos (isotretinoína); vigilar si toma anticoagulantes o antiagregantes por el aporte de vitamina E y té verde.",
+    "researchNote": {
+      "focus": "Péptidos de colágeno oral y micronutrientes estructurales para piel, cabello y uñas",
+      "text": "Soporte nutricosmético combinado: los péptidos de colágeno hidrolizado cuentan con metaanálisis en hidratación y elasticidad de la piel tras 8 a 12 semanas continuas, acompañados por vitamina C como cofactor directo para formar colágeno, queratina y MSM para la estructura capilar y ungueal, y zinc, selenio y vitaminas A y E en la protección celular.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Pu et al., 2023): colágeno oral y firmeza de la piel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37432180/"
+        },
+        {
+          "title": "PubMed NIH (de Miranda et al., 2021): colágeno hidrolizado en elasticidad e hidratación",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33742704/"
+        },
+        {
+          "title": "PubMed NIH: ensayo con queratina solubilizada en cabello y uñas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25386609/"
+        },
+        {
+          "title": "PubMed NIH: MSM oral y apariencia dérmica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32083522/"
+        },
+        {
+          "title": "NIH ODS: vitamina C y síntesis de colágeno",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+        },
+        {
+          "title": "NIH ODS: vitamina A y límites seguros de ingesta",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+        },
+        {
+          "title": "NIH ODS: zinc en reparación celular y precauciones",
+          "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+        }
+      ]
+    },
+    "packageContent": "180 cápsulas de 500 mg (90 g)"
+  },
+  {
+    "id": 277,
+    "code": "7503016797481",
+    "name": "EXTRACTO DE VALERIANA CON VITAMINA B1",
+    "benefitSummary": "Extracto líquido en gotas de raíz de valeriana con vitamina B1 para relajar los nervios y apoyar el sueño nocturno",
+    "category": "nervioso",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EXTRACTO-DE-VALERIANA-1.jpg",
+    "shortDesc": "Extracto líquido en gotas que combina raíz de valeriana (Valeriana officinalis) y vitamina B1 (tiamina) en frasco de 120 mL. Opción práctica para quienes prefieren gotas diluidas en agua en lugar de cápsulas para conciliar el sueño y aliviar la inquietud diaria.",
+    "ingredients": "Extracto fluido de raíz y rizoma de valeriana (Valeriana officinalis) y vitamina B1 (tiamina); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en la etiqueta). Según tabla nutrimental: 1.2 kcal por porción de 3 mL.",
+    "serving": "20 gotas (1 mL) por toma; 3 tomas al día (3 mL = 60 gotas)",
+    "timing": "3 veces al día, 15 a 20 minutos antes de los alimentos; o por la tarde-noche para descanso",
+    "intakeInstructions": "Agitar suavemente antes de usar. Diluir 20 gotas (1 mL) en un vaso con 250 mL de agua natural 15 a 20 minutos antes de cada comida (si hay gastritis, tomar justo después de comer). Para sueño, pueden concentrarse 20 gotas antes de cenar y 20 a 40 gotas 45 a 60 minutos antes de dormir, sin rebasar 3 mL (60 gotas) diarios. Descansar 2 a 3 semanas tras 12 semanas continuas.",
+    "yieldInfo": {
+      "servingsPerContainer": 40,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 40 días: 40 porciones diarias de 3 mL (60 gotas al día en 3 tomas de 20 gotas)."
+    },
+    "benefits": [
+      "Apoyo para conciliar el sueño: la raíz de valeriana ayuda a relajar la mente y el cuerpo antes de dormir, favoreciendo un descanso más continuo sin dependencia.",
+      "Sistema nervioso equilibrado: la vitamina B1 (tiamina) participa en el aprovechamiento de energía del cerebro y los nervios, ayudando ante irritabilidad y agotamiento nervioso.",
+      "Formato líquido en gotas: fácil de diluir en agua para personas que prefieren evitar cápsulas o ajustar la toma vespertina dentro del límite diario."
+    ],
+    "contraindications": "No consumir durante el embarazo, la lactancia ni en menores de 18 años. Evitar en personas en rehabilitación por consumo de alcohol (por probable vehículo hidroalcohólico) y en insuficiencia hepática moderada a grave. Tener precaución al conducir o manejar maquinaria si produce somnolencia.",
+    "foodInteractions": "Diluir siempre en 250 mL de agua 15 a 20 minutos antes de los alimentos, o justo después de comer si provoca acidez o pesadez estomacal. No combinar con bebidas alcohólicas.",
+    "interactions": "Evitar junto con medicamentos sedantes o para dormir (benzodiacepinas, hipnóticos, antidepresivos sedantes, opioides o antihistamínicos que causan sueño), melatonina alta, pasiflora o kava por riesgo de sedación excesiva. Consultar al médico si toma diuréticos de asa como furosemida (pueden eliminar tiamina) o fármacos de margen estrecho como warfarina, ciclosporina o tacrolimus, manteniendo al menos 2 horas de separación.",
+    "researchNote": {
+      "focus": "Extracto de Valeriana officinalis y tiamina en descanso y calma nerviosa",
+      "text": "Acción conjunta botánica y nutricional: las revisiones sobre raíz de valeriana y su monografía europea respaldan su uso tradicional y clínico en tensión nerviosa leve y conciliación del sueño tras varias semanas de constancia, mientras la tiamina (vitamina B1) sostiene el metabolismo energético normal del sistema nervioso.",
+      "sources": [
+        {
+          "title": "PubMed Central (Shinjyo et al., 2020): revisión sistemática de raíz de valeriana en descanso",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de raíz de valeriana para tensión nerviosa leve y sueño",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/valerianae-radix"
+        },
+        {
+          "title": "NIH ODS: vitamina B1 (tiamina) y funcionamiento del sistema nervioso",
+          "url": "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
+  },
+  {
+    "id": 278,
+    "code": "7503016797191",
+    "name": "EXTRACTO EUZ 3",
+    "benefitSummary": "Extracto líquido en gotas con pasiflora, tila, lúpulo, 7 azahares y tumbavaquero para nervios alterados y descanso",
+    "category": "nervioso",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EUZ3.jpg",
+    "shortDesc": "Extracto líquido de 5 plantas calmantes (pasiflora, tila, lúpulo, complejo de 7 azahares y raíz de tumbavaquero) en gotas de 120 mL. Indicado para personas con nerviosismo, ansiedad leve, tensión en el estómago por estrés o dificultad para dormir.",
+    "ingredients": "Extracto fluido de partes aéreas de pasiflora (Passiflora incarnata), flor y brácteas de tila (Tilia platyphyllos), flores de lúpulo (Humulus lupulus), complejo floral de 7 azahares (cítricos) y raíz de tumbavaquero (Ipomoea stans); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en etiqueta).",
+    "serving": "20 gotas (1 mL) por toma; 3 tomas al día (3 mL = 60 gotas)",
+    "timing": "3 veces al día, 15 minutos antes de los alimentos; o por la tarde-noche para dormir",
+    "intakeInstructions": "Agitar suavemente antes de usar. Diluir 20 gotas (1 mL) en un vaso con 250 mL de agua natural 15 minutos antes de desayuno, comida y cena (con gastritis, tomar justo después de comer). Para sueño, tomar 20 gotas antes de cenar y 20 a 40 gotas 30 a 45 minutos antes de acostarse, sin exceder 3 mL (60 gotas) al día. Descansar 2 a 3 semanas tras 12 semanas continuas.",
+    "yieldInfo": {
+      "servingsPerContainer": 40,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 40 días: 40 porciones diarias de 3 mL (60 gotas al día en 3 tomas de 20 gotas)."
+    },
+    "benefits": [
+      "Calma frente a nervios y preocupación: la pasiflora y los 7 azahares favorecen la tranquilidad mental durante el día sin provocar pesadez.",
+      "Menos tensión en estómago y músculos: la tila ayuda a relajar espasmos leves del vientre y el pecho cuando los nervios se sienten en el cuerpo.",
+      "Apoyo para conciliar el sueño: el lúpulo acompaña la transición al descanso nocturno de forma natural.",
+      "Sostén en inquietud intensa: el tumbavaquero forma parte de la herbolaria mexicana tradicional para estabilizar los nervios muy alterados."
+    ],
+    "contraindications": "Estrictamente contraindicado en embarazo, lactancia, menores de 18 años y personas en rehabilitación por alcoholismo (probable vehículo alcohólico). Contraindicado sin aval médico en tumores o padecimientos sensibles a hormonas (como mama u ovario) por los compuestos del lúpulo; precaución en depresión severa.",
+    "foodInteractions": "Diluir en 250 mL de agua 15 minutos antes de comer, o después de los alimentos en personas con gastritis o reflujo. Evitar el consumo de alcohol.",
+    "interactions": "Evitar junto con sedantes, benzodiacepinas, anticonvulsivantes, antipsicóticos, antihistamínicos con sueño o cantidades altas de valeriana/melatonina por riesgo de sedación excesiva. Consultar al médico si usa terapias hormonales/antiestrógenos (tamoxifeno, inhibidores de aromatasa) o medicamentos como warfarina o fenitoína; separar al menos 2 horas de fármacos.",
+    "researchNote": {
+      "focus": "Botánica ansiolítica y del sueño: pasiflora, tila, lúpulo, azahar y tumbavaquero",
+      "text": "Combinación floral y radicular para el descanso: pasiflora y lúpulo cuentan con respaldo clínico y monografías de la EMA junto con la flor de tila para el alivio de síntomas leves de estrés y sueño, complementadas por aceites florales de azahar y estudios preclínicos sobre la actividad calmante de Ipomoea stans.",
+      "sources": [
+        {
+          "title": "PubMed Central (Janda et al., 2020): revisión sistemática de pasiflora en estrés y descanso",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7766837/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de flor de tila (Tilia) en estrés leve",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/tiliae-flos"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de lúpulo (Humulus lupulus) para descanso y nerviosismo",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/lupuli-flos"
+        },
+        {
+          "title": "PubMed NIH (Kyrou et al., 2017): extracto de lúpulo en estrés y ánimo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28742505/"
+        },
+        {
+          "title": "PubMed NIH: actividad calmante en modelos experimentales de Ipomoea stans (tumbavaquero)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17482785/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
+  },
+  {
+    "id": 279,
+    "code": "7503016797573",
+    "name": "EXTRACTO ZPT-B REFORZADO",
+    "benefitSummary": "Extracto líquido en gotas de zapote blanco, olivo, espino blanco, alpiste y valeriana para la presión y el corazón",
+    "category": "clinico",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ZPT-B.jpg",
+    "shortDesc": "Extracto líquido en gotas con cinco plantas tradicionales cardiovasculares: zapote blanco, hoja de olivo, espino blanco, alpiste y valeriana (120 mL). Acompaña el cuidado de la presión arterial leve, la circulación y las alteraciones tensionales relacionadas con estrés.",
+    "ingredients": "Extracto fluido de semillas y hojas de zapote blanco (Casimiroa edulis), hojas de olivo (Olea europaea), hojas y flores de espino blanco (Crataegus monogyna), semilla de alpiste (Phalaris canariensis) y raíz de valeriana (Valeriana officinalis); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en etiqueta).",
+    "serving": "20 gotas (1 mL) por toma; 3 tomas al día (3 mL = 60 gotas)",
+    "timing": "3 veces al día, antes de cada alimento (desayuno, comida y cena)",
+    "intakeInstructions": "Agitar suavemente antes de usar. Diluir 20 gotas (1 mL) en un vaso con 250 mL de agua natural 3 veces al día antes de las comidas (con gastritis, tomar justo después de comer), sin exceder 3 mL (60 gotas) al día. Nunca sustituye el tratamiento médico para la presión; descansar 2 a 3 semanas tras 12 semanas continuas.",
+    "yieldInfo": {
+      "servingsPerContainer": 40,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 40 días: 40 porciones diarias de 3 mL (60 gotas al día en 3 tomas de 20 gotas)."
+    },
+    "benefits": [
+      "Relajación de los vasos sanguíneos: el zapote blanco y las hojas de olivo ayudan a relajar las paredes arteriales para favorecer una circulación más fluida.",
+      "Cuidado del músculo cardíaco: el espino blanco aporta compuestos protectores que respaldan el ritmo y el bombeo normal del corazón.",
+      "Soporte vascular y de lípidos: el alpiste aporta antioxidantes que acompañan la salud de los vasos sanguíneos y la depuración ligera de líquidos.",
+      "Menos subidas por nervios: la valeriana ayuda a calmar la respuesta de estrés que acelera el pulso y tensa los vasos sanguíneos."
+    ],
+    "contraindications": "No consumir en embarazo, lactancia, menores de 18 años ni personas en rehabilitación alcohólica. Contraindicado en presión arterial muy baja (menor a 90/60 mmHg), frecuencia cardíaca muy lenta (bradicardia), insuficiencia cardíaca descompensada o crisis de presión alta. Jamás reemplaza medicamentos recetados.",
+    "foodInteractions": "Diluir en 250 mL de agua antes de comer, o justo después si irrita el estómago. Evitar alcohol; se recomienda alimentación baja en sodio y rica en vegetales.",
+    "interactions": "Vigilancia médica obligatoria si toma antihipertensivos (IECA como enalapril, ARA-II como losartán, calcioantagonistas o betabloqueadores) o sildenafilo/tadalafilo por riesgo de bajar demasiado la presión. Consultar antes si usa digoxina (por espino blanco), medicamentos para la glucosa (por hoja de olivo) o sedantes; medir la presión en casa y separar mínimo 2 horas de fármacos.",
+    "researchNote": {
+      "focus": "Plantas cardiovasculares y vasorrelajantes: olivo, espino blanco, zapote blanco, alpiste y valeriana",
+      "text": "Apoyo botánico integral sobre el tono vascular: el extracto de hoja de olivo y el espino blanco cuentan con revisiones clínicas y monografías europeas en bienestar vascular y cardíaco, complementadas por investigaciones sobre el efecto relajante vascular de Casimiroa edulis y Phalaris canariensis y el apoyo relajante de la valeriana.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Ismail et al., 2021): hoja de olivo y presión arterial en adultos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33868820/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de hoja de olivo (Olea europaea)",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de espino blanco (Crataegus) y función cardíaca",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/crataegi-folium-cum-flore"
+        },
+        {
+          "title": "PubMed NIH (2025): efectos vasorrelajantes de Casimiroa edulis (zapote blanco)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39966363/"
+        },
+        {
+          "title": "PubMed NIH (Valverde et al., 2017): alpiste y apoyo antioxidante vascular",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27830352/"
+        },
+        {
+          "title": "PubMed Central (Shinjyo et al., 2020): valeriana en tensión nerviosa y descanso",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
+  },
+  {
+    "id": 280,
+    "code": "7503016797306",
+    "name": "EXTRACTO DPRS",
+    "benefitSummary": "Extracto líquido en gotas de hierba de San Juan con vitamina B1 para el estado de ánimo bajo y fatiga emocional",
+    "category": "nervioso",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/DPRS.jpg",
+    "shortDesc": "Extracto líquido en gotas de hierba de San Juan (Hypericum perforatum) con vitamina B1 (tiamina) en frasco de 120 mL. Indicado para personas con desánimo leve a moderado, apatía o fatiga emocional sin medicamentos incompatibles. Nota de etiqueta: el envase imprime el binomio 'Macrosiphonia hypoleuca', aunque corresponde comercial y botánicamente a hierba de San Juan (confirmar certificado de lote).",
+    "ingredients": "Extracto fluido de hierba de San Juan (Hypericum perforatum; impresa en etiqueta como Macrosiphonia hypoleuca) y vitamina B1 (tiamina); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en la etiqueta).",
+    "serving": "20 gotas (1 mL) por toma; 3 tomas al día (3 mL = 60 gotas)",
+    "timing": "3 veces al día, antes de cada alimento (desayuno, comida y cena)",
+    "intakeInstructions": "Agitar suavemente antes de usar. Diluir 20 gotas (1 mL) en un vaso con 250 mL de agua natural 3 veces al día antes de comer (con gastritis, justo después de comer), sin pasar de 3 mL (60 gotas) al día. Suele notarse apoyo gradual tras 2 a 4 semanas de uso constante; tras ciclos mayores a 3 meses, reducir poco a poco en 2 semanas antes de descansar 4 semanas.",
+    "yieldInfo": {
+      "servingsPerContainer": 40,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 40 días: 40 porciones diarias de 3 mL (60 gotas al día en 3 tomas de 20 gotas)."
+    },
+    "benefits": [
+      "Equilibrio del estado de ánimo: la hierba de San Juan ayuda a mantener un ánimo más estable y a sobrellevar periodos de desánimo o decaimiento leve.",
+      "Energía y claridad mental: la vitamina B1 (tiamina) participa en el aprovechamiento diario de la energía cerebral, ayudando a combatir la apatía y el agotamiento mental.",
+      "Formato líquido constante: gotas fáciles de dosificar en agua durante ciclos continuos bajo revisión estricta de medicamentos."
+    ],
+    "contraindications": "Contraindicado en embarazo, lactancia, menores de 18 años, trastorno bipolar o esquizofrenia (puede detonar manía), depresión grave, personas con trasplantes o en quimioterapia/antirretrovirales. Evitar sol directo intenso por posible sensibilidad en la piel y suspender mínimo 14 días antes de cualquier cirugía. No sustituye atención psiquiátrica ni antidepresivos.",
+    "foodInteractions": "Diluir en 250 mL de agua con una comida ligera si causa irritación estomacal o si el vehículo es alcohólico; evitar bebidas alcohólicas.",
+    "interactions": "INTERACCIÓN CRÍTICA: la hierba de San Juan acelera el metabolismo hepático de decenas de medicamentos y separar horarios NO evita el problema. Contraindicado junto con antidepresivos (ISRS, IMAO, tricíclicos), 5-HTP o L-triptófano, anticonceptivos hormonales (reduce eficacia), anticoagulantes (warfarina, apixabán, rivaroxabán), inmunosupresores (ciclosporina, tacrolimus), quimioterapia, fármacos VIH, digoxina, algunas estatinas, alprazolam o anticonvulsivantes.",
+    "researchNote": {
+      "focus": "Hypericum perforatum (hierba de San Juan), vitamina B1 e interacciones farmacológicas",
+      "text": "Respaldo clínico e importancia de seguridad: los extractos de Hypericum perforatum cuentan con metaanálisis y monografía europea en apoyo al ánimo leve a moderado junto con la tiamina en el metabolismo nervioso, destacando en todas las revisiones la necesidad de verificar medicamentos previos por activación de enzimas hepáticas (CYP3A4 y P-gp).",
+      "sources": [
+        {
+          "title": "PubMed NIH (Ng et al., 2017): metaanálisis sobre Hypericum perforatum y estado de ánimo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28064110/"
+        },
+        {
+          "title": "PubMed NIH (Nicolussi et al., 2020): interacciones farmacológicas clave de hierba de San Juan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31742659/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de Hypericum perforatum",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/hyperici-herba"
+        },
+        {
+          "title": "NCCIH NIH: hierba de San Juan, usos y advertencias con medicamentos",
+          "url": "https://www.nccih.nih.gov/health/st-johns-wort"
+        },
+        {
+          "title": "NIH ODS: vitamina B1 (tiamina) en el sistema nervioso",
+          "url": "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
   }
 ];

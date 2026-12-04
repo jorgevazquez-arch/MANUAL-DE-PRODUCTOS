@@ -91,7 +91,12 @@
     272,
     273,
     274,
-    275
+    275,
+    276,
+    277,
+    278,
+    279,
+    280
   ],
   "changes": [
     {
@@ -741,7 +746,12 @@
         272,
         273,
         274,
-        275
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
       ],
       "review": "Revisión individual de descripción, resumen, beneficios e ingredientes. Se conservan beneficios ya claros y coherentes; se simplifican las 91 descripciones."
     },

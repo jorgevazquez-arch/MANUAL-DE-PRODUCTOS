@@ -273,7 +273,12 @@
         272: "ALBIZIA + RHODIOLA (60 cápsulas): fórmula adaptógena integral que combate la fatiga por estrés crónico combinando rhodiola energizante con albizia, teanina y magnesio para rendir con claridad mental.",
         273: "Cohosh Negro con Isoflavonas (90 cápsulas): la terapia natural más efectiva y directa para apagar en seco los bochornos repentinos y las sudoraciones nocturnas de la menopausia. Estabiliza el centro térmico cerebral y devuelve la calma emocional sin hormonas sintéticas.",
         274: "Extracto Líquido de Guanábana con Vitamina C (1 L): hojas de Annona muricata con 60 mg de vitamina C en botella bebible de 1 Litro; tónico herbal refrescante para protección celular y defensas.",
-        275: "VALERIANA COMPUESTA PROSA (150 cápsulas de 400 mg): mezcla herbolaria clásica en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para tensión nerviosa, inquietud y descanso nocturno. Alternativa en cápsulas frente a TÉ 7 AZAHARES en infusión y frente a las perlas sublinguales PASIFLORINA de rescate."
+        275: "VALERIANA COMPUESTA PROSA (150 cápsulas de 400 mg): mezcla herbolaria clásica en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para tensión nerviosa, inquietud y descanso nocturno. Alternativa en cápsulas frente a TÉ 7 AZAHARES en infusión y frente a las perlas sublinguales PASIFLORINA de rescate.",
+        276: "COLÁGENO HIDROLIZADO CÁPSULAS (180 cápsulas de 500 mg): opción en cápsulas (6 al día en 3 comidas) con 2,400 mg de colágeno, vitamina C, queratina, MSM, té verde, zinc, selenio, calcio, vitamina A (999 mcg ER), D, E y grupo B para piel, cabello y uñas sin preparar polvo.",
+        277: "EXTRACTO DE VALERIANA CON VITAMINA B1 (120 mL): extracto líquido en gotas para quien prefiere no tragar cápsulas; relaja por la valeriana y nutre nervios con tiamina.",
+        278: "EXTRACTO EUZ 3 (120 mL): extracto líquido en gotas con pasiflora, tila, lúpulo, 7 azahares y tumbavaquero para inquietud nerviosa, opresión en el estómago y descanso nocturno.",
+        279: "EXTRACTO ZPT-B REFORZADO (120 mL): extracto líquido en gotas con zapote blanco, olivo, espino blanco, alpiste y valeriana para la presión leve y nerviosismo; alternativa sin ajo frente a CUORE.",
+        280: "EXTRACTO DPRS (120 mL): extracto líquido de hierba de San Juan con vitamina B1 para ánimo decaído leve (precaución extrema: interactúa con antidepresivos, anticonceptivos y anticoagulantes incluso separando tomas)."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -281,7 +286,7 @@
         [1, 46, 50, 91, 92, 93, 94, 149, 163, 181, 227, 228],
         [32, 33, 163],
         [82, 120, 122, 123, 206, 229],
-        [3, 18, 125, 126],
+        [3, 18, 125, 126, 276],
         [52, 53, 79, 180],
         [129, 130, 131],
         [7, 8, 191, 209],
@@ -325,14 +330,14 @@
         [12, 13, 81, 270],
         [172, 175, 176, 189],
         [72, 116, 193],
-        [10, 21, 23, 237],
+        [10, 21, 23, 237, 279],
         [182, 183],
         [44, 51],
         [139, 177],
         [6, 27],
         [26, 250],
         [205, 241],
-        [68, 150, 169, 256, 275],
+        [68, 150, 169, 256, 275, 277, 278],
         [58, 143, 267],
         [70, 98],
         [87, 142]
@@ -371,7 +376,8 @@
         [182, 44], [183, 44], [182, 51], [183, 51], [44, 108],
         [181, 123], [181, 101], [181, 23], [10, 123],
         [6, 130], [6, 129], [47, 139], [47, 177],
-        [275, 181], [275, 4]
+        [275, 181], [275, 4],
+        [277, 181], [278, 181], [279, 123]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -573,7 +579,12 @@
         226: ['carsyl green jarabe', 'carsyl jarabe', 'carsyl extracto'],
         253: ['hojas de guayaba'],
         264: ['vitamina b5', 'pantotenato de calcio'],
-        275: ['valeriana compuesta', 'valeriana prosa', 'prosa valeriana', 'zapote blanco tila', 'yoloxochitl']
+        275: ['valeriana compuesta', 'valeriana prosa', 'prosa valeriana', 'zapote blanco tila', 'yoloxochitl'],
+        276: ['colageno en capsulas', 'colageno capsulas', 'colageno my diyosa', 'queratina colageno'],
+        277: ['valeriana con vitamina b1', 'extracto de valeriana', 'valeriana gotas', 'valeriana b1'],
+        278: ['euz3', 'euz 3', 'extracto euz', 'tumbavaquero lupulo', '7 azahares gotas'],
+        279: ['zpt b', 'zpt-b', 'zpt b reforzado', 'extracto zpt', 'espino blanco olivo gotas'],
+        280: ['dprs', 'extracto dprs', 'hierba de san juan', 'hypericum perforatum']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

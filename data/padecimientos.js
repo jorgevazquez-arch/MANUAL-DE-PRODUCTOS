@@ -64,6 +64,18 @@ window.manualData.padecimientos = [
         "serving": "2 cápsulas (800 mg)",
         "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día.",
         "rationale": "Cinco plantas calmantes tradicionales (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) que atenúan el nerviosismo diurno, la tensión física y las palpitaciones ligeras por estrés cotidiano."
+      },
+      {
+        "id": 277,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en agua antes de cada comida (con gastritis, justo después). Máximo 60 gotas al día; evitar alcohol y revisar sedantes.",
+        "rationale": "Extracto líquido en gotas de valeriana y vitamina B1 ideal para personas que no desean cápsulas y buscan aliviar la tensión nerviosa diurna."
+      },
+      {
+        "id": 278,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en agua antes de comer; máximo 60 gotas al día. Evitar en antecedentes hormonodependientes por el lúpulo, embarazo o con sedantes.",
+        "rationale": "Extracto líquido de pasiflora, tila, lúpulo, 7 azahares y tumbavaquero en gotas para controlar inquietud nerviosa, opresión en el estómago y estrés persistente."
       }
     ],
     "lifestyleTips": [
@@ -221,6 +233,18 @@ window.manualData.padecimientos = [
         "serving": "2 a 4 cápsulas (800 a 1,600 mg)",
         "usage": "Tomar 2 cápsulas antes de cenar y 2 a 4 cápsulas 45 minutos antes de dormir (máximo 6 cápsulas al día). Descansar 2 a 3 semanas tras 12 semanas continuas.",
         "rationale": "Mezcla herbolaria clásica con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl en cápsulas para quienes buscan un apoyo botánico integral sin sabor a infusión que calme la inquietud nocturna y favorezca un sueño continuo."
+      },
+      {
+        "id": 277,
+        "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
+        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 45 a 60 min antes de acostarse en agua (máximo 60 gotas al día). Evitar en embarazo o alcoholismo.",
+        "rationale": "Extracto líquido de valeriana con tiamina en gotas que facilita conciliar el sueño nocturno sin recurrir a cápsulas."
+      },
+      {
+        "id": 278,
+        "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
+        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 30 a 45 min antes de dormir (máximo 60 gotas al día). Evitar en antecedentes sensibles a hormonas por el lúpulo.",
+        "rationale": "Extracto líquido con lúpulo, pasiflora, tila, 7 azahares y tumbavaquero pensado para mente agitada e insomnio de conciliación."
       }
     ],
     "lifestyleTips": [
@@ -537,6 +561,12 @@ window.manualData.padecimientos = [
         "serving": "1 cápsula (415 mg)",
         "usage": "Tomar esta porción al día con alimentos que contengan grasas.",
         "rationale": "Reactiva la bioenergética en el tejido cerebral y muscular mediante transporte electrónico mitocondrial, mitigando la desgano física, el letargo psicomotor y devolviendo el dinamismo diario en personas decaídas."
+      },
+      {
+        "id": 280,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Solo sin medicamentos incompatibles (separar horarios NO evita interacciones con antidepresivos, anticonceptivos, anticoagulantes ni fármacos de trasplante o VIH). Diluir 20 gotas en agua antes de comer.",
+        "rationale": "Extracto líquido de hierba de San Juan con vitamina B1 tradicionalmente empleado en desánimo leve a moderado y apatía emocional tras 2 a 4 semanas de uso constante."
       }
     ],
     "lifestyleTips": [
@@ -1240,6 +1270,12 @@ window.manualData.padecimientos = [
         "serving": "3 cápsulas",
         "usage": "Tomar una vez al día con alimentos solo después de revisar todos sus botánicos y medicamentos. Elegir esta fórmula o el ajo negro, no ambas de rutina.",
         "rationale": "Mezcla de plantas (zapote blanco, olivo y ajo sin olor) que ayuda a relajar las arterias y apoyar la circulación."
+      },
+      {
+        "id": 279,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en agua antes de cada comida solo bajo supervisión médica y monitoreo de presión; evitar si toma digoxina, antihipertensivos sin ajuste o sildenafilo.",
+        "rationale": "Alternativa en extracto líquido (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere gotas sin ajo y requiere apoyo vascular y frente a tensión nerviosa."
       }
     ],
     "lifestyleTips": [
@@ -2253,6 +2289,12 @@ window.manualData.padecimientos = [
         "serving": "3 cápsulas",
         "usage": "Tomar esta porción al día. Con alimentos.",
         "rationale": "Aporta hierro vegetal biodisponible, clorofila y aminoácidos que mejoran la oxigenación celular del bulbo piloso, deteniendo la pérdida difusa de cabello vinculada a ferritina baja."
+      },
+      {
+        "id": 276,
+        "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
+        "usage": "Tomar 2 cápsulas con cada comida con grasas saludables; evitar en embarazo/lactancia por vitamina A preformada (999 mcg ER/día).",
+        "rationale": "Opción en cápsulas con colágeno hidrolizado, queratina, MSM, zinc, selenio y complejo B para nutrir el folículo y la fibra capilar cuando no se prefieren polvos."
       }
     ],
     "lifestyleTips": [
@@ -2311,6 +2353,12 @@ window.manualData.padecimientos = [
         "serving": "2 cápsulas",
         "usage": "Tomar esta porción al día. Con alimentos.",
         "rationale": "Minerales fúlvicos y zinc que nutren la microcirculación capilar y reactivan folículos debilitados por estrés y cansancio físico."
+      },
+      {
+        "id": 276,
+        "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
+        "usage": "Tomar 2 cápsulas con cada comida principal; separar 2 a 4 h de antibióticos o levotiroxina por zinc y calcio.",
+        "rationale": "Aporta colágeno hidrolizado, queratina, MSM, zinc (15 mg/día), selenio y vitaminas del complejo B en cápsulas para fortalecer la fibra capilar."
       }
     ],
     "lifestyleTips": [
@@ -4714,6 +4762,12 @@ window.manualData.padecimientos = [
         "serving": "1 cápsula",
         "usage": "Tomar esta porción al día. Con alimentos.",
         "rationale": "Cofactor enzimático indispensable para la hidroxilación de prolina y lisina en la síntesis de nuevo colágeno, inhibiendo además la sobreproducción de melanina para unificar el tono cutáneo."
+      },
+      {
+        "id": 276,
+        "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
+        "usage": "Tomar 2 cápsulas con cada alimento principal con algo de grasa; evitar en embarazo/lactancia o junto con otros suplementos ricos en vitamina A.",
+        "rationale": "Alternativa en cápsulas frente al colágeno en polvo que reúne 2,400 mg diarios de colágeno hidrolizado con vitamina C, MSM, queratina, té verde, zinc, selenio y vitaminas A, D, E y B."
       }
     ],
     "lifestyleTips": [
@@ -5853,6 +5907,12 @@ window.manualData.padecimientos = [
         "serving": "2 cápsulas (800 mg)",
         "usage": "Tomar 2 cápsulas hasta tres veces al día según indicación de etiqueta como esquema botánico de sostén (evitar alcohol y revisar sedantes o medicamentos para la presión).",
         "rationale": "Alternativa en cápsulas con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl para dar continuidad al control de la agitación nerviosa, opresión en el pecho y taquicardia emocional leve."
+      },
+      {
+        "id": 278,
+        "serving": "20 gotas (1 mL) hasta 3 veces al día (máx. 3 mL/día)",
+        "usage": "Diluir 20 gotas en agua antes de comer; evitar en embarazo, antecedentes hormonodependientes por el lúpulo o junto con tranquilizantes.",
+        "rationale": "Extracto líquido en gotas con 7 azahares, pasiflora, tila, lúpulo y tumbavaquero para episodios de nervios alterados en quien prefiere formato líquido."
       }
     ],
     "lifestyleTips": [

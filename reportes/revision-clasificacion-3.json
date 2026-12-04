@@ -91,7 +91,12 @@
     272,
     273,
     274,
-    275
+    275,
+    276,
+    277,
+    278,
+    279,
+    280
   ],
   "reviews": [
     {
@@ -1285,6 +1290,71 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 276,
+      "name": "COLÁGENO HIDROLIZADO CÁPSULAS",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Fórmula nutricosmética en cápsulas con colágeno hidrolizado, MSM, queratina, té verde y micronutrientes enfocada en elasticidad de la piel, cabello y uñas; corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | COLAGENO HIDROLIZADO CAPSULAS - El Girasol (código 7503016797146)",
+        "data/productos.js — producto id 276: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 277,
+      "name": "EXTRACTO DE VALERIANA CON VITAMINA B1",
+      "from": "nervioso",
+      "to": "nervioso",
+      "reason": "Extracto líquido en gotas con raíz de valeriana y vitamina B1 enfocado en relajación nerviosa y sueño; corresponde a nervioso.",
+      "evidence": [
+        "Guía Informativa | VALERIANA CON VITAMINA B1 - El Girasol (código 7503016797481)",
+        "data/productos.js — producto id 277: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 278,
+      "name": "EXTRACTO EUZ 3",
+      "from": "nervioso",
+      "to": "nervioso",
+      "reason": "Extracto fluido en gotas de pasiflora, tila, lúpulo, 7 azahares y tumbavaquero orientado a calma nerviosa y sueño; corresponde a nervioso.",
+      "evidence": [
+        "Guía Informativa | EUZ 3 - El Girasol (código 7503016797191)",
+        "data/productos.js — producto id 278: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 279,
+      "name": "EXTRACTO ZPT-B REFORZADO",
+      "from": "clinico",
+      "to": "clinico",
+      "reason": "Extracto líquido en gotas con zapote blanco, olivo, espino blanco, alpiste y valeriana orientado a presión arterial leve y función cardíaca; corresponde a clinico.",
+      "evidence": [
+        "Guía Informativa | ZPT-B REFORZADO - El Girasol (código 7503016797573)",
+        "data/productos.js — producto id 279: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 280,
+      "name": "EXTRACTO DPRS",
+      "from": "nervioso",
+      "to": "nervioso",
+      "reason": "Extracto líquido de hierba de San Juan y vitamina B1 enfocado en ánimo bajo leve y bienestar nervioso; corresponde a nervioso.",
+      "evidence": [
+        "Guía Informativa | DPRS - El Girasol (código 7503016797306)",
+        "data/productos.js — producto id 280: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1307,7 +1377,12 @@
         272,
         273,
         274,
-        275
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

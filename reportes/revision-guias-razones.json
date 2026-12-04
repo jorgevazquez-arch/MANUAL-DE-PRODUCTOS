@@ -4318,6 +4318,66 @@
       "group": "comboSecundario",
       "productId": 275,
       "rationale": "Fórmula herbolaria tradicional con valeriana, tila, pasiflora, zapote blanco y yoloxóchitl que ayuda a soltar la tensión muscular y nerviosa acumulada tras jornadas estresantes."
+    },
+    {
+      "guideId": "ansiedad",
+      "group": "comboSecundario",
+      "productId": 277,
+      "rationale": "Extracto líquido en gotas de valeriana y vitamina B1 ideal para personas que no desean cápsulas y buscan aliviar la tensión nerviosa diurna."
+    },
+    {
+      "guideId": "ansiedad",
+      "group": "comboSecundario",
+      "productId": 278,
+      "rationale": "Extracto líquido de pasiflora, tila, lúpulo, 7 azahares y tumbavaquero en gotas para controlar inquietud nerviosa, opresión en el estómago y estrés persistente."
+    },
+    {
+      "guideId": "insomnio",
+      "group": "comboSecundario",
+      "productId": 277,
+      "rationale": "Extracto líquido de valeriana con tiamina en gotas que facilita conciliar el sueño nocturno sin recurrir a cápsulas."
+    },
+    {
+      "guideId": "insomnio",
+      "group": "comboSecundario",
+      "productId": 278,
+      "rationale": "Extracto líquido con lúpulo, pasiflora, tila, 7 azahares y tumbavaquero pensado para mente agitada e insomnio de conciliación."
+    },
+    {
+      "guideId": "depresion_apoyo",
+      "group": "comboSecundario",
+      "productId": 280,
+      "rationale": "Extracto líquido de hierba de San Juan con vitamina B1 tradicionalmente empleado en desánimo leve a moderado y apatía emocional tras 2 a 4 semanas de uso constante."
+    },
+    {
+      "guideId": "hipertension",
+      "group": "comboSecundario",
+      "productId": 279,
+      "rationale": "Alternativa en extracto líquido (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere gotas sin ajo y requiere apoyo vascular y frente a tensión nerviosa."
+    },
+    {
+      "guideId": "caida_cabello_fem",
+      "group": "comboSecundario",
+      "productId": 276,
+      "rationale": "Opción en cápsulas con colágeno hidrolizado, queratina, MSM, zinc, selenio y complejo B para nutrir el folículo y la fibra capilar cuando no se prefieren polvos."
+    },
+    {
+      "guideId": "caida_cabello_masc",
+      "group": "comboSecundario",
+      "productId": 276,
+      "rationale": "Aporta colágeno hidrolizado, queratina, MSM, zinc (15 mg/día), selenio y vitaminas del complejo B en cápsulas para fortalecer la fibra capilar."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 276,
+      "rationale": "Alternativa en cápsulas frente al colágeno en polvo que reúne 2,400 mg diarios de colágeno hidrolizado con vitamina C, MSM, queratina, té verde, zinc, selenio y vitaminas A, D, E y B."
+    },
+    {
+      "guideId": "crisis_nerviosismo_panico",
+      "group": "comboSecundario",
+      "productId": 278,
+      "rationale": "Extracto líquido en gotas con 7 azahares, pasiflora, tila, lúpulo y tumbavaquero para episodios de nervios alterados en quien prefiere formato líquido."
     }
   ],
   "notes": [
