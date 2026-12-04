@@ -277,7 +277,8 @@
     277,
     278,
     279,
-    280
+    280,
+    281
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7807,6 +7808,18 @@
       ],
       "benefitSummary": "Extracto líquido en gotas de hierba de San Juan con vitamina B1 para el estado de ánimo bajo y fatiga emocional",
       "shortDesc": "Extracto líquido en gotas de hierba de San Juan (Hypericum perforatum) con vitamina B1 (tiamina) en frasco de 120 mL. Indicado para personas con desánimo leve a moderado, apatía o fatiga emocional sin medicamentos incompatibles. Nota de etiqueta: el envase imprime el binomio 'Macrosiphonia hypoleuca', aunque corresponde comercial y botánicamente a hierba de San Juan (confirmar certificado de lote)."
+    },
+    {
+      "id": 281,
+      "ingredients": "Extracto fluido de cola de caballo (Equisetum arvense, tallos aéreos), enebro (Juniperus communis, gálbulos/bayas), pingüica (Arctostaphylos pungens, hojas y frutos) y hierba del sapo (Eryngium carlinae, partes aéreas); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en la etiqueta). Según tabla nutrimental: 1.20 kcal y 0.30 g de carbohidratos por porción de 3 mL.",
+      "benefits": [
+        "Flujo urinario y sensación de ligereza: la cola de caballo y el enebro favorecen la salida normal de orina y el arrastre de líquidos retenidos sin barrer de golpe las sales del cuerpo.",
+        "Limpieza y confort de la vejiga: la pingüica aporta arbutina natural y taninos calmantes utilizados para mantener despejadas las vías urinarias bajas.",
+        "Cuidado frente a arenillas y desgaste renal: la hierba del sapo aporta antioxidantes tradicionales empleados para acompañar el cuidado del riñón y del ácido úrico dentro de una buena hidratación.",
+        "Formato líquido en gotas: fácil de diluir en agua para quienes prefieren evitar cápsulas o infusiones."
+      ],
+      "benefitSummary": "Extracto líquido en gotas de cola de caballo, enebro, pingüica y hierba del sapo para limpieza y bienestar de vías urinarias",
+      "shortDesc": "Extracto líquido en gotas con cuatro plantas tradicionales para las vías urinarias: cola de caballo, enebro, pingüica y hierba del sapo (120 mL). Opción líquida para usar en ciclos cortos cuando se busca apoyar el flujo normal de orina, el arrastre de arenillas leves y el confort urinario con abundante agua."
     }
   ]
 }

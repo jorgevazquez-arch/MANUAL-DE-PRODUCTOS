@@ -4378,6 +4378,24 @@
       "group": "comboSecundario",
       "productId": 278,
       "rationale": "Extracto líquido en gotas con 7 azahares, pasiflora, tila, lúpulo y tumbavaquero para episodios de nervios alterados en quien prefiere formato líquido."
+    },
+    {
+      "guideId": "enfermedad_renal",
+      "group": "comboSecundario",
+      "productId": 281,
+      "rationale": "Alternativa en extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos de lavado urinario cuando se prefieren gotas en lugar de cápsulas."
+    },
+    {
+      "guideId": "calculos_renales",
+      "group": "comboSecundario",
+      "productId": 281,
+      "rationale": "Alternativa en extracto líquido (cola de caballo, enebro, pingüica y hierba del sapo) para acompañar la hidratación preventiva y el arrastre de arenillas leves fuera de crisis."
+    },
+    {
+      "guideId": "infecciones_urinarias",
+      "group": "comboSecundario",
+      "productId": 281,
+      "rationale": "Alternativa herbolaria en gotas con pingüica (arbutina), cola de caballo y enebro para apoyar el lavado y la limpieza de vías urinarias bajas en ciclos cortos."
     }
   ],
   "notes": [

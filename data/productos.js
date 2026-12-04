@@ -8139,5 +8139,67 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "120 mL"
+  },
+  {
+    "id": 281,
+    "code": "7503016797467",
+    "name": "EXTRACTO RNL",
+    "benefitSummary": "Extracto líquido en gotas de cola de caballo, enebro, pingüica y hierba del sapo para limpieza y bienestar de vías urinarias",
+    "category": "clinico",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/RNL.jpg",
+    "shortDesc": "Extracto líquido en gotas con cuatro plantas tradicionales para las vías urinarias: cola de caballo, enebro, pingüica y hierba del sapo (120 mL). Opción líquida para usar en ciclos cortos cuando se busca apoyar el flujo normal de orina, el arrastre de arenillas leves y el confort urinario con abundante agua.",
+    "ingredients": "Extracto fluido de cola de caballo (Equisetum arvense, tallos aéreos), enebro (Juniperus communis, gálbulos/bayas), pingüica (Arctostaphylos pungens, hojas y frutos) y hierba del sapo (Eryngium carlinae, partes aéreas); en vehículo hidroalcohólico o glicerinado (concentraciones individuales no declaradas en la etiqueta). Según tabla nutrimental: 1.20 kcal y 0.30 g de carbohidratos por porción de 3 mL.",
+    "serving": "20 gotas (1 mL) por toma; 3 tomas al día (3 mL = 60 gotas)",
+    "timing": "3 veces al día antes de cada alimento (realizar la última toma al menos 3 h antes de dormir)",
+    "intakeInstructions": "Agitar suavemente antes de usar. Diluir 20 gotas (1 mL) en un vaso con 250 mL de agua natural 3 veces al día antes de comer (si causa acidez o gastritis, tomar justo después de los alimentos), realizando la última toma al menos 3 horas antes de acostarse para evitar levantarse de noche a orinar. Acompañar con 2.0 a 2.5 litros de agua al día, sin exceder 3 mL (60 gotas) diarios. Usar solo en ciclos cortos de 7 a 14 días continuos (máximo 2 a 4 semanas) y descansar al menos 4 semanas (máximo 4 a 5 ciclos al año con revisión de función renal).",
+    "yieldInfo": {
+      "servingsPerContainer": 40,
+      "servingsPerDay": 1,
+      "note": "Rendimiento de 40 días: 40 porciones diarias de 3 mL (60 gotas al día en 3 tomas de 20 gotas). Por ciclo corto de 7 a 14 días rinde varios ciclos."
+    },
+    "benefits": [
+      "Flujo urinario y sensación de ligereza: la cola de caballo y el enebro favorecen la salida normal de orina y el arrastre de líquidos retenidos sin barrer de golpe las sales del cuerpo.",
+      "Limpieza y confort de la vejiga: la pingüica aporta arbutina natural y taninos calmantes utilizados para mantener despejadas las vías urinarias bajas.",
+      "Cuidado frente a arenillas y desgaste renal: la hierba del sapo aporta antioxidantes tradicionales empleados para acompañar el cuidado del riñón y del ácido úrico dentro de una buena hidratación.",
+      "Formato líquido en gotas: fácil de diluir en agua para quienes prefieren evitar cápsulas o infusiones."
+    ],
+    "contraindications": "Estrictamente contraindicado en embarazo, lactancia, menores de 18 años y personas en rehabilitación por alcoholismo (probable vehículo con etanol). No usar si existe enfermedad renal aguda o crónica, nefritis, pielonefritis, insuficiencia cardíaca con retención de líquidos, obstrucción urinaria (cálculos mayores a 5 mm o próstata muy obstruida), fiebre, dolor lumbar fuerte o sangre en la orina. Evitar uso continuo sin descansos y tener precaución en deficiencia de vitamina B1.",
+    "foodInteractions": "Diluir siempre en 250 mL de agua natural y beber de 2.0 a 2.5 L de agua al día; si hay gastritis o sensibilidad a los taninos de la pingüica, tomar después de los alimentos. Para aprovechar mejor la pingüica (arbutina), preferir frutas y verduras y evitar megadosis de vitamina C o jugo concentrado de arándano durante el ciclo, ya que acidifican demasiado la orina. Evitar bebidas alcohólicas.",
+    "interactions": "No combinar con diuréticos recetados (furosemida, tiazidas, espironolactona) ni con sales de LITIO (riesgo serio de toxicidad al reducirse su eliminación), digoxina o antiarrítmicos. Consultar al médico si toma medicamentos para la presión (IECA, ARA-II, calcioantagonistas), glucosa (insulina o antidiabéticos orales) o anticoagulantes como warfarina. No juntar de rutina con otros diuréticos o fórmulas renales del catálogo (RINICHI, TÉ RINICHI, PALO AZUL UVA URSI, CHA-HA STONE o TO ADZEN / HIERBA DE SAPO 500 mg) ni con cranberry/vitamina C alta en ciclos de pingüica.",
+    "researchNote": {
+      "focus": "Botánica de lavado urinario y protección renal: cola de caballo, enebro, pingüica y hierba del sapo",
+      "text": "Fórmula herbolaria de uso en ciclos cortos: la cola de caballo cuenta con ensayo clínico en humanos sobre aumento de volumen urinario sin pérdida relevante de electrolitos, acompañada por las monografías europeas de enebro y especies ricas en arbutina (referente de pingüica) que fijan límites estrictos de duración y exclusión en daño renal, además de investigaciones sobre el efecto antioxidante y lipídico de Eryngium carlinae.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Carneiro et al., 2014): ensayo clínico diurético de Equisetum arvense",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24723963/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de cola de caballo (Equisetum arvense)",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de enebro (Juniperus communis) y duración limitada",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/juniperi-galbulus"
+        },
+        {
+          "title": "PubMed NIH (Raina et al., 2019): perfil nutracéutico y precauciones de Juniperus communis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31508527/"
+        },
+        {
+          "title": "EMA (HMPC): monografía europea de hojas con arbutina (Arctostaphylos uva-ursi)",
+          "url": "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+        },
+        {
+          "title": "PubMed NIH: estudio químico comparado de pingüica (Arctostaphylos pungens) y gayuba",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25702282/"
+        },
+        {
+          "title": "PubMed NIH (Peña-Montes et al., 2019): extracto de hierba del sapo (Eryngium carlinae) frente a estrés oxidativo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30917637/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
   }
 ];

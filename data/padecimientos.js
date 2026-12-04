@@ -1420,6 +1420,12 @@ window.manualData.padecimientos = [
         "serving": "1 cápsula (500 mg)",
         "usage": "Tomar 1 cápsula al día con agua al tiempo (refrigerar después de abrir).",
         "rationale": "Aporta 60 billones de lactobacilos que equilibran la flora intestinal y reducen fermentaciones y desechos digestivos."
+      },
+      {
+        "id": 281,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en 250 mL de agua antes de comer (última toma al menos 3 h antes de dormir; acompañar con 2 a 2.5 L de agua al día). Elegir este extracto, RINICHI o TO ADZEN / HIERBA DE SAPO 500 mg sin combinarlos; usar solo en ciclos cortos de 7 a 14 días (descansar 4 semanas) y nunca si existe enfermedad renal diagnosticada.",
+        "rationale": "Alternativa en extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos de lavado urinario cuando se prefieren gotas en lugar de cápsulas."
       }
     ],
     "lifestyleTips": [
@@ -1533,6 +1539,12 @@ window.manualData.padecimientos = [
         "serving": "3 cápsulas (1.5 g)",
         "usage": "Tomar 3 cápsulas al día con alimentos (no combinar con Cha-Ha Stone CHA-HA STONE; evitar en daño renal o cálculos biliares).",
         "rationale": "Hierba del sapo tradicional que acompaña el equilibrio de grasas y el cuidado urinario."
+      },
+      {
+        "id": 281,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en 250 mL de agua antes de cada comida solo con valoración médica (con 2 a 2.5 L de agua al día, última toma 3 h antes de dormir y ciclos cortos de 7 a 14 días). NO usar si hay dolor agudo, fiebre o piedra impactada/obstrucción; no juntar con RINICHI, TÉ RINICHI, CHA-HA STONE ni TO ADZEN / HIERBA DE SAPO 500 mg.",
+        "rationale": "Alternativa en extracto líquido (cola de caballo, enebro, pingüica y hierba del sapo) para acompañar la hidratación preventiva y el arrastre de arenillas leves fuera de crisis."
       }
     ],
     "lifestyleTips": [
@@ -1594,6 +1606,12 @@ window.manualData.padecimientos = [
         "serving": "1 cápsula (500 mg)",
         "usage": "Tomar 1 cápsula al día con alimentos (evitar en alergia a productos de la colmena o al ajo, y consultar si toma anticoagulantes).",
         "rationale": "Combina ajo negro y propóleo para apoyar las defensas naturales del cuerpo sin irritar el estómago."
+      },
+      {
+        "id": 281,
+        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 h antes de dormir, con 2 a 2.5 L de agua diarios). No sustituye antibióticos si hay fiebre o dolor lumbar; evitar usar junto con VITAMINA C-1000 NOW o arándano en el mismo ciclo porque la orina muy ácida reduce el efecto de la pingüica.",
+        "rationale": "Alternativa herbolaria en gotas con pingüica (arbutina), cola de caballo y enebro para apoyar el lavado y la limpieza de vías urinarias bajas en ciclos cortos."
       }
     ],
     "lifestyleTips": [
@@ -1602,7 +1620,7 @@ window.manualData.padecimientos = [
       "Evitar duchas vaginales y productos irritantes.",
       "Solicitar atención médica ante síntomas activos, y de urgencia si hay fiebre, escalofríos, vómitos o dolor en la espalda o costado."
     ],
-    "safetyNote": "Estas opciones son solo apoyo preventivo y nunca sustituyen los antibióticos ni la valoración médica. Si presentas fiebre, escalofríos, dolor en la espalda baja o costado, vómitos o sangre en la orina, acude de inmediato al médico o a urgencias. No dupliques fuentes de vitamina C (VITAMINA C-1000 NOW con EQUINACEA Y VITAMINA C) ni tomes arándano o ajo negro sin consultar si usas anticoagulantes o tienes antecedentes de piedras de oxalato."
+    "safetyNote": "Estas opciones son solo apoyo preventivo y nunca sustituyen los antibióticos ni la valoración médica. Si presentas fiebre, escalofríos, dolor en la espalda baja o costado, vómitos o sangre en la orina, acude de inmediato al médico o a urgencias. No dupliques fuentes de vitamina C (VITAMINA C-1000 NOW con EQUINACEA Y VITAMINA C) ni tomes arándano o ajo negro sin consultar si usas anticoagulantes o tienes antecedentes de piedras de oxalato. Si se elige EXTRACTO RNL (pingüica y enebro), usarlo solo en ciclos cortos de 7 a 14 días sin enfermedad renal ni vitamina C en dosis altas en el mismo horario."
   },
   {
     "id": "inflamacion_edema",

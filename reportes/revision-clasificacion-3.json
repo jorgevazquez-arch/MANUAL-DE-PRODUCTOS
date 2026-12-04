@@ -96,7 +96,8 @@
     277,
     278,
     279,
-    280
+    280,
+    281
   ],
   "reviews": [
     {
@@ -1355,6 +1356,19 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 281,
+      "name": "EXTRACTO RNL",
+      "from": "clinico",
+      "to": "clinico",
+      "reason": "Extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo enfocado en lavado y cuidado de vías urinarias; corresponde a clinico.",
+      "evidence": [
+        "Guía Informativa | RNL - El Girasol (código 7503016797467)",
+        "data/productos.js — producto id 281: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1382,7 +1396,8 @@
         277,
         278,
         279,
-        280
+        280,
+        281
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

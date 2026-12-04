@@ -278,7 +278,8 @@
         277: "EXTRACTO DE VALERIANA CON VITAMINA B1 (120 mL): extracto líquido en gotas para quien prefiere no tragar cápsulas; relaja por la valeriana y nutre nervios con tiamina.",
         278: "EXTRACTO EUZ 3 (120 mL): extracto líquido en gotas con pasiflora, tila, lúpulo, 7 azahares y tumbavaquero para inquietud nerviosa, opresión en el estómago y descanso nocturno.",
         279: "EXTRACTO ZPT-B REFORZADO (120 mL): extracto líquido en gotas con zapote blanco, olivo, espino blanco, alpiste y valeriana para la presión leve y nerviosismo; alternativa sin ajo frente a CUORE.",
-        280: "EXTRACTO DPRS (120 mL): extracto líquido de hierba de San Juan con vitamina B1 para ánimo decaído leve (precaución extrema: interactúa con antidepresivos, anticonceptivos y anticoagulantes incluso separando tomas)."
+        280: "EXTRACTO DPRS (120 mL): extracto líquido de hierba de San Juan con vitamina B1 para ánimo decaído leve (precaución extrema: interactúa con antidepresivos, anticonceptivos y anticoagulantes incluso separando tomas).",
+        281: "EXTRACTO RNL (120 mL): extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos (7 a 14 días) de lavado urinario con abundante agua, sin usar en daño renal ni embarazo."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -333,7 +334,7 @@
         [10, 21, 23, 237, 279],
         [182, 183],
         [44, 51],
-        [139, 177],
+        [139, 177, 281],
         [6, 27],
         [26, 250],
         [205, 241],
@@ -375,7 +376,7 @@
         [26, 108], [26, 225],
         [182, 44], [183, 44], [182, 51], [183, 51], [44, 108],
         [181, 123], [181, 101], [181, 23], [10, 123],
-        [6, 130], [6, 129], [47, 139], [47, 177],
+        [6, 130], [6, 129], [47, 139], [47, 177], [47, 281],
         [275, 181], [275, 4],
         [277, 181], [278, 181], [279, 123]
     ];
@@ -586,7 +587,8 @@
         277: ['valeriana con vitamina b1', 'extracto de valeriana', 'valeriana gotas', 'valeriana b1'],
         278: ['euz3', 'euz 3', 'extracto euz', 'tumbavaquero lupulo', '7 azahares gotas'],
         279: ['zpt b', 'zpt-b', 'zpt b reforzado', 'extracto zpt', 'espino blanco olivo gotas'],
-        280: ['dprs', 'extracto dprs', 'hierba de san juan', 'hypericum perforatum']
+        280: ['dprs', 'extracto dprs', 'hierba de san juan', 'hypericum perforatum'],
+        281: ['rnl', 'extracto rnl', 'rnl gotas', 'gotas rnl', 'cola de caballo enebro pinguica', 'extracto para los rinones']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });
