@@ -8110,7 +8110,7 @@ window.manualData.productos = [
       "Formato líquido constante: gotas fáciles de dosificar en agua durante ciclos continuos bajo revisión estricta de medicamentos."
     ],
     "contraindications": "Contraindicado en embarazo, lactancia, menores de 18 años, trastorno bipolar o esquizofrenia (puede detonar manía), depresión grave, personas con trasplantes o en quimioterapia/antirretrovirales. Evitar sol directo intenso por posible sensibilidad en la piel y suspender mínimo 14 días antes de cualquier cirugía. No sustituye atención psiquiátrica ni antidepresivos.",
-    "foodInteractions": "Diluir en 250 mL de agua con una comida ligera si causa irritación estomacal o si el vehículo es alcohólico; evitar bebidas alcohólicas.",
+    "foodInteractions": "Diluir siempre en 250 mL de agua antes de comer, o justo después con comida ligera si causa irritación estomacal o por el probable vehículo alcohólico; evitar bebidas alcohólicas.",
     "interactions": "INTERACCIÓN CRÍTICA: la hierba de San Juan acelera el metabolismo hepático de decenas de medicamentos y separar horarios NO evita el problema. Contraindicado junto con antidepresivos (ISRS, IMAO, tricíclicos), 5-HTP o L-triptófano, anticonceptivos hormonales (reduce eficacia), anticoagulantes (warfarina, apixabán, rivaroxabán), inmunosupresores (ciclosporina, tacrolimus), quimioterapia, fármacos VIH, digoxina, algunas estatinas, alprazolam o anticonvulsivantes.",
     "researchNote": {
       "focus": "Hypericum perforatum (hierba de San Juan), vitamina B1 e interacciones farmacológicas",

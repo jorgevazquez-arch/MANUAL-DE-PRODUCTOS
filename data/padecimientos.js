@@ -62,7 +62,7 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 cápsulas (800 mg)",
-        "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día.",
+        "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día. Evitar en embarazo, lactancia o presión arterial baja; separar 2 h de fármacos y revisar sedantes o antihipertensivos.",
         "rationale": "Cinco plantas calmantes tradicionales (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) que atenúan el nerviosismo diurno, la tensión física y las palpitaciones ligeras por estrés cotidiano."
       },
       {
@@ -231,19 +231,22 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 a 4 cápsulas (800 a 1,600 mg)",
-        "usage": "Tomar 2 cápsulas antes de cenar y 2 a 4 cápsulas 45 minutos antes de dormir (máximo 6 cápsulas al día). Descansar 2 a 3 semanas tras 12 semanas continuas.",
+        "timing": "Por la tarde-noche (cena y 45-60 min antes de dormir)",
+        "usage": "Tomar 2 cápsulas antes de cenar y 2 a 4 cápsulas 45 minutos antes de dormir (máximo 6 cápsulas al día). Descansar 2 a 3 semanas tras 12 semanas continuas; evitar en embarazo, presión baja o con sedantes.",
         "rationale": "Mezcla herbolaria clásica con valeriana, pasiflora, tila, zapote blanco y yoloxóchitl en cápsulas para quienes buscan un apoyo botánico integral sin sabor a infusión que calme la inquietud nocturna y favorezca un sueño continuo."
       },
       {
         "id": 277,
         "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
-        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 45 a 60 min antes de acostarse en agua (máximo 60 gotas al día). Evitar en embarazo o alcoholismo.",
+        "timing": "Por la tarde-noche (cena y 45-60 min antes de dormir)",
+        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 45 a 60 min antes de acostarse en agua (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo o con somníferos/sedantes.",
         "rationale": "Extracto líquido de valeriana con tiamina en gotas que facilita conciliar el sueño nocturno sin recurrir a cápsulas."
       },
       {
         "id": 278,
         "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
-        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 30 a 45 min antes de dormir (máximo 60 gotas al día). Evitar en antecedentes sensibles a hormonas por el lúpulo.",
+        "timing": "Por la tarde-noche (cena y 30-45 min antes de dormir)",
+        "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 30 a 45 min antes de dormir (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo, con somníferos o en antecedentes sensibles a hormonas por el lúpulo.",
         "rationale": "Extracto líquido con lúpulo, pasiflora, tila, 7 azahares y tumbavaquero pensado para mente agitada e insomnio de conciliación."
       }
     ],
@@ -565,7 +568,7 @@ window.manualData.padecimientos = [
       {
         "id": 280,
         "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
-        "usage": "Solo sin medicamentos incompatibles (separar horarios NO evita interacciones con antidepresivos, anticonceptivos, anticoagulantes ni fármacos de trasplante o VIH). Diluir 20 gotas en agua antes de comer.",
+        "usage": "Solo sin medicamentos incompatibles ni junto con triptófano o Magnesium PM (separar horarios NO evita interacciones con antidepresivos, anticonceptivos, anticoagulantes ni fármacos de trasplante o VIH). Diluir 20 gotas en agua antes de comer; evitar en embarazo, trastorno bipolar o sol intenso.",
         "rationale": "Extracto líquido de hierba de San Juan con vitamina B1 tradicionalmente empleado en desánimo leve a moderado y apatía emocional tras 2 a 4 semanas de uso constante."
       }
     ],
@@ -1274,7 +1277,7 @@ window.manualData.padecimientos = [
       {
         "id": 279,
         "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
-        "usage": "Diluir 20 gotas en agua antes de cada comida solo bajo supervisión médica y monitoreo de presión; evitar si toma digoxina, antihipertensivos sin ajuste o sildenafilo.",
+        "usage": "Diluir 20 gotas en agua antes de cada comida solo bajo supervisión médica y monitoreo de presión. Elegir esta fórmula, CUORE o el ajo negro, no combinarlos de rutina; evitar en embarazo, presión muy baja o si toma digoxina o sildenafilo.",
         "rationale": "Alternativa en extracto líquido (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere gotas sin ajo y requiere apoyo vascular y frente a tensión nerviosa."
       }
     ],
@@ -1285,7 +1288,7 @@ window.manualData.padecimientos = [
       "Revisar apnea del sueño, peso, diabetes, función renal y otros factores con el equipo de salud.",
       "Una presión de 180/120 mmHg o más acompañada de dolor de pecho, falta de aire, déficit neurológico, confusión o alteración visual requiere atención urgente."
     ],
-    "safetyNote": "No suspendas ni cambies tus medicamentos para la presión. Si tomas enalapril, losartán, espironolactona, anticoagulantes o tienes enfermedad renal, consulta al médico antes de usar potasio, ajo negro, omega-3 o CoQ10."
+    "safetyNote": "No suspendas ni cambies tus medicamentos para la presión. Si tomas enalapril, losartán, espironolactona, digoxina, anticoagulantes o tienes enfermedad renal, consulta al médico antes de usar potasio, ajo negro, omega-3, CoQ10 o fórmulas con zapote blanco y espino blanco (CUORE o EXTRACTO ZPT-B REFORZADO)."
   },
   {
     "id": "varices_circulacion",
@@ -2293,7 +2296,7 @@ window.manualData.padecimientos = [
       {
         "id": 276,
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
-        "usage": "Tomar 2 cápsulas con cada comida con grasas saludables; evitar en embarazo/lactancia por vitamina A preformada (999 mcg ER/día).",
+        "usage": "Tomar 2 cápsulas con cada comida con grasas saludables; evitar en embarazo/lactancia o sumar con otros suplementos de vitamina A o zinc (aporta 999 mcg ER de vitamina A y 15 mg de zinc). Separar 2 a 4 h de antibióticos o levotiroxina.",
         "rationale": "Opción en cápsulas con colágeno hidrolizado, queratina, MSM, zinc, selenio y complejo B para nutrir el folículo y la fibra capilar cuando no se prefieren polvos."
       }
     ],
@@ -2357,7 +2360,7 @@ window.manualData.padecimientos = [
       {
         "id": 276,
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
-        "usage": "Tomar 2 cápsulas con cada comida principal; separar 2 a 4 h de antibióticos o levotiroxina por zinc y calcio.",
+        "usage": "Tomar 2 cápsulas con cada comida principal con algo de grasa; separar 2 a 4 h de antibióticos o levotiroxina y evitar sumar otros suplementos con vitamina A (999 mcg ER/día) o zinc.",
         "rationale": "Aporta colágeno hidrolizado, queratina, MSM, zinc (15 mg/día), selenio y vitaminas del complejo B en cápsulas para fortalecer la fibra capilar."
       }
     ],
@@ -6534,7 +6537,7 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 cápsulas (800 mg)",
-        "usage": "Tomar 2 cápsulas con agua antes de comer (o por la tarde-noche; máximo 6 al día) si prefiere cápsulas en lugar de infusión.",
+        "usage": "Tomar 2 cápsulas con agua antes de comer (o por la tarde-noche; máximo 6 al día) si prefiere cápsulas en lugar de infusión. Evitar en embarazo, presión baja o con sedantes/antihipertensivos.",
         "rationale": "Fórmula herbolaria tradicional con valeriana, tila, pasiflora, zapote blanco y yoloxóchitl que ayuda a soltar la tensión muscular y nerviosa acumulada tras jornadas estresantes."
       }
     ],

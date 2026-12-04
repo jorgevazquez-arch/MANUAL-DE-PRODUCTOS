@@ -395,8 +395,10 @@
             guide.safetyNote = 'Antes de recomendar, el profesional que atiende a la persona debe revisar la fórmula, sus medicamentos y cómo están sus riñones y su hígado. Elegir el apoyo según sus necesidades de alimentación, sin armar un paquete solo por el nombre de la enfermedad.';
         } else if (['diabetes_tipo2', 'resistencia_insulina', 'somp'].includes(guide.id) && !guide.safetyNote) {
             guide.safetyNote = 'Elegir una opción según la necesidad, sin juntar por rutina berberina, canela con cromo e inositoles. Revisar los medicamentos y el control del azúcar en sangre antes de añadir un suplemento.';
-        } else if (['ansiedad', 'insomnio', 'depresion_apoyo'].includes(guide.id)) {
+        } else if (['ansiedad', 'insomnio'].includes(guide.id)) {
             guide.safetyNote = 'Elegir una fórmula para calma o descanso, sin juntar varias por rutina. Magnesium PM y triptófano con teanina repiten ingredientes. Si la persona toma antidepresivos, medicamentos para dormir u otros tratamientos, revisar la combinación con su médico o farmacéutico.';
+        } else if (guide.id === 'depresion_apoyo') {
+            guide.safetyNote = 'No suspender ni sustituir antidepresivos recetados. Evitar juntar Magnesium PM, triptófano con teanina y hierba de San Juan (EXTRACTO DPRS) entre sí o con medicamentos: la hierba de San Juan interactúa con antidepresivos, anticonceptivos, anticoagulantes y otros fármacos incluso separando horarios.';
         }
     });
     const aliases = {
