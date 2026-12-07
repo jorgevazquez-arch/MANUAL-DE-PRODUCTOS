@@ -1395,9 +1395,9 @@
       "name": "SUERO NUTRITIVO DE DÍA SOMAR",
       "from": "piel",
       "to": "piel",
-      "reason": "Suero facial diurno hidratante con sábila, suero glucosado, vitamina E y filtro UVB; corresponde a piel.",
+      "reason": "Suero facial diurno hidratante con sábila, suero glucosado, vitamina E y filtro UVB (código 1234560006397); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Suero Nutritivo de Día Somar - El Girasol",
+        "Guía Informativa | Suero Nutritivo de Día Somar - El Girasol (código 1234560006397)",
         "data/productos.js — producto id 283: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
@@ -1447,9 +1447,9 @@
       "name": "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA",
       "from": "piel",
       "to": "piel",
-      "reason": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (Blla®); corresponde a piel.",
+      "reason": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (Blla®, código 7503021404039); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Crema Nutritiva Day Cream 45+ FPS - El Girasol",
+        "Guía Informativa | Crema Nutritiva Day Cream 45+ FPS - El Girasol (código 7503021404039)",
         "data/productos.js — producto id 287: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",

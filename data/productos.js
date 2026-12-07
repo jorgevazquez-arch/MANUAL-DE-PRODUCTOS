@@ -8271,7 +8271,7 @@ window.manualData.productos = [
   },
   {
     "id": 283,
-    "code": "",
+    "code": "1234560006397",
     "name": "SUERO NUTRITIVO DE DÍA SOMAR",
     "benefitSummary": "Suero facial hidratante de día con sábila, suero glucosado, vitamina E y filtro UVB (octil metoxinamato)",
     "category": "piel",
@@ -8447,7 +8447,7 @@ window.manualData.productos = [
   },
   {
     "id": 287,
-    "code": "",
+    "code": "7503021404039",
     "name": "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA",
     "benefitSummary": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (FPS 45+ declarado)",
     "category": "piel",
