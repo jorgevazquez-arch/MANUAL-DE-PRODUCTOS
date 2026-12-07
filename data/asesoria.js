@@ -284,7 +284,7 @@
         283: "SUERO NUTRITIVO DE DÍA SOMAR (120 mL): loción fluida diurna con sábila, suero glucosado 2.0%, vitamina E y filtro UVB (octil metoxinamato). Hidrata piel seca por la mañana; no usar de noche ni sustituir un protector UVA/UVB FPS 50+ en exposición solar intensa.",
         284: "AGUA DE ALOE VERA + GLICERINA 5 EN 1 JALOMA (250 mL): bruma hidratante sin alcohol, parabenos ni siliconas con aloe vera, glicerina y alantoína. Refresca cara y cuerpo de día o noche antes de la crema selladora (si precede a retinol nocturno, esperar a que seque 5–10 minutos).",
         285: "CREMA DE ARROZ ACLARANTE FITOMEX (50 mL): crema facial nocturna sin retinol ni hidroquinona con extracto de frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina. Opción más suave en piel intolerante al retinol; usar solo de noche con FPS 50+ obligatorio de día y moderar en piel grasa.",
-        286: "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE CON PROTECTOR SOLAR FPS 15 (Del Indio Papago®, 60 g): crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB (FPS 15 declarado). Útil solo sobre piel muy seca intacta de día; prohibida en heridas abiertas, piel grasa/acné, embarazo, lactancia o <3 años (contiene metilisotiazolinona y lanolina).",
+        286: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E FPS 15 (Del Indio Papago®, 60 g): crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB (FPS 15 declarado). Útil solo sobre piel muy seca intacta de día; prohibida en heridas abiertas, piel grasa/acné, embarazo, lactancia o <3 años (contiene metilisotiazolinona y lanolina).",
         287: "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA (120 g): crema facial diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (sin cobertura UVA larga certificada). Usar exclusivamente de DÍA ignorando la indicación nocturna de la caja; evitar en embarazo, lactancia, <6 años, alergia apícola, parabenos o piel con acné."
     };
 
@@ -606,7 +606,7 @@
         283: ['suero nutritivo de dia', 'suero somar', 'suero de dia somar', 'suero sabila somar'],
         284: ['agua de aloe vera', 'agua de aloe jaloma', 'agua de aloe vera glicerina', 'tonico aloe vera jaloma', 'jaloma 5 en 1'],
         285: ['crema de arroz', 'crema aclarante arroz', 'crema arroz fitomex', 'fitomex arroz'],
-        286: ['crema de tepezcohuite', 'crema tepezcohuite', 'tepezcohuite crema', 'crema facial y corporal de tepezcohuite', 'crema corporal tepezcohuite', 'crema tepezcohuite fps 15', 'tepezcohuite protector solar fps 15'],
+        286: ['crema de tepezcohuite', 'crema tepezcohuite', 'tepezcohuite crema', 'crema tepezcohuite colageno', 'tepezcohuite colageno vit e', 'crema tepezcohuite fps 15'],
         287: ['day cream blla', 'crema nutritiva day cream', 'day cream 45 fps', 'crema blla', 'crema nutritiva blla']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
