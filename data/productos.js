@@ -6797,7 +6797,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/BAYAS-DE-GOJI.jpg",
     "shortDesc": "Crema facial diurna nutritiva con ácido hialurónico, aceite de argán, extracto de aloe vera, colágeno, bayas de goji y filtros solares (benzofenona-3, octil metoxicinamato y octil salicilato; FPS 45 declarado sin certificación ISO). Pensada para hidratar y suavizar piel normal, seca o madura por la mañana.",
     "ingredients": "Ingredientes activos: benzofenona-3, octil metoxicinamato, octil salicilato, ácido hialurónico (hialuronato de sodio), aceite de argán (Argania spinosa), extracto de aloe vera (Aloe barbadensis), colágeno y extracto de bayas de goji (Lycium barbarum); en base emulsiva con conservadores y posible fragancia (concentraciones e INCI completo no declarados en etiqueta).",
-    "serving": "Capa uniforme diurna (~0.5 g hidratación cotidiana; 1.0 a 1.2 g para cobertura solar en rostro y cuello)",
+    "serving": "Capa uniforme en rostro y cuello por la mañana",
     "timing": "Exclusivamente de DÍA por la mañana (15 a 20 minutos antes de salir al sol; NO usar de noche)",
     "intakeInstructions": "USO TÓPICO EXTERNO DIURNO. Aplicar por la mañana sobre rostro y cuello limpios y secos con movimientos ascendentes, evitando ojos y mucosas; esperar 15 a 20 minutos antes de maquillarse o exponerse al sol (reaplicar cada 3 a 4 h en sol directo). NO usar de noche porque contiene filtros solares químicos. Su FPS 45 declarado no tiene certificación ISO ni filtro para rayos UVA largos: en playa o manchas (paño), aplicar encima protector solar FPS 50+ de amplio espectro.",
     "benefits": [
@@ -7960,7 +7960,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EXTRACTO-DE-VALERIANA-1.jpg",
     "shortDesc": "Extracto líquido concentrado en práctico frasco de 120 mL que une raíz de valeriana con vitamina B1. Pensado para personas que no quieren tragar pastillas o desean ajustar fácilmente sus gotas en agua para bajar la tensión del día y conciliar un sueño tranquilo.",
     "ingredients": "Extracto líquido de raíz de valeriana (Valeriana officinalis) y vitamina B1 (tiamina) en vehículo hidroalcohólico o glicerinado.",
-    "serving": "20 gotas (1 mL) por toma; 3 veces al día (60 gotas al día)",
+    "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer; o antes de cenar y dormir",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua antes de cada comida (con gastritis, tomar después de comer). Para dormir mejor, tomar 20 gotas antes de cenar y 20 a 40 gotas 45 minutos antes de acostarse, sin pasar de 60 gotas al día. Descansar 2 a 3 semanas tras 3 meses continuos.",
     "yieldInfo": {
@@ -8005,7 +8005,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EUZ3.jpg",
     "shortDesc": "Fórmula líquida completa de 5 plantas calmantes tradicionales (pasiflora, tila, lúpulo, 7 azahares y tumbavaquero) en frasco de 120 mL. Recomendada cuando los nervios no dejan dormir, se siente nudo en el estómago por preocupación o se necesita serenidad durante la jornada.",
     "ingredients": "Extracto líquido de pasiflora, flor de tila, lúpulo, complejo de 7 azahares y raíz de tumbavaquero en vehículo hidroalcohólico o glicerinado.",
-    "serving": "20 gotas (1 mL) por toma; 3 veces al día (60 gotas al día)",
+    "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer; o antes de cenar y acostarse",
     "intakeInstructions": "Agitar suave y diluir 20 gotas en un vaso de agua 15 minutos antes de cada comida (con gastritis, después de comer). Para dormir, tomar 20 gotas antes de cenar y 20 a 40 gotas media hora antes de acostarse, sin pasar de 60 gotas al día. Descansar 2 a 3 semanas tras 3 meses continuos.",
     "yieldInfo": {
@@ -8059,7 +8059,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ZPT-B.jpg",
     "shortDesc": "Extracto líquido tradicional de 5 plantas muy buscadas para el bienestar cardiovascular (zapote blanco, hoja de olivo, espino blanco, alpiste y valeriana) en frasco de 120 mL. Buena alternativa en gotas para quien no tolera el ajo y quiere apoyar su presión y calma diaria cuando el estrés altera el pulso.",
     "ingredients": "Extracto líquido de zapote blanco, hojas de olivo, espino blanco, semilla de alpiste y raíz de valeriana en vehículo hidroalcohólico o glicerinado.",
-    "serving": "20 gotas (1 mL) por toma; 3 veces al día (60 gotas al día)",
+    "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de desayuno, comida y cena",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua natural antes de cada comida (con gastritis, tomar después de comer), sin pasar de 60 gotas diarias. No sustituye el tratamiento médico de la presión. Descansar 2 a 3 semanas tras 3 meses continuos.",
     "yieldInfo": {
@@ -8117,7 +8117,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/DPRS.jpg",
     "shortDesc": "Extracto líquido en gotas de hierba de San Juan con vitamina B1 en presentación rendidora de 120 mL. Pensado para personas con ánimo decaído, apatía o tristeza leve sin medicamentos recetados que desean un impulso natural constante durante el día.",
     "ingredients": "Extracto líquido de hierba de San Juan (Hypericum perforatum; impresa en etiqueta como Macrosiphonia hypoleuca) y vitamina B1 (tiamina) en vehículo hidroalcohólico o glicerinado.",
-    "serving": "20 gotas (1 mL) por toma; 3 veces al día (60 gotas al día)",
+    "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de desayuno, comida y cena",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua antes de cada comida (con gastritis, después de comer), sin pasar de 60 gotas diarias. Suele sentirse mejoría gradual tras 2 a 4 semanas de uso constante; tras ciclos de más de 3 meses, ir bajando poco a poco en 2 semanas.",
     "yieldInfo": {
@@ -8170,7 +8170,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/RNL.jpg",
     "shortDesc": "Mezcla herbolaria líquida en frasco de 120 mL con cuatro plantas clásicas para el cuidado urinario: cola de caballo, enebro, pingüica y hierba del sapo. Práctica opción en gotas para ciclos cortos de limpieza urinaria, arrastre de arenillas leves y alivio de retención de líquidos.",
     "ingredients": "Extracto líquido de cola de caballo, bayas de enebro, pingüica y hierba del sapo en vehículo hidroalcohólico o glicerinado.",
-    "serving": "20 gotas (1 mL) por toma; 3 veces al día (60 gotas al día)",
+    "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer (última toma al menos 3 horas antes de dormir)",
     "intakeInstructions": "Agitar suave y diluir 20 gotas en un vaso con 250 mL de agua antes de cada comida (tomando de 2 a 2.5 litros de agua al día; si irrita el estómago, tomar después de comer). Hacer la última toma mínimo 3 horas antes de dormir y usar solo en ciclos cortos de 7 a 14 días descansando 4 semanas.",
     "yieldInfo": {
@@ -8277,7 +8277,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/SUERO-NUTRITIVO-DIA-SOMAR.jpg",
     "shortDesc": "Suero fluido de textura ultraligera y rápida absorción diseñado para usar cada mañana en rostro, cuello y escote. Con sábila, suero hidratante y vitamina E, quita al momento la sensación de piel seca o tirante, deja el rostro suave antes del maquillaje y suma un primer escudo solar para el día.",
     "ingredients": "Extracto de sábila (aloe vera), suero glucosado hidratante al 2%, vitamina E y filtro solar UVB (octil metoxinamato) en emulsión fluida ligera.",
-    "serving": "Media cucharadita (1 a 1.5 mL) repartida en rostro, cuello y escote",
+    "serving": "Media cucharadita repartida en rostro, cuello y escote",
     "timing": "Por la MAÑANA, 15 a 20 minutos antes de salir o maquillarse (no usar de noche)",
     "intakeInstructions": "Agitar suavemente antes de usar y aplicar por la mañana sobre rostro, cuello y escote limpios evitando los ojos, 15 a 20 minutos antes de salir o maquillarse. En días muy soleados o si estás tratando manchas, aplicar un protector solar FPS 50+ encima para mayor cobertura.",
     "benefits": [
@@ -8404,7 +8404,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-FACIAL-Y-CORPORAL-DE-TEPEZCOHUITE.webp",
     "shortDesc": "Crema diurna rica y extra hidratante de Del Indio Papago® en presentación de 60 g. Combina tepezcohuite tradicional, colágeno, vitamina E, lanolina, glicerina y filtro solar FPS 15 para suavizar piel muy seca, manos maltratadas, codos, rodillas o rostro seco intacto durante el día.",
     "ingredients": "Agua, filtro solar UVB (octil metoxicinamato), aceite mineral, glicerina, lanolina, alcohol cetílico, ácido esteárico, trietanolamina, ceteareth-20, propilenglicol, extracto de corteza de tepezcohuite, colágeno hidrolizado, vitamina E, conservadores cosméticos y fragancia (contiene lanolina; no vegana).",
-    "serving": "Capa uniforme en zonas secas o rostro (~0.5 g) por la mañana",
+    "serving": "Capa uniforme en rostro seco o zonas ásperas por la mañana",
     "timing": "Solo de DÍA por la mañana, 15 minutos antes de salir (no usar de noche)",
     "intakeInstructions": "Aplicar por la mañana sobre la piel limpia, seca y sin heridas (ideal en manos, codos, piernas o rostro muy seco), evitando ojos y mucosas, 15 minutos antes de salir al sol. No usar para dormir por su filtro solar; en sol intenso o playa añadir bloqueador FPS 50+ encima.",
     "benefits": [
@@ -8453,7 +8453,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-NUTRITIVA-DAY-CREAM.jpg",
     "shortDesc": "Crema facial nutritiva y rendidora de 120 g diseñada para la rutina de mañana en pieles secas o maduras. Reúne glicerina, colágeno, jalea real, extracto de placenta y vitamina E junto con filtros solares FPS 45+ para dejar el rostro suave, elástico y protegido durante el día.",
     "ingredients": "Agua destilada, glicerina, base emulsiva emoliente, colágeno, jalea real, extracto de placenta, octil metoxinamato, benzofenona, vitamina E, propilparabeno y fragancia (fórmula de origen animal; no vegana).",
-    "serving": "Cantidad del tamaño de una almendra (0.8 a 1.2 g) en rostro y cuello limpios",
+    "serving": "Cantidad del tamaño de una almendra en rostro y cuello limpios",
     "timing": "Solo de DÍA por la mañana, 15 a 20 minutos antes de salir (reaplicar cada 3–4 h en sol)",
     "intakeInstructions": "Aplicar cada mañana sobre rostro y cuello limpios evitando los ojos, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol). Usar solo de día —aunque la caja diga día y noche— porque incluye filtros solares químicos. En playa o sol fuerte conviene reforzar encima con bloqueador amplio espectro FPS 50+.",
     "benefits": [
@@ -8498,7 +8498,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-FACIAL-Y-CORPORAL-TEPEZCOHUITE.webp",
     "shortDesc": "Crema nocturna extra nutritiva de Del Indio Papago® (60 g, libre de filtros solares) pensada para hidratar a profundidad mientras duermes. Combina aceite mineral, lanolina y glicerina con colágeno, tepezcohuite y vitamina E para suavizar manos maltratadas, codos, talones o rostro seco.",
     "ingredients": "Agua, aceite mineral, glicerina, lanolina, base emoliente (alcohol cetílico, ácido esteárico, trietanolamina, ceteareth-20, propilenglicol), colágeno hidrolizado, extracto de corteza de tepezcohuite, vitamina E, conservadores cosméticos y fragancia (no vegana).",
-    "serving": "Capa ligera (~0.5 g en rostro seco; cantidad necesaria en manos, codos o pies)",
+    "serving": "Capa ligera en rostro seco o cantidad necesaria en manos, codos y pies",
     "timing": "Solo de NOCHE antes de dormir (lavar suavemente al despertar)",
     "intakeInstructions": "Aplicar de noche sobre la piel limpia, seca y sin heridas (manos, codos, pies o rostro muy seco), evitando los ojos y mucosas. Por la mañana lavar suavemente el rostro y aplicar bloqueador solar. Se recomienda probar un poco en el antebrazo antes del primer uso si la piel es muy sensible.",
     "benefits": [
@@ -8637,7 +8637,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/AGUA-DE-ARROZ-1.jpg",
     "shortDesc": "Tónico facial acuoso en presentación familiar de 250 mL, sin alcohol, parabenos, sulfatos ni siliconas. Con extracto de arroz, alga marina y glicerina, refresca la piel después de lavarla, quita impurezas ligeras y ayuda a equilibrar el brillo de la zona T sin resecar.",
     "ingredients": "Agua purificada, extracto de arroz, glicerina, extracto de alga marina (Laminaria digitata), agentes hidratantes y conservadores suaves libres de alcohol y parabenos (contiene fragancia ligera).",
-    "serving": "1.5 a 3.0 mL en almohadilla de algodón, 2 veces al día",
+    "serving": "Almohadilla de algodón humedecida, 2 veces al día",
     "timing": "Mañana y noche tras lavar el rostro (opcional al mediodía sobre zona T)",
     "intakeInstructions": "Uso externo únicamente. Empapar un algodón limpio y pasar suavemente por rostro y cuello después de lavar la cara mañana y noche (o al mediodía para quitar brillo en zona T). No sustituye al jabón facial ni al desmaquillante. En piel seca sellar con crema ligera; si precede a retinol de noche, esperar 5 a 10 minutos a que seque.",
     "benefits": [
@@ -8760,7 +8760,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/AUA-DE-ROSAS-5-EN-1.png",
     "shortDesc": "Clásico tónico y bruma en atomizador rosado de 250 mL, sin alcohol, parabenos, sulfatos ni colorantes. Con destilado de rosas, glicerina y alantoína, calma la piel sensible o enrojecida, refresca el rostro tras la limpieza diaria y deja suavidad agradable sin irritar ni tapar poros.",
     "ingredients": "Agua purificada, glicerina, destilado de Rosa damascena, alantoína, agentes hidratantes y conservadores suaves libres de alcohol y parabenos (contiene fragancia ligera).",
-    "serving": "3 a 5 atomizaciones a 15–20 cm o 1.5 a 3.0 mL en algodón",
+    "serving": "3 a 5 atomizaciones directas o en almohadilla de algodón",
     "timing": "Mañana y noche después de lavar el rostro, o de día para refrescar",
     "intakeInstructions": "SOLO USO EXTERNO EN LA PIEL; NO INGERIR. Aplicar con algodón suave tras lavar el rostro o rociar a 15–20 cm con ojos y boca cerrados antes de tu crema hidratante (también sirve para refrescar de día). No reemplaza al jabón facial ni desmaquillante; en climas secos aplicar enseguida crema hidratante para sellar la humedad.",
     "benefits": [

@@ -67,13 +67,13 @@ window.manualData.padecimientos = [
       },
       {
         "id": 277,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas, 3 veces al día",
         "usage": "Diluir 20 gotas en agua antes de cada comida (con gastritis, justo después). Máximo 60 gotas al día; evitar alcohol y revisar sedantes.",
         "rationale": "Extracto líquido en gotas de valeriana y vitamina B1 ideal para personas que no desean cápsulas y buscan aliviar la tensión nerviosa diurna."
       },
       {
         "id": 278,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas, 3 veces al día",
         "usage": "Diluir 20 gotas en agua antes de comer; máximo 60 gotas al día. Evitar en antecedentes hormonodependientes por el lúpulo, embarazo o con sedantes.",
         "rationale": "Extracto líquido de pasiflora, tila, lúpulo, 7 azahares y tumbavaquero en gotas para controlar inquietud nerviosa, opresión en el estómago y estrés persistente."
       }
@@ -237,14 +237,14 @@ window.manualData.padecimientos = [
       },
       {
         "id": 277,
-        "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
+        "serving": "20 gotas antes de cenar y 20 a 40 gotas antes de dormir",
         "timing": "Por la tarde-noche (cena y 45-60 min antes de dormir)",
         "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 45 a 60 min antes de acostarse en agua (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo o con somníferos/sedantes.",
         "rationale": "Extracto líquido de valeriana con tiamina en gotas que facilita conciliar el sueño nocturno sin recurrir a cápsulas."
       },
       {
         "id": 278,
-        "serving": "20 a 40 gotas (1 a 2 mL) por la noche (máx. 3 mL/día)",
+        "serving": "20 gotas antes de cenar y 20 a 40 gotas antes de dormir",
         "timing": "Por la tarde-noche (cena y 30-45 min antes de dormir)",
         "usage": "Diluir 20 gotas antes de cenar y 20 a 40 gotas 30 a 45 min antes de dormir (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo, con somníferos o en antecedentes sensibles a hormonas por el lúpulo.",
         "rationale": "Extracto líquido con lúpulo, pasiflora, tila, 7 azahares y tumbavaquero pensado para mente agitada e insomnio de conciliación."
@@ -567,7 +567,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 280,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas, 3 veces al día",
         "usage": "Solo sin medicamentos incompatibles ni junto con triptófano o Magnesium PM (separar horarios NO evita interacciones con antidepresivos, anticonceptivos, anticoagulantes ni fármacos de trasplante o VIH). Diluir 20 gotas en agua antes de comer; evitar en embarazo, trastorno bipolar o sol intenso.",
         "rationale": "Extracto líquido de hierba de San Juan con vitamina B1 tradicionalmente empleado en desánimo leve a moderado y apatía emocional tras 2 a 4 semanas de uso constante."
       }
@@ -1186,7 +1186,7 @@ window.manualData.padecimientos = [
       {
         "id": 173,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "1 taza por la noche con agua caliente (~65 °C) solo para rescate ocasional, máximo 7 días seguidos y separada 2 h de medicinas.",
+        "usage": "1 taza por la noche con agua bien caliente solo para rescate ocasional, máximo 7 días seguidos y separada 2 h de medicinas.",
         "duration": "Máximo 7 días consecutivos; uso ocasional.",
         "durationSource": "Ficha técnica del producto",
         "rationale": "Infusión herbal tradicional de hojas de sen que estimula el movimiento del intestino para destrabar el estreñimiento puntual."
@@ -1276,7 +1276,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 279,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas, 3 veces al día",
         "usage": "Diluir 20 gotas en agua antes de cada comida bajo supervisión médica y medición regular de presión. Elegir esta fórmula, CUORE o ajo negro sin combinarlos; evitar en embarazo, presión muy baja o si toma digoxina.",
         "rationale": "Alternativa líquida en gotas (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere no usar ajo y busca apoyar circulación y calma ante la tensión."
       }
@@ -1423,7 +1423,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 281,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas en un vaso de agua, 3 veces al día",
         "usage": "Diluir 20 gotas en 250 mL de agua antes de comer (última toma al menos 3 h antes de dormir; acompañar con 2 a 2.5 L de agua al día). Elegir este extracto, RINICHI o TO ADZEN / HIERBA DE SAPO 500 mg sin combinarlos; usar solo en ciclos cortos de 7 a 14 días (descansar 4 semanas) y nunca si existe enfermedad renal diagnosticada.",
         "rationale": "Alternativa en extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos de lavado urinario cuando se prefieren gotas en lugar de cápsulas."
       }
@@ -1542,7 +1542,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 281,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas en un vaso de agua, 3 veces al día",
         "usage": "Diluir 20 gotas en 250 mL de agua antes de cada comida solo con valoración médica (con 2 a 2.5 L de agua al día, última toma 3 h antes de dormir y ciclos cortos de 7 a 14 días). NO usar si hay dolor agudo, fiebre o piedra impactada/obstrucción; no juntar con RINICHI, TÉ RINICHI, CHA-HA STONE ni TO ADZEN / HIERBA DE SAPO 500 mg.",
         "rationale": "Alternativa en extracto líquido (cola de caballo, enebro, pingüica y hierba del sapo) para acompañar la hidratación preventiva y el arrastre de arenillas leves fuera de crisis."
       }
@@ -1609,7 +1609,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 281,
-        "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
+        "serving": "20 gotas en un vaso de agua, 3 veces al día",
         "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 h antes de dormir, con 2 a 2.5 L de agua al día). No sustituye antibióticos si hay fiebre o dolor fuerte; evitar tomar junto con vitamina C alta o arándano en el mismo ciclo.",
         "rationale": "Fórmula líquida tradicional en gotas con pingüica, cola de caballo y enebro para apoyar el lavado y despeje de vías urinarias bajas en ciclos cortos."
       }
@@ -4006,7 +4006,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 291,
-        "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
+        "serving": "Almohadilla de algodón humedecida, 2 veces al día",
         "usage": "Aplicar mañana y noche tras lavar el rostro como tónico preparador sin alcohol ni aceites (NO sustituye al jabón facial; esperar 5–10 min antes de retinoides/ácidos).",
         "rationale": "Tónico ligero sin alcohol ni aceites con extracto de arroz, alga marina y glicerina para equilibrar el brillo superficial e hidratar sin tapar poros."
       }
@@ -4798,43 +4798,43 @@ window.manualData.padecimientos = [
       },
       {
         "id": 282,
-        "serving": "Capa ligera nocturna (0.15 a 0.3 g)",
+        "serving": "Capa ligera nocturna (tamaño de un grano de arroz a un chícharo)",
         "usage": "Solo de NOCHE sobre rostro limpio y seco (hacer prueba 24 h detrás de la oreja; iniciar 3 noches por semana y aplicar FPS 50+ diario). Prohibido en embarazo, lactancia o alergia a látex, papaya o manzanilla; no juntar esa noche con ácido glicólico/salicílico ni aceite de rosa mosqueta.",
         "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína, manzanilla y verdolaga que ayuda a renovar la piel mientras duermes y suavizar manchas y marcas."
       },
       {
         "id": 283,
-        "serving": "1.0 a 1.5 mL en rostro, cuello y escote",
+        "serving": "Media cucharadita en rostro, cuello y escote",
         "usage": "Solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes de salir). No usar de noche ni en <3 años o embarazo/lactancia; sumar bloqueador FPS 50+ encima si habrá sol directo.",
         "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante, vitamina E y filtro UVB que quita la tirantez al instante y acompaña la rutina de día."
       },
       {
         "id": 284,
-        "serving": "3 a 5 atomizaciones o 1.5 a 3 mL en algodón",
+        "serving": "3 a 5 atomizaciones o algodón humedecido",
         "usage": "Aplicar mañana y noche tras limpiar rostro y cuello y sellar después con crema hidratante; si se usa de noche antes de cremas con retinol, esperar 5 a 10 min a que seque por completo. Evitar si hay alergia a aloe o fragancia.",
         "rationale": "Tónico hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que refresca, suaviza y prepara la piel antes de cremas o protectores."
       },
       {
         "id": 287,
-        "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
+        "serving": "Cantidad del tamaño de una almendra de DÍA",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (no usar de noche aunque la caja lo indique). Evitar en embarazo, lactancia, <6 años, alergia apícola o acné.",
         "rationale": "Crema nutritiva diurna tamaño grande (120 g) con colágeno, jalea real, placenta, glicerina, vitamina E y FPS 45+ para dejar la piel seca o madura tersa y protegida en la rutina diaria."
       },
       {
         "id": 291,
-        "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
+        "serving": "Almohadilla de algodón humedecida, 2 veces al día",
         "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5–10 min antes de retinoides nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
         "rationale": "Tónico ligero sin alcohol ni siliconas con extracto de arroz, alga marina y glicerina que refresca, retira residuos y equilibra el brillo antes de sueros o cremas."
       },
       {
         "id": 293,
-        "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
+        "serving": "Medio grano de arroz por ojo, 2 veces al día",
         "usage": "Aplicar mañana y noche con toques suaves del dedo anular alrededor del ojo, lejos de pestañas y lagrimal (acompañar de día con FPS 50+). No encimar sobre sueros con retinol ni usar si salen bolitas blancas en párpado graso.",
         "rationale": "Crema nutritiva para contorno de ojos con ácido hialurónico, colágeno, elastina, cera de abejas, manzanilla y pepino que suaviza líneas finas por sequedad y refresca ojeras cansadas."
       },
       {
         "id": 294,
-        "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
+        "serving": "3 a 5 atomizaciones o algodón humedecido",
         "usage": "Aplicar mañana y noche tras limpiar el rostro; en climas secos sellar enseguida con crema hidratante. Dejar secar por completo antes de usar retinol nocturno.",
         "rationale": "Bruma y tónico sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma la piel antes de aplicar cremas o sueros."
       }
@@ -5052,7 +5052,7 @@ window.manualData.padecimientos = [
       {
         "id": 228,
         "serving": "1 cápsula",
-        "usage": "Por la noche con la cena o antes de dormir, recordando que 250 mg de glicinato aportan una cantidad suave de mineral puro (~35 a 50 mg elementales; confirmar en etiqueta). Separar 2 horas de antibióticos.",
+        "usage": "Por la noche con la cena o antes de dormir, recordando que 250 mg de glicinato aportan una cantidad suave de mineral puro (aprox. 35 a 50 mg elementales; confirmar en etiqueta). Separar 2 horas de antibióticos.",
         "rationale": "Opción nocturna suave (PM) en 1 cápsula vegetal con brócoli para estómagos delicados o tensión leve; si el profesional busca una dosis alta para deficiencia marcada, valorar MAGNESIUM BISGLYCINATE."
       },
       {
@@ -5991,7 +5991,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 278,
-        "serving": "20 gotas (1 mL) hasta 3 veces al día (máx. 3 mL/día)",
+        "serving": "20 gotas hasta 3 veces al día",
         "usage": "Diluir 20 gotas en agua antes de comer; evitar en embarazo, antecedentes hormonodependientes por el lúpulo o junto con tranquilizantes.",
         "rationale": "Extracto líquido en gotas con 7 azahares, pasiflora, tila, lúpulo y tumbavaquero para episodios de nervios alterados en quien prefiere formato líquido."
       }
@@ -6673,7 +6673,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 239,
-        "serving": "Uso tópico facial diurno (0.5 a 1.2 g)",
+        "serving": "Capa uniforme en rostro y cuello de DÍA",
         "usage": "Aplicar ÚNICAMENTE por la mañana en cara limpia 15 a 20 min antes de salir al sol (NO usar de noche ni en niños o embarazo/lactancia; complementar encima con protector solar amplio espectro FPS 50+ porque no cubre UVA larga).",
         "rationale": "Crema hidratante con ácido hialurónico, colágeno, goji y filtros solares integrados para cuidar el cutis durante el día."
       },
@@ -6691,13 +6691,13 @@ window.manualData.padecimientos = [
       },
       {
         "id": 282,
-        "serving": "Capa ligera nocturna (0.15 a 0.3 g)",
+        "serving": "Capa ligera nocturna (tamaño de un grano de arroz a un chícharo)",
         "usage": "Solo de NOCHE en zonas manchadas sobre piel bien seca (prueba previa 24 h detrás de oreja; empezar 3 noches por semana y aplicar FPS 50+ obligatorio cada mañana). NO combinar la misma noche con rosa mosqueta, ácidos o peróxido de benzoilo; evitar en embarazo, lactancia o alergia a látex/papaya/manzanilla.",
         "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína suave, manzanilla y verdolaga para acelerar el recambio de células pigmentadas y calmar la piel."
       },
       {
         "id": 285,
-        "serving": "Capa fina nocturna (0.4 a 0.6 g)",
+        "serving": "Capa fina nocturna (tamaño de un chícharo)",
         "usage": "Solo de NOCHE sobre rostro limpio (lavar suavemente a la mañana siguiente y usar protector FPS 50+ obligatorio todo el día). Opción sin retinol ni hidroquinona; precaución en acné o piel grasa (contiene cera de abeja y aceite de almendra) y evitar en alergia a almendra o productos apícolas.",
         "rationale": "Crema aclarante nocturna sin retinol ni hidroquinona con arroz, frijol polilla, aceite de almendra dulce y cera de abeja para ir emparejando el tono con suavidad."
       },
@@ -6709,13 +6709,13 @@ window.manualData.padecimientos = [
       },
       {
         "id": 291,
-        "serving": "1.5 a 3.0 mL en algodón",
+        "serving": "Almohadilla de algodón humedecida, 2 veces al día",
         "usage": "Aplicar mañana y noche sobre rostro limpio antes de cremas o protectores (si precede a crema con retinol como Somar, dejar secar 5–10 min antes para evitar irritación).",
         "rationale": "Tónico acuoso sin alcohol con arroz, alga marina y glicerina que refresca, retira residuos y prepara la piel mixta o grasa antes de cremas aclarantes o FPS 50+."
       },
       {
         "id": 294,
-        "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
+        "serving": "3 a 5 atomizaciones o algodón humedecido",
         "usage": "Aplicar mañana y noche sobre piel limpia antes de cremas o protectores FPS 50+; dejar secar por completo antes de usar crema con retinol (como Somar) para evitar irritación. Sellar con hidratante en clima seco.",
         "rationale": "Tónico suave sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma piel normal, seca o sensible antes de cremas o bloqueador FPS 50+."
       }
@@ -6851,7 +6851,7 @@ window.manualData.padecimientos = [
       },
       {
         "id": 239,
-        "serving": "Uso tópico diurno (0.5 a 1.2 g)",
+        "serving": "Capa uniforme en rostro y cuello de DÍA",
         "usage": "Aplicar ÚNICAMENTE por la mañana en rostro y cuello limpios 15 a 20 min antes de salir (NO usar de noche por sus filtros químicos; evitar en niños y en embarazo/lactancia, y añadir bloqueador amplio espectro FPS 50+ en exposición directa).",
         "rationale": "Crema diurna con ácido hialurónico, aceite de argán, aloe vera, colágeno, bayas de goji y filtros UV para suavizar la tirantez facial en piel seca."
       },
@@ -6863,37 +6863,37 @@ window.manualData.padecimientos = [
       },
       {
         "id": 283,
-        "serving": "1.0 a 1.5 mL en rostro y cuello",
+        "serving": "Media cucharadita en rostro y cuello",
         "usage": "Aplicar solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes del sol). Evitar de noche y en <3 años o embarazo/lactancia; complementar encima con protector amplio espectro FPS 50+ si hay sol directo.",
         "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante y vitamina E para aliviar la tirantez diurna en piel seca sin sensación grasa."
       },
       {
         "id": 284,
-        "serving": "3 a 5 atomizaciones o 1.5 a 3 mL en algodón",
+        "serving": "3 a 5 atomizaciones o algodón humedecido",
         "usage": "Aplicar mañana y noche en rostro o cuerpo limpio y sellar enseguida con crema o aceite en clima seco; si precede a retinol de noche, esperar 5 a 10 min a que seque por completo.",
         "rationale": "Bruma hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que aporta agua inmediata y alivia asperezas finas."
       },
       {
         "id": 285,
-        "serving": "Capa fina nocturna (0.4 a 0.6 g)",
+        "serving": "Capa fina nocturna (tamaño de un chícharo)",
         "usage": "Aplicar solo de NOCHE sobre rostro y cuello limpios y lavar por la mañana (usar FPS 50+ diario si hay manchas); evitar en alergia a almendra o cera de abeja y moderar en piel con tendencia a brotes.",
         "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con arroz y frijol polilla para nutrir y suavizar piel seca mientras duermes."
       },
       {
         "id": 286,
-        "serving": "Capa uniforme diurna (~0.5 g rostro; cantidad necesaria en zonas secas)",
+        "serving": "Capa uniforme de DÍA en rostro o zonas muy secas",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre piel intacta muy seca (manos, codos, piernas o rostro no graso; NO usar de noche). Prohibido sobre heridas abiertas, acné, embarazo, lactancia o menores de 3 años.",
         "rationale": "Crema espesa y protectora de día con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y FPS 15 para rescatar zonas muy resecas y ásperas."
       },
       {
         "id": 287,
-        "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
+        "serving": "Cantidad del tamaño de una almendra de DÍA",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios (NO usar de noche aunque la caja indique lo contrario). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel grasa/con acné.",
         "rationale": "Crema facial nutritiva de día tamaño grande con glicerina, colágeno, jalea real, placenta, vitamina E y filtros FPS 45+ para dejar la piel seca o madura tersa y confortable."
       },
       {
         "id": 288,
-        "serving": "Capa ligera nocturna (~0.4 a 0.5 g rostro; cantidad necesaria en zonas secas)",
+        "serving": "Capa ligera de NOCHE en rostro o zonas muy secas",
         "usage": "Aplicar ÚNICAMENTE de NOCHE sobre piel intacta muy seca (manos, codos, talones o rostro no graso) y lavar al despertar. Prohibido sobre heridas abiertas, acné, embarazo, lactancia o menores de 3 años.",
         "rationale": "Crema nocturna extra nutritiva sin filtro solar con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y vitamina E para suavizar resequedad profunda durante el sueño."
       },
@@ -6911,13 +6911,13 @@ window.manualData.padecimientos = [
       },
       {
         "id": 293,
-        "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
+        "serving": "Medio grano de arroz por ojo, 2 veces al día",
         "usage": "Aplicar mañana y noche en cantidad mínima alrededor del ojo, lejos de pestañas y lagrimal. Evitar si aparecen bolitas blancas en párpados grasos y no superponer sobre retinol.",
         "rationale": "Crema rica para contorno de ojos con cera de abejas, ácido hialurónico, colágeno, sábila y manzanilla para hidratar a fondo párpados muy resecos y aliviar la tirantez."
       },
       {
         "id": 294,
-        "serving": "3 a 5 atomizaciones a 15–20 cm o 1.5–3.0 mL en algodón",
+        "serving": "3 a 5 atomizaciones o algodón humedecido",
         "usage": "Aplicar sobre rostro limpio y sellar de inmediato mientras aún está levemente húmedo con una crema emoliente o aceite vegetal; no usar aislada en ambientes áridos ni en brotes activos de dermatitis atópica por su fragancia.",
         "rationale": "Tónico sin alcohol con agua de rosas, glicerina y alantoína que aporta frescura e hidratación suave antes de sellar con crema o aceite."
       }
@@ -7017,7 +7017,7 @@ window.manualData.padecimientos = [
         "id": 128,
         "serving": "3 cápsulas (2.05 g)",
         "usage": "Con alimentos y un vaso grande de agua (250 ml). Evitar si hay daño en los riñones o si toma espironolactona o medicinas para la presión (enalapril, captopril, losartán); no juntar con CITRATO DE POTASIO y separar 2 horas de antibióticos.",
-        "rationale": "Aporta 500 mg de potasio elemental junto con calcio, vitamina B6 y un aporte ligero de magnesio (~30 mg elementales) para reponer sales minerales perdidas por calor, sudor o dieta baja en harinas."
+        "rationale": "Aporta 500 mg de potasio elemental junto con calcio, vitamina B6 y un aporte ligero de magnesio (aprox. 30 mg elementales) para reponer sales minerales perdidas por calor, sudor o dieta baja en harinas."
       },
       {
         "id": 181,
@@ -7055,13 +7055,13 @@ window.manualData.padecimientos = [
         "id": 191,
         "serving": "1 cucharada medidora (10 g) en 500 ml de agua",
         "usage": "Disolver en 500 ml de agua fría antes o durante ejercicio intenso y tomar abundante agua simple extra en el día. No usar en niños ni como sustituto de Suero Vida Oral; consultar si hay daño renal/hepático o uso frecuente de antiinflamatorios.",
-        "rationale": "Bebida deportiva sabor lima-limón sin azúcar que sí aporta sodio (~522 mg), potasio (170 mg) y magnesio (61 mg) con sal rosa, minerales naturales y 5 g de creatina para reponer sales al sudar."
+        "rationale": "Bebida deportiva sabor lima-limón sin azúcar que sí aporta sodio (aprox. 522 mg), potasio (170 mg) y magnesio (61 mg) con sal rosa, minerales naturales y 5 g de creatina para reponer sales al sudar."
       },
       {
         "id": 209,
         "serving": "1 cucharada medidora (10 g) en 500 ml de agua",
         "usage": "Disolver en 500 ml de agua fría antes o durante ejercicio intenso y mantener buena hidratación con agua simple en el día. No usar en niños ni como sustituto de Suero Vida Oral; consultar si hay daño renal/hepático o uso frecuente de antiinflamatorios.",
-        "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (~523 mg), potasio (~175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
+        "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
       }
     ],
     "lifestyleTips": [

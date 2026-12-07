@@ -4251,7 +4251,7 @@
       "guideId": "hidratacion_electrolitos",
       "group": "comboPrincipal",
       "productId": 128,
-      "rationale": "Aporta 500 mg de potasio elemental junto con calcio, vitamina B6 y un aporte ligero de magnesio (~30 mg elementales) para reponer sales minerales perdidas por calor, sudor o dieta baja en harinas."
+      "rationale": "Aporta 500 mg de potasio elemental junto con calcio, vitamina B6 y un aporte ligero de magnesio (aprox. 30 mg elementales) para reponer sales minerales perdidas por calor, sudor o dieta baja en harinas."
     },
     {
       "guideId": "hidratacion_electrolitos",
@@ -4287,13 +4287,13 @@
       "guideId": "hidratacion_electrolitos",
       "group": "comboSecundario",
       "productId": 191,
-      "rationale": "Bebida deportiva sabor lima-limón sin azúcar que sí aporta sodio (~522 mg), potasio (170 mg) y magnesio (61 mg) con sal rosa, minerales naturales y 5 g de creatina para reponer sales al sudar."
+      "rationale": "Bebida deportiva sabor lima-limón sin azúcar que sí aporta sodio (aprox. 522 mg), potasio (170 mg) y magnesio (61 mg) con sal rosa, minerales naturales y 5 g de creatina para reponer sales al sudar."
     },
     {
       "guideId": "hidratacion_electrolitos",
       "group": "comboSecundario",
       "productId": 209,
-      "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (~523 mg), potasio (~175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
+      "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
     },
     {
       "guideId": "ansiedad",
