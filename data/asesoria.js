@@ -288,7 +288,8 @@
         287: "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA (120 g): crema facial diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (sin cobertura UVA larga certificada). Usar exclusivamente de DÍA ignorando la indicación nocturna de la caja; evitar en embarazo, lactancia, <6 años, alergia apícola, parabenos o piel con acné.",
         288: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE (Del Indio Papago®, 60 g): crema nocturna sin filtros solares, muy oclusiva (aceite mineral, glicerina, lanolina, colágeno y tepezcohuite/vitamina E en baja proporción). Útil de NOCHE en piel muy seca intacta; prohibida en acné, piel grasa, heridas abiertas, embarazo, lactancia o <3 años (contiene metilisotiazolinona e IPBC).",
         289: "VITAMINA E 20,000 U.I. ACEITE SUAVIZANTE MONTIS (32 mL): aceite anhidro concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) para sellar humedad tras el baño en zonas muy secas del cuerpo (codos, manos, rodillas). Evitar en rostro graso/acné, alergia al trigo y cicatrices recientes.",
-        290: "ACEITE DE ROSA MOSQUETA 100% PURO ARBORA (30 mL / 27.6 g): aceite virgen prensado en frío sin refinar en frasco ámbar con gotero, rico en omega 3 y 6, tocoferoles y trazas de ácido trans-retinoico. Opción de otra marca frente a id 268 para rostro, cuerpo, marcas cerradas y puntas/cuero cabelludo seco."
+        290: "ACEITE DE ROSA MOSQUETA 100% PURO ARBORA (30 mL / 27.6 g): aceite virgen prensado en frío sin refinar en frasco ámbar con gotero, rico en omega 3 y 6, tocoferoles y trazas de ácido trans-retinoico. Opción de otra marca frente a id 268 para rostro, cuerpo, marcas cerradas y puntas/cuero cabelludo seco.",
+        291: "AGUA DE ARROZ 5 EN 1 JALOMA (250 mL): tónico facial acuoso sin alcohol, parabenos ni sulfatos con extracto de arroz, glicerina y alga Laminaria digitata (pH 4.5–5.5). Modera el brillo superficial en piel mixta a grasa sin resecar; frente a id 284 (aloe vera), prioriza control de sebo."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -353,7 +354,8 @@
         [87, 142],
         [239, 283, 286, 287],
         [282, 285],
-        [268, 288, 289, 290]
+        [268, 288, 289, 290],
+        [284, 291]
     ];
     // Explicit pairs only. A shared guide alone never establishes complementarity.
     // Proteínas sin creatina declarada: no extender a proteína de res (35),
@@ -394,7 +396,8 @@
         // Piel: rutina día + noche e hidratación sin alcohol
         [283, 282], [283, 285], [239, 282], [239, 285],
         [284, 283], [284, 239], [284, 286], [284, 287], [284, 288], [284, 289], [284, 290],
-        [287, 282], [287, 285], [284, 268], [126, 284]
+        [287, 282], [287, 285], [284, 268], [126, 284],
+        [291, 282], [291, 285], [291, 283], [291, 268], [291, 290]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -614,7 +617,8 @@
         287: ['day cream blla', 'crema nutritiva day cream', 'day cream 45 fps', 'crema blla', 'crema nutritiva blla'],
         288: ['crema tepezcohuite noche', 'crema de tepezcohuite noche', 'tepezcohuite noche', 'crema tepezcohuite colageno noche', 'tepezcohuite colageno vit e noche'],
         289: ['vitamina e aceite', 'vitamina e montis', 'aceite suavizante vitamina e', 'vitamina e 20 000 ui', 'aceite vitamina e montis'],
-        290: ['rosa mosqueta arbora', 'aceite rosa mosqueta arbora', 'aceite de rosa mosqueta 100 puro arbora', 'rosa mosqueta 100 puro arbora']
+        290: ['rosa mosqueta arbora', 'aceite rosa mosqueta arbora', 'aceite de rosa mosqueta 100 puro arbora', 'rosa mosqueta 100 puro arbora'],
+        291: ['agua de arroz', 'agua de arroz jaloma', 'agua de arroz 5 en 1', 'jaloma agua de arroz', 'agua arroz 5 1']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

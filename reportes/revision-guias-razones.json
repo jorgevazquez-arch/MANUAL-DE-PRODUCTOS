@@ -4498,6 +4498,24 @@
       "group": "comboSecundario",
       "productId": 290,
       "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
+    },
+    {
+      "guideId": "acne_espinillas",
+      "group": "comboSecundario",
+      "productId": 291,
+      "rationale": "Tónico ultraligero con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) para moderar el brillo superficial e hidratar sin tapar poros."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 291,
+      "rationale": "Tónico preparador sin alcohol ni siliconas con extracto de arroz, alga parda y glicerina para equilibrar el pH y el brillo superficial antes de sueros o cremas."
+    },
+    {
+      "guideId": "pano_manchas_piel",
+      "group": "comboSecundario",
+      "productId": 291,
+      "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
     }
   ],
   "notes": [

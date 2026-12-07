@@ -8628,5 +8628,46 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "30 mL (27.6 g)"
+  },
+  {
+    "id": 291,
+    "code": "759684900259",
+    "name": "AGUA DE ARROZ 5 EN 1 JALOMA",
+    "benefitSummary": "Tónico facial matificante sin alcohol con extracto de arroz, glicerina y alga parda para equilibrar el brillo e hidratar sin grasa",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/AGUA-DE-ARROZ-1.jpg",
+    "shortDesc": "Tónico facial acuoso ultraligero sin alcohol, parabenos, sulfatos ni siliconas (Jaloma, 250 mL) con extracto de arroz (Oryza sativa), glicerina y extracto de alga marina Laminaria digitata, ajustado a pH 4.5–5.5. Ayuda a refrescar, retirar restos tras el lavado y moderar el brillo en piel mixta o grasa sin resecar; las vitaminas A, E y K declaradas son trazas naturales de los extractos.",
+    "ingredients": "INCI declarado: Aqua (Water), Oryza Sativa (Rice) Extract, Glycerin, Laminaria Digitata Extract, Propylene Glycol, Methylpropanediol, Potassium Sorbate, Sodium Benzoate, Citric Acid, Tetrasodium EDTA, Parfum (Fragrance). Más del 97% de origen natural; pH fisiológico 4.5–5.5; sin parabenos, sulfatos, siliconas ni alcohol. (Las 'Vitaminas A, E y K*' de la etiqueta son trazas naturales propias de los extractos, no añadidas aisladas).",
+    "serving": "1.5 a 3.0 mL en algodón o almohadilla limpia (2 veces al día)",
+    "timing": "Mañana y noche tras lavar el rostro (opcional al mediodía sobre zona T)",
+    "intakeInstructions": "USO TÓPICO EXTERNO; NO INGERIR. Aplicar mañana y noche sobre rostro limpio empapando una almohadilla de algodón o toalla facial (puede reaplicarse a mediodía en zona T para retirar brillo superficial). Funciona como tónico preparador y limpiador secundario sin sulfatos: NO sustituye al jabón/gel limpiador ni desmaquillante para quitar protector solar o maquillaje denso. En clima seco o piel tirante, sellar enseguida con crema hidratante ligera; si se aplica de noche antes de retinol o ácidos exfoliantes, esperar 5–10 minutos a que la piel seque por completo.",
+    "benefits": [
+      "Control suave de brillo sin resecar: el extracto de arroz absorbe exceso superficial de sebo mientras el alga Laminaria digitata acompaña el equilibrio de piel mixta o grasa.",
+      "Hidratación ligera que evita el rebote graso: la glicerina aporta agua en la superficie sin tapar poros ni dejar residuo aceitoso.",
+      "Tónico preparador respetuoso de uso continuo: pH equilibrado (4.5–5.5) sin alcohol, sulfatos, parabenos ni siliconas, apto para usar todo el año después de lavar el rostro.",
+      "Frescura y limpieza complementaria diaria: ayuda a retirar impurezas residuales tras la limpieza facial y refresca la zona T durante el día."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir y evitar contacto directo con ojos. Contraindicado en personas con alergia al arroz, algas marinas, fragancias (Parfum), propilenglicol o conservadores benzoatos y sorbatos. Usar con precaución en brotes agudos de rosácea o dermatitis atópica muy reactiva (el perfume y el benzoato de sodio en pH ácido pueden causar enrojecimiento pasajero). Apto durante embarazo y lactancia (solo contiene trazas vegetales naturales, no retinoides añadidos).",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "Compatible con sueros de niacinamida o vitamina C (su pH 4.5–5.5 es favorable). Si se aplica por la noche antes de cremas con retinol o ácidos exfoliantes (AHA/BHA), esperar 5 a 10 minutos a que la piel seque por completo para evitar irritación por humedad residual y propilenglicol.",
+    "researchNote": {
+      "focus": "Extracto de arroz (Oryza sativa), alga Laminaria digitata y glicerol en tónicos equilibrantes",
+      "text": "Equilibrio superficial para piel mixta o grasa: revisiones dermatológicas sobre derivados de arroz y bioactivos de macroalgas describen apoyo antioxidante y equilibrante frente al exceso de sebo, complementados por glicerol como humectante no comedogénico que preserva la hidratación.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Zamil et al., 2022): usos dermatológicos de derivados del arroz",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35587098/"
+        },
+        {
+          "title": "PubMed NIH (Jesumani et al., 2019): compuestos bioactivos de algas marinas en cuidado cutáneo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31817709/"
+        },
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol en hidratación y barrera epidérmica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        }
+      ]
+    },
+    "packageContent": "250 mL (8.45 Fl. Oz.)"
   }
 ];

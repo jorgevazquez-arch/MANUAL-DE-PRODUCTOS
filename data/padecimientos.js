@@ -4003,6 +4003,12 @@ window.manualData.padecimientos = [
         "serving": "1 cápsula al día",
         "usage": "Por la mañana o mediodía con comida y un vaso lleno de agua. Consultar en embarazo, lactancia o problemas renales; separar 2 horas de antibióticos.",
         "rationale": "Aporta 500 mg de vitamina B5 (pantotenato de calcio) para apoyar la transformación de nutrientes y el equilibrio de la piel con tendencia grasa o brotes."
+      },
+      {
+        "id": 291,
+        "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
+        "usage": "Aplicar mañana y noche tras lavar el rostro como tónico preparador sin alcohol ni aceites (NO sustituye al jabón facial; esperar 5–10 min antes de retinoides/ácidos).",
+        "rationale": "Tónico ultraligero con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) para moderar el brillo superficial e hidratar sin tapar poros."
       }
     ],
     "lifestyleTips": [
@@ -4813,6 +4819,12 @@ window.manualData.padecimientos = [
         "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (NO usar de noche aunque el reverso de la caja lo indique). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel con acné.",
         "rationale": "Crema diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtro UVB/UVA corta (FPS 45+ declarado sin certificación UVA largo; reforzar con bloqueador FPS 50+ bajo sol intenso)."
+      },
+      {
+        "id": 291,
+        "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
+        "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5–10 min antes de retinoides nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
+        "rationale": "Tónico preparador sin alcohol ni siliconas con extracto de arroz, alga parda y glicerina para equilibrar el pH y el brillo superficial antes de sueros o cremas."
       }
     ],
     "lifestyleTips": [
@@ -6682,6 +6694,12 @@ window.manualData.padecimientos = [
         "serving": "2 a 3 gotas nocturnas",
         "usage": "Priorizar su uso solo de NOCHE en rostro limpio ligeramente húmedo (si se usa de día, esperar 5–10 min y cubrir con FPS 50+ obligatorio); evitar en acné inflamatorio activo y no encimar con cremas con retinol.",
         "rationale": "Aceite puro sin refinar (Arbora) con ácido linoleico, omega 3, carotenoides y trazas naturales de ácido trans-retinoico para complementar de noche el cuidado del tono y la barrera sin fragancias."
+      },
+      {
+        "id": 291,
+        "serving": "1.5 a 3.0 mL en algodón",
+        "usage": "Aplicar mañana y noche sobre rostro limpio antes de cremas o protectores (si precede a crema con retinol como Somar, dejar secar 5–10 min antes para evitar irritación).",
+        "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
       }
     ],
     "lifestyleTips": [

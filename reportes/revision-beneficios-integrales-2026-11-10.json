@@ -287,7 +287,8 @@
     287,
     288,
     289,
-    290
+    290,
+    291
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7938,6 +7939,18 @@
       ],
       "benefitSummary": "Aceite 100% puro de rosa mosqueta prensado en frío sin refinar (Arbora, 30 mL) para barrera cutánea, marcas cerradas y cabello seco",
       "shortDesc": "Aceite vegetal puro sin refinar en frasco ámbar con gotero (Arbora, 30 mL / 27.6 g), prensado en frío de semilla de Rosa rubiginosa y Rosa canina sin excipientes ni fragancia. Suaviza zonas secas, estrías, cicatrices ya cerradas, líneas por fotoenvejecimiento y puntas o cuero cabelludo seco sin sensación pesada."
+    },
+    {
+      "id": 291,
+      "ingredients": "INCI declarado: Aqua (Water), Oryza Sativa (Rice) Extract, Glycerin, Laminaria Digitata Extract, Propylene Glycol, Methylpropanediol, Potassium Sorbate, Sodium Benzoate, Citric Acid, Tetrasodium EDTA, Parfum (Fragrance). Más del 97% de origen natural; pH fisiológico 4.5–5.5; sin parabenos, sulfatos, siliconas ni alcohol. (Las 'Vitaminas A, E y K*' de la etiqueta son trazas naturales propias de los extractos, no añadidas aisladas).",
+      "benefits": [
+        "Control suave de brillo sin resecar: el extracto de arroz absorbe exceso superficial de sebo mientras el alga Laminaria digitata acompaña el equilibrio de piel mixta o grasa.",
+        "Hidratación ligera que evita el rebote graso: la glicerina aporta agua en la superficie sin tapar poros ni dejar residuo aceitoso.",
+        "Tónico preparador respetuoso de uso continuo: pH equilibrado (4.5–5.5) sin alcohol, sulfatos, parabenos ni siliconas, apto para usar todo el año después de lavar el rostro.",
+        "Frescura y limpieza complementaria diaria: ayuda a retirar impurezas residuales tras la limpieza facial y refresca la zona T durante el día."
+      ],
+      "benefitSummary": "Tónico facial matificante sin alcohol con extracto de arroz, glicerina y alga parda para equilibrar el brillo e hidratar sin grasa",
+      "shortDesc": "Tónico facial acuoso ultraligero sin alcohol, parabenos, sulfatos ni siliconas (Jaloma, 250 mL) con extracto de arroz (Oryza sativa), glicerina y extracto de alga marina Laminaria digitata, ajustado a pH 4.5–5.5. Ayuda a refrescar, retirar restos tras el lavado y moderar el brillo en piel mixta o grasa sin resecar; las vitaminas A, E y K declaradas son trazas naturales de los extractos."
     }
   ]
 }
