@@ -278,7 +278,11 @@
     278,
     279,
     280,
-    281
+    281,
+    282,
+    283,
+    284,
+    285
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7820,6 +7824,54 @@
       ],
       "benefitSummary": "Extracto líquido en gotas de cola de caballo, enebro, pingüica y hierba del sapo para limpieza y bienestar de vías urinarias",
       "shortDesc": "Extracto líquido en gotas con cuatro plantas tradicionales para las vías urinarias: cola de caballo, enebro, pingüica y hierba del sapo (120 mL). Opción líquida para usar en ciclos cortos cuando se busca apoyar el flujo normal de orina, el arrastre de arenillas leves y el confort urinario con abundante agua."
+    },
+    {
+      "id": 282,
+      "ingredients": "Vitamina A (retinol o ésteres retinílicos), papaína (enzima proteolítica de papaya), extracto de manzanilla (Matricaria chamomilla) y extracto de verdolaga (Portulaca oleracea); en crema base hipoalergénica libre de parabenos, sulfatos, fragancias sintéticas, aceites añadidos y ácidos abrasivos (concentraciones porcentuales e INCI completo no declarados en etiqueta).",
+      "benefits": [
+        "Renovación de manchas y tono disparejo: la vitamina A (retinol) acelera el recambio natural de las células superficiales para atenuar paño, manchas solares y marcas oscuras tras el acné.",
+        "Exfoliación suave sin ácidos fuertes: la papaína desprende con suavidad las células viejas cargadas de pigmento sin raspar ni quemar la piel.",
+        "Alivio frente a irritación y rojeces: la manzanilla y el extracto de verdolaga calman la piel sensible y ayudan a prevenir que la inflamación vuelva a oscurecer la zona.",
+        "Base ligera sin parabenos ni aceites pesados: formulada para todo tipo de piel, incluyendo piel mixta o con tendencia a marcas."
+      ],
+      "benefitSummary": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para atenuar manchas y renovar la piel",
+      "shortDesc": "Crema cosmética facial de uso nocturno con vitamina A (retinol), papaína de papaya, extracto de manzanilla y verdolaga en base ligera sin parabenos ni sulfatos. Pensada para ir aclarando manchas superficiales, paño y marcas oscuras tras brotes mientras calma la piel durante la noche."
+    },
+    {
+      "id": 283,
+      "ingredients": "Octil metoxinamato (filtro solar UVB), vitamina E (tocoferol o acetato), sábila / aloe vera (Aloe barbadensis) y suero glucosado al 2.0% (D-glucosa); en emulsión fluida ligera de rápida absorción (porcentajes de activos e INCI completo no declarados en etiqueta).",
+      "benefits": [
+        "Hidratación ligera para piel seca o tirante: el aloe vera y el suero glucosado atraen agua a la superficie para dejar sensación tersa y suave sin grasa pesada.",
+        "Defensa antioxidante de día: la vitamina E protege los lípidos superficiales de la piel frente al desgaste provocado por la luz solar.",
+        "Apoyo complementario ante rayos UVB: el octil metoxinamato absorbe parte de la radiación UVB cotidiana (requiere protector amplio espectro encima en exposición solar directa).",
+        "Textura fluida de rápida absorción: fácil de extender cada mañana en rostro, cuello y escote."
+      ],
+      "benefitSummary": "Suero facial hidratante de día con sábila, suero glucosado, vitamina E y filtro UVB (octil metoxinamato)",
+      "shortDesc": "Suero facial fluido de uso exclusivamente diurno con sábila (aloe vera), suero glucosado al 2.0%, vitamina E y filtro UVB (octil metoxinamato) en frasco de 120 mL. Hidrata pieles secas o tirantes durante el día y aporta protección complementaria contra rayos UVB sin sustituir un bloqueador solar FPS 50+ amplio espectro."
+    },
+    {
+      "id": 284,
+      "ingredients": "INCI declarado: Aqua (Water), Aloe Barbadensis Leaf Extract, Glycerin, Allantoin, Methylpropanediol, Phenoxyethanol, Caprylyl Glycol, Decylene Glycol, Parfum (Fragrance), Tetrasodium EDTA, Citric Acid. Más del 97% de origen natural; pH fisiológico 4.5–5.5; sin parabenos, sulfatos, siliconas, colorantes ni alcohol.",
+      "benefits": [
+        "Hidratación multinivel sin grasa: la glicerina y el extracto de aloe vera captan agua en la superficie de la piel para aliviar la sensación de tirantez diaria.",
+        "Calma y suaviza asperezas leves: la alantoína ayuda a alisar zonas secas y reconfortar la piel sensible tras la limpieza o el sol.",
+        "Fórmula respetuosa de uso diario: libre de alcohol, parabenos, sulfatos y siliconas, con pH balanceado (4.5–5.5) apto para uso continuo todo el año.",
+        "Formato versátil en atomizador: prepara la piel antes de sueros o cremas en rostro y cuerpo."
+      ],
+      "benefitSummary": "Tónico hidratante facial y corporal sin alcohol con sábila, glicerina y alantoína para hidratar y calmar todo tipo de piel",
+      "shortDesc": "Tónico facial y corporal hidratante en atomizador (250 mL) con extracto de aloe vera, glicerina y alantoína, pH equilibrado (4.5–5.5) y fórmula sin alcohol, parabenos, sulfatos, siliconas ni colorantes. Hidrata y refresca rostro y cuerpo de día o de noche sin sensación grasosa."
+    },
+    {
+      "id": 285,
+      "ingredients": "Aqua (Water), Vigna Aconitifolia Seed Extract (frijol polilla), Oryza Sativa (Rice) Extract (arroz), Prunus Amygdalus Dulcis (Sweet Almond) Oil, Cera Alba (Beeswax), Glycerin, Propylene Glycol (aportando vitamina B1 y B3 intrínsecas de las semillas, no añadidas aisladas; emulsionante y conservador no especificados en etiqueta).",
+      "benefits": [
+        "Tono más uniforme sin irritación fuerte: el extracto de arroz y el frijol polilla acompañan la atenuación de manchas superficiales sin usar hidroquinona ni retinoides químicos.",
+        "Renovación suave nocturna: el extracto de Vigna aconitifolia ofrece un apoyo renovador mejor tolerado en pieles que se enrojecen con retinol.",
+        "Nutrición y sellado de la humedad: el aceite de almendra dulce, la glicerina y la cera de abeja suavizan zonas secas y protegen la piel durante el descanso.",
+        "Rutina nocturna continua: adecuada para mantenimiento prolongado siempre que se acompañe de protector solar cada mañana."
+      ],
+      "benefitSummary": "Crema facial nocturna sin retinol ni hidroquinona con frijol polilla, arroz, aceite de almendra y cera de abeja para aclarar y nutrir",
+      "shortDesc": "Crema cosmética nocturna con extracto de frijol polilla (Vigna aconitifolia, alternativa vegetal suave frente al retinol), extracto de arroz, aceite de almendra dulce, cera de abeja y glicerina (50 mL). Ayuda a emparejar el tono y suavizar manchas superficiales sin retinoides irritantes ni hidroquinona."
     }
   ]
 }

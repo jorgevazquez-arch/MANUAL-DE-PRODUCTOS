@@ -237,7 +237,7 @@
         236: "Sábila y Nopal Prosa (150 cápsulas): opción práctica y económica en pastillas para llevar en el bolso y evitar agruras y pesadez al comer fuera.",
         237: "AJO 150 CAPS PROSA: el clásico de mostrador para el cuidado circulatorio y la presión alta en un formato tradicional y muy económico de 150 cápsulas. Elaborado con 100% bulbo de ajo deshidratado puro por los laboratorios Prosa, permite tomar ajo diariamente sin el desagradable sabor picante en la boca. Recomendado para personas mayores que buscan un remedio natural noble y confiable para toda la familia.",
         238: "Complejo B multivitamínico Ypenza. Fórmula accesible de vitaminas del complejo B para energía diaria y sistema nervioso.",
-        239: "Crema Facial Bayas de Goji (120 g): crema de día y noche multifunción con FPS declarado en etiqueta, aceite de argán, aguacate, sábila y ácido hialurónico. Perfecta para clientas que buscan una crema antiedad accesible que hidrate profundamente, deje el rostro luminoso y sirva como base protectora antes del maquillaje. Untar con suaves masajes circulares en cara y cuello.",
+        239: "Crema Facial Bayas de Goji My Diyosa (120 g): crema facial DIURNA con ácido hialurónico, colágeno, argán, aloe vera, goji y filtros químicos UVB/UVA corta (FPS 45 declarado). Usar solo de mañana (no de noche ni en niños o embarazo) y añadir protector solar amplio espectro FPS 50+ en playa o paño.",
         240: "ACEITE DE OLIVA DEMOGRASS (60 perlas): la forma más práctica y limpia de tomar aceite de oliva puro sin tener que beber cucharadas de aceite. Aporta el ácido oleico (omega-9) y polifenoles de la dieta mediterránea para proteger arterias, lubricar el tránsito intestinal lento y cuidar la piel seca desde adentro. Indicado para personas con colesterol elevado o estreñimiento leve que buscan una grasa buena protectora en una sola perla diaria.",
         241: "Levadura de cerveza en polvo (300 g). Fuente natural de vitaminas del complejo B, proteínas y minerales para mezclar en licuados o alimentos.",
         242: "Prebian (polvo soluble): fructanos de achicoria y oligofructosa pura. Prebiótico de referencia para alimentar bacterias benéficas, ablandar heces y regular las idas al baño.",
@@ -279,7 +279,11 @@
         278: "EXTRACTO EUZ 3 (120 mL): extracto líquido en gotas con pasiflora, tila, lúpulo, 7 azahares y tumbavaquero para inquietud nerviosa, opresión en el estómago y descanso nocturno.",
         279: "EXTRACTO ZPT-B REFORZADO (120 mL): extracto líquido en gotas con zapote blanco, olivo, espino blanco, alpiste y valeriana para la presión leve y nerviosismo; alternativa sin ajo frente a CUORE.",
         280: "EXTRACTO DPRS (120 mL): extracto líquido de hierba de San Juan con vitamina B1 para ánimo decaído leve (precaución extrema: interactúa con antidepresivos, anticonceptivos y anticoagulantes incluso separando tomas).",
-        281: "EXTRACTO RNL (120 mL): extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos (7 a 14 días) de lavado urinario con abundante agua, sin usar en daño renal ni embarazo."
+        281: "EXTRACTO RNL (120 mL): extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos (7 a 14 días) de lavado urinario con abundante agua, sin usar en daño renal ni embarazo.",
+        282: "CREMA DESMANCHADORA DE NOCHE SOMAR (60 g o 50 mL): crema facial exclusivamente nocturna sin parabenos con vitamina A (retinol), papaína enzimática, manzanilla y verdolaga para atenuar manchas, paño y marcas oscuras. Iniciar 3 noches por semana, evitar en embarazo/lactancia o alergia a látex/papaya y usar FPS 50+ cada mañana.",
+        283: "SUERO NUTRITIVO DE DÍA SOMAR (120 mL): loción fluida diurna con sábila, suero glucosado 2.0%, vitamina E y filtro UVB (octil metoxinamato). Hidrata piel seca por la mañana; no usar de noche ni sustituir un protector UVA/UVB FPS 50+ en exposición solar intensa.",
+        284: "AGUA DE ALOE VERA + GLICERINA 5 EN 1 JALOMA (250 mL): bruma hidratante sin alcohol, parabenos ni siliconas con aloe vera, glicerina y alantoína. Refresca cara y cuerpo de día o noche antes de la crema selladora (si precede a retinol nocturno, esperar a que seque 5–10 minutos).",
+        285: "CREMA DE ARROZ ACLARANTE FITOMEX (50 mL): crema facial nocturna sin retinol ni hidroquinona con extracto de frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina. Opción más suave en piel intolerante al retinol; usar solo de noche con FPS 50+ obligatorio de día y moderar en piel grasa."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -341,7 +345,9 @@
         [68, 150, 169, 256, 275, 277, 278],
         [58, 143, 267],
         [70, 98],
-        [87, 142]
+        [87, 142],
+        [239, 283],
+        [282, 285]
     ];
     // Explicit pairs only. A shared guide alone never establishes complementarity.
     // Proteínas sin creatina declarada: no extender a proteína de res (35),
@@ -378,7 +384,10 @@
         [181, 123], [181, 101], [181, 23], [10, 123],
         [6, 130], [6, 129], [47, 139], [47, 177], [47, 281],
         [275, 181], [275, 4],
-        [277, 181], [278, 181], [279, 123]
+        [277, 181], [278, 181], [279, 123],
+        // Piel: rutina día + noche e hidratación sin alcohol
+        [283, 282], [283, 285], [239, 282], [239, 285],
+        [284, 283], [284, 239], [284, 268], [126, 284]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -588,7 +597,12 @@
         278: ['euz3', 'euz 3', 'extracto euz', 'tumbavaquero lupulo', '7 azahares gotas'],
         279: ['zpt b', 'zpt-b', 'zpt b reforzado', 'extracto zpt', 'espino blanco olivo gotas'],
         280: ['dprs', 'extracto dprs', 'hierba de san juan', 'hypericum perforatum'],
-        281: ['rnl', 'extracto rnl', 'rnl gotas', 'gotas rnl', 'cola de caballo enebro pinguica', 'extracto para los rinones']
+        281: ['rnl', 'extracto rnl', 'rnl gotas', 'gotas rnl', 'cola de caballo enebro pinguica', 'extracto para los rinones'],
+        239: ['crema goji', 'bayas de goji crema', 'crema facial goji', 'my diyosa goji'],
+        282: ['crema desmanchadora somar', 'desmanchadora de noche', 'crema de noche somar', 'somar desmanchadora', 'retinol papaina somar'],
+        283: ['suero nutritivo de dia', 'suero somar', 'suero de dia somar', 'suero sabila somar'],
+        284: ['agua de aloe vera', 'agua de aloe jaloma', 'agua de aloe vera glicerina', 'tonico aloe vera jaloma', 'jaloma 5 en 1'],
+        285: ['crema de arroz', 'crema aclarante arroz', 'crema arroz fitomex', 'fitomex arroz']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

@@ -97,7 +97,11 @@
     278,
     279,
     280,
-    281
+    281,
+    282,
+    283,
+    284,
+    285
   ],
   "reviews": [
     {
@@ -1369,6 +1373,58 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 282,
+      "name": "CREMA DESMANCHADORA DE NOCHE SOMAR",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Cosmético facial nocturno despigmentante y renovador con retinol, papaína, manzanilla y verdolaga; corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema Desmanchadora de Noche Somar - El Girasol",
+        "data/productos.js — producto id 282: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 283,
+      "name": "SUERO NUTRITIVO DE DÍA SOMAR",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Suero facial diurno hidratante con sábila, suero glucosado, vitamina E y filtro UVB; corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Suero Nutritivo de Día Somar - El Girasol",
+        "data/productos.js — producto id 283: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 284,
+      "name": "AGUA DE ALOE VERA + GLICERINA 5 EN 1 JALOMA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Tónico facial y corporal hidratante con aloe vera, glicerina y alantoína (código 759684900228); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Agua de Aloe Vera + Glicerina 5 en 1 - El Girasol (código 759684900228)",
+        "data/productos.js — producto id 284: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 285,
+      "name": "CREMA DE ARROZ ACLARANTE FITOMEX",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Crema facial nocturna aclarante e hidratante con arroz, Vigna aconitifolia, aceite de almendra y cera de abeja (código 0763331489509); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema de Arroz Aclarante - El Girasol (código 0763331489509)",
+        "data/productos.js — producto id 285: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1397,7 +1453,11 @@
         278,
         279,
         280,
-        281
+        281,
+        282,
+        283,
+        284,
+        285
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

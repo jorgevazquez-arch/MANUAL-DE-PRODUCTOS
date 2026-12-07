@@ -4789,6 +4789,24 @@ window.manualData.padecimientos = [
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
         "usage": "Tomar 2 cápsulas con cada alimento principal con algo de grasa; evitar en embarazo/lactancia o junto con otros suplementos ricos en vitamina A.",
         "rationale": "Alternativa en cápsulas frente al colágeno en polvo que reúne 2,400 mg diarios de colágeno hidrolizado con vitamina C, MSM, queratina, té verde, zinc, selenio y vitaminas A, D, E y B."
+      },
+      {
+        "id": 282,
+        "serving": "Capa ligera nocturna (0.15 a 0.3 g)",
+        "usage": "Solo de NOCHE sobre rostro limpio y seco (hacer prueba 24 h detrás de la oreja; iniciar 3 noches por semana y aplicar FPS 50+ diario). Prohibido en embarazo, lactancia o alergia a látex, papaya o manzanilla; no juntar esa noche con ácido glicólico/salicílico ni aceite de rosa mosqueta.",
+        "rationale": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para renovar la piel y suavizar marcas superficiales y tono desigual."
+      },
+      {
+        "id": 283,
+        "serving": "1.0 a 1.5 mL en rostro, cuello y escote",
+        "usage": "Solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes de salir al sol). NO usar de noche ni en <3 años o embarazo/lactancia por su filtro químico UVB; sumar bloqueador solar UVA/UVB FPS 50+ encima si habrá exposición directa al sol.",
+        "rationale": "Suero fluido diurno con sábila, suero glucosado y vitamina E antioxidante para hidratar piel tirante de día con apoyo complementario frente a rayos UVB."
+      },
+      {
+        "id": 284,
+        "serving": "3 a 5 atomizaciones o 1.5 a 3 mL en algodón",
+        "usage": "Aplicar mañana y noche tras limpiar rostro y cuello y sellar después con crema hidratante; si se usa de noche antes de cremas con retinol, esperar 5 a 10 min a que seque por completo. Evitar si hay alergia a aloe o fragancia.",
+        "rationale": "Tónico hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que refresca, suaviza y prepara la piel antes de cremas o protectores."
       }
     ],
     "lifestyleTips": [
@@ -6613,8 +6631,8 @@ window.manualData.padecimientos = [
       },
       {
         "id": 239,
-        "serving": "Uso tópico facial",
-        "usage": "Aplicar por la mañana en cara limpia antes de salir; complementar con bloqueador solar de alto FPS.",
+        "serving": "Uso tópico facial diurno (0.5 a 1.2 g)",
+        "usage": "Aplicar ÚNICAMENTE por la mañana en cara limpia 15 a 20 min antes de salir al sol (NO usar de noche ni en niños o embarazo/lactancia; complementar encima con protector solar amplio espectro FPS 50+ porque no cubre UVA larga).",
         "rationale": "Crema hidratante con ácido hialurónico, colágeno, goji y filtros solares integrados para cuidar el cutis durante el día."
       },
       {
@@ -6628,6 +6646,18 @@ window.manualData.padecimientos = [
         "serving": "2 a 4 gotas tópicas",
         "usage": "Aplicar únicamente en la rutina de NOCHE sobre piel limpia; evitar en acné activo.",
         "rationale": "Rico en ácidos grasos esenciales y trazas de ácido trans-retinoico natural que ayudan a renovar gradualmente las capas superficiales de la piel durante la noche."
+      },
+      {
+        "id": 282,
+        "serving": "Capa ligera nocturna (0.15 a 0.3 g)",
+        "usage": "Solo de NOCHE en zonas manchadas sobre piel bien seca (prueba previa 24 h detrás de oreja; empezar 3 noches por semana y aplicar FPS 50+ obligatorio cada mañana). NO combinar la misma noche con rosa mosqueta, ácidos o peróxido de benzoilo; evitar en embarazo, lactancia o alergia a látex/papaya/manzanilla.",
+        "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína suave, manzanilla y verdolaga para acelerar el recambio de células pigmentadas y calmar la piel."
+      },
+      {
+        "id": 285,
+        "serving": "Capa fina nocturna (0.4 a 0.6 g)",
+        "usage": "Solo de NOCHE sobre rostro limpio (lavar suavemente a la mañana siguiente y usar protector FPS 50+ obligatorio todo el día). Opción sin retinol ni hidroquinona; precaución en acné o piel grasa (contiene cera de abeja y aceite de almendra) y evitar en alergia a almendra o productos apícolas.",
+        "rationale": "Crema aclarante nocturna sin retinoides ni hidroquinona con frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina para emparejar el tono sin irritación fuerte."
       }
     ],
     "lifestyleTips": [
@@ -6635,7 +6665,7 @@ window.manualData.padecimientos = [
       "Evitar exponer la cara directamente al calor de estufas, vapor o sol de mediodía, y usar sombrero o gorra.",
       "No mezclar aceites cítricos ni remedios caseros ácidos en la piel bajo el sol porque queman y manchan más."
     ],
-    "safetyNote": "El uso diario de protector solar amplio espectro es indispensable; evita combinar despigmentantes fuertes sin guía dermatológica, especialmente en embarazo."
+    "safetyNote": "El uso diario de protector solar amplio espectro es indispensable; evita combinar despigmentantes fuertes sin guía dermatológica, especialmente en embarazo. Usar las cremas con retinol o aclarantes solo de noche y sin encimar varias en la misma noche."
   },
   {
     "id": "caspa_cuero_cabelludo",
@@ -6761,8 +6791,8 @@ window.manualData.padecimientos = [
       },
       {
         "id": 239,
-        "serving": "Uso tópico",
-        "usage": "Aplicar en rostro y cuello mañana y noche.",
+        "serving": "Uso tópico diurno (0.5 a 1.2 g)",
+        "usage": "Aplicar ÚNICAMENTE por la mañana en rostro y cuello limpios 15 a 20 min antes de salir (NO usar de noche por sus filtros químicos; evitar en niños y en embarazo/lactancia, y añadir bloqueador amplio espectro FPS 50+ en exposición directa).",
         "rationale": "Crema con aceite de argán, aguacate, avena, colágeno y ácido hialurónico para suavizar de inmediato la sensación de tirantez facial."
       },
       {
@@ -6770,6 +6800,24 @@ window.manualData.padecimientos = [
         "serving": "Uso tópico o alimentario",
         "usage": "Untar poca cantidad en codos, piernas o talones húmedos después del baño.",
         "rationale": "Emoliente natural sin químicos que forma una película protectora económica sobre brazos y piernas muy resecos."
+      },
+      {
+        "id": 283,
+        "serving": "1.0 a 1.5 mL en rostro y cuello",
+        "usage": "Aplicar solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes del sol). Evitar de noche y en <3 años o embarazo/lactancia; complementar encima con protector amplio espectro FPS 50+ si hay sol directo.",
+        "rationale": "Suero fluido ligero con aloe vera, suero glucosado y vitamina E para calmar la tirantez diurna en piel seca sin dejar sensación pesada."
+      },
+      {
+        "id": 284,
+        "serving": "3 a 5 atomizaciones o 1.5 a 3 mL en algodón",
+        "usage": "Aplicar mañana y noche en rostro o cuerpo limpio y sellar enseguida con crema o aceite en clima seco; si precede a retinol de noche, esperar 5 a 10 min a que seque por completo.",
+        "rationale": "Bruma hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que aporta agua inmediata y alivia asperezas finas."
+      },
+      {
+        "id": 285,
+        "serving": "Capa fina nocturna (0.4 a 0.6 g)",
+        "usage": "Aplicar solo de NOCHE sobre rostro y cuello limpios y lavar por la mañana (usar FPS 50+ diario si hay manchas); evitar en alergia a almendra o cera de abeja y moderar en piel con tendencia a brotes.",
+        "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
       }
     ],
     "lifestyleTips": [
@@ -6777,7 +6825,7 @@ window.manualData.padecimientos = [
       "Aplicar aceite corporal o crema dentro de los 3 minutos posteriores al baño, cuando la piel aún está ligeramente húmeda.",
       "Tomar agua de forma constante durante el día y revisar tiroides si la resequedad extrema se acompaña de cansancio y frío constante."
     ],
-    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico; realiza prueba de parche en pieles muy reactivas."
+    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji o Suero de Día) solo para la mañana y las fórmulas nutritivas con cera de abeja o rosa mosqueta para la noche."
   },
   {
     "id": "encias_sensibles_inflamadas",

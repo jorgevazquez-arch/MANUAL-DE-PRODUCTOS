@@ -4396,6 +4396,54 @@
       "group": "comboSecundario",
       "productId": 281,
       "rationale": "Alternativa herbolaria en gotas con pingüica (arbutina), cola de caballo y enebro para apoyar el lavado y la limpieza de vías urinarias bajas en ciclos cortos."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 282,
+      "rationale": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para renovar la piel y suavizar marcas superficiales y tono desigual."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 283,
+      "rationale": "Suero fluido diurno con sábila, suero glucosado y vitamina E antioxidante para hidratar piel tirante de día con apoyo complementario frente a rayos UVB."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 284,
+      "rationale": "Tónico hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que refresca, suaviza y prepara la piel antes de cremas o protectores."
+    },
+    {
+      "guideId": "pano_manchas_piel",
+      "group": "comboSecundario",
+      "productId": 282,
+      "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína suave, manzanilla y verdolaga para acelerar el recambio de células pigmentadas y calmar la piel."
+    },
+    {
+      "guideId": "pano_manchas_piel",
+      "group": "comboSecundario",
+      "productId": 285,
+      "rationale": "Crema aclarante nocturna sin retinoides ni hidroquinona con frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina para emparejar el tono sin irritación fuerte."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 283,
+      "rationale": "Suero fluido ligero con aloe vera, suero glucosado y vitamina E para calmar la tirantez diurna en piel seca sin dejar sensación pesada."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 284,
+      "rationale": "Bruma hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que aporta agua inmediata y alivia asperezas finas."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 285,
+      "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
     }
   ],
   "notes": [

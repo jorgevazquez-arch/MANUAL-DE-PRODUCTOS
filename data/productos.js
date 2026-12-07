@@ -6797,18 +6797,40 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/BAYAS-DE-GOJI.jpg",
     "shortDesc": "Crema facial nutritiva con bayas de goji, argán, aguacate, ácido hialurónico y filtros solares para hidratar, reafirmar y proteger el rostro diariamente.",
     "ingredients": "Bayas de Goji, Aceite de Argán, Extracto de Aloe Vera, Extracto de Avena, Extracto de Aguacate, Ácido Hialurónico, Colágeno, Filtros Solares (Benzofenona 3, Octil Metoxi cinamato, Octil Salicilato), base cosmética c.b.p.",
-    "serving": "Aplicación tópica según necesidad",
-    "timing": "Mañana y noche",
-    "intakeInstructions": "Aplicar diariamente por la mañana y por la noche sobre el rostro y el cuello, siempre sobre la piel limpia y seca. Untar con suaves masajes circulares para favorecer la absorción. Uso externo exclusivamente.",
+    "serving": "Capa uniforme diurna (~0.5 g hidratación cotidiana; 1.0 a 1.2 g para cobertura solar en rostro y cuello)",
+    "timing": "Exclusivamente de DÍA por la mañana (15 a 20 minutos antes de salir al sol; NO usar de noche)",
+    "intakeInstructions": "USO TÓPICO EXTERNO DIURNO. Aplicar por la mañana sobre rostro y cuello limpios y secos con movimientos ascendentes, evitando ojos y mucosas; esperar 15 a 20 minutos antes de maquillarse o exponerse al sol (reaplicar cada 3 a 4 h en sol directo). NO usar de noche porque contiene filtros solares químicos. Su FPS 45 declarado no tiene certificación ISO ni filtro para rayos UVA largos: en playa o manchas (paño), aplicar encima protector solar FPS 50+ de amplio espectro.",
     "benefits": [
       "Nutrición vegetal y firmeza cutánea: las bayas de goji, el aceite de argán y el extracto de aguacate aportan antioxidantes y ácidos grasos que tonifican el cutis.",
       "Hidratación continua y suavidad: el ácido hialurónico retiene agua en la superficie dérmica, mientras el colágeno y el aloe vera dejan la piel sedosa y flexible.",
       "Alivio y confort para la piel: la avena calma la piel sensible frente al viento y el frío, ayudando a mantener un cutis fresco, uniforme y sin tirantez.",
       "Protección diurna contra rayos solares: incorpora filtros solares (benzofenona 3, octil metoxicinamato y octil salicilato) para prevenir el daño solar cotidiano."
     ],
-    "contraindications": "Uso externo exclusivamente. Evitar el contacto con los ojos. En caso de irritación, suspender su uso. Realizar prueba en una pequeña zona de la piel si se tiene piel sensible.",
+    "contraindications": "Uso externo exclusivo; no usar en niños ('No lo use en niños' en etiqueta). Evitar en embarazo y lactancia por precaución con filtros solares químicos (benzofenona-3 y octil metoxicinamato). Contraindicado en alergia a salicilatos, fotoalergia a oxibenzona, alergia a frutos secos/aceite de argán o bayas de goji, y sobre heridas, dermatitis activa o rosácea inflamada.",
     "foodInteractions": "Al ser una crema cosmética de uso facial tópico, no presenta interacción con los alimentos.",
-    "interactions": "No presenta interacciones farmacológicas sistémicas conocidas; si se aplican tratamientos dermatológicos recetados (como retinoides o ácidos exfoliantes), utilizarlos en momentos separados para evitar irritación.",
+    "interactions": "Evitar aplicar encima protectores o maquillajes con avobenzona sin encapsular (el octil metoxicinamato acelera su degradación al sol); preferir filtros minerales (óxido de zinc o dióxido de titanio) o fotoestables modernos. No aplicar sobre piel irritada por retinoides o ácidos exfoliantes.",
+    "researchNote": {
+      "focus": "Hidratación diurna (ácido hialurónico, argán, aloe vera, goji) y límites de filtros solares químicos",
+      "text": "Apoyo hidratante diurno y precaución fotoprotectora: el ácido hialurónico tópico, el aceite de argán y el aloe vera cuentan con estudios en hidratación y elasticidad de piel seca o madura, mientras los ensayos clínicos en filtros UV destacan usar este tipo de cremas solo de día y sumar protección amplia UVA/UVB FPS 50+ en exposición directa.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Juncan et al., 2021): ácido hialurónico tópico en hidratación cosmética",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34337897/"
+        },
+        {
+          "title": "PubMed NIH (Boucetta et al., 2015): aceite de argán cosmético y elasticidad cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25673976/"
+        },
+        {
+          "title": "PubMed NIH (Sánchez et al., 2020): aloe vera en hidratación y calma cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32183224/"
+        },
+        {
+          "title": "PubMed NIH (Matta et al., JAMA 2020): absorción y precauciones de filtros solares químicos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31961417/"
+        }
+      ]
+    },
     "packageContent": "120 g"
   },
   {
@@ -8201,5 +8223,177 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "120 mL"
+  },
+  {
+    "id": 282,
+    "code": "",
+    "name": "CREMA DESMANCHADORA DE NOCHE SOMAR",
+    "benefitSummary": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para atenuar manchas y renovar la piel",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/DESMANCHADORA-DE-NOCHE-SOMAR.jpg",
+    "shortDesc": "Crema cosmética facial de uso nocturno con vitamina A (retinol), papaína de papaya, extracto de manzanilla y verdolaga en base ligera sin parabenos ni sulfatos. Pensada para ir aclarando manchas superficiales, paño y marcas oscuras tras brotes mientras calma la piel durante la noche.",
+    "ingredients": "Vitamina A (retinol o ésteres retinílicos), papaína (enzima proteolítica de papaya), extracto de manzanilla (Matricaria chamomilla) y extracto de verdolaga (Portulaca oleracea); en crema base hipoalergénica libre de parabenos, sulfatos, fragancias sintéticas, aceites añadidos y ácidos abrasivos (concentraciones porcentuales e INCI completo no declarados en etiqueta).",
+    "serving": "Capa ligera de 0.15 a 0.3 g (tamaño de un grano de arroz a un chícharo) solo en la zona con manchas",
+    "timing": "Exclusivamente de NOCHE; iniciar 3 noches por semana e ir subiendo a uso nocturno diario según tolerancia",
+    "intakeInstructions": "USO TÓPICO EXTERNO NOCTURNO; NO INGERIR. Antes de empezar, hacer prueba detrás de la oreja durante 24 horas para descartar ardor o salpullido. Por la noche, lavar el rostro con limpiador suave, secar por completo y esperar 5 a 10 minutos; aplicar una capa muy ligera solo en la zona a tratar evitando ojos, comisuras de labios y mucosas. Iniciar 3 noches por semana (noches alternas) durante 2 a 3 semanas antes de pasar a uso diario nocturno. Cada mañana lavar el rostro, hidratar y aplicar OBLIGATORIAMENTE protector solar FPS 50+; tras 3 a 4 meses constantes, bajar a 2–3 noches por semana o descansar 4 semanas.",
+    "benefits": [
+      "Renovación de manchas y tono disparejo: la vitamina A (retinol) acelera el recambio natural de las células superficiales para atenuar paño, manchas solares y marcas oscuras tras el acné.",
+      "Exfoliación suave sin ácidos fuertes: la papaína desprende con suavidad las células viejas cargadas de pigmento sin raspar ni quemar la piel.",
+      "Alivio frente a irritación y rojeces: la manzanilla y el extracto de verdolaga calman la piel sensible y ayudan a prevenir que la inflamación vuelva a oscurecer la zona.",
+      "Base ligera sin parabenos ni aceites pesados: formulada para todo tipo de piel, incluyendo piel mixta o con tendencia a marcas."
+    ],
+    "contraindications": "Uso externo exclusivo; NO usar de día ni en embarazo o lactancia (por vitamina A/retinol). Contraindicado en alergia al látex natural, papaya, kiwi, plátano o aguacate (reactividad cruzada con papaína), o alergia a manzanilla, árnica o caléndula (familia Asteraceae). No aplicar sobre piel lastimada, quemaduras solares recientes, eccema activo o rosácea inflamada.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no presenta interacción con alimentos.",
+    "interactions": "NO usar en la misma noche junto con exfoliantes ácidos (glicólico, salicílico, mandélico), exfoliantes con gránulos ni peróxido de benzoilo (inactiva al retinol y provoca irritación fuerte o manchas de rebote). Evitar combinar sin indicación dermatológica con retinoides recetados (tretinoína, adapaleno, isotretinoína) ni con hidroquinona o corticoides tópicos. Usar protector solar FPS 50+ todos los días para evitar rebote de manchas.",
+    "researchNote": {
+      "focus": "Retinol, papaína enzimática, manzanilla y verdolaga en renovación facial nocturna",
+      "text": "Renovación epidérmica y calma cutánea en rutina nocturna: las revisiones sobre retinol describen su papel en el recambio celular y el fotoenvejecimiento, complementadas por investigaciones sobre papaína en renovación superficial suave, α-bisabolol de manzanilla frente a rojeces y Portulaca oleracea en defensa antioxidante de la piel.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Kang et al., 2023): retinol en envejecimiento y renovación de la piel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38002296/"
+        },
+        {
+          "title": "PubMed NIH (Kong et al., 2021): fitoquímicos de Carica papaya y papaína frente a daño oxidativo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33916114/"
+        },
+        {
+          "title": "PubMed NIH (Eddin et al., 2022): α-bisabolol de manzanilla frente a irritación e inflamación",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35405982/"
+        },
+        {
+          "title": "PubMed Central (Zhou et al., 2015): propiedades antioxidantes y calmantes de Portulaca oleracea",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321094/"
+        }
+      ]
+    },
+    "packageContent": "60 g (o 50 mL según lote)"
+  },
+  {
+    "id": 283,
+    "code": "",
+    "name": "SUERO NUTRITIVO DE DÍA SOMAR",
+    "benefitSummary": "Suero facial hidratante de día con sábila, suero glucosado, vitamina E y filtro UVB (octil metoxinamato)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/SUERO-NUTRITIVO-DIA-SOMAR.jpg",
+    "shortDesc": "Suero facial fluido de uso exclusivamente diurno con sábila (aloe vera), suero glucosado al 2.0%, vitamina E y filtro UVB (octil metoxinamato) en frasco de 120 mL. Hidrata pieles secas o tirantes durante el día y aporta protección complementaria contra rayos UVB sin sustituir un bloqueador solar FPS 50+ amplio espectro.",
+    "ingredients": "Octil metoxinamato (filtro solar UVB), vitamina E (tocoferol o acetato), sábila / aloe vera (Aloe barbadensis) y suero glucosado al 2.0% (D-glucosa); en emulsión fluida ligera de rápida absorción (porcentajes de activos e INCI completo no declarados en etiqueta).",
+    "serving": "1.0 a 1.5 mL (aprox. media cucharadita) sobre rostro, cuello y escote",
+    "timing": "Exclusivamente de DÍA por la mañana (15 a 20 minutos antes de salir al sol; reaplicar cada 3 a 4 h si hay sol directo)",
+    "intakeInstructions": "USO TÓPICO EXTERNO DIURNO; NO INGERIR. Agitar antes de usar para mezclar las fases del envase (el texto impreso 'Aplíquese antes de usar' equivale a 'Agítese antes de usar'). Aplicar sobre piel limpia y seca por la mañana con movimientos ascendentes suaves evitando ojos y mucosas; esperar 15 a 20 minutos antes del sol o maquillaje. NO sustituye a un protector solar UVA/UVB FPS 30–50+ certificado: en playa, sol prolongado o manchas faciales, aplicar encima protector de amplio espectro.",
+    "benefits": [
+      "Hidratación ligera para piel seca o tirante: el aloe vera y el suero glucosado atraen agua a la superficie para dejar sensación tersa y suave sin grasa pesada.",
+      "Defensa antioxidante de día: la vitamina E protege los lípidos superficiales de la piel frente al desgaste provocado por la luz solar.",
+      "Apoyo complementario ante rayos UVB: el octil metoxinamato absorbe parte de la radiación UVB cotidiana (requiere protector amplio espectro encima en exposición solar directa).",
+      "Textura fluida de rápida absorción: fácil de extender cada mañana en rostro, cuello y escote."
+    ],
+    "contraindications": "Uso externo exclusivo; no usar de noche. Evitar en menores de 3 años y preferir protectores minerales (óxido de zinc o dióxido de titanio) durante embarazo y lactancia por precaución con el filtro químico cinamato (octil metoxinamato). No usar en alergia a sábila o cinamatos, ni sobre heridas, quemaduras solares recientes o rosácea inflamada.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "Evitar aplicar encima protectores o maquillajes con avobenzona sin encapsular (el octil metoxinamato reduce su estabilidad al sol); si se coloca protector solar FPS 50+ encima, preferir filtros minerales o fotoestables modernos. Se combina bien en rutina matutina tras usar despigmentantes nocturnos siempre que se sume bloqueador UVA/UVB.",
+    "researchNote": {
+      "focus": "Aloe vera, vitamina E tópica y alcance de filtros solares UVB diurnos",
+      "text": "Hidratación y protección antioxidante diurna: las revisiones sobre Aloe barbadensis y vitamina E tópica respaldan su apoyo en retención de humedad y defensa contra radicales libres, mientras estudios clínicos sobre filtros solares subrayan la necesidad de añadir bloqueador UVA/UVB certificado cuando solo existe cobertura UVB.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Sánchez et al., 2020): Aloe vera en hidratación y calma cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32183224/"
+        },
+        {
+          "title": "PubMed NIH (Keen & Hassan, 2016): vitamina E tópica en dermatología",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27559512/"
+        },
+        {
+          "title": "PubMed NIH (Matta et al., JAMA 2020): absorción y consideraciones de filtros UV químicos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31961417/"
+        }
+      ]
+    },
+    "packageContent": "120 mL"
+  },
+  {
+    "id": 284,
+    "code": "759684900228",
+    "name": "AGUA DE ALOE VERA + GLICERINA 5 EN 1 JALOMA",
+    "benefitSummary": "Tónico hidratante facial y corporal sin alcohol con sábila, glicerina y alantoína para hidratar y calmar todo tipo de piel",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/AGUA-DE-ALORE-VERA.webp",
+    "shortDesc": "Tónico facial y corporal hidratante en atomizador (250 mL) con extracto de aloe vera, glicerina y alantoína, pH equilibrado (4.5–5.5) y fórmula sin alcohol, parabenos, sulfatos, siliconas ni colorantes. Hidrata y refresca rostro y cuerpo de día o de noche sin sensación grasosa.",
+    "ingredients": "INCI declarado: Aqua (Water), Aloe Barbadensis Leaf Extract, Glycerin, Allantoin, Methylpropanediol, Phenoxyethanol, Caprylyl Glycol, Decylene Glycol, Parfum (Fragrance), Tetrasodium EDTA, Citric Acid. Más del 97% de origen natural; pH fisiológico 4.5–5.5; sin parabenos, sulfatos, siliconas, colorantes ni alcohol.",
+    "serving": "3 a 5 atomizaciones directas o 1.5 a 3.0 mL en algodón facial, 2 veces al día",
+    "timing": "Mañana y noche tras limpiar la piel (y como bruma refrescante durante el día)",
+    "intakeInstructions": "USO TÓPICO EXTERNO; NO INGERIR. Aplicar mañana y noche sobre rostro y cuello limpios antes de la crema hidratante o protector solar (puede reaplicarse en el día como bruma). En climas secos, aplicar enseguida una crema o aceite sellador para evitar que se evapore la humedad. Si se utiliza de noche antes de cremas con retinol o vitamina A (como CREMA DESMANCHADORA DE NOCHE SOMAR), esperar 5 a 10 minutos a que la piel seque por completo antes de aplicar la crema nocturna.",
+    "benefits": [
+      "Hidratación multinivel sin grasa: la glicerina y el extracto de aloe vera captan agua en la superficie de la piel para aliviar la sensación de tirantez diaria.",
+      "Calma y suaviza asperezas leves: la alantoína ayuda a alisar zonas secas y reconfortar la piel sensible tras la limpieza o el sol.",
+      "Fórmula respetuosa de uso diario: libre de alcohol, parabenos, sulfatos y siliconas, con pH balanceado (4.5–5.5) apto para uso continuo todo el año.",
+      "Formato versátil en atomizador: prepara la piel antes de sueros o cremas en rostro y cuerpo."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir y evitar contacto con los ojos. Contraindicado en personas con alergia conocida al aloe vera, fenoxietanol o fragancias (contiene Parfum). Usar con precaución en brotes activos de dermatitis atópica o rosácea muy sensible por su contenido de perfume. Apto durante embarazo y lactancia.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "Compatible con toda rutina facial. Si se aplica antes de cremas nocturnas con retinol o ácidos exfoliantes, esperar a que la piel seque por completo (5–10 minutos) para no aumentar la irritación por humedad residual. En clima muy seco conviene sellar encima con crema hidratante.",
+    "researchNote": {
+      "focus": "Glicerina fisiológica, extracto de Aloe vera y alantoína en hidratación cutánea",
+      "text": "Humectación y tolerancia epidérmica: revisiones dermatológicas respaldan el uso de glicerina para retener agua y apoyar la flexibilidad del estrato córneo, junto con extracto de Aloe vera como calmante tópico y evaluaciones de seguridad cosmética sobre alantoína para suavizar descamación leve.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol en hidratación y reparación de barrera cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        },
+        {
+          "title": "PubMed NIH (Sánchez et al., 2020): propiedades tópicas de Aloe vera",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32183224/"
+        },
+        {
+          "title": "PubMed NIH (Becker et al., 2010): evaluación de seguridad cosmética de la alantoína",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20448269/"
+        }
+      ]
+    },
+    "packageContent": "250 mL (8.45 Fl. Oz.)"
+  },
+  {
+    "id": 285,
+    "code": "0763331489509",
+    "name": "CREMA DE ARROZ ACLARANTE FITOMEX",
+    "benefitSummary": "Crema facial nocturna sin retinol ni hidroquinona con frijol polilla, arroz, aceite de almendra y cera de abeja para aclarar y nutrir",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/crema-de-arroz-aclarante.avif",
+    "shortDesc": "Crema cosmética nocturna con extracto de frijol polilla (Vigna aconitifolia, alternativa vegetal suave frente al retinol), extracto de arroz, aceite de almendra dulce, cera de abeja y glicerina (50 mL). Ayuda a emparejar el tono y suavizar manchas superficiales sin retinoides irritantes ni hidroquinona.",
+    "ingredients": "Aqua (Water), Vigna Aconitifolia Seed Extract (frijol polilla), Oryza Sativa (Rice) Extract (arroz), Prunus Amygdalus Dulcis (Sweet Almond) Oil, Cera Alba (Beeswax), Glycerin, Propylene Glycol (aportando vitamina B1 y B3 intrínsecas de las semillas, no añadidas aisladas; emulsionante y conservador no especificados en etiqueta).",
+    "serving": "Capa fina de 0.4 a 0.6 g (tamaño de un garbanzo pequeño o 1 a 2 pulsaciones) sobre rostro y cuello",
+    "timing": "Exclusivamente de NOCHE; lavar por la mañana y aplicar protector solar FPS 50+",
+    "intakeInstructions": "USO TÓPICO EXTERNO NOCTURNO; NO INGERIR. Por la noche, lavar el rostro con limpiador suave, secar con toques y aplicar capa fina uniforme en rostro y cuello con masaje ascendente evitando ojos y mucosas (en piel grasa o con tendencia a brotes, aplicar capa mínima solo sobre manchas). A la mañana siguiente lavar suavemente el rostro para retirar restos de cera de abeja y aceite y aplicar OBLIGATORIAMENTE protector solar FPS 50+ (los cambios de tono requieren 6 a 12 semanas continuas).",
+    "benefits": [
+      "Tono más uniforme sin irritación fuerte: el extracto de arroz y el frijol polilla acompañan la atenuación de manchas superficiales sin usar hidroquinona ni retinoides químicos.",
+      "Renovación suave nocturna: el extracto de Vigna aconitifolia ofrece un apoyo renovador mejor tolerado en pieles que se enrojecen con retinol.",
+      "Nutrición y sellado de la humedad: el aceite de almendra dulce, la glicerina y la cera de abeja suavizan zonas secas y protegen la piel durante el descanso.",
+      "Rutina nocturna continua: adecuada para mantenimiento prolongado siempre que se acompañe de protector solar cada mañana."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir ni usar sin protección solar diurna. Contraindicado en alergia a almendras o frutos secos, leguminosas, productos apícolas (cera de abeja/propóleo) o propilenglicol. Precaución en acné activo o piel muy grasa (la cera de abeja y el aceite de almendra pueden tapar poros). Durante embarazo o lactancia suele tolerarse mejor que retinoides, consultando siempre al médico.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "Evitar encimar la misma noche sobre retinoides fuertes o ácidos exfoliantes en piel sensible (el propilenglicol y la oclusión de la cera de abeja aumentan la penetración y pueden causar ardor); si se usan en la semana, alternar noches distintas. Sin bloqueador solar FPS 50+ durante el día las manchas vuelven a oscurecerse.",
+    "researchNote": {
+      "focus": "Extractos de Oryza sativa (arroz), Vigna aconitifolia y lípidos reparadores en cuidado nocturno",
+      "text": "Alternativa botánica nocturna para tono e hidratación: revisiones dermatológicas evalúan los compuestos antioxidantes y fenólicos derivados del arroz en uniformidad del tono, complementados por estudios sobre aceites vegetales ricos en ácido oleico/linoleico, cera de abeja y glicerol para reparar y retener humedad en la barrera cutánea.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Zamil et al., 2022): usos dermatológicos de derivados del arroz",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35587098/"
+        },
+        {
+          "title": "PubMed NIH (Lin et al., 2018): aceites vegetales en reparación antiinflamatoria de la barrera cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29280987/"
+        },
+        {
+          "title": "PubMed NIH (Nong et al., 2023): revisión del uso de cera de abeja (Cera alba) en cuidado de la piel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36999457/"
+        },
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol e hidratación del estrato córneo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        }
+      ]
+    },
+    "packageContent": "50 mL (1.69 Fl. Oz.)"
   }
 ];
