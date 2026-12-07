@@ -1243,9 +1243,9 @@
       "name": "ALBIZIA + BACOPA",
       "from": "nervioso",
       "to": "nervioso",
-      "reason": "La ficha actual presenta Albizia/Bacopa con teanina para calma, atención y memoria. Ingredientes y propósito concuerdan con nervioso; falta el archivo original en la carpeta consultada.",
+      "reason": "La ficha actual presenta Albizia/Bacopa con teanina para calma, atención y memoria (código 7500645001569). Ingredientes y propósito concuerdan con nervioso; falta el archivo original en la carpeta consultada.",
       "evidence": [
-        "data/productos.js — producto id 271: nombre, ingredientes, descripción, beneficios y modo de uso"
+        "data/productos.js — producto id 271 (código 7500645001569): nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "medium",
       "status": "keep"
@@ -1255,9 +1255,9 @@
       "name": "ALBIZIA + RHODIOLA",
       "from": "nervioso",
       "to": "nervioso",
-      "reason": "La ficha actual presenta Albizia/Rhodiola con teanina para estrés y cansancio mental; no es una fórmula de energía deportiva. Se conserva nervioso, con documento original no localizado.",
+      "reason": "La ficha actual presenta Albizia/Rhodiola con teanina para estrés y cansancio mental (código 7500645001552); no es una fórmula de energía deportiva. Se conserva nervioso, con documento original no localizado.",
       "evidence": [
-        "data/productos.js — producto id 272: nombre, ingredientes, descripción, beneficios y modo de uso"
+        "data/productos.js — producto id 272 (código 7500645001552): nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "medium",
       "status": "keep"

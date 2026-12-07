@@ -7679,7 +7679,7 @@ window.manualData.productos = [
   },
   {
     "id": 271,
-    "code": "",
+    "code": "7500645001569",
     "name": "ALBIZIA + BACOPA",
     "benefitSummary": "Albizia y Bacopa con L-teanina y magnesio para calmar la mente sin angustia y potenciar la memoria",
     "category": "nervioso",
@@ -7722,7 +7722,7 @@ window.manualData.productos = [
   },
   {
     "id": 272,
-    "code": "",
+    "code": "7500645001552",
     "name": "ALBIZIA + RHODIOLA",
     "benefitSummary": "Albizia y Rhodiola con L-teanina y magnesio para rendir bajo estrés extremo con energía limpia y sin nerviosismo",
     "category": "nervioso",
