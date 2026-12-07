@@ -1277,8 +1277,8 @@ window.manualData.padecimientos = [
       {
         "id": 279,
         "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
-        "usage": "Diluir 20 gotas en agua antes de cada comida solo bajo supervisión médica y monitoreo de presión. Elegir esta fórmula, CUORE o el ajo negro, no combinarlos de rutina; evitar en embarazo, presión muy baja o si toma digoxina o sildenafilo.",
-        "rationale": "Alternativa en extracto líquido (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere gotas sin ajo y requiere apoyo vascular y frente a tensión nerviosa."
+        "usage": "Diluir 20 gotas en agua antes de cada comida bajo supervisión médica y medición regular de presión. Elegir esta fórmula, CUORE o ajo negro sin combinarlos; evitar en embarazo, presión muy baja o si toma digoxina.",
+        "rationale": "Alternativa líquida en gotas (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere no usar ajo y busca apoyar circulación y calma ante la tensión."
       }
     ],
     "lifestyleTips": [
@@ -1610,8 +1610,8 @@ window.manualData.padecimientos = [
       {
         "id": 281,
         "serving": "20 gotas (1 mL) 3 veces al día (3 mL)",
-        "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 h antes de dormir, con 2 a 2.5 L de agua diarios). No sustituye antibióticos si hay fiebre o dolor lumbar; evitar usar junto con VITAMINA C-1000 NOW o arándano en el mismo ciclo porque la orina muy ácida reduce el efecto de la pingüica.",
-        "rationale": "Alternativa herbolaria en gotas con pingüica (arbutina), cola de caballo y enebro para apoyar el lavado y la limpieza de vías urinarias bajas en ciclos cortos."
+        "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 h antes de dormir, con 2 a 2.5 L de agua al día). No sustituye antibióticos si hay fiebre o dolor fuerte; evitar tomar junto con vitamina C alta o arándano en el mismo ciclo.",
+        "rationale": "Fórmula líquida tradicional en gotas con pingüica, cola de caballo y enebro para apoyar el lavado y despeje de vías urinarias bajas en ciclos cortos."
       }
     ],
     "lifestyleTips": [
@@ -4008,7 +4008,7 @@ window.manualData.padecimientos = [
         "id": 291,
         "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
         "usage": "Aplicar mañana y noche tras lavar el rostro como tónico preparador sin alcohol ni aceites (NO sustituye al jabón facial; esperar 5–10 min antes de retinoides/ácidos).",
-        "rationale": "Tónico ultraligero con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) para moderar el brillo superficial e hidratar sin tapar poros."
+        "rationale": "Tónico ligero sin alcohol ni aceites con extracto de arroz, alga marina y glicerina para equilibrar el brillo superficial e hidratar sin tapar poros."
       }
     ],
     "lifestyleTips": [
@@ -4794,19 +4794,19 @@ window.manualData.padecimientos = [
         "id": 276,
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
         "usage": "Tomar 2 cápsulas con cada alimento principal con algo de grasa; evitar en embarazo/lactancia o junto con otros suplementos ricos en vitamina A.",
-        "rationale": "Alternativa en cápsulas frente al colágeno en polvo que reúne 2,400 mg diarios de colágeno hidrolizado con vitamina C, MSM, queratina, té verde, zinc, selenio y vitaminas A, D, E y B."
+        "rationale": "Alternativa práctica en cápsulas para quien prefiere no preparar polvo: reúne 2,400 mg diarios de colágeno con vitamina C, queratina, MSM, té verde, zinc, selenio y vitaminas A, D, E y B."
       },
       {
         "id": 282,
         "serving": "Capa ligera nocturna (0.15 a 0.3 g)",
         "usage": "Solo de NOCHE sobre rostro limpio y seco (hacer prueba 24 h detrás de la oreja; iniciar 3 noches por semana y aplicar FPS 50+ diario). Prohibido en embarazo, lactancia o alergia a látex, papaya o manzanilla; no juntar esa noche con ácido glicólico/salicílico ni aceite de rosa mosqueta.",
-        "rationale": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para renovar la piel y suavizar marcas superficiales y tono desigual."
+        "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína, manzanilla y verdolaga que ayuda a renovar la piel mientras duermes y suavizar manchas y marcas."
       },
       {
         "id": 283,
         "serving": "1.0 a 1.5 mL en rostro, cuello y escote",
-        "usage": "Solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes de salir al sol). NO usar de noche ni en <3 años o embarazo/lactancia por su filtro químico UVB; sumar bloqueador solar UVA/UVB FPS 50+ encima si habrá exposición directa al sol.",
-        "rationale": "Suero fluido diurno con sábila, suero glucosado y vitamina E antioxidante para hidratar piel tirante de día con apoyo complementario frente a rayos UVB."
+        "usage": "Solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes de salir). No usar de noche ni en <3 años o embarazo/lactancia; sumar bloqueador FPS 50+ encima si habrá sol directo.",
+        "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante, vitamina E y filtro UVB que quita la tirantez al instante y acompaña la rutina de día."
       },
       {
         "id": 284,
@@ -4817,26 +4817,26 @@ window.manualData.padecimientos = [
       {
         "id": 287,
         "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
-        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (NO usar de noche aunque el reverso de la caja lo indique). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel con acné.",
-        "rationale": "Crema diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtro UVB/UVA corta (FPS 45+ declarado sin certificación UVA largo; reforzar con bloqueador FPS 50+ bajo sol intenso)."
+        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (no usar de noche aunque la caja lo indique). Evitar en embarazo, lactancia, <6 años, alergia apícola o acné.",
+        "rationale": "Crema nutritiva diurna tamaño grande (120 g) con colágeno, jalea real, placenta, glicerina, vitamina E y FPS 45+ para dejar la piel seca o madura tersa y protegida en la rutina diaria."
       },
       {
         "id": 291,
         "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
         "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5–10 min antes de retinoides nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
-        "rationale": "Tónico preparador sin alcohol ni siliconas con extracto de arroz, alga parda y glicerina para equilibrar el pH y el brillo superficial antes de sueros o cremas."
+        "rationale": "Tónico ligero sin alcohol ni siliconas con extracto de arroz, alga marina y glicerina que refresca, retira residuos y equilibra el brillo antes de sueros o cremas."
       },
       {
         "id": 293,
         "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
-        "usage": "Aplicar mañana y noche con toques suaves del dedo anular por el hueso orbital a 5–10 mm de pestañas y lagrimal (esperar 5–10 min antes de corrector; acompañar con FPS 50+ de día). NO colocar sobre sueros con retinol ni en piel propensa a quistes de milium.",
-        "rationale": "Crema oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y manzanilla que suaviza líneas finas por sequedad y el edema matutino leve del contorno ocular."
+        "usage": "Aplicar mañana y noche con toques suaves del dedo anular alrededor del ojo, lejos de pestañas y lagrimal (acompañar de día con FPS 50+). No encimar sobre sueros con retinol ni usar si salen bolitas blancas en párpado graso.",
+        "rationale": "Crema nutritiva para contorno de ojos con ácido hialurónico, colágeno, elastina, cera de abejas, manzanilla y pepino que suaviza líneas finas por sequedad y refresca ojeras cansadas."
       },
       {
         "id": 294,
         "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
-        "usage": "Aplicar mañana y noche tras limpiar el rostro; en climas secos sellar enseguida con crema hidratante. Dejar secar por completo antes de usar retinoides o ácidos (AHA/BHA). Precaución si hay rosácea activa por su fragancia.",
-        "rationale": "Bruma y tónico sin alcohol ni parabenos con glicerina, destilado de Rosa damascena y alantoína (pH 4.5–5.5) que aporta frescura, hidratación ligera y calma antes de sueros o cremas."
+        "usage": "Aplicar mañana y noche tras limpiar el rostro; en climas secos sellar enseguida con crema hidratante. Dejar secar por completo antes de usar retinol nocturno.",
+        "rationale": "Bruma y tónico sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma la piel antes de aplicar cremas o sueros."
       }
     ],
     "lifestyleTips": [
@@ -5450,7 +5450,7 @@ window.manualData.padecimientos = [
         "id": 290,
         "serving": "2 a 3 gotas tópicas",
         "usage": "Aplicar por la noche sobre piel ya cerrada y ligeramente húmeda una vez desprendida la costra (no sobre fisuras abiertas).",
-        "rationale": "Aceite virgen prensado en frío sin refinar (Arbora) rico en ácido linoleico, alfa-linolénico, tocoferoles y fitoesteroles para restaurar la barrera lipídica en piel reseca sin placas abiertas."
+        "rationale": "Aceite puro prensado en frío sin fragancias ni rellenos (Arbora) rico en omegas 3 y 6 y vitamina E para nutrir y suavizar zonas resecas sin placas ni grietas abiertas."
       }
     ],
     "lifestyleTips": [
@@ -5505,7 +5505,7 @@ window.manualData.padecimientos = [
         "id": 290,
         "serving": "2 a 3 gotas tópicas",
         "usage": "Aplicar 1 a 2 veces al día con masaje suave únicamente cuando la herida esté cerrada por completo y sin puntos (si se usa de día, proteger con bloqueador FPS 50+ aparte).",
-        "rationale": "Aceite de rosa mosqueta 100% puro sin refinar (Arbora) con omega 3, omega 6, tocoferoles y trazas de ácido trans-retinoico para acompañar el cuidado de cicatrices cerradas y estrías."
+        "rationale": "Aceite 100% puro de rosa mosqueta en frasco ámbar con gotero (Arbora) que aporta omegas 3 y 6 y vitamina E natural para atenuar cicatrices ya cerradas y estrías."
       }
     ],
     "lifestyleTips": [
@@ -6699,25 +6699,25 @@ window.manualData.padecimientos = [
         "id": 285,
         "serving": "Capa fina nocturna (0.4 a 0.6 g)",
         "usage": "Solo de NOCHE sobre rostro limpio (lavar suavemente a la mañana siguiente y usar protector FPS 50+ obligatorio todo el día). Opción sin retinol ni hidroquinona; precaución en acné o piel grasa (contiene cera de abeja y aceite de almendra) y evitar en alergia a almendra o productos apícolas.",
-        "rationale": "Crema aclarante nocturna sin retinoides ni hidroquinona con frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina para emparejar el tono sin irritación fuerte."
+        "rationale": "Crema aclarante nocturna sin retinol ni hidroquinona con arroz, frijol polilla, aceite de almendra dulce y cera de abeja para ir emparejando el tono con suavidad."
       },
       {
         "id": 290,
         "serving": "2 a 3 gotas nocturnas",
         "usage": "Priorizar su uso solo de NOCHE en rostro limpio ligeramente húmedo (si se usa de día, esperar 5–10 min y cubrir con FPS 50+ obligatorio); evitar en acné inflamatorio activo y no encimar con cremas con retinol.",
-        "rationale": "Aceite puro sin refinar (Arbora) con ácido linoleico, omega 3, carotenoides y trazas naturales de ácido trans-retinoico para complementar de noche el cuidado del tono y la barrera sin fragancias."
+        "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) rico en omegas y vitamina E natural para acompañar de noche el cuidado del tono y la suavidad sin fragancias añadidas."
       },
       {
         "id": 291,
         "serving": "1.5 a 3.0 mL en algodón",
         "usage": "Aplicar mañana y noche sobre rostro limpio antes de cremas o protectores (si precede a crema con retinol como Somar, dejar secar 5–10 min antes para evitar irritación).",
-        "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
+        "rationale": "Tónico acuoso sin alcohol con arroz, alga marina y glicerina que refresca, retira residuos y prepara la piel mixta o grasa antes de cremas aclarantes o FPS 50+."
       },
       {
         "id": 294,
         "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
         "usage": "Aplicar mañana y noche sobre piel limpia antes de cremas o protectores FPS 50+; dejar secar por completo antes de usar crema con retinol (como Somar) para evitar irritación. Sellar con hidratante en clima seco.",
-        "rationale": "Tónico acuoso sin alcohol (pH 4.5–5.5) con glicerina, destilado de rosa damascena y alantoína que refresca, suaviza y prepara pieles normales, secas o mixtas antes del cuidado diario y FPS 50+."
+        "rationale": "Tónico suave sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma piel normal, seca o sensible antes de cremas o bloqueador FPS 50+."
       }
     ],
     "lifestyleTips": [
@@ -6865,7 +6865,7 @@ window.manualData.padecimientos = [
         "id": 283,
         "serving": "1.0 a 1.5 mL en rostro y cuello",
         "usage": "Aplicar solo de DÍA por la mañana (agitar antes de usar; esperar 15–20 min antes del sol). Evitar de noche y en <3 años o embarazo/lactancia; complementar encima con protector amplio espectro FPS 50+ si hay sol directo.",
-        "rationale": "Suero fluido ligero con aloe vera, suero glucosado y vitamina E para calmar la tirantez diurna en piel seca sin dejar sensación pesada."
+        "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante y vitamina E para aliviar la tirantez diurna en piel seca sin sensación grasa."
       },
       {
         "id": 284,
@@ -6877,49 +6877,49 @@ window.manualData.padecimientos = [
         "id": 285,
         "serving": "Capa fina nocturna (0.4 a 0.6 g)",
         "usage": "Aplicar solo de NOCHE sobre rostro y cuello limpios y lavar por la mañana (usar FPS 50+ diario si hay manchas); evitar en alergia a almendra o cera de abeja y moderar en piel con tendencia a brotes.",
-        "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
+        "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con arroz y frijol polilla para nutrir y suavizar piel seca mientras duermes."
       },
       {
         "id": 286,
         "serving": "Capa uniforme diurna (~0.5 g rostro; cantidad necesaria en zonas secas)",
-        "usage": "Aplicar ÚNICAMENTE de DÍA sobre piel intacta muy seca (manos, codos, piernas o rostro NO graso; NO usar de noche). PROHIBIDO sobre heridas abiertas, grietas sangrantes, piel grasa/acné, embarazo, lactancia o <3 años; suspender ante picor o ardor (contiene metilisotiazolinona y lanolina).",
-        "rationale": "Crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB básico para sellar humedad en piel áspera intacta."
+        "usage": "Aplicar ÚNICAMENTE de DÍA sobre piel intacta muy seca (manos, codos, piernas o rostro no graso; NO usar de noche). Prohibido sobre heridas abiertas, acné, embarazo, lactancia o menores de 3 años.",
+        "rationale": "Crema espesa y protectora de día con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y FPS 15 para rescatar zonas muy resecas y ásperas."
       },
       {
         "id": 287,
         "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios (NO usar de noche aunque la caja indique lo contrario). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel grasa/con acné.",
-        "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
+        "rationale": "Crema facial nutritiva de día tamaño grande con glicerina, colágeno, jalea real, placenta, vitamina E y filtros FPS 45+ para dejar la piel seca o madura tersa y confortable."
       },
       {
         "id": 288,
         "serving": "Capa ligera nocturna (~0.4 a 0.5 g rostro; cantidad necesaria en zonas secas)",
-        "usage": "Aplicar ÚNICAMENTE de NOCHE sobre piel intacta muy seca (manos, codos, pies o rostro NO graso) y lavar al despertar. PROHIBIDO sobre heridas abiertas, acné/brotes, embarazo, lactancia o <3 años; hacer prueba de parche 48 h (contiene metilisotiazolinona, IPBC y lanolina).",
-        "rationale": "Crema nocturna sin filtros solares y muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, vitamina E y baja proporción de tepezcohuite para sellar humedad durante el sueño."
+        "usage": "Aplicar ÚNICAMENTE de NOCHE sobre piel intacta muy seca (manos, codos, talones o rostro no graso) y lavar al despertar. Prohibido sobre heridas abiertas, acné, embarazo, lactancia o menores de 3 años.",
+        "rationale": "Crema nocturna extra nutritiva sin filtro solar con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y vitamina E para suavizar resequedad profunda durante el sueño."
       },
       {
         "id": 289,
         "serving": "2 a 4 gotas en zonas locales o 5 a 10 gotas corporales tras el baño",
         "usage": "Aplicar sobre piel húmeda intacta del cuerpo (manos, codos, piernas o mezclado en crema corporal; ideal de noche). NO usar en rostro graso/acné ni sobre heridas o cicatrices recientes (puede causar dermatitis de contacto o tapar poros).",
-        "rationale": "Aceite anhidro muy concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) que sella la humedad tras el baño y suaviza zonas muy ásperas del cuerpo."
+        "rationale": "Aceite concentrado de vitamina E (20,000 U.I.) y germen de trigo que suaviza al instante codos, manos, rodillas, cutículas y zonas muy resecas del cuerpo tras el baño."
       },
       {
         "id": 290,
         "serving": "2 a 3 gotas (rostro/cuerpo) o 4 a 6 gotas (cuero cabelludo seco)",
         "usage": "Aplicar sobre piel limpia ligeramente húmeda tras el baño o por la noche (esperar 5–10 min si se coloca FPS 50+ de día). También sirve para cuero cabelludo seco (sin caspa grasa) y puntas capilares; evitar en heridas abiertas.",
-        "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
+        "rationale": "Aceite puro de rosa mosqueta en frasco ámbar con gotero (Arbora) rico en omegas 3 y 6 y vitamina E que nutre piel muy seca y puntas capilares sin sensación pesada ni perfume."
       },
       {
         "id": 293,
         "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
-        "usage": "Aplicar mañana y noche por el hueso orbital a 5–10 mm de pestañas y lagrimal. Evitar en párpados con tendencia a quistes de milium; no superponer sobre retinol y completar de día con FPS 50+.",
-        "rationale": "Emulsión rica con cera de abejas, aceite mineral, hialuronato de sodio, sorbitol, colágeno y sábila pensada para frenar la pérdida de agua y aliviar la tirantez en contornos oculares muy secos."
+        "usage": "Aplicar mañana y noche en cantidad mínima alrededor del ojo, lejos de pestañas y lagrimal. Evitar si aparecen bolitas blancas en párpados grasos y no superponer sobre retinol.",
+        "rationale": "Crema rica para contorno de ojos con cera de abejas, ácido hialurónico, colágeno, sábila y manzanilla para hidratar a fondo párpados muy resecos y aliviar la tirantez."
       },
       {
         "id": 294,
         "serving": "3 a 5 atomizaciones a 15–20 cm o 1.5–3.0 mL en algodón",
         "usage": "Aplicar sobre rostro limpio y sellar de inmediato mientras aún está levemente húmedo con una crema emoliente o aceite vegetal; no usar aislada en ambientes áridos ni en brotes activos de dermatitis atópica por su fragancia.",
-        "rationale": "Tónico con glicerina, alantoína y destilado de Rosa damascena (pH 4.5–5.5) que capta agua superficial y suaviza piel seca antes de sellarla con emolientes."
+        "rationale": "Tónico sin alcohol con agua de rosas, glicerina y alantoína que aporta frescura e hidratación suave antes de sellar con crema o aceite."
       }
     ],
     "lifestyleTips": [

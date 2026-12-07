@@ -4353,7 +4353,7 @@
       "guideId": "hipertension",
       "group": "comboSecundario",
       "productId": 279,
-      "rationale": "Alternativa en extracto líquido (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere gotas sin ajo y requiere apoyo vascular y frente a tensión nerviosa."
+      "rationale": "Alternativa líquida en gotas (zapote blanco, olivo, espino blanco, alpiste y valeriana) para quien prefiere no usar ajo y busca apoyar circulación y calma ante la tensión."
     },
     {
       "guideId": "caida_cabello_fem",
@@ -4371,7 +4371,7 @@
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 276,
-      "rationale": "Alternativa en cápsulas frente al colágeno en polvo que reúne 2,400 mg diarios de colágeno hidrolizado con vitamina C, MSM, queratina, té verde, zinc, selenio y vitaminas A, D, E y B."
+      "rationale": "Alternativa práctica en cápsulas para quien prefiere no preparar polvo: reúne 2,400 mg diarios de colágeno con vitamina C, queratina, MSM, té verde, zinc, selenio y vitaminas A, D, E y B."
     },
     {
       "guideId": "crisis_nerviosismo_panico",
@@ -4395,19 +4395,19 @@
       "guideId": "infecciones_urinarias",
       "group": "comboSecundario",
       "productId": 281,
-      "rationale": "Alternativa herbolaria en gotas con pingüica (arbutina), cola de caballo y enebro para apoyar el lavado y la limpieza de vías urinarias bajas en ciclos cortos."
+      "rationale": "Fórmula líquida tradicional en gotas con pingüica, cola de caballo y enebro para apoyar el lavado y despeje de vías urinarias bajas en ciclos cortos."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 282,
-      "rationale": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para renovar la piel y suavizar marcas superficiales y tono desigual."
+      "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína, manzanilla y verdolaga que ayuda a renovar la piel mientras duermes y suavizar manchas y marcas."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 283,
-      "rationale": "Suero fluido diurno con sábila, suero glucosado y vitamina E antioxidante para hidratar piel tirante de día con apoyo complementario frente a rayos UVB."
+      "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante, vitamina E y filtro UVB que quita la tirantez al instante y acompaña la rutina de día."
     },
     {
       "guideId": "piel_antienvejecimiento",
@@ -4425,13 +4425,13 @@
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 285,
-      "rationale": "Crema aclarante nocturna sin retinoides ni hidroquinona con frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina para emparejar el tono sin irritación fuerte."
+      "rationale": "Crema aclarante nocturna sin retinol ni hidroquinona con arroz, frijol polilla, aceite de almendra dulce y cera de abeja para ir emparejando el tono con suavidad."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 283,
-      "rationale": "Suero fluido ligero con aloe vera, suero glucosado y vitamina E para calmar la tirantez diurna en piel seca sin dejar sensación pesada."
+      "rationale": "Suero fluido ligero de mañana con aloe vera, suero hidratante y vitamina E para aliviar la tirantez diurna en piel seca sin sensación grasa."
     },
     {
       "guideId": "piel_muy_seca",
@@ -4443,109 +4443,109 @@
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 285,
-      "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
+      "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con arroz y frijol polilla para nutrir y suavizar piel seca mientras duermes."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 287,
-      "rationale": "Crema diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtro UVB/UVA corta (FPS 45+ declarado sin certificación UVA largo; reforzar con bloqueador FPS 50+ bajo sol intenso)."
+      "rationale": "Crema nutritiva diurna tamaño grande (120 g) con colágeno, jalea real, placenta, glicerina, vitamina E y FPS 45+ para dejar la piel seca o madura tersa y protegida en la rutina diaria."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 286,
-      "rationale": "Crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB básico para sellar humedad en piel áspera intacta."
+      "rationale": "Crema espesa y protectora de día con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y FPS 15 para rescatar zonas muy resecas y ásperas."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 287,
-      "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
+      "rationale": "Crema facial nutritiva de día tamaño grande con glicerina, colágeno, jalea real, placenta, vitamina E y filtros FPS 45+ para dejar la piel seca o madura tersa y confortable."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 288,
-      "rationale": "Crema nocturna sin filtros solares y muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, vitamina E y baja proporción de tepezcohuite para sellar humedad durante el sueño."
+      "rationale": "Crema nocturna extra nutritiva sin filtro solar con lanolina, glicerina, aceite mineral, colágeno, tepezcohuite y vitamina E para suavizar resequedad profunda durante el sueño."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 289,
-      "rationale": "Aceite anhidro muy concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) que sella la humedad tras el baño y suaviza zonas muy ásperas del cuerpo."
+      "rationale": "Aceite concentrado de vitamina E (20,000 U.I.) y germen de trigo que suaviza al instante codos, manos, rodillas, cutículas y zonas muy resecas del cuerpo tras el baño."
     },
     {
       "guideId": "dermatitis_psoriasis_topica",
       "group": "comboSecundario",
       "productId": 290,
-      "rationale": "Aceite virgen prensado en frío sin refinar (Arbora) rico en ácido linoleico, alfa-linolénico, tocoferoles y fitoesteroles para restaurar la barrera lipídica en piel reseca sin placas abiertas."
+      "rationale": "Aceite puro prensado en frío sin fragancias ni rellenos (Arbora) rico en omegas 3 y 6 y vitamina E para nutrir y suavizar zonas resecas sin placas ni grietas abiertas."
     },
     {
       "guideId": "cicatrices_estrias_piel",
       "group": "comboSecundario",
       "productId": 290,
-      "rationale": "Aceite de rosa mosqueta 100% puro sin refinar (Arbora) con omega 3, omega 6, tocoferoles y trazas de ácido trans-retinoico para acompañar el cuidado de cicatrices cerradas y estrías."
+      "rationale": "Aceite 100% puro de rosa mosqueta en frasco ámbar con gotero (Arbora) que aporta omegas 3 y 6 y vitamina E natural para atenuar cicatrices ya cerradas y estrías."
     },
     {
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 290,
-      "rationale": "Aceite puro sin refinar (Arbora) con ácido linoleico, omega 3, carotenoides y trazas naturales de ácido trans-retinoico para complementar de noche el cuidado del tono y la barrera sin fragancias."
+      "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) rico en omegas y vitamina E natural para acompañar de noche el cuidado del tono y la suavidad sin fragancias añadidas."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 290,
-      "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
+      "rationale": "Aceite puro de rosa mosqueta en frasco ámbar con gotero (Arbora) rico en omegas 3 y 6 y vitamina E que nutre piel muy seca y puntas capilares sin sensación pesada ni perfume."
     },
     {
       "guideId": "acne_espinillas",
       "group": "comboSecundario",
       "productId": 291,
-      "rationale": "Tónico ultraligero con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) para moderar el brillo superficial e hidratar sin tapar poros."
+      "rationale": "Tónico ligero sin alcohol ni aceites con extracto de arroz, alga marina y glicerina para equilibrar el brillo superficial e hidratar sin tapar poros."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 291,
-      "rationale": "Tónico preparador sin alcohol ni siliconas con extracto de arroz, alga parda y glicerina para equilibrar el pH y el brillo superficial antes de sueros o cremas."
+      "rationale": "Tónico ligero sin alcohol ni siliconas con extracto de arroz, alga marina y glicerina que refresca, retira residuos y equilibra el brillo antes de sueros o cremas."
     },
     {
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 291,
-      "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
+      "rationale": "Tónico acuoso sin alcohol con arroz, alga marina y glicerina que refresca, retira residuos y prepara la piel mixta o grasa antes de cremas aclarantes o FPS 50+."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 293,
-      "rationale": "Crema oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y manzanilla que suaviza líneas finas por sequedad y el edema matutino leve del contorno ocular."
+      "rationale": "Crema nutritiva para contorno de ojos con ácido hialurónico, colágeno, elastina, cera de abejas, manzanilla y pepino que suaviza líneas finas por sequedad y refresca ojeras cansadas."
     },
     {
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 294,
-      "rationale": "Bruma y tónico sin alcohol ni parabenos con glicerina, destilado de Rosa damascena y alantoína (pH 4.5–5.5) que aporta frescura, hidratación ligera y calma antes de sueros o cremas."
+      "rationale": "Bruma y tónico sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma la piel antes de aplicar cremas o sueros."
     },
     {
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 294,
-      "rationale": "Tónico acuoso sin alcohol (pH 4.5–5.5) con glicerina, destilado de rosa damascena y alantoína que refresca, suaviza y prepara pieles normales, secas o mixtas antes del cuidado diario y FPS 50+."
+      "rationale": "Tónico suave sin alcohol con agua de rosas, glicerina y alantoína que refresca, suaviza y calma piel normal, seca o sensible antes de cremas o bloqueador FPS 50+."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 293,
-      "rationale": "Emulsión rica con cera de abejas, aceite mineral, hialuronato de sodio, sorbitol, colágeno y sábila pensada para frenar la pérdida de agua y aliviar la tirantez en contornos oculares muy secos."
+      "rationale": "Crema rica para contorno de ojos con cera de abejas, ácido hialurónico, colágeno, sábila y manzanilla para hidratar a fondo párpados muy resecos y aliviar la tirantez."
     },
     {
       "guideId": "piel_muy_seca",
       "group": "comboSecundario",
       "productId": 294,
-      "rationale": "Tónico con glicerina, alantoína y destilado de Rosa damascena (pH 4.5–5.5) que capta agua superficial y suaviza piel seca antes de sellarla con emolientes."
+      "rationale": "Tónico sin alcohol con agua de rosas, glicerina y alantoína que aporta frescura e hidratación suave antes de sellar con crema o aceite."
     }
   ],
   "notes": [
