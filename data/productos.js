@@ -8226,7 +8226,7 @@ window.manualData.productos = [
   },
   {
     "id": 282,
-    "code": "",
+    "code": "1234560006359",
     "name": "CREMA DESMANCHADORA DE NOCHE SOMAR",
     "benefitSummary": "Crema facial nocturna con vitamina A (retinol), papaína, manzanilla y verdolaga para atenuar manchas y renovar la piel",
     "category": "piel",

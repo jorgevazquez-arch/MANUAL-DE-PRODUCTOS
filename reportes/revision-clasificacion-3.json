@@ -1382,9 +1382,9 @@
       "name": "CREMA DESMANCHADORA DE NOCHE SOMAR",
       "from": "piel",
       "to": "piel",
-      "reason": "Cosmético facial nocturno despigmentante y renovador con retinol, papaína, manzanilla y verdolaga; corresponde a piel.",
+      "reason": "Cosmético facial nocturno despigmentante y renovador con retinol, papaína, manzanilla y verdolaga (código 1234560006359); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Crema Desmanchadora de Noche Somar - El Girasol",
+        "Guía Informativa | Crema Desmanchadora de Noche Somar - El Girasol (código 1234560006359)",
         "data/productos.js — producto id 282: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
