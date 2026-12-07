@@ -7182,7 +7182,7 @@ window.manualData.productos = [
   },
   {
     "id": 254,
-    "code": "",
+    "code": "1234560001057",
     "name": "YUMEL TASAY INKA",
     "benefitSummary": "Extracto concentrado de corteza de Yumel en gotas para disolver lodo biliar, dolor en la vesícula y digestión pesada",
     "category": "digestivo",

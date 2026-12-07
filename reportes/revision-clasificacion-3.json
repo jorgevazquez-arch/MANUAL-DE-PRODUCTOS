@@ -1022,10 +1022,10 @@
       "name": "YUMEL TASAY INKA",
       "from": "clinico",
       "to": "clinico",
-      "reason": "La ficha de Yumel Tasay Inka se presenta como apoyo hepato-biliar y lipídico. Ese foco corresponde a clínico, aunque se tome antes de comer.",
+      "reason": "La ficha de Yumel Tasay Inka se presenta como apoyo hepato-biliar y lipídico (código 1234560001057). Ese foco corresponde a clínico, aunque se tome antes de comer.",
       "evidence": [
         "GUIAS WEB HTML/YUMEL TASAY INKA.html — Encabezado y descripción técnica",
-        "data/productos.js — producto id 254: nombre, ingredientes, descripción, beneficios y modo de uso"
+        "data/productos.js — producto id 254 (código 1234560001057): nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
       "status": "keep"
