@@ -1267,9 +1267,9 @@
       "name": "COHOSH NEGRO CON ISOFLAVONAS",
       "from": "hormonal",
       "to": "hormonal",
-      "reason": "La fórmula de cohosh e isoflavonas está destinada explícitamente al bienestar durante menopausia; corresponde a hormonal. No se localizó el archivo HTML original referenciado en el cruce.",
+      "reason": "La fórmula de cohosh e isoflavonas está destinada explícitamente al bienestar durante menopausia (código 7503029679187); corresponde a hormonal. No se localizó el archivo HTML original referenciado en el cruce.",
       "evidence": [
-        "data/productos.js — producto id 273: nombre, ingredientes, descripción, beneficios y modo de uso"
+        "data/productos.js — producto id 273 (código 7503029679187): nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "medium",
       "status": "keep"
@@ -1279,9 +1279,9 @@
       "name": "EXTRACTO LÍQUIDO DE GUANÁBANA CON VITAMINA C",
       "from": "inmune",
       "to": "inmune",
-      "reason": "La ficha actual atribuye el enfoque de defensas a vitamina C, no a efectos anticancerígenos de guanábana. Se conserva inmune; archivo de ficha recibida no disponible en carpeta consultada.",
+      "reason": "La ficha actual atribuye el enfoque de defensas a vitamina C, no a efectos anticancerígenos de guanábana (código 033119300150). Se conserva inmune; archivo de ficha recibida no disponible en carpeta consultada.",
       "evidence": [
-        "data/productos.js — producto id 274: nombre, ingredientes, descripción, beneficios y modo de uso"
+        "data/productos.js — producto id 274 (código 033119300150): nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "medium",
       "status": "keep"

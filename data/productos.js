@@ -7765,7 +7765,7 @@ window.manualData.productos = [
   },
   {
     "id": 273,
-    "code": "",
+    "code": "7503029679187",
     "name": "COHOSH NEGRO CON ISOFLAVONAS",
     "benefitSummary": "Supresión de bochornos, sudores nocturnos y calma",
     "category": "hormonal",
@@ -7788,7 +7788,7 @@ window.manualData.productos = [
   },
   {
     "id": 274,
-    "code": "",
+    "code": "033119300150",
     "name": "EXTRACTO LÍQUIDO DE GUANÁBANA CON VITAMINA C",
     "benefitSummary": "Extracto bebible de hojas de guanábana con vitamina C de 1 Litro para defensas y protección celular profunda",
     "category": "inmune",
