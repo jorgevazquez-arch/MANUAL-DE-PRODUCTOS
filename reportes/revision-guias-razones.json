@@ -4516,6 +4516,36 @@
       "group": "comboSecundario",
       "productId": 291,
       "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 293,
+      "rationale": "Crema oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y manzanilla que suaviza líneas finas por sequedad y el edema matutino leve del contorno ocular."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 294,
+      "rationale": "Bruma y tónico sin alcohol ni parabenos con glicerina, destilado de Rosa damascena y alantoína (pH 4.5–5.5) que aporta frescura, hidratación ligera y calma antes de sueros o cremas."
+    },
+    {
+      "guideId": "pano_manchas_piel",
+      "group": "comboSecundario",
+      "productId": 294,
+      "rationale": "Tónico acuoso sin alcohol (pH 4.5–5.5) con glicerina, destilado de rosa damascena y alantoína que refresca, suaviza y prepara pieles normales, secas o mixtas antes del cuidado diario y FPS 50+."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 293,
+      "rationale": "Emulsión rica con cera de abejas, aceite mineral, hialuronato de sodio, sorbitol, colágeno y sábila pensada para frenar la pérdida de agua y aliviar la tirantez en contornos oculares muy secos."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 294,
+      "rationale": "Tónico con glicerina, alantoína y destilado de Rosa damascena (pH 4.5–5.5) que capta agua superficial y suaviza piel seca antes de sellarla con emolientes."
     }
   ],
   "notes": [

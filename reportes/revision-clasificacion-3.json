@@ -107,7 +107,10 @@
     288,
     289,
     290,
-    291
+    291,
+    292,
+    293,
+    294
   ],
   "reviews": [
     {
@@ -1509,6 +1512,45 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 292,
+      "name": "ACEITE PARA CRECER Y ALARGAR SUS PESTAÑAS 4 EN 1 PROSA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Aceite cosmético anhidro para lubricación cuticular de pestañas y remoción de maquillaje resistente al agua (PROSA®, 15 mL); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Aceite para Pestañas 4 en 1 PROSA - El Girasol (15 mL, sin código registrado aún)",
+        "data/productos.js — producto id 292: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 293,
+      "name": "CREMA PARA CONTORNO DE OJOS 4 EN 1 PROSA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Crema cosmética oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para piel periocular seca (PROSA®, 15 g); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema para Contorno de Ojos PROSA - El Girasol (15 g, sin código registrado aún)",
+        "data/productos.js — producto id 293: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 294,
+      "name": "AGUA DE ROSAS + ALANTOÍNA 5 EN 1 JALOMA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Tónico y bruma facial acuosa sin alcohol con glicerina, destilado de Rosa damascena y alantoína para hidratar y calmar piel diaria (Jaloma®, 250 mL); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Agua de Rosas + Alantoína 5 en 1 - El Girasol (250 mL, sin código registrado aún)",
+        "data/productos.js — producto id 294: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1547,7 +1589,10 @@
         288,
         289,
         290,
-        291
+        291,
+        292,
+        293,
+        294
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

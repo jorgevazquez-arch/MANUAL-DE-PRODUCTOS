@@ -4825,6 +4825,18 @@ window.manualData.padecimientos = [
         "serving": "1.5 a 3.0 mL en algodón, 2 veces al día",
         "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5–10 min antes de retinoides nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
         "rationale": "Tónico preparador sin alcohol ni siliconas con extracto de arroz, alga parda y glicerina para equilibrar el pH y el brillo superficial antes de sueros o cremas."
+      },
+      {
+        "id": 293,
+        "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
+        "usage": "Aplicar mañana y noche con toques suaves del dedo anular por el hueso orbital a 5–10 mm de pestañas y lagrimal (esperar 5–10 min antes de corrector; acompañar con FPS 50+ de día). NO colocar sobre sueros con retinol ni en piel propensa a quistes de milium.",
+        "rationale": "Crema oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y manzanilla que suaviza líneas finas por sequedad y el edema matutino leve del contorno ocular."
+      },
+      {
+        "id": 294,
+        "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
+        "usage": "Aplicar mañana y noche tras limpiar el rostro; en climas secos sellar enseguida con crema hidratante. Dejar secar por completo antes de usar retinoides o ácidos (AHA/BHA). Precaución si hay rosácea activa por su fragancia.",
+        "rationale": "Bruma y tónico sin alcohol ni parabenos con glicerina, destilado de Rosa damascena y alantoína (pH 4.5–5.5) que aporta frescura, hidratación ligera y calma antes de sueros o cremas."
       }
     ],
     "lifestyleTips": [
@@ -6700,6 +6712,12 @@ window.manualData.padecimientos = [
         "serving": "1.5 a 3.0 mL en algodón",
         "usage": "Aplicar mañana y noche sobre rostro limpio antes de cremas o protectores (si precede a crema con retinol como Somar, dejar secar 5–10 min antes para evitar irritación).",
         "rationale": "Tónico acuoso sin alcohol con extracto de arroz, alga Laminaria digitata y glicerina (pH 4.5–5.5) que refresca, retira residuos y prepara la piel antes de rutinas aclarantes o FPS 50+."
+      },
+      {
+        "id": 294,
+        "serving": "3 a 5 atomizaciones o 1.5–3.0 mL en algodón",
+        "usage": "Aplicar mañana y noche sobre piel limpia antes de cremas o protectores FPS 50+; dejar secar por completo antes de usar crema con retinol (como Somar) para evitar irritación. Sellar con hidratante en clima seco.",
+        "rationale": "Tónico acuoso sin alcohol (pH 4.5–5.5) con glicerina, destilado de rosa damascena y alantoína que refresca, suaviza y prepara pieles normales, secas o mixtas antes del cuidado diario y FPS 50+."
       }
     ],
     "lifestyleTips": [
@@ -6890,6 +6908,18 @@ window.manualData.padecimientos = [
         "serving": "2 a 3 gotas (rostro/cuerpo) o 4 a 6 gotas (cuero cabelludo seco)",
         "usage": "Aplicar sobre piel limpia ligeramente húmeda tras el baño o por la noche (esperar 5–10 min si se coloca FPS 50+ de día). También sirve para cuero cabelludo seco (sin caspa grasa) y puntas capilares; evitar en heridas abiertas.",
         "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
+      },
+      {
+        "id": 293,
+        "serving": "Medio grano de arroz por ojo (~0.05–0.1 g), 2 veces/día",
+        "usage": "Aplicar mañana y noche por el hueso orbital a 5–10 mm de pestañas y lagrimal. Evitar en párpados con tendencia a quistes de milium; no superponer sobre retinol y completar de día con FPS 50+.",
+        "rationale": "Emulsión rica con cera de abejas, aceite mineral, hialuronato de sodio, sorbitol, colágeno y sábila pensada para frenar la pérdida de agua y aliviar la tirantez en contornos oculares muy secos."
+      },
+      {
+        "id": 294,
+        "serving": "3 a 5 atomizaciones a 15–20 cm o 1.5–3.0 mL en algodón",
+        "usage": "Aplicar sobre rostro limpio y sellar de inmediato mientras aún está levemente húmedo con una crema emoliente o aceite vegetal; no usar aislada en ambientes áridos ni en brotes activos de dermatitis atópica por su fragancia.",
+        "rationale": "Tónico con glicerina, alantoína y destilado de Rosa damascena (pH 4.5–5.5) que capta agua superficial y suaviza piel seca antes de sellarla con emolientes."
       }
     ],
     "lifestyleTips": [

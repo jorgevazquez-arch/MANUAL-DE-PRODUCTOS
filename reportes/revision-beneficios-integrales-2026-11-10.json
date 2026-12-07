@@ -288,7 +288,10 @@
     288,
     289,
     290,
-    291
+    291,
+    292,
+    293,
+    294
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7951,6 +7954,42 @@
       ],
       "benefitSummary": "Tónico facial matificante sin alcohol con extracto de arroz, glicerina y alga parda para equilibrar el brillo e hidratar sin grasa",
       "shortDesc": "Tónico facial acuoso ultraligero sin alcohol, parabenos, sulfatos ni siliconas (Jaloma, 250 mL) con extracto de arroz (Oryza sativa), glicerina y extracto de alga marina Laminaria digitata, ajustado a pH 4.5–5.5. Ayuda a refrescar, retirar restos tras el lavado y moderar el brillo en piel mixta o grasa sin resecar; las vitaminas A, E y K declaradas son trazas naturales de los extractos."
+    },
+    {
+      "id": 292,
+      "ingredients": "Extracto Oleoso de Aloe barbadensis (sábila), Aceite de Simmondsia chinensis (jojoba), Aceite de Pouteria sapota (hueso de mamey), Aceite de Triticum aestivum (germen de trigo), Tocoferol (vitamina E libre) y BHT (butilhidroxitolueno). Fórmula 100% oleosa anhidra sin agua, parabenos ni análogos de prostaglandinas; porcentajes individuales no declarados en etiqueta.",
+      "benefits": [
+        "Lubricación y flexibilidad contra rotura: los aceites de hueso de mamey y germen de trigo, con ácidos oleico, esteárico, palmítico, linoleico (omega 6) y alfa-linolénico (omega 3), suavizan las pestañas secas o maltratadas por rizadores y ayudan a prevenir que se quiebren antes de alcanzar su largo natural.",
+        "Brillo ligero tipo sebo natural con jojoba: las ceras líquidas de Simmondsia chinensis sellan la cutícula pilosa con baja sensación pegajosa y facilitan retirar maquillaje resistente al agua sin fricción excesiva.",
+        "Cuidado suave del borde palpebral con sábila: el extracto oleoso de Aloe barbadensis aporta fitoesteroles calmantes frente al roce diario al desmaquillar o rizar.",
+        "Estabilidad lipídica sin conservadores con agua: el tocoferol (vitamina E) y el BHT protegen los aceites vegetales del enranciamiento en una fórmula anhidra que no requiere parabenos ni contiene análogos de prostaglandinas."
+      ],
+      "benefitSummary": "Aceite anhidro 4 en 1 para lubricar pestañas, prevenir quiebre por sequedad o rizador y desmaquillar rímel resistente al agua (PROSA®, 15 mL)",
+      "shortDesc": "Aceite cosmético líquido anhidro sin agua ni análogos de prostaglandinas (PROSA®, 15 mL) con extracto oleoso de sábila (Aloe barbadensis) y aceites de jojoba (Simmondsia chinensis), hueso de mamey (Pouteria sapota) y germen de trigo (Triticum aestivum), estabilizados con tocoferol y BHT. Acondiciona las pestañas para evitar resequedad o rotura mecánica y disuelve maquillaje ocular resistente al agua; no estimula farmacológicamente el crecimiento folicular."
+    },
+    {
+      "id": 293,
+      "ingredients": "Activos declarados: Extracto de Manzanilla (Matricaria chamomilla), Extracto de Sábila (Aloe barbadensis), Extracto de Pepino (Cucumis sativus), Extracto de Uva (Vitis vinifera), Extracto de Papa (Solanum tuberosum), Vitamina E (tocoferol/acetato), Hialuronato de Sodio, Colágeno, Elastina, Proteína Hidrolizada de Soya, Sorbitol, Cera de Abejas, Aceite Mineral y Aceite Palmítico. Excipientes declarados: Agua Desionizada, Ácido Esteárico, Alcohol Cetílico, Hidróxido de Sodio, Propilenglicol, Ácido Cinámico, Nipagin (Metilparabeno) y Nipasol (Propilparabeno). Concentraciones porcentuales no declaradas; fórmula no vegana.",
+      "benefits": [
+        "Hidratación profunda y atenuación óptica de líneas secas: el hialuronato de sodio, el sorbitol y el propilenglicol retienen agua en la epidermis fina del párpado, suavizando el aspecto de las arrugas superficiales por deshidratación.",
+        "Efecto tensor suave en la superficie: el colágeno, la elastina y la proteína hidrolizada de soya forman una película proteica hidratante que deja la piel periocular más tersa al tacto sin reemplazar el colágeno dérmico profundo.",
+        "Sellado oclusivo prolongado frente a la tirantez: la cera de abejas, el aceite mineral y el aceite palmítico (con ácido esteárico, alcohol cetílico e hidróxido de sodio como base emulsiva) reducen la pérdida diaria de humedad en párpados secos.",
+        "Calma botánica y cuidado antioxidante ligero: combina extractos de manzanilla, sábila, pepino, uva y papa con vitamina E, ácido cinámico y conservación con metilparabeno (Nipagin) y propilparabeno (Nipasol) para refrescar la zona y cuidar frente al desgaste ambiental."
+      ],
+      "benefitSummary": "Crema emulsiva oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para suavizar resequedad y líneas finas del contorno de ojos (PROSA®, 15 g)",
+      "shortDesc": "Crema cosmética densa y altamente oclusiva para contorno ocular seco o maduro (PROSA®, 15 g) con extractos de manzanilla, sábila, pepino, uva y papa, vitamina E, hialuronato de sodio, colágeno, elastina, proteína hidrolizada de soya, sorbitol, cera de abejas, aceite mineral y aceite palmítico. Alivia la resequedad, atenúa ópticamente líneas finas superficiales y refresca el edema matutino leve; no es vegana, no contiene filtro solar ni retinoides, y su base densa puede favorecer quistes de milium en piel grasa."
+    },
+    {
+      "id": 294,
+      "ingredients": "INCI declarado: Aqua (Water), Glycerin, Rosa Damascena Distillate, Allantoin, Phenoxyethanol, Caprylyl Glycol, Decylene Glycol, Methylpropanediol, Tetrasodium EDTA, Parfum (Fragrance), Citric Acid. Más del 97% de ingredientes de origen natural; pH fisiológico 4.5–5.5; sin alcohol etílico, parabenos, sulfatos, siliconas ni colorantes.",
+      "benefits": [
+        "Hidratación diaria del estrato córneo: la glicerina capta y retiene humedad en la superficie cutánea con el respaldo humectante de glicoles ligeros como el metilpropanodiol.",
+        "Calma refrescante de origen floral: el destilado de Rosa damascena aporta sensación fresca y alivio frente a enrojecimiento o tirantez leve tras la limpieza diaria.",
+        "Suavización delicada con alantoína: acompaña la renovación ordenada de la piel superficial áspera y calma pequeñas irritaciones por roce o sequedad.",
+        "Fórmula respetuosa con pH fisiológico (4.5–5.5): regulada con ácido cítrico y EDTA tetrasódico, con fenoxietanol, caprilil glicol y decilenglicol en lugar de parabenos, sin alcohol etílico, sulfatos ni siliconas (contiene fragancia Parfum)."
+      ],
+      "benefitSummary": "Tónico y bruma facial sin alcohol con glicerina, destilado de rosa damascena y alantoína para hidratar, calmar y suavizar la piel diaria (Jaloma®, 250 mL)",
+      "shortDesc": "Tónico y bruma acuosa sin alcohol, parabenos, sulfatos, siliconas ni colorantes (Jaloma®, 250 mL / 8.45 Fl. Oz.), con más de 97% de ingredientes de origen natural y pH fisiológico 4.5–5.5. Combina glicerina, destilado de Rosa damascena y alantoína para hidratar, calmar y suavizar la superficie cutánea de día y noche; no reemplaza el gel limpiador y está estrictamente prohibida su ingestión."
     }
   ]
 }

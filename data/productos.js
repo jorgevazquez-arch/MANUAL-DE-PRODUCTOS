@@ -8669,5 +8669,128 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "250 mL (8.45 Fl. Oz.)"
+  },
+  {
+    "id": 292,
+    "code": "",
+    "name": "ACEITE PARA CRECER Y ALARGAR SUS PESTAÑAS 4 EN 1 PROSA",
+    "benefitSummary": "Aceite anhidro 4 en 1 para lubricar pestañas, prevenir quiebre por sequedad o rizador y desmaquillar rímel resistente al agua (PROSA®, 15 mL)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ACEITE-PARA-PESTANAS-PROSA.jpg",
+    "shortDesc": "Aceite cosmético líquido anhidro sin agua ni análogos de prostaglandinas (PROSA®, 15 mL) con extracto oleoso de sábila (Aloe barbadensis) y aceites de jojoba (Simmondsia chinensis), hueso de mamey (Pouteria sapota) y germen de trigo (Triticum aestivum), estabilizados con tocoferol y BHT. Acondiciona las pestañas para evitar resequedad o rotura mecánica y disuelve maquillaje ocular resistente al agua; no estimula farmacológicamente el crecimiento folicular.",
+    "ingredients": "Extracto Oleoso de Aloe barbadensis (sábila), Aceite de Simmondsia chinensis (jojoba), Aceite de Pouteria sapota (hueso de mamey), Aceite de Triticum aestivum (germen de trigo), Tocoferol (vitamina E libre) y BHT (butilhidroxitolueno). Fórmula 100% oleosa anhidra sin agua, parabenos ni análogos de prostaglandinas; porcentajes individuales no declarados en etiqueta.",
+    "serving": "1 gota (~0.05 mL) repartida entre ambos ojos, retirando cualquier exceso (uso tópico externo en pestañas)",
+    "timing": "1 vez al día por la noche (como desmaquillante o acondicionador nocturno de medios a puntas)",
+    "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO EN PESTAÑAS; NO INGERIR NI INSTILAR EN LOS OJOS. Colocar 1 gota (~0.05 mL) sobre paño limpio, algodón, cepillo limpio para pestañas (spoolie) o yema del dedo índice lavado. Como desmaquillante: masajear suavemente para disolver la máscara resistente al agua y retirar por completo con algodón húmedo o limpiador ocular suave. Como tratamiento nocturno: distribuir una película mínima de medios a puntas sin inundar la raíz ni la línea de agua para evitar migración ocular u obstrucción de las glándulas de Meibomio; si entra al ojo, enjuagar con solución salina o lágrimas artificiales. Desechar a los 6–12 meses de abierto o si cambia de olor (rancidez).",
+    "benefits": [
+      "Lubricación y flexibilidad contra rotura: los aceites de hueso de mamey y germen de trigo, con ácidos oleico, esteárico, palmítico, linoleico (omega 6) y alfa-linolénico (omega 3), suavizan las pestañas secas o maltratadas por rizadores y ayudan a prevenir que se quiebren antes de alcanzar su largo natural.",
+      "Brillo ligero tipo sebo natural con jojoba: las ceras líquidas de Simmondsia chinensis sellan la cutícula pilosa con baja sensación pegajosa y facilitan retirar maquillaje resistente al agua sin fricción excesiva.",
+      "Cuidado suave del borde palpebral con sábila: el extracto oleoso de Aloe barbadensis aporta fitoesteroles calmantes frente al roce diario al desmaquillar o rizar.",
+      "Estabilidad lipídica sin conservadores con agua: el tocoferol (vitamina E) y el BHT protegen los aceites vegetales del enranciamiento en una fórmula anhidra que no requiere parabenos ni contiene análogos de prostaglandinas."
+    ],
+    "contraindications": "Uso tópico externo exclusivo; no ingerir ni instilar dentro del ojo. Contraindicado como tratamiento nocturno en la raíz en blefaritis crónica, disfunción de glándulas de Meibomio, orzuelos o chalazión recurrentes (el aceite de germen de trigo tiene alto índice comedogénico 5/5 y puede tapar las glándulas del párpado). Contraindicado con extensiones de pestañas (disuelve adhesivos de cianoacrilato). Retirar lentes de contacto antes de aplicar y eliminar residuos oleosos antes de recolocarlos. Contraindicado en alergia al trigo, sábila, mamey, jojoba, tocoferol o BHT. En embarazo y lactancia resulta seguro de forma tópica localizada al carecer de análogos de prostaglandinas.",
+    "foodInteractions": "Producto cosmético de aplicación tópica externa en pestañas; no interactúa con alimentos.",
+    "interactions": "NO aplicar simultáneamente con colirios o ungüentos oftalmológicos (lágrimas artificiales, antihistamínicos, antibióticos o colirios para glaucoma como latanoprost/bimatoprost), ya que la película oleosa altera la lágrima y estorba la absorción corneal. Disuelve el pegamento de pestañas postizas y las máscaras waterproof (usar ese efecto solo para desmaquillar y retirar completamente antes de dormir si se desea limpieza profunda).",
+    "researchNote": {
+      "focus": "Aceites vegetales en acondicionamiento ciliar y límite clínico frente a análogos de prostaglandinas",
+      "text": "Acondicionamiento cuticular sin estímulo folicular farmacológico: revisiones sobre aceite de jojoba y aceites vegetales ricos en ácidos grasos documentan lubricación, menor fricción y protección de barrera superficial, mientras no existen ensayos clínicos que confirmen alargamiento folicular por aceites botánicos frente a análogos de prostaglandinas; la evaluación europea SCCS respalda la seguridad de BHT dentro de límites cosméticos.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Gad et al., 2021): química, usos dermatocosméticos y perfil de seguridad del aceite de jojoba",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34073772/"
+        },
+        {
+          "title": "PubMed NIH (Lin et al., 2018): efectos antiinflamatorios y de barrera de aceites vegetales incluyendo germen de trigo",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29280987/"
+        }
+      ]
+    },
+    "packageContent": "15 mL"
+  },
+  {
+    "id": 293,
+    "code": "",
+    "name": "CREMA PARA CONTORNO DE OJOS 4 EN 1 PROSA",
+    "benefitSummary": "Crema emulsiva oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para suavizar resequedad y líneas finas del contorno de ojos (PROSA®, 15 g)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-PARA-CONTORNO-DE-OJOS-PROSA.jpg",
+    "shortDesc": "Crema cosmética densa y altamente oclusiva para contorno ocular seco o maduro (PROSA®, 15 g) con extractos de manzanilla, sábila, pepino, uva y papa, vitamina E, hialuronato de sodio, colágeno, elastina, proteína hidrolizada de soya, sorbitol, cera de abejas, aceite mineral y aceite palmítico. Alivia la resequedad, atenúa ópticamente líneas finas superficiales y refresca el edema matutino leve; no es vegana, no contiene filtro solar ni retinoides, y su base densa puede favorecer quistes de milium en piel grasa.",
+    "ingredients": "Activos declarados: Extracto de Manzanilla (Matricaria chamomilla), Extracto de Sábila (Aloe barbadensis), Extracto de Pepino (Cucumis sativus), Extracto de Uva (Vitis vinifera), Extracto de Papa (Solanum tuberosum), Vitamina E (tocoferol/acetato), Hialuronato de Sodio, Colágeno, Elastina, Proteína Hidrolizada de Soya, Sorbitol, Cera de Abejas, Aceite Mineral y Aceite Palmítico. Excipientes declarados: Agua Desionizada, Ácido Esteárico, Alcohol Cetílico, Hidróxido de Sodio, Propilenglicol, Ácido Cinámico, Nipagin (Metilparabeno) y Nipasol (Propilparabeno). Concentraciones porcentuales no declaradas; fórmula no vegana.",
+    "serving": "Cantidad del tamaño de medio grano de arroz por ojo (~0.05–0.1 g en total por aplicación)",
+    "timing": "Mañana y noche sobre contorno limpio (esperar 5–10 min antes del corrector y acompañar con FPS 50+ de día)",
+    "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO EN EL CONTORNO DE LOS OJOS; NO INGERIR. Limpiar y secar suavemente el rostro. Tomar una porción mínima (~0.05–0.1 g, medio grano de arroz por ojo) con la yema del dedo anular y aplicar con toques suaves siguiendo el hueso orbital (debajo de la ojera y bajo el arco de la ceja), manteniendo 5–10 mm de distancia respecto a las pestañas y el lagrimal. No aplicar en exceso para evitar migración al ojo o quistes de milium. Para mayor efecto refrescante matutino, conservar el tarro en lugar fresco o refrigerar suavemente. De día esperar 5–10 min antes del corrector y complementar con protector solar apto para ojos (FPS 50+) y gafas con filtro UV.",
+    "benefits": [
+      "Hidratación profunda y atenuación óptica de líneas secas: el hialuronato de sodio, el sorbitol y el propilenglicol retienen agua en la epidermis fina del párpado, suavizando el aspecto de las arrugas superficiales por deshidratación.",
+      "Efecto tensor suave en la superficie: el colágeno, la elastina y la proteína hidrolizada de soya forman una película proteica hidratante que deja la piel periocular más tersa al tacto sin reemplazar el colágeno dérmico profundo.",
+      "Sellado oclusivo prolongado frente a la tirantez: la cera de abejas, el aceite mineral y el aceite palmítico (con ácido esteárico, alcohol cetílico e hidróxido de sodio como base emulsiva) reducen la pérdida diaria de humedad en párpados secos.",
+      "Calma botánica y cuidado antioxidante ligero: combina extractos de manzanilla, sábila, pepino, uva y papa con vitamina E, ácido cinámico y conservación con metilparabeno (Nipagin) y propilparabeno (Nipasol) para refrescar la zona y cuidar frente al desgaste ambiental."
+    ],
+    "contraindications": "Uso tópico externo periocular exclusivo; no ingerir. Precaución o no recomendada en contorno ocular graso o con tendencia a quistes de milium (pequeños granitos blancos bajo la piel por la combinación altamente oclusiva de aceite mineral, cera de abejas, ácido esteárico y alcohol cetílico; si aparecen, reducir a uso nocturno o suspender). Contraindicado en alergia a derivados cinámicos (ácido cinámico), manzanilla o familia Asteraceae, soya, productos apícolas, sábila o parabenos. Precaución moderada en embarazo y lactancia por contener propilparabeno (Nipasol), prefiriendo opciones libres de parabenos de cadena larga si se busca máxima cautela preventiva.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "NO aplicar inmediatamente encima de sueros perioculares con retinol o ácidos exfoliantes, pues la alta oclusividad aumenta su penetración y puede provocar dermatitis irritativa del párpado. Antes del maquillaje o corrector de ojeras, esperar 5–10 minutos y retirar el exceso con un pañuelo suave para evitar que el producto se cuartee. No sustituye el protector solar diurno ni actúa sobre arrugas dinámicas profundas o bolsas grasas estructurales.",
+    "researchNote": {
+      "focus": "Ácido hialurónico, alfa-bisabolol (manzanilla), colágeno tópico y barrera de cera de abejas",
+      "text": "Emulsión oclusiva-humectante de apoyo superficial: revisiones científicas respaldan al hialuronato de sodio para retener agua en el estrato córneo, a la manzanilla (alfa-bisabolol) como calmante cutáneo, a los péptidos/colágeno tópico como filmógenos hidratantes superficiales y a la cera de abejas como barrera emoliente; el extracto de papa carece de ensayos clínicos confirmados para ojeras pigmentadas.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Juncan et al., 2021): ventajas del ácido hialurónico en fórmulas cosmecéuticas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34361586/"
+        },
+        {
+          "title": "PubMed NIH (Eddin et al., 2022): propiedades farmacológicas y calmantes del alfa-bisabolol",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35405982/"
+        },
+        {
+          "title": "PubMed NIH (Aguirre-Cruz et al., 2020): colágeno hidrolizado en formulación tópica y protección cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32098294/"
+        },
+        {
+          "title": "PubMed NIH (Nong et al., 2023): uso dermatológico y efecto oclusivo de la cera de abejas",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36999457/"
+        }
+      ]
+    },
+    "packageContent": "15 g"
+  },
+  {
+    "id": 294,
+    "code": "",
+    "name": "AGUA DE ROSAS + ALANTOÍNA 5 EN 1 JALOMA",
+    "benefitSummary": "Tónico y bruma facial sin alcohol con glicerina, destilado de rosa damascena y alantoína para hidratar, calmar y suavizar la piel diaria (Jaloma®, 250 mL)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/AUA-DE-ROSAS-5-EN-1.png",
+    "shortDesc": "Tónico y bruma acuosa sin alcohol, parabenos, sulfatos, siliconas ni colorantes (Jaloma®, 250 mL / 8.45 Fl. Oz.), con más de 97% de ingredientes de origen natural y pH fisiológico 4.5–5.5. Combina glicerina, destilado de Rosa damascena y alantoína para hidratar, calmar y suavizar la superficie cutánea de día y noche; no reemplaza el gel limpiador y está estrictamente prohibida su ingestión.",
+    "ingredients": "INCI declarado: Aqua (Water), Glycerin, Rosa Damascena Distillate, Allantoin, Phenoxyethanol, Caprylyl Glycol, Decylene Glycol, Methylpropanediol, Tetrasodium EDTA, Parfum (Fragrance), Citric Acid. Más del 97% de ingredientes de origen natural; pH fisiológico 4.5–5.5; sin alcohol etílico, parabenos, sulfatos, siliconas ni colorantes.",
+    "serving": "3 a 5 atomizaciones a 15–20 cm o 1.5 a 3.0 mL en almohadilla de algodón",
+    "timing": "Mañana y noche tras lavar el rostro (y bruma refrescante de día sobre piel limpia o maquillaje)",
+    "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO; ESTRICTAMENTE PROHIBIDO INGERIR. Aplicar como tónico con algodón sobre rostro y cuello previamente lavados deslizando suavemente sin frotar, o atomizar a 15–20 cm con ojos y boca cerrados y dejar absorber antes del suero o crema. Funciona como limpiador secundario refrescante post-lavado y no sustituye al limpiador facial ni al desmaquillante waterproof. En climas secos (< 40% humedad relativa) sellar de inmediato con crema hidratante con ceramidas o emolientes para retener el agua captada por la glicerina.",
+    "benefits": [
+      "Hidratación diaria del estrato córneo: la glicerina capta y retiene humedad en la superficie cutánea con el respaldo humectante de glicoles ligeros como el metilpropanodiol.",
+      "Calma refrescante de origen floral: el destilado de Rosa damascena aporta sensación fresca y alivio frente a enrojecimiento o tirantez leve tras la limpieza diaria.",
+      "Suavización delicada con alantoína: acompaña la renovación ordenada de la piel superficial áspera y calma pequeñas irritaciones por roce o sequedad.",
+      "Fórmula respetuosa con pH fisiológico (4.5–5.5): regulada con ácido cítrico y EDTA tetrasódico, con fenoxietanol, caprilil glicol y decilenglicol en lugar de parabenos, sin alcohol etílico, sulfatos ni siliconas (contiene fragancia Parfum)."
+    ],
+    "contraindications": "Estrictamente prohibida su ingestión (contiene fenoxietanol, metilpropanodiol, glicoles, EDTA tetrasódico y fragancia, a diferencia del agua de rosas culinaria). Contraindicado en alergia a Rosa damascena (citronelol, geraniol), fragancias (Parfum) o fenoxietanol. Usar con precaución en rosácea inflamatoria activa o dermatitis atópica en brote agudo por la presencia de fragancia y terpenos florales que pueden causar ardor. Apto y seguro para uso tópico habitual en embarazo y lactancia.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; prohibido ingerir. No interactúa con alimentos.",
+    "interactions": "Compatible con sueros de ácido hialurónico o niacinamida y con rutinas de retinoides o ácidos exfoliantes (AHA/BHA), siempre dejando secar por completo el rostro antes de aplicar retinoides o ácidos (el metilpropanodiol sobre piel húmeda puede acelerar la permeación y causar irritación). En clima árido o seco, no usar sin crema selladora posterior para evitar sensación de tirantez tras evaporarse el agua.",
+    "researchNote": {
+      "focus": "Glicerol en hidratación de barrera, perfil de seguridad de la alantoína e hidrolatos de Rosa damascena",
+      "text": "Activos humectantes y calmantes de referencia cosmética: revisiones dermatológicas respaldan al glicerol para restaurar la hidratación y función barrera del estrato córneo, evaluaciones toxicológicas CIR confirman la seguridad de la alantoína en uso tópico y revisiones fitoquímicas describen el perfil calmante y antioxidante del hidrolato de Rosa damascena.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol en hidratación y barrera epidérmica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        },
+        {
+          "title": "PubMed NIH (Becker et al., 2010): evaluación de seguridad cosmética CIR de la alantoína",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20448269/"
+        },
+        {
+          "title": "PubMed NIH (Mileva et al., 2021): composición fitoquímica, antioxidante y calmante de Rosa damascena",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33477860/"
+        }
+      ]
+    },
+    "packageContent": "250 mL (8.45 Fl. Oz.)"
   }
 ];

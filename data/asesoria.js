@@ -289,7 +289,10 @@
         288: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE (Del Indio Papago®, 60 g): crema nocturna sin filtros solares, muy oclusiva (aceite mineral, glicerina, lanolina, colágeno y tepezcohuite/vitamina E en baja proporción). Útil de NOCHE en piel muy seca intacta; prohibida en acné, piel grasa, heridas abiertas, embarazo, lactancia o <3 años (contiene metilisotiazolinona e IPBC).",
         289: "VITAMINA E 20,000 U.I. ACEITE SUAVIZANTE MONTIS (32 mL): aceite anhidro concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) para sellar humedad tras el baño en zonas muy secas del cuerpo (codos, manos, rodillas). Evitar en rostro graso/acné, alergia al trigo y cicatrices recientes.",
         290: "ACEITE DE ROSA MOSQUETA 100% PURO ARBORA (30 mL / 27.6 g): aceite virgen prensado en frío sin refinar en frasco ámbar con gotero, rico en omega 3 y 6, tocoferoles y trazas de ácido trans-retinoico. Opción de otra marca frente a id 268 para rostro, cuerpo, marcas cerradas y puntas/cuero cabelludo seco.",
-        291: "AGUA DE ARROZ 5 EN 1 JALOMA (250 mL): tónico facial acuoso sin alcohol, parabenos ni sulfatos con extracto de arroz, glicerina y alga Laminaria digitata (pH 4.5–5.5). Modera el brillo superficial en piel mixta a grasa sin resecar; frente a id 284 (aloe vera), prioriza control de sebo."
+        291: "AGUA DE ARROZ 5 EN 1 JALOMA (250 mL): tónico facial acuoso sin alcohol, parabenos ni sulfatos con extracto de arroz, glicerina y alga Laminaria digitata (pH 4.5–5.5). Modera el brillo superficial en piel mixta a grasa sin resecar; frente a id 284 (aloe vera), prioriza control de sebo.",
+        292: "ACEITE PARA CRECER Y ALARGAR SUS PESTAÑAS 4 EN 1 PROSA (15 mL): mezcla anhidra de sábila, jojoba, hueso de mamey y germen de trigo con tocoferol y BHT para lubricar pestañas y retirar rímel waterproof sin quiebre mecánico. No contiene análogos de prostaglandinas ni estimula folículos; evitar en blefaritis, orzuelos o extensiones.",
+        293: "CREMA PARA CONTORNO DE OJOS 4 EN 1 PROSA (15 g): emulsión oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas, aceite mineral y extractos botánicos para suavizar resequedad y líneas finas del contorno ocular. No sustituye FPS 50+, evitar encima de retinol y en párpados con tendencia a quistes de milium.",
+        294: "AGUA DE ROSAS + ALANTOÍNA 5 EN 1 JALOMA (250 mL): tónico y bruma sin alcohol, parabenos ni sulfatos con glicerina, destilado de Rosa damascena y alantoína (pH 4.5–5.5) para hidratar y calmar piel normal, seca o mixta tras el lavado. Uso tópico exclusivo (no ingerir); frente a id 291 (arroz) e id 284 (aloe), prioriza hidratación calmante floral."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -355,7 +358,7 @@
         [239, 283, 286, 287],
         [282, 285],
         [268, 288, 289, 290],
-        [284, 291]
+        [284, 291, 294]
     ];
     // Explicit pairs only. A shared guide alone never establishes complementarity.
     // Proteínas sin creatina declarada: no extender a proteína de res (35),
@@ -397,7 +400,9 @@
         [283, 282], [283, 285], [239, 282], [239, 285],
         [284, 283], [284, 239], [284, 286], [284, 287], [284, 288], [284, 289], [284, 290],
         [287, 282], [287, 285], [284, 268], [126, 284],
-        [291, 282], [291, 285], [291, 283], [291, 268], [291, 290]
+        [291, 282], [291, 285], [291, 283], [291, 268], [291, 290],
+        [293, 283], [293, 239],
+        [294, 282], [294, 285], [294, 283], [294, 239], [294, 293], [294, 268], [294, 290]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -618,7 +623,10 @@
         288: ['crema tepezcohuite noche', 'crema de tepezcohuite noche', 'tepezcohuite noche', 'crema tepezcohuite colageno noche', 'tepezcohuite colageno vit e noche'],
         289: ['vitamina e aceite', 'vitamina e montis', 'aceite suavizante vitamina e', 'vitamina e 20 000 ui', 'aceite vitamina e montis'],
         290: ['rosa mosqueta arbora', 'aceite rosa mosqueta arbora', 'aceite de rosa mosqueta 100 puro arbora', 'rosa mosqueta 100 puro arbora'],
-        291: ['agua de arroz', 'agua de arroz jaloma', 'agua de arroz 5 en 1', 'jaloma agua de arroz', 'agua arroz 5 1']
+        291: ['agua de arroz', 'agua de arroz jaloma', 'agua de arroz 5 en 1', 'jaloma agua de arroz', 'agua arroz 5 1'],
+        292: ['aceite pestanas prosa', 'aceite para pestanas prosa', 'aceite para crecer y alargar sus pestanas', 'pestanas 4 en 1 prosa', 'prosa pestanas'],
+        293: ['crema contorno de ojos prosa', 'contorno de ojos prosa', 'crema para contorno de ojos', 'contorno ojos 4 en 1 prosa', 'prosa contorno de ojos'],
+        294: ['agua de rosas', 'agua de rosas jaloma', 'agua de rosas alantoina', 'agua rosas 5 en 1', 'jaloma agua de rosas']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });
