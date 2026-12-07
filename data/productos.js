@@ -8399,7 +8399,7 @@ window.manualData.productos = [
   {
     "id": 286,
     "code": "",
-    "name": "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE",
+    "name": "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE CON PROTECTOR SOLAR FPS 15",
     "benefitSummary": "Crema diurna muy oclusiva para piel muy seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y filtro UVB (FPS 15)",
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-FACIAL-Y-CORPORAL-DE-TEPEZCOHUITE.webp",
