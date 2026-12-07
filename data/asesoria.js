@@ -283,7 +283,9 @@
         282: "CREMA DESMANCHADORA DE NOCHE SOMAR (60 g o 50 mL): crema facial exclusivamente nocturna sin parabenos con vitamina A (retinol), papaína enzimática, manzanilla y verdolaga para atenuar manchas, paño y marcas oscuras. Iniciar 3 noches por semana, evitar en embarazo/lactancia o alergia a látex/papaya y usar FPS 50+ cada mañana.",
         283: "SUERO NUTRITIVO DE DÍA SOMAR (120 mL): loción fluida diurna con sábila, suero glucosado 2.0%, vitamina E y filtro UVB (octil metoxinamato). Hidrata piel seca por la mañana; no usar de noche ni sustituir un protector UVA/UVB FPS 50+ en exposición solar intensa.",
         284: "AGUA DE ALOE VERA + GLICERINA 5 EN 1 JALOMA (250 mL): bruma hidratante sin alcohol, parabenos ni siliconas con aloe vera, glicerina y alantoína. Refresca cara y cuerpo de día o noche antes de la crema selladora (si precede a retinol nocturno, esperar a que seque 5–10 minutos).",
-        285: "CREMA DE ARROZ ACLARANTE FITOMEX (50 mL): crema facial nocturna sin retinol ni hidroquinona con extracto de frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina. Opción más suave en piel intolerante al retinol; usar solo de noche con FPS 50+ obligatorio de día y moderar en piel grasa."
+        285: "CREMA DE ARROZ ACLARANTE FITOMEX (50 mL): crema facial nocturna sin retinol ni hidroquinona con extracto de frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina. Opción más suave en piel intolerante al retinol; usar solo de noche con FPS 50+ obligatorio de día y moderar en piel grasa.",
+        286: "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE (Del Indio Papago®, 60 g): crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB (FPS 15 declarado). Útil solo sobre piel muy seca intacta de día; prohibida en heridas abiertas, piel grasa/acné, embarazo, lactancia o <3 años (contiene metilisotiazolinona y lanolina).",
+        287: "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA (120 g): crema facial diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (sin cobertura UVA larga certificada). Usar exclusivamente de DÍA ignorando la indicación nocturna de la caja; evitar en embarazo, lactancia, <6 años, alergia apícola, parabenos o piel con acné."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -346,7 +348,7 @@
         [58, 143, 267],
         [70, 98],
         [87, 142],
-        [239, 283],
+        [239, 283, 286, 287],
         [282, 285]
     ];
     // Explicit pairs only. A shared guide alone never establishes complementarity.
@@ -387,7 +389,8 @@
         [277, 181], [278, 181], [279, 123],
         // Piel: rutina día + noche e hidratación sin alcohol
         [283, 282], [283, 285], [239, 282], [239, 285],
-        [284, 283], [284, 239], [284, 268], [126, 284]
+        [284, 283], [284, 239], [284, 286], [284, 287],
+        [287, 282], [287, 285], [284, 268], [126, 284]
     ];
     const clinicalReviewGuides = new Set([
         'cancer_apoyo', 'cirrosis', 'enfermedad_renal', 'enfermedad_renal_diagnosticada',
@@ -602,7 +605,9 @@
         282: ['crema desmanchadora somar', 'desmanchadora de noche', 'crema de noche somar', 'somar desmanchadora', 'retinol papaina somar'],
         283: ['suero nutritivo de dia', 'suero somar', 'suero de dia somar', 'suero sabila somar'],
         284: ['agua de aloe vera', 'agua de aloe jaloma', 'agua de aloe vera glicerina', 'tonico aloe vera jaloma', 'jaloma 5 en 1'],
-        285: ['crema de arroz', 'crema aclarante arroz', 'crema arroz fitomex', 'fitomex arroz']
+        285: ['crema de arroz', 'crema aclarante arroz', 'crema arroz fitomex', 'fitomex arroz'],
+        286: ['crema de tepezcohuite', 'crema tepezcohuite', 'tepezcohuite crema', 'crema facial y corporal de tepezcohuite', 'crema corporal tepezcohuite'],
+        287: ['day cream blla', 'crema nutritiva day cream', 'day cream 45 fps', 'crema blla', 'crema nutritiva blla']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

@@ -4444,6 +4444,24 @@
       "group": "comboSecundario",
       "productId": 285,
       "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
+    },
+    {
+      "guideId": "piel_antienvejecimiento",
+      "group": "comboSecundario",
+      "productId": 287,
+      "rationale": "Crema diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtro UVB/UVA corta (FPS 45+ declarado sin certificación UVA largo; reforzar con bloqueador FPS 50+ bajo sol intenso)."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 286,
+      "rationale": "Crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB básico para sellar humedad en piel áspera intacta."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 287,
+      "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
     }
   ],
   "notes": [

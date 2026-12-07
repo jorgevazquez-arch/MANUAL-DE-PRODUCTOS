@@ -4807,6 +4807,12 @@ window.manualData.padecimientos = [
         "serving": "3 a 5 atomizaciones o 1.5 a 3 mL en algodón",
         "usage": "Aplicar mañana y noche tras limpiar rostro y cuello y sellar después con crema hidratante; si se usa de noche antes de cremas con retinol, esperar 5 a 10 min a que seque por completo. Evitar si hay alergia a aloe o fragancia.",
         "rationale": "Tónico hidratante sin alcohol ni parabenos con aloe vera, glicerina y alantoína que refresca, suaviza y prepara la piel antes de cremas o protectores."
+      },
+      {
+        "id": 287,
+        "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
+        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (NO usar de noche aunque el reverso de la caja lo indique). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel con acné.",
+        "rationale": "Crema diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtro UVB/UVA corta (FPS 45+ declarado sin certificación UVA largo; reforzar con bloqueador FPS 50+ bajo sol intenso)."
       }
     ],
     "lifestyleTips": [
@@ -6818,6 +6824,18 @@ window.manualData.padecimientos = [
         "serving": "Capa fina nocturna (0.4 a 0.6 g)",
         "usage": "Aplicar solo de NOCHE sobre rostro y cuello limpios y lavar por la mañana (usar FPS 50+ diario si hay manchas); evitar en alergia a almendra o cera de abeja y moderar en piel con tendencia a brotes.",
         "rationale": "Crema nocturna rica en aceite de almendra dulce, cera de abeja y glicerina junto con extractos de arroz y frijol polilla para nutrir la barrera nocturna de piel seca."
+      },
+      {
+        "id": 286,
+        "serving": "Capa uniforme diurna (~0.5 g rostro; cantidad necesaria en zonas secas)",
+        "usage": "Aplicar ÚNICAMENTE de DÍA sobre piel intacta muy seca (manos, codos, piernas o rostro NO graso; NO usar de noche). PROHIBIDO sobre heridas abiertas, grietas sangrantes, piel grasa/acné, embarazo, lactancia o <3 años; suspender ante picor o ardor (contiene metilisotiazolinona y lanolina).",
+        "rationale": "Crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB básico para sellar humedad en piel áspera intacta."
+      },
+      {
+        "id": 287,
+        "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
+        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios (NO usar de noche aunque la caja indique lo contrario). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel grasa/con acné.",
+        "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
       }
     ],
     "lifestyleTips": [
@@ -6825,7 +6843,7 @@ window.manualData.padecimientos = [
       "Aplicar aceite corporal o crema dentro de los 3 minutos posteriores al baño, cuando la piel aún está ligeramente húmeda.",
       "Tomar agua de forma constante durante el día y revisar tiroides si la resequedad extrema se acompaña de cansancio y frío constante."
     ],
-    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji o Suero de Día) solo para la mañana y las fórmulas nutritivas con cera de abeja o rosa mosqueta para la noche."
+    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico y no apliques cremas con filtro solar ni conservadores (como Tepezcohuite o Day Cream Blla) sobre piel abierta; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji, Suero de Día, Tepezcohuite FPS 15 o Day Cream Blla) solo para la mañana y las fórmulas nutritivas con cera de abeja o rosa mosqueta para la noche."
   },
   {
     "id": "encias_sensibles_inflamadas",

@@ -8395,5 +8395,99 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "50 mL (1.69 Fl. Oz.)"
+  },
+  {
+    "id": 286,
+    "code": "",
+    "name": "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE",
+    "benefitSummary": "Crema diurna muy oclusiva para piel muy seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y filtro UVB (FPS 15)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-FACIAL-Y-CORPORAL-DE-TEPEZCOHUITE.webp",
+    "shortDesc": "Crema emulsiva densa de uso diurno (Del Indio Papago®, 60 g) con base oclusiva de aceite mineral, glicerina y lanolina anhidra junto con filtro UVB (octilmetoxicinamato; FPS 15 declarado), colágeno hidrolizado, extracto de tepezcohuite y vitamina E en baja proporción. Útil para sellar humedad en manos, codos, piernas o rostro seco intacto; prohibida en heridas abiertas y piel grasa o con acné.",
+    "ingredients": "INCI declarado: Aqua (Water), Octyl Methoxycinnamate, Paraffinum Liquidum (Mineral Oil), Glycerin, Lanolin, Cetyl Alcohol, Stearic Acid, Triethanolamine, Ceteareth-20, Propylene Glycol, Mimosa Tenuiflora Bark Extract (tepezcohuite), Hydrolyzed Collagen, Tocopherol (Vitamin E), Methylisothiazolinone, Iodopropynyl Butylcarbamate, Parfum (Fragrance), Citric Acid. Contiene lanolina ovina (no vegana), filtro químico UVB y conservador metilisotiazolinona; tepezcohuite y vitamina E aparecen al final de la lista (baja proporción).",
+    "serving": "Capa uniforme diurna (~0.5 g en rostro y cuello; cantidad necesaria en manos, codos o zonas muy secas)",
+    "timing": "Exclusivamente de DÍA por la mañana (15 minutos antes de salir al sol; NO usar de noche)",
+    "intakeInstructions": "USO TÓPICO EXTERNO DIURNO; NO INGERIR. Aplicar por la mañana sobre piel intacta, limpia y seca con masaje ascendente hasta absorber, evitando estrictamente ojos, mucosas y heridas abiertas; esperar 15 minutos antes de exponerse al sol. NO usar de noche por su filtro químico UVB (octilmetoxicinamato) ni en piel grasa/acnéica; para sol intenso o manchas faciales, sumar protector solar FPS 50+ amplio espectro aparte. Suspender de inmediato si aparece picor, ardor o enrojecimiento por metilisotiazolinona o lanolina.",
+    "benefits": [
+      "Sellado intenso de humedad en piel áspera: el aceite mineral, la lanolina anhidra y la glicerina forman una película protectora que frena la pérdida de agua en manos, codos y zonas muy secas.",
+      "Suavidad superficial al instante: el colágeno hidrolizado y los emolientes de la base ayudan a ablandar la piel tirante y áspera sin heridas.",
+      "Apoyo botánico tradicional en baja proporción: incluye extracto de corteza de tepezcohuite y vitamina E para acompañar el cuidado de piel reseca intacta.",
+      "Cobertura diurna básica frente a rayos UVB: incorpora octilmetoxicinamato (FPS 15 declarado; requiere bloqueador amplio espectro FPS 50+ aparte bajo sol directo)."
+    ],
+    "contraindications": "PROHIBIDO aplicar sobre heridas abiertas, úlceras o quemaduras activas (advertido en etiqueta; sus conservadores, fragancia y filtro UV irritan piel lesionada). Contraindicado en alergia a metilisotiazolinona (conservador con riesgo alto de dermatitis alérgica de contacto), lanolina (alcoholes de lana), cinamatos o fragancias. NO recomendada para uso facial en piel grasa, mixta o con acné (muy comedogénica por aceite mineral y lanolina). Evitar en embarazo, lactancia y menores de 3 años por el filtro químico y conservadores (metilisotiazolinona e IPBC).",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no presenta interacción con alimentos.",
+    "interactions": "Evitar aplicar encima protectores solares o maquillajes con avobenzona sin encapsular (el octilmetoxicinamato acelera su degradación al sol); elegir bloqueadores minerales o fotoestables modernos si se requiere protección solar alta. No aplicar sobre piel descamada o irritada por retinoides o ácidos exfoliantes (aumenta el riesgo de reacción alérgica por metilisotiazolinona y fragancia).",
+    "researchNote": {
+      "focus": "Aceite mineral, glicerina, extracto de tepezcohuite y seguridad de conservadores/filtros UV",
+      "text": "Base oclusiva tradicional con advertencias de conservación y fotoprotección: el aceite mineral y el glicerol respaldan el sellado de humedad en piel muy seca y estudios piloto evaluaron extractos concentrados de Mimosa tenuiflora en epitelización, mientras revisiones clínicas documentan el riesgo de alergia de contacto por metilisotiazolinona en cremas sin enjuague y la absorción de filtros UVB.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Rawlings & Lombard, 2012): revisión del aceite mineral en hidratación y oclusión cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22994201/"
+        },
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol en hidratación y barrera epidérmica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        },
+        {
+          "title": "PubMed NIH (Rivera-Arce et al., 2007): extracto de Mimosa tenuiflora (tepezcohuite) en piel lesionada",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17088036/"
+        },
+        {
+          "title": "PubMed NIH (Reeder et al., JAMA Dermatol 2023): alergia de contacto por metilisotiazolinona",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36652228/"
+        },
+        {
+          "title": "PubMed NIH (Matta et al., JAMA 2020): absorción y precauciones de filtros UV químicos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31961417/"
+        }
+      ]
+    },
+    "packageContent": "60 g"
+  },
+  {
+    "id": 287,
+    "code": "",
+    "name": "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA",
+    "benefitSummary": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (FPS 45+ declarado)",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-NUTRITIVA-DAY-CREAM.jpg",
+    "shortDesc": "Crema facial nutritiva y humectante de uso exclusivamente diurno para piel seca o madura (120 g), con glicerina, colágeno, jalea real, placenta, vitamina E y dos filtros UV (octil metoxinamato y benzofenona). Su caja declara FPS 45+ sin certificación ISO de amplio espectro UVA largo; para sol intenso requiere bloqueador FPS 50+ encima.",
+    "ingredients": "Agua Destilada, Glicerina, Ácido Esteárico, Alcohol Cetílico, Monoestearato de Glicerilo, Carbomero, Trietanolamina, Colágeno (origen animal no especificado), Jalea Real (apícola), Placenta (extracto de origen animal no especificado), Octil Metoxinamato, Benzofenona (oxibenzona), Vitamina E (tocoferol / acetato), Propilparabeno y Fragancia (concentraciones porcentuales y especie de origen de placenta y colágeno no declaradas en etiqueta; fórmula no vegana).",
+    "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas sobre los dedos) en rostro y cuello limpios",
+    "timing": "Exclusivamente de DÍA (por la mañana; reaplicar cada 3–4 h si hay sol). NO usar de noche",
+    "intakeInstructions": "USO TÓPICO CUTÁNEO DIURNO EXCLUSIVO; NO INGERIR. Por la mañana, después de limpiar rostro y cuello, aplicar con suave masaje ascendente evitando el contorno de los ojos y mucosas, 15 a 20 minutos antes de salir al sol (reaplicar cada 3 a 4 horas si hay exposición solar diurna y añadir protector amplio espectro FPS 50+ bajo sol directo). IMPORTANTE: aunque el reverso de la caja indique aplicar 'por la mañana y por la noche', hacer caso omiso de la indicación nocturna porque contiene filtros solares químicos (benzofenona y octil metoxinamato) inadecuados para dormir. Tomar siempre con espátula o manos limpias.",
+    "benefits": [
+      "Hidratación intensa para piel seca o madura: la glicerina, el colágeno y su base cremosa retienen humedad superficial y alivian la sensación de tirantez.",
+      "Nutrición superficial y suavidad: la jalea real y el extracto de placenta aportan aminoácidos, proteínas y lípidos acondicionadores para pieles ásperas o maduras.",
+      "Defensa antioxidante diurna: la vitamina E apoya la protección de los lípidos superficiales frente al desgaste oxidativo provocado por la luz solar cotidiana.",
+      "Apoyo básico frente a rayos UVB y UVA corta: sus dos filtros solares ayudan en rutina urbana diaria, sin cubrir UVA largo ni sustituir un bloqueador FPS 50+ certificado."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir y evitar ojos o piel irritada. Contraindicado en embarazo, lactancia y menores de 6 años por precaución ante benzofenona (oxibenzona), octil metoxinamato y propilparabeno. Prohibido en personas con alergia a jalea real o productos apícolas, asma severa, fotoalergia a oxibenzona/cinamatos, alergia a parabenos o fragancias. Precaución elevada en piel grasa, seborreica o con acné activo por su perfil emoliente y semioclusivo.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "No aplicar encima de protectores con avobenzona no encapsulada, ya que el octil metoxinamato reduce su estabilidad al sol (si se usa otro bloqueador encima, preferir filtros minerales o fotoestables modernos). Evitar sobre piel irritada por retinoides o ácidos exfoliantes, pues aumenta el ardor y la absorción de benzofenona o fragancia. Evitar mezclar con productos que contengan bronopol por la presencia de trietanolamina.",
+    "researchNote": {
+      "focus": "Filtros UV químicos, colágeno tópico, jalea real (10-HDA) y vitamina E",
+      "text": "Balance entre hidratación y fotoprotección básica: ensayos clínicos documentan absorción percutánea de filtros químicos (oxibenzona y octinoxato), mientras revisiones sobre colágeno tópico, vitamina E y estudios de jalea real (10-HDA) describen apoyo humectante y antioxidante superficial; el extracto placentario y el FPS 45+ declarado carecen de validación clínica independiente para protección UVA amplia.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Matta et al., JAMA 2020): absorción plasmática de filtros UV químicos",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31961417/"
+        },
+        {
+          "title": "PubMed NIH (Aguirre-Cruz et al., 2020): hidrolizados de colágeno en formulación tópica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32098294/"
+        },
+        {
+          "title": "PubMed NIH (Park et al., 2011): jalea real frente a fotoenvejecimiento por UVB",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21812645/"
+        },
+        {
+          "title": "PubMed NIH (Keen & Hassan, 2016): vitamina E en dermatología",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27559512/"
+        }
+      ]
+    },
+    "packageContent": "120 g (4 oz)"
   }
 ];

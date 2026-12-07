@@ -101,7 +101,9 @@
     282,
     283,
     284,
-    285
+    285,
+    286,
+    287
   ],
   "reviews": [
     {
@@ -1425,6 +1427,32 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 286,
+      "name": "CREMA FACIAL Y CORPORAL DE TEPEZCOHUITE",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Crema facial y corporal diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB básico (Del Indio Papago®); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema de Tepezcohuite - El Girasol",
+        "data/productos.js — producto id 286: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
+    },
+    {
+      "id": 287,
+      "name": "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (Blla®); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema Nutritiva Day Cream 45+ FPS - El Girasol",
+        "data/productos.js — producto id 287: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1457,7 +1485,9 @@
         282,
         283,
         284,
-        285
+        285,
+        286,
+        287
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },
