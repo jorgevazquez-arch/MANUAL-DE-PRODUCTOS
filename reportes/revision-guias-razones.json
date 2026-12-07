@@ -4474,6 +4474,30 @@
       "group": "comboSecundario",
       "productId": 289,
       "rationale": "Aceite anhidro muy concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) que sella la humedad tras el baño y suaviza zonas muy ásperas del cuerpo."
+    },
+    {
+      "guideId": "dermatitis_psoriasis_topica",
+      "group": "comboSecundario",
+      "productId": 290,
+      "rationale": "Aceite virgen prensado en frío sin refinar (Arbora) rico en ácido linoleico, alfa-linolénico, tocoferoles y fitoesteroles para restaurar la barrera lipídica en piel reseca sin placas abiertas."
+    },
+    {
+      "guideId": "cicatrices_estrias_piel",
+      "group": "comboSecundario",
+      "productId": 290,
+      "rationale": "Aceite de rosa mosqueta 100% puro sin refinar (Arbora) con omega 3, omega 6, tocoferoles y trazas de ácido trans-retinoico para acompañar el cuidado de cicatrices cerradas y estrías."
+    },
+    {
+      "guideId": "pano_manchas_piel",
+      "group": "comboSecundario",
+      "productId": 290,
+      "rationale": "Aceite puro sin refinar (Arbora) con ácido linoleico, omega 3, carotenoides y trazas naturales de ácido trans-retinoico para complementar de noche el cuidado del tono y la barrera sin fragancias."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 290,
+      "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
     }
   ],
   "notes": [

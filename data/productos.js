@@ -8583,5 +8583,50 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "32 mL"
+  },
+  {
+    "id": 290,
+    "code": "7502306464041",
+    "name": "ACEITE DE ROSA MOSQUETA 100% PURO ARBORA",
+    "benefitSummary": "Aceite 100% puro de rosa mosqueta prensado en frío sin refinar (Arbora, 30 mL) para barrera cutánea, marcas cerradas y cabello seco",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ACEITE-ROSA-MOSQUETA.jpg",
+    "shortDesc": "Aceite vegetal puro sin refinar en frasco ámbar con gotero (Arbora, 30 mL / 27.6 g), prensado en frío de semilla de Rosa rubiginosa y Rosa canina sin excipientes ni fragancia. Suaviza zonas secas, estrías, cicatrices ya cerradas, líneas por fotoenvejecimiento y puntas o cuero cabelludo seco sin sensación pesada.",
+    "ingredients": "100% aceite de semilla de Rosa mosqueta (Rosa rubiginosa / Rosa canina) prensado en frío (< 40 °C), sin refinar y sin hexano; aporta ácido linoleico (41–51%), ácido α-linolénico (26–37%), ácido oleico (14–16%), ácidos palmítico/esteárico (5–7%), tocoferoles y tocotrienoles naturales (1,000–1,500 mg/kg), carotenoides (50–150 mg/kg), fitoesteroles (β-sitosterol) y trazas naturales de ácido trans-retinoico (0.01–0.1%). Cero excipientes, solventes o fragancias.",
+    "serving": "Rostro: 2–3 gotas (~0.1–0.15 mL) 1–2 veces/día; cuero cabelludo: 4–6 gotas (~0.2–0.3 mL); puntas capilares: 1 gota nocturna",
+    "timing": "De NOCHE preferentemente (o mañana con FPS 50+ encima tras esperar 5–10 min); uso tópico facial, corporal y capilar",
+    "intakeInstructions": "USO TÓPICO CUTÁNEO Y CAPILAR EXCLUSIVO; NO INGERIR. En rostro: aplicar 2–3 gotas sobre piel limpia y ligeramente húmeda (o tras suero acuoso) con suave masaje ascendente; si se usa de día, esperar 5–10 min a que absorba y colocar encima protector solar FPS 50+ sin mezclar en la mano (en piel con tendencia a manchas priorizar uso nocturno). En cuero cabelludo seco: repartir 4–6 gotas, masajear 30 min o toda la noche y lavar con shampoo. En puntas secas: frotar 1 gota de noche. No tocar la piel con la pipeta de vidrio; consumir en 3–6 meses tras abrir.",
+    "benefits": [
+      "Cuidado de la barrera hidratante: su alto aporte de ácido linoleico (omega 6) y ácido alfa-linolénico (omega 3) ayuda a mantener la piel suave, flexible y protegida contra la resequedad.",
+      "Aspecto más uniforme en marcas y estrías ya cerradas: su complejo natural con ácidos grasos esenciales y trazas naturales de ácido trans-retinoico acompaña el cuidado diario de cicatrices epitelizadas y líneas de edad.",
+      "Aceite seco sin refinar de absorción rápida: conserva tocoferoles, carotenoides y β-sitosterol naturales sin perfumes, solventes ni aceites minerales añadidos.",
+      "Acondicionamiento capilar ligero: suaviza el cuero cabelludo con tirantez por resequedad (no caspa grasa) y sella las puntas abiertas durante la noche."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir. NO aplicar sobre heridas abiertas, suturas frescas o piel sin cerrar por completo (esperar retiro de puntos y cierre total). Evitar en lesiones de acné inflamatorio activo o cuero cabelludo con caspa grasa o dermatitis seborreica. Contraindicado en alergia a Rosa rubiginosa / Rosa canina (familia Rosaceae). En embarazo y lactancia suele tolerarse bien para el cuidado corporal de la piel seca, consultando al médico en caso de duda.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea y capilar externa; no interactúa con alimentos.",
+    "interactions": "NO mezclar las gotas directamente dentro del protector solar en la mano (rompe la película uniforme; aplicar primero el aceite, esperar 5–10 minutos y colocar encima el protector FPS 50+). Compatible con tónicos acuosos (como agua de aloe vera) o ácido hialurónico aplicándolo encima sobre piel húmeda; si se combina en rutina con retinol o ácidos exfoliantes, alternar noches o usar con moderación en piel no acnéica.",
+    "researchNote": {
+      "focus": "Aceite de rosa mosqueta prensado en frío sin refinar: ácidos ω-3/ω-6, tocoferoles y barrera cutánea",
+      "text": "Composición fitoquímica y reparación de barrera: revisiones científicas documentan la riqueza de Rosa rubiginosa y Rosa canina sin refinar en ácidos linoleico y alfa-linolénico, tocoferoles, carotenoides y fitoesteroles, mientras ensayos clínicos y modelos experimentales describen apoyo en cicatrices ya cerradas e hidratación del estrato córneo.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Lin et al., 2018): aceites vegetales ricos en ácido linoleico y reparación de barrera",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29280987/"
+        },
+        {
+          "title": "PubMed NIH (Lei et al., 2019): aceite de rosa mosqueta y remodelación en cicatrización cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30199901/"
+        },
+        {
+          "title": "PubMed NIH (Mármol et al., 2017): compuestos bioactivos y composición lipídica de Rosa species",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28587101/"
+        },
+        {
+          "title": "PubMed NIH (Vaughn et al., 2018): aceites vegetales prensados en frío sin refinar en cuidado de la piel",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28707186/"
+        }
+      ]
+    },
+    "packageContent": "30 mL (27.6 g)"
   }
 ];

@@ -286,7 +286,8 @@
     286,
     287,
     288,
-    289
+    289,
+    290
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7925,6 +7926,18 @@
       ],
       "benefitSummary": "Aceite tópico anhidro de vitamina E acetato (20,000 U.I.) y germen de trigo para suavizar zonas muy secas o ásperas del cuerpo",
       "shortDesc": "Aceite cosmético anhidro de textura densa para uso tópico externo (Productos Montis, 32 mL) con vitamina E acetato (20,000 U.I. por frasco), aceite de germen de trigo rico en ácidos omega 3 y 6, emoliente base y fragancia. Suaviza codos, manos, cutículas y zonas muy resecas del cuerpo; no recomendado para rostro graso ni cicatrices frescas."
+    },
+    {
+      "id": 290,
+      "ingredients": "100% aceite de semilla de Rosa mosqueta (Rosa rubiginosa / Rosa canina) prensado en frío (< 40 °C), sin refinar y sin hexano; aporta ácido linoleico (41–51%), ácido α-linolénico (26–37%), ácido oleico (14–16%), ácidos palmítico/esteárico (5–7%), tocoferoles y tocotrienoles naturales (1,000–1,500 mg/kg), carotenoides (50–150 mg/kg), fitoesteroles (β-sitosterol) y trazas naturales de ácido trans-retinoico (0.01–0.1%). Cero excipientes, solventes o fragancias.",
+      "benefits": [
+        "Cuidado de la barrera hidratante: su alto aporte de ácido linoleico (omega 6) y ácido alfa-linolénico (omega 3) ayuda a mantener la piel suave, flexible y protegida contra la resequedad.",
+        "Aspecto más uniforme en marcas y estrías ya cerradas: su complejo natural con ácidos grasos esenciales y trazas naturales de ácido trans-retinoico acompaña el cuidado diario de cicatrices epitelizadas y líneas de edad.",
+        "Aceite seco sin refinar de absorción rápida: conserva tocoferoles, carotenoides y β-sitosterol naturales sin perfumes, solventes ni aceites minerales añadidos.",
+        "Acondicionamiento capilar ligero: suaviza el cuero cabelludo con tirantez por resequedad (no caspa grasa) y sella las puntas abiertas durante la noche."
+      ],
+      "benefitSummary": "Aceite 100% puro de rosa mosqueta prensado en frío sin refinar (Arbora, 30 mL) para barrera cutánea, marcas cerradas y cabello seco",
+      "shortDesc": "Aceite vegetal puro sin refinar en frasco ámbar con gotero (Arbora, 30 mL / 27.6 g), prensado en frío de semilla de Rosa rubiginosa y Rosa canina sin excipientes ni fragancia. Suaviza zonas secas, estrías, cicatrices ya cerradas, líneas por fotoenvejecimiento y puntas o cuero cabelludo seco sin sensación pesada."
     }
   ]
 }

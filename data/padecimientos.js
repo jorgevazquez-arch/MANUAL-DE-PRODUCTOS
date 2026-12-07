@@ -5421,6 +5421,12 @@ window.manualData.padecimientos = [
         "serving": "3 a 5 gotas",
         "usage": "Aplicar por la noche con suave masaje sobre las zonas resecas una vez desprendida la costra.",
         "rationale": "Rico en ácidos grasos poliinsaturados y ácido trans-retinoico natural que reparan el manto hidrolipídico, acelerando la regeneración celular y suavizando la piel engrosada tras la descamación."
+      },
+      {
+        "id": 290,
+        "serving": "2 a 3 gotas tópicas",
+        "usage": "Aplicar por la noche sobre piel ya cerrada y ligeramente húmeda una vez desprendida la costra (no sobre fisuras abiertas).",
+        "rationale": "Aceite virgen prensado en frío sin refinar (Arbora) rico en ácido linoleico, alfa-linolénico, tocoferoles y fitoesteroles para restaurar la barrera lipídica en piel reseca sin placas abiertas."
       }
     ],
     "lifestyleTips": [
@@ -5470,6 +5476,12 @@ window.manualData.padecimientos = [
         "serving": "Aspersión local",
         "usage": "Rociar en la herida recién cerrada para mantener la superficie limpia antes de aceites.",
         "rationale": "Agente antimicrobiano tópico en suspensión acuosa que protege heridas en cicatrización y bordes de incisiones, evitando la colonización bacteriana sin agredir el tejido de granulación nuevo."
+      },
+      {
+        "id": 290,
+        "serving": "2 a 3 gotas tópicas",
+        "usage": "Aplicar 1 a 2 veces al día con masaje suave únicamente cuando la herida esté cerrada por completo y sin puntos (si se usa de día, proteger con bloqueador FPS 50+ aparte).",
+        "rationale": "Aceite de rosa mosqueta 100% puro sin refinar (Arbora) con omega 3, omega 6, tocoferoles y trazas de ácido trans-retinoico para acompañar el cuidado de cicatrices cerradas y estrías."
       }
     ],
     "lifestyleTips": [
@@ -6664,6 +6676,12 @@ window.manualData.padecimientos = [
         "serving": "Capa fina nocturna (0.4 a 0.6 g)",
         "usage": "Solo de NOCHE sobre rostro limpio (lavar suavemente a la mañana siguiente y usar protector FPS 50+ obligatorio todo el día). Opción sin retinol ni hidroquinona; precaución en acné o piel grasa (contiene cera de abeja y aceite de almendra) y evitar en alergia a almendra o productos apícolas.",
         "rationale": "Crema aclarante nocturna sin retinoides ni hidroquinona con frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina para emparejar el tono sin irritación fuerte."
+      },
+      {
+        "id": 290,
+        "serving": "2 a 3 gotas nocturnas",
+        "usage": "Priorizar su uso solo de NOCHE en rostro limpio ligeramente húmedo (si se usa de día, esperar 5–10 min y cubrir con FPS 50+ obligatorio); evitar en acné inflamatorio activo y no encimar con cremas con retinol.",
+        "rationale": "Aceite puro sin refinar (Arbora) con ácido linoleico, omega 3, carotenoides y trazas naturales de ácido trans-retinoico para complementar de noche el cuidado del tono y la barrera sin fragancias."
       }
     ],
     "lifestyleTips": [
@@ -6848,6 +6866,12 @@ window.manualData.padecimientos = [
         "serving": "2 a 4 gotas en zonas locales o 5 a 10 gotas corporales tras el baño",
         "usage": "Aplicar sobre piel húmeda intacta del cuerpo (manos, codos, piernas o mezclado en crema corporal; ideal de noche). NO usar en rostro graso/acné ni sobre heridas o cicatrices recientes (puede causar dermatitis de contacto o tapar poros).",
         "rationale": "Aceite anhidro muy concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) que sella la humedad tras el baño y suaviza zonas muy ásperas del cuerpo."
+      },
+      {
+        "id": 290,
+        "serving": "2 a 3 gotas (rostro/cuerpo) o 4 a 6 gotas (cuero cabelludo seco)",
+        "usage": "Aplicar sobre piel limpia ligeramente húmeda tras el baño o por la noche (esperar 5–10 min si se coloca FPS 50+ de día). También sirve para cuero cabelludo seco (sin caspa grasa) y puntas capilares; evitar en heridas abiertas.",
+        "rationale": "Aceite puro sin refinar en vidrio ámbar (Arbora) con omega 6, omega 3 y tocoferoles que sella hidratación sin sensación pesada ni perfume añadido."
       }
     ],
     "lifestyleTips": [

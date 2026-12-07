@@ -105,7 +105,8 @@
     286,
     287,
     288,
-    289
+    289,
+    290
   ],
   "reviews": [
     {
@@ -1481,6 +1482,19 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 290,
+      "name": "ACEITE DE ROSA MOSQUETA 100% PURO ARBORA",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Aceite 100% puro de semilla de rosa mosqueta prensado en frío sin refinar para piel seca, marcas cerradas y cabello seco (Arbora, código 7502306464041); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Aceite de Rosa Mosqueta 100% Puro - El Girasol (código 7502306464041)",
+        "data/productos.js — producto id 290: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1517,7 +1531,8 @@
         286,
         287,
         288,
-        289
+        289,
+        290
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },
