@@ -8398,7 +8398,7 @@ window.manualData.productos = [
   },
   {
     "id": 286,
-    "code": "",
+    "code": "054503311064",
     "name": "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E FPS 15",
     "benefitSummary": "Crema diurna muy oclusiva para piel muy seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y filtro UVB (FPS 15)",
     "category": "piel",
