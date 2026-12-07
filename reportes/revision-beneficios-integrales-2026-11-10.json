@@ -6805,33 +6805,34 @@
     },
     {
       "id": 239,
-      "ingredients": "Bayas de Goji, Aceite de Argán, Extracto de Aloe Vera, Extracto de Avena, Extracto de Aguacate, Ácido Hialurónico, Colágeno, Filtros Solares (Benzofenona 3, Octil Metoxi cinamato, Octil Salicilato), base cosmética c.b.p.",
+      "ingredients": "Ingredientes activos: benzofenona-3, octil metoxicinamato, octil salicilato, ácido hialurónico (hialuronato de sodio), aceite de argán (Argania spinosa), extracto de aloe vera (Aloe barbadensis), colágeno y extracto de bayas de goji (Lycium barbarum); en base emulsiva con conservadores y posible fragancia (concentraciones e INCI completo no declarados en etiqueta).",
       "benefits": [
-        "Nutrición vegetal y firmeza cutánea: las bayas de goji, el aceite de argán y el extracto de aguacate aportan antioxidantes y ácidos grasos que tonifican el cutis.",
-        "Hidratación continua y suavidad: el ácido hialurónico retiene agua en la superficie dérmica, mientras el colágeno y el aloe vera dejan la piel sedosa y flexible.",
-        "Alivio y confort para la piel: la avena calma la piel sensible frente al viento y el frío, ayudando a mantener un cutis fresco, uniforme y sin tirantez.",
-        "Protección diurna contra rayos solares: incorpora filtros solares (benzofenona 3, octil metoxicinamato y octil salicilato) para prevenir el daño solar cotidiano."
+        "Hidratación profunda y elasticidad: el ácido hialurónico capta agua en la superficie mientras el aceite de argán nutre la barrera lipídica de la piel seca o madura.",
+        "Suavidad y confort en el rostro: el aloe vera y el colágeno forman una película hidratante ligera que reduce la sensación de tirantez durante el día.",
+        "Defensa antioxidante de origen botánico: el extracto de bayas de goji aporta polisacáridos y carotenoides que ayudan a proteger la piel frente al desgaste diario.",
+        "Apoyo complementario contra rayos UVB y UVA cortos: reúne benzofenona-3, octil metoxicinamato y octil salicilato para el cuidado cotidiano (sumar protector FPS 50+ amplio espectro en exposición directa al sol)."
       ],
-      "shortDesc": "Crema facial nutritiva con bayas de goji, argán, aguacate, ácido hialurónico y filtros solares para hidratar, reafirmar y proteger el rostro diariamente.",
-      "benefitSummary": "Crema facial nutritiva con protección solar",
+      "shortDesc": "Crema facial diurna nutritiva con ácido hialurónico, aceite de argán, extracto de aloe vera, colágeno, bayas de goji y filtros solares (benzofenona-3, octil metoxicinamato y octil salicilato; FPS 45 declarado sin certificación ISO). Pensada para hidratar y suavizar piel normal, seca o madura por la mañana.",
+      "benefitSummary": "Crema facial diurna con ácido hialurónico, aceite de argán, aloe vera, bayas de goji y filtros UV (FPS 45 declarado)",
       "researchNote": {
-        "focus": "Extracto de Lycium barbarum (goji) y lípidos botánicos en la protección cutánea y el fotodaño",
-        "text": "Los polisacáridos y carotenoides presentes en las bayas de goji (Lycium barbarum) neutralizan especies reactivas de oxígeno y modulan la actividad de las metaloproteinasas que degradan la matriz dérmica. Combinados con lípidos insaturados de argán y aguacate, refuerzan el manto hidrolipídico superficial, mientras los filtros solares orgánicos atenúan el impacto del espectro ultravioleta UVA y UVB en el rostro.",
+        "focus": "Hidratación diurna (ácido hialurónico, argán, aloe vera, goji) y límites de filtros solares químicos",
+        "text": "Apoyo hidratante diurno y precaución fotoprotectora: el ácido hialurónico tópico, el aceite de argán y el aloe vera cuentan con estudios en hidratación y elasticidad de piel seca o madura, mientras los ensayos clínicos en filtros UV destacan usar este tipo de cremas solo de día y sumar protección amplia UVA/UVB FPS 50+ en exposición directa.",
         "sources": [
           {
-            "title": "PubMed NIH: propiedades antioxidantes y protectoras de Lycium barbarum en la piel",
-            "label": "PubMed NIH: bayas de goji y fotoprotección dérmica",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/20653526/"
+            "title": "PubMed NIH (Juncan et al., 2021): ácido hialurónico tópico en hidratación cosmética",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34337897/"
           },
           {
-            "title": "PubMed NIH: aceite de argán en la hidratación y elasticidad de la piel postmenopáusica",
-            "label": "PubMed NIH: argán y barrera cutánea",
+            "title": "PubMed NIH (Boucetta et al., 2015): aceite de argán cosmético y elasticidad cutánea",
             "url": "https://pubmed.ncbi.nlm.nih.gov/25673976/"
           },
           {
-            "title": "PubMed NIH: ácido hialurónico tópico y rejuvenecimiento facial",
-            "label": "PubMed NIH: ácido hialurónico en cremas faciales",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/22052267/"
+            "title": "PubMed NIH (Sánchez et al., 2020): aloe vera en hidratación y calma cutánea",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32183224/"
+          },
+          {
+            "title": "PubMed NIH (Matta et al., JAMA 2020): absorción y precauciones de filtros solares químicos",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31961417/"
           }
         ]
       }

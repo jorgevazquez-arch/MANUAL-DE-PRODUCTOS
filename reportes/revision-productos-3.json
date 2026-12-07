@@ -451,7 +451,7 @@
     },
     {
       "id": 239,
-      "shortDesc": "Crema facial con goji, aceites, sábila y ácido hialurónico para hidratar y suavizar la piel. Su ficha declara FPS 45.",
+      "shortDesc": "Crema facial diurna con goji, aceite de argán, sábila y ácido hialurónico para hidratar y suavizar la piel. Su ficha declara FPS 45.",
       "benefits": [
         "Ayuda a mantener la piel hidratada",
         "Aporta una sensación de suavidad",
@@ -791,7 +791,7 @@
     },
     {
       "id": 239,
-      "issue": "Se retiró vitamina E de beneficios porque no figura en ingredientes; FPS 45 se identifica como dato de la ficha, pendiente de respaldo del fabricante."
+      "issue": "Se retiraron vitamina E, avena y aguacate que no figuran en ingredientes según la ficha vigente; se ajustó a uso diurno exclusivo y FPS 45 se mantiene como dato declarado en caja sin certificación ISO."
     },
     {
       "id": 221,

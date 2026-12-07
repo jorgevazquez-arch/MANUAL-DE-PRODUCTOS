@@ -6793,7 +6793,7 @@ window.manualData.padecimientos = [
         "id": 239,
         "serving": "Uso tópico diurno (0.5 a 1.2 g)",
         "usage": "Aplicar ÚNICAMENTE por la mañana en rostro y cuello limpios 15 a 20 min antes de salir (NO usar de noche por sus filtros químicos; evitar en niños y en embarazo/lactancia, y añadir bloqueador amplio espectro FPS 50+ en exposición directa).",
-        "rationale": "Crema con aceite de argán, aguacate, avena, colágeno y ácido hialurónico para suavizar de inmediato la sensación de tirantez facial."
+        "rationale": "Crema diurna con ácido hialurónico, aceite de argán, aloe vera, colágeno, bayas de goji y filtros UV para suavizar la tirantez facial en piel seca."
       },
       {
         "id": 15,
