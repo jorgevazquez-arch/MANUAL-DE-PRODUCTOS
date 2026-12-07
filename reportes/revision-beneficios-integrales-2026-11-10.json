@@ -3017,12 +3017,13 @@
       "id": 100,
       "ingredients": "Hoja de moringa (Moringa oleifera) orgánica en polvo 500 mg por cápsula.",
       "benefits": [
-        "Nutrición densa vegetal: aporta clorofila, polifenoles y aminoácidos que enriquecen la dieta en etapas de alta exigencia o alimentación deficiente.",
-        "Equilibrio glucémico y celular: sus compuestos bioactivos ayudan a mantener niveles estables de glucosa en sangre como parte de un estilo de vida saludable.",
-        "Tratamiento completo para tres meses: presentación de 90 cápsulas de 500 mg que garantiza una toma diaria cómoda, económica y sin sabores amargos."
+        "Nutrición vegetal concentrada: aporta aminoácidos, clorofila y antioxidantes naturales para enriquecer la alimentación en días de desgaste o dieta ligera.",
+        "Apoyo cotidiano a la energía y defensas: acompaña la vitalidad física sin cafeína ni estimulantes nerviosos.",
+        "Acompañamiento metabólico saludable: sus polifenoles ayudan al equilibrio diario de glucosa dentro de hábitos sanos.",
+        "Presentación práctica en cápsulas: 90 cápsulas de 500 mg fáciles de tomar sin el sabor herbal intenso del polvo."
       ],
-      "shortDesc": "Hojas puras de moringa orgánica en cápsulas: superalimento con más de 90 nutrientes para combatir la anemia, multiplicar la energía física y reforzar las defensas.",
-      "benefitSummary": "Moringa orgánica para nutrición celular",
+      "shortDesc": "Hojas puras de moringa orgánica en cápsulas (90 cápsulas de 500 mg). Alimento vegetal tradicional rico en proteínas vegetales, vitaminas, minerales y antioxidantes para personas con desgaste diario, alimentación ligera o en recuperación.",
+      "benefitSummary": "Hojas puras de moringa orgánica para nutrir, apoyar la energía diaria y acompañar las defensas",
       "researchNote": {
         "focus": "Glucosinolatos, quercetina y valor nutritivo de las hojas de Moringa oleifera",
         "text": "Las hojas pulverizadas de Moringa oleifera representan una de las fuentes botánicas más densas en fitonutrientes, concentrando isotiocianatos, ácido clorogénico y flavonoides antioxidantes. En estudios metabólicos, sus extractos han demostrado capacidad para modular enzimas hepáticas implicadas en la gluconeogénesis y mejorar la captación tisular de glucosa. Su contenido de micronutrientes apoya el recambio celular y la reducción de marcadores oxidativos circulantes en adultos con estrés crónico.",
@@ -4083,7 +4084,7 @@
     },
     {
       "id": 139,
-      "ingredients": "Palo azul, cola de caballo, cabellos de elote (estimado 300 mg cada uno), zinc (~10 mg), selenio (~55 µg) por porción.",
+      "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 µg aprox.) por porción.",
       "benefits": [
         "Eliminación de líquidos y ligereza: la cola de caballo y los pelos de elote facilitan la diuresis suave para deshinchar piernas, tobillos y bajo vientre.",
         "Alivio y desinflamación urinaria: el palo azul aporta flavonoides activos que calman de inmediato la irritación, la cistitis y la pesadez al orinar.",
@@ -4388,11 +4389,11 @@
       "id": 150,
       "ingredients": "L-Triptófano (300 mg), azahar (100 mg), teanina (100 mg), vitamina D3 (10 mcg) por cápsula.",
       "benefits": [
-        "Inducción natural al sueño: el triptófano promueve la producción de serotonina y melatonina para quedarse dormido con rapidez sin generar adicción.",
-        "Calma mental con Teanina y Azahar: apagan las ondas de alerta cerebral y disipan la ansiedad acumulada durante el día, ayudando a relajarse y prepararse para dormir plácidamente.",
-        "Relajación muscular nocturna: el magnesio evita contracturas y sacudidas musculares involuntarias al momento de conciliar el descanso."
+        "Transición natural hacia el sueño: los 300 mg de L-triptófano apoyan la producción natural de serotonina y melatonina nocturna sin generar hábito.",
+        "Calma mental con teanina y azahar: ayudan a bajar las revoluciones y disipar la tensión mental del día para relajarse y prepararse para dormir plácidamente.",
+        "Respaldo nocturno complementario con vitamina D3: apoya el bienestar general en el descanso sin provocar pesadez al despertar."
       ],
-      "shortDesc": "Cápsulas que combinan L-Triptófano (200 mg), L-Teanina (100 mg), extracto de flor de azahar y magnesio. La combinación ideal para personas que sufren de insomnio por rumiación mental, despertares frecuentes o que despiertan irritables y sin descanso.",
+      "shortDesc": "Cápsulas nocturnas que combinan L-Triptófano (300 mg), L-Teanina (100 mg), extracto de flor de azahar (100 mg) y vitamina D3. Pensadas para quienes llegan a la cama con la mente acelerada o despiertan a medianoche y buscan un descanso tranquilo.",
       "benefitSummary": "L-Triptófano con L-Teanina y Flor de Azahar para conciliar el sueño rápido, quitar la ansiedad nocturna y despertar de buen humor",
       "researchNote": {
         "focus": "L-triptófano, L-teanina y flor de azahar en la conciliación del sueño y la relajación",
@@ -4830,7 +4831,7 @@
     },
     {
       "id": 167,
-      "ingredients": "Agua, extracto de árnica (Heterotheca inuloides), salicilato de metilo, glucosamina, trietanolamina, ácido esteárico, carbomero, glicerina, monoesterato de sorbitan, aceite mineral, mentol natural, alcohol, parafina, alcohol bencílico, DMDM hidantoína, fenoxietanol, hidroxiacetofenona, color azul CLORURO DE MAGNESIO 250 gr.",
+      "ingredients": "Agua, extracto de árnica (Heterotheca inuloides), salicilato de metilo, glucosamina, trietanolamina, ácido esteárico, carbómero, glicerina, monoestearato de sorbitán, aceite mineral, mentol natural, alcohol, parafina, alcohol bencílico, DMDM hidantoína, fenoxietanol, hidroxiacetofenona, color azul.",
       "benefits": [
         "Efecto frío relajante: el mentol natural proporciona una sensación refrescante inmediata que distrae las terminaciones nerviosas y desvanece la pesadez muscular.",
         "Acción térmica y desinflamatoria local: el salicilato de metilo genera un calor reconfortante que activa el flujo sanguíneo local y afloja articulaciones entumecidas.",
@@ -4915,13 +4916,13 @@
       "id": 170,
       "ingredients": "Eucalipto (Eucalyptus), tejocote (Crataegus mexicana), gordolobo (Verbascum thapsus), tabachín (Caesalpinia pulcherrima), sáuco (Sambucus nigra), propóleo.",
       "benefits": [
-        "Abre las vías respiratorias y despeja el pecho: los vapores aromáticos de eucalipto y saúco calientes aflojan la congestión bronquial y nasal.",
-        "Calma la tos seca y la carraspera: la flor de bugambilia y el gordolobo aportan sustancias emolientes que suavizan la tráquea irritada.",
-        "Favorece la expectoración natural: el fruto de tejocote y el gordolobo ayudan a expulsar flemas acumuladas tras días de resfriado.",
-        "Bebida tibia reconfortante para la noche: ideal para tomar bien caliente con una cucharadita de miel antes de dormir para descansar sin tos."
+        "Abre las vías respiratorias y despeja el pecho: los vapores tibios de eucalipto y saúco ayudan a respirar con mayor alivio.",
+        "Calma la tos seca y la carraspera: el gordolobo y el tabachín suavizan la garganta irritada cuando cuesta hablar o pasar saliva.",
+        "Apoyo para soltar flemas: el fruto de tejocote y el gordolobo ayudan a despejar la congestión tras días de resfriado.",
+        "Confort apícola nocturno con propóleo: ideal para tomar tibia antes de dormir (evitar en alergia a productos de abeja o embarazo)."
       ],
       "benefitSummary": "Té herbal respiratorio en sobres con bugambilia, gordolobo, eucalipto, saúco y tejocote para despejar el pecho",
-      "shortDesc": "Infusión tradicional mexicana en prácticos sobres para preparar caliente. Reúne el quinteto botánico clásico (bugambilia, gordolobo, eucalipto, saúco y fruto de tejocote) para abrir el pecho, calmar la tos y reconfortar la garganta adolorida.",
+      "shortDesc": "Infusión tradicional mexicana en prácticos sobres para preparar caliente. Reúne eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo para abrir el pecho, calmar la tos y reconfortar la garganta irritada.",
       "researchNote": {
         "focus": "Infusión pectoral tradicional de bugambilia, gordolobo, eucalipto y saúco",
         "text": "Herbolaria mexicana para el aparato respiratorio: la bugambilia (Bougainvillea glabra) y el tejocote (Crataegus mexicana) forman parte de la farmacopea tradicional mexicana para el pecho cerrado. En infusión caliente, sus flavonoides y taninos suaves bañan la laringe mientras los vapores de cineol del eucalipto facilitan la expansión alveolar y la ventilación.",
@@ -5365,15 +5366,15 @@
     },
     {
       "id": 187,
-      "ingredients": "Calostro bovino (150 mg), Astrágalo (Astragalus lucidum) (50 mg), Hongo Reishi (Ganoderma lucidum) (50 mg), Alga Espirulina (Spirulina maxima) (30 mg), FO-TI (Polygonum multiflorum) (25 mg).",
+      "ingredients": "Calostro bovino (150 mg), Astrágalo (Astragalus membranaceus) (50 mg), Hongo Reishi (Ganoderma lucidum) (50 mg), Alga Espirulina (Spirulina maxima) (30 mg), Fo-Ti (Polygonum multiflorum) (25 mg).",
       "benefits": [
-        "Regeneración celular con calostro bovino: aporta factores biológicos y anticuerpos que estimulan la reparación de tejidos y blindan el sistema inmune.",
-        "Longevidad y vigor con Fo-Ti y Reishi: adaptógenos tradicionales que combaten el envejecimiento celular, calman la tensión nerviosa y devuelven el vigor al cuerpo.",
-        "Nutrición oxigenante con espirulina: aporta clorofila vegetal, aminoácidos y hierro natural que revitalizan la sangre y combaten el cansancio extremo.",
-        "Resistencia física con astrágalo: fortalece los órganos vitales y acelera la recuperación de personas convalecientes, adultos mayores o pacientes saliendo de cirugías mayores y tratamientos desgastantes como quimioterapia."
+        "Defensas y mucosa intestinal con calostro bovino: aporta inmunoglobulinas y proteínas de soporte para la vitalidad diaria.",
+        "Vigor y descanso frente al desgaste: el hongo reishi y el fo-ti acompañan la resistencia física ante jornadas pesadas.",
+        "Nutrición verde con espirulina: aporta aminoácidos, clorofila y micronutrientes naturales de fácil aprovechamiento.",
+        "Respaldo de astrágalo: apoya las defensas estacionales y la recuperación de adultos tras periodos exigentes (en tratamientos médicos serios, consultar siempre al médico)."
       ],
       "benefitSummary": "Complejo regenerador celular con calostro bovino, reishi, astrágalo, espirulina y fo-ti para vitalidad profunda",
-      "shortDesc": "Cápsulas revitalizantes que combinan calostro bovino rico en inmunoglobulinas con hongo reishi, raíz de astrágalo, espirulina pura y fo-ti. Diseñadas para activar las defensas, regenerar tejidos agotados y acelerar la recuperación física tras cirugías mayores, postoperatorios o tratamientos como quimioterapia y radioterapia.",
+      "shortDesc": "Cápsulas revitalizantes con calostro bovino, hongo reishi, raíz de astrágalo, alga espirulina y fo-ti. Fórmula enfocada en apoyar las defensas, vitalidad y recuperación física de adultos en etapas de desgaste.",
       "researchNote": {
         "focus": "Sinergia de calostro bovino, hongo reishi, espirulina y plantas adaptógenas",
         "text": "Aporte nutricional y celular de la mezcla: el calostro bovino suministra factores de transferencia e inmunoglobulinas que refuerzan la inmunidad mucosal; la espirulina (Spirulina maxima) aporta ficocianina con alto poder antioxidante y hierro bioasimilable; y el hongo Ganoderma lucidum junto con el astrágalo proporcionan polisacáridos que modulan favorablemente las defensas leucocitarias.",
@@ -5497,10 +5498,9 @@
       "id": 192,
       "ingredients": "Vitaminas del complejo B: Clorhidrato de Tiamina (B1) 15 mg, Riboflavina 5' Fosfato (B2) 18 mg, Clorhidrato de Piridoxina (B6) 10 mg, Cianocobalamina (B12) 12 µg, Niacinamida (B3) 20 mg, Ácido Pantoténico (B5) 20 mg, Ácido Fólico 400 µg. Vitaminas antioxidantes: Ácido Ascórbico (C) 50 mg, Alfatocoferol (E) 60 mg, Palmitato de Vitamina A 1000 UI, Colecalciferol (D3) 10 µg. Minerales y otros: Gluconato de Calcio 100 mg, Jalea Real Fresca 5 mg, Inositol 15 mg.",
       "benefits": [
-        "Aporte concentrado de complejo B (B1, B2, B3, B5, B6, B9 y B12): ayuda a aprovechar los alimentos para obtener energía y cuidar los nervios en épocas de desgaste.",
-        "Vitaminas C, E, A y D3 añadidas: suma vitamina C (50 mg), vitamina E (60 mg), vitamina A (1,000 UI) y vitamina D3 (10 mcg = 400 UI) como respaldo diario.",
-        "Complemento de calcio, jalea real e inositol: aporta 100 mg de gluconato de calcio (~9 mg de calcio elemental), 5 mg de jalea real y 15 mg de inositol.",
-        "Formato líquido oral cómodo: se bebe directamente por la boca (adultos 1 ampolleta al día; niños 1 cada tercer día). Nunca inyectar."
+        "Acompaña el rendimiento cerebral y memoria: la combinación sinérgica de ácido glutámico, vitamina B1 y fosfato monosódico apoya el funcionamiento diario del cerebro durante jornadas de estudio y trabajo.",
+        "Energía y metabolismo nervioso: las vitaminas del complejo B (B1, B2, B3, B6 y B12) favorecen la transformación de los alimentos en energía y reducen la sensación de agotamiento.",
+        "Complemento de calcio, jalea real e inositol: aporta 100 mg de gluconato de calcio (aprox. 9 mg de calcio elemental), 5 mg de jalea real y 15 mg de inositol."
       ],
       "benefitSummary": "Ampolletas bebibles orales con complejo B, vitaminas A, C, D3 y E, calcio, jalea real e inositol",
       "shortDesc": "Ampolletas bebibles de uso exclusivamente oral (NO inyectar) con vitaminas del complejo B, vitaminas A, C, D3 y E, gluconato de calcio (100 mg), jalea real e inositol para periodos de agotamiento o dificultad para tragar pastillas.",
@@ -5904,12 +5904,12 @@
       "id": 207,
       "ingredients": "L-Triptófano (295 mg), Rhodiola rosea (200 mg), Melatonina (5 mg).",
       "benefits": [
-        "Inducción rápida al sueño profundo: la melatonina sincroniza el reloj biológico para lograr un sueño pesado en menos de 30 minutos.",
-        "Cero despertares a medianoche: la valeriana y el GABA prolongan las fases de sueño profundo, evitando interrupciones nocturnas.",
-        "Despertar lúcido y descansado: no deja sensación de pesadez ni aturdimiento matutino, permitiendo iniciar el día con la mente fresca."
+        "Conciliación rápida del descanso: los 5 mg de melatonina ayudan a regular el reloj del sueño cuando cuesta conciliarlo.",
+        "Apoyo natural para dormir mejor: los 295 mg de L-triptófano sirven como base para la producción nocturna de melatonina y serotonina.",
+        "Manejo del desgaste por estrés: la Rhodiola rosea acompaña la adaptación ante días intensos; se aconseja tomar solo bajo revisión si se es sensible a adaptógenos nocturnos."
       ],
-      "shortDesc": "Cápsulas de acción nocturna de máxima potencia que reúnen Melatonina, GABA, extracto de Valeriana, Pasiflora y L-Teanina. La solución definitiva para personas con insomnio crónico, dificultad para pegar el ojo o que se despiertan a las 3 de la mañana y ya no pueden dormir.",
-      "benefitSummary": "Fórmula intensiva nocturna con Melatonina, GABA, Valeriana y Pasiflora para insomnio rebelde y despertares nocturnos",
+      "shortDesc": "Cápsulas nocturnas que combinan L-triptófano (295 mg), extracto de Rhodiola rosea (200 mg) y melatonina (5 mg). Diseñadas para ayudar a conciliar el sueño en personas con desajuste de horario o desgaste por estrés (revisar etiqueta física y no combinar con antidepresivos).",
+      "benefitSummary": "Melatonina (5 mg), L-triptófano (295 mg) y Rhodiola rosea (200 mg) para apoyar la conciliación del sueño y el descanso tras días de estrés",
       "researchNote": {
         "focus": "Melatonina, L-triptófano y rhodiola en ritmos circadianos y despertar sin somnolencia",
         "text": "La melatonina exógena sincroniza el núcleo supraquiasmático hipotalámico regulando el ritmo circadiano de sueño-vigilia y reduciendo la latencia de conciliación del sueño. El L-triptófano sostiene la síntesis nocturna de neurotransmisores indólicos, mientras el extracto de Rhodiola rosea modula la respuesta neuroendocrina matutina para evitar el letargo residual.",
@@ -6547,12 +6547,12 @@
       "id": 229,
       "ingredients": "Aceite de Salmón Noruego, Vitamina E, Azúcar, Glucosa, Grenetina, Agua, Ácido Cítrico, Saborizante. Contiene derivados de pescado.",
       "benefits": [
-        "Nutrición cerebral y concentración en clases: el DHA es el bloque constructor del cerebro infantil, apoyando el enfoque y el aprendizaje escolar.",
-        "Desarrollo visual y neuronal: el EPA y las vitaminas C y E protegen los tejidos oculares y cerebrales del desgaste diario.",
-        "Rico sabor frutal sin olor a pescado: deliciosas gomitas masticables que los niños disfrutan tomar a diario sin protestar."
+        "Enfoque y aprendizaje escolar: los ácidos grasos Omega-3 del aceite de salmón nutren las membranas cerebrales en etapa escolar.",
+        "Apoyo visual y antioxidante infantil: el DHA y la vitamina E cuidan los ojos y tejidos del desgaste cotidiano.",
+        "Rico sabor frutal sin olor a pescado: presentación práctica de 120 gomitas masticables fáciles de dar todos los días."
       ],
       "benefitSummary": "Gomitas masticables de Omega 3 infantil con DHA, EPA y vitaminas para atención escolar, memoria y desarrollo cerebral",
-      "shortDesc": "Gomitas sabor frutal con ácidos grasos Omega-3 (DHA y EPA), vitamina C y vitamina E. Especialmente formuladas para niños en etapa escolar: nutren las células cerebrales, mejoran la concentración en clases y apoyan el desarrollo visual y cognitivo.",
+      "shortDesc": "Gomitas sabor frutal con Omega-3 de salmón noruego (EPA y DHA) y vitamina E. Formuladas para niños desde los 6 años para apoyar el enfoque escolar, el aprendizaje y el cuidado visual diario.",
       "researchNote": {
         "focus": "Ácidos grasos omega 3 (DHA/EPA) en el desarrollo neurológico y visual infantil",
         "text": "Por qué el omega 3 es indispensable en la infancia: el ácido docosahexaenoico (DHA) representa más del 30% de los lípidos estructurales de la corteza cerebral y la retina. La suplementación con aceite de salmón en edad escolar apoya la velocidad de procesamiento cognitivo, la atención en el aula y la agudeza visual, con la protección antioxidante de la vitamina E.",
@@ -6934,14 +6934,14 @@
       "id": 243,
       "ingredients": "Agua, Jarabe de Frutas (Fructuosa), Glucosa, Propóleo, Sauco, Gordolobo (Hoja, Flor, Raíz), Cebolla Morada, Equinácea, Limón Deshidratado, Ajo, Eucalipto, Bugambilia Flor, Malva Silvestre, Tomillo Semilla, Romero y Menta.",
       "benefits": [
-        "Poderoso cuarteto antimicrobiano: ajo, cebolla morada, propóleo y equinácea actúan juntos como un potente antibiótico y antiviral natural para frenar el catarro.",
-        "Expectorante profundo de flemas retenidas: el gordolobo (hoja, flor y raíz), saúco y malva silvestre desprenden y fluidifican la mucosidad del pecho.",
-        "Calma los accesos de tos y dolor al tragar: la bugambilia y el tomillo calman los espasmos de tos seca y desinfectan las paredes de la garganta.",
-        "Descongestión inmediata de nariz y pecho: el eucalipto, romero y menta despejan las vías aéreas proporcionando una respiración fresca y ligera.",
-        "Rico sabor a miel y limón: endulzado naturalmente con jarabe de frutas y miel, ideal para tomar solo o añadido a un té caliente."
+        "Apoyo herbal integral en catarros: reúne ajo, cebolla morada, propóleo y equinácea para respaldar el cuidado respiratorio en cambios de clima.",
+        "Ayuda a desprender flemas acumuladas: el gordolobo, el saúco y la malva suavizan y facilitan la expulsión de mucosidad.",
+        "Confort para la tos seca y garganta: la bugambilia y el tomillo ayudan a calmar la carraspera y la molestia al tragar.",
+        "Respiración fresca en pecho y nariz: el eucalipto, romero y menta aportan sensación despejada al respirar.",
+        "Agradable sabor frutal listo para tomar: preparado con jarabe de frutas, útil para tomar directo o mezclado en té tibio."
       ],
-      "benefitSummary": "Jarabe con propóleo, equinácea, cebolla morada, ajo y 9 plantas medicinales para un alivio respiratorio integral",
-      "shortDesc": "La fórmula herbolaria más completa para las vías respiratorias. Reúne ajo, cebolla morada, equinácea, propóleo, gordolobo, tomillo, saúco y malva en base de miel para cortar resfriados, ablandar flemas espesas y desinflamar la garganta.",
+      "benefitSummary": "Jarabe herbolario con 14 extractos de plantas, ajo, cebolla morada y propóleo en base frutal para despejar tos, flemas y garganta",
+      "shortDesc": "Fórmula herbolaria líquida en jarabe de frutas (220 ml) con ajo, cebolla morada, equinácea, propóleo, gordolobo, saúco, eucalipto, tomillo y malva. Pensada para suavizar la garganta irritada, ayudar a aflojar flemas y reconfortar vías respiratorias.",
       "researchNote": {
         "focus": "Fórmula fitoterapéutica integral con 14 activos para afecciones bronquiales y tos",
         "text": "Acción combinada en afecciones respiratorias altas y bajas: esta fórmula combina antimicrobianos directos ricos en alicina y polifenoles (ajo, cebolla morada, propóleo), inmunomoduladores comprobados (equinácea), antiespasmódicos de las vías aéreas (tomillo rico en timol) y emolientes demulcentes (gordolobo y malva silvestre). Esta sinergia ataca simultáneamente la causa infecciosa, la inflamación local y la congestión mucosa.",
@@ -7019,12 +7019,12 @@
       "id": 248,
       "ingredients": "Ácido Glutámico, L-Lisina, Vitaminas B1, B2, B3, B6, B12, Ácido Fólico, Vitamina C, Zinc, Calcio, Omega 3, Sucralosa, gelificantes, sabores (fresa y zarzamora), colorantes.",
       "benefits": [
-        "Crecimiento y defensas fuertes: las vitaminas C, D3 y A blindan el sistema inmune infantil contra resfriados y apoyan huesos densos.",
-        "Energía física y apetito saludable: las vitaminas del complejo B transforman los alimentos en energía activa y previenen el desgano matutino.",
-        "Formato divertido en gomitas: presentación rendidora de 110 ositos masticables de agradable sabor frutal sin conservadores dañinos."
+        "Defensas y nutrición diaria infantil: la vitamina C, el zinc y el calcio acompañan el cuidado inmune y el desarrollo diario en etapa escolar.",
+        "Energía física y rendimiento escolar: el complejo B completo (B1, B2, B3, B6, B12 y ácido fólico), el ácido glutámico, la L-lisina y el omega 3 respaldan el aprendizaje y el ánimo activo.",
+        "Formato práctico en 110 gomitas masticables: sabor frambuesa-fresa sin azúcar añadido (endulzado con sucralosa)."
       ],
       "benefitSummary": "Gomitas multivitamínicas para niños con vitaminas A, C, D, E y Complejo B para defensas, energía y crecimiento",
-      "shortDesc": "Gomitas en forma de ositos con un perfil balanceado de vitaminas A, C, D3, E, ácido fólico y complejo B. Diseñadas para niños con poco apetito, desgaste escolar o bajas defensas, asegurando los micronutrientes indispensables para su crecimiento y vitalidad.",
+      "shortDesc": "Gomitas en forma de ositos con ácido glutámico, L-lisina, zinc, calcio, omega 3, vitamina C y complejo B (sin vitaminas A, D ni E). Diseñadas para niños con poco apetito, desgaste escolar o necesidad de complemento nutricional diario.",
       "researchNote": {
         "focus": "Nutrientes esenciales, minerales y vitaminas B en el crecimiento infantil",
         "text": "Aporte nutricional para el desarrollo escolar: la combinación de ácido glutámico con vitaminas del complejo B interviene en la síntesis de mensajeros nerviosos y en la obtención de energía celular a partir de los alimentos. El zinc y la vitamina C fortalecen la respuesta inmunitaria frente a contagios escolares, mientras el calcio asegura la adecuada mineralización ósea y dental durante etapas de estirón.",
@@ -7396,7 +7396,7 @@
     },
     {
       "id": 262,
-      "ingredients": "Citrato de Calcio (~1500 mg por porción), Concentrado de Proteína de Suero de Leche (WPC), 15 Cepas Probióticas (mezcla patentada de Lactobacillus, Bifidobacterium y Bacillus coagulans), Inulina de Agave, Saborizante natural a fresa, Edulcorante (sin azúcar añadido).",
+      "ingredients": "Citrato de Calcio (aprox. 1,500 mg por porción), Concentrado de Proteína de Suero de Leche (WPC), 15 Cepas Probióticas (mezcla patentada de Lactobacillus, Bifidobacterium y Bacillus coagulans), Inulina de Agave, Saborizante natural a fresa, Edulcorante (sin azúcar añadido).",
       "benefits": [
         "Citrato de calcio de asimilación óptima: aporta aproximadamente 1500 mg de citrato de calcio de fácil aprovechamiento, ideal para personas con bypass, manga gástrica o absorción delicada.",
         "Proteína de suero para masa muscular: la proteína WPC de alto valor biológico nutre la masa magra y evita la pérdida muscular durante dietas o tras cirugías.",

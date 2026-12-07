@@ -2796,18 +2796,19 @@ window.manualData.productos = [
     "id": 100,
     "code": "7503021404565",
     "name": "MORINGA ORGÁNICA",
-    "benefitSummary": "Moringa orgánica para nutrición celular",
+    "benefitSummary": "Hojas puras de moringa orgánica para nutrir, apoyar la energía diaria y acompañar las defensas",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/Productos7_0003s_0002_Presentacion_blanco.webp",
-    "shortDesc": "Hojas puras de moringa orgánica en cápsulas: superalimento con más de 90 nutrientes para combatir la anemia, multiplicar la energía física y reforzar las defensas.",
+    "shortDesc": "Hojas puras de moringa orgánica en cápsulas (90 cápsulas de 500 mg). Alimento vegetal tradicional rico en proteínas vegetales, vitaminas, minerales y antioxidantes para personas con desgaste diario, alimentación ligera o en recuperación.",
     "ingredients": "Hoja de moringa (Moringa oleifera) orgánica en polvo 500 mg por cápsula.",
-    "serving": "1 cápsula (500 mg)",
-    "timing": "Antes de las comidas",
-    "intakeInstructions": "Tomar 3 cápsulas al día (una antes de cada comida).",
+    "serving": "3 cápsulas al día (1 antes de cada comida)",
+    "timing": "Antes de desayuno, comida y cena",
+    "intakeInstructions": "Tomar 3 cápsulas al día, una antes de cada comida con un vaso de agua. Si hay gastritis o sensibilidad digestiva, tomar junto con alimentos.",
     "benefits": [
-      "Nutrición densa vegetal: aporta clorofila, polifenoles y aminoácidos que enriquecen la dieta en etapas de alta exigencia o alimentación deficiente.",
-      "Equilibrio glucémico y celular: sus compuestos bioactivos ayudan a mantener niveles estables de glucosa en sangre como parte de un estilo de vida saludable.",
-      "Tratamiento completo para tres meses: presentación de 90 cápsulas de 500 mg que garantiza una toma diaria cómoda, económica y sin sabores amargos."
+      "Nutrición vegetal concentrada: aporta aminoácidos, clorofila y antioxidantes naturales para enriquecer la alimentación en días de desgaste o dieta ligera.",
+      "Apoyo cotidiano a la energía y defensas: acompaña la vitalidad física sin cafeína ni estimulantes nerviosos.",
+      "Acompañamiento metabólico saludable: sus polifenoles ayudan al equilibrio diario de glucosa dentro de hábitos sanos.",
+      "Presentación práctica en cápsulas: 90 cápsulas de 500 mg fáciles de tomar sin el sabor herbal intenso del polvo."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. Personas con alergia, trastornos de la tiroides o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud.",
     "foodInteractions": "Consumir junto con el desayuno o la comida principal acompañado de líquidos; la ingesta con alimentos previene posibles molestias gástricas leves.",
@@ -3250,7 +3251,7 @@ window.manualData.productos = [
     "ingredients": "Neem (750 mg), nopal (600 mg), ácido alfa lipoico (150 mg) por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Tomar 3 cápsulas al día con alimentos.",
+    "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. Confirmar en el frasco físico el total de cápsulas por envase antes de indicar duración.",
     "benefits": [
       "Absorción lenta de carbohidratos: el nopal aporta fibra soluble y mucílagos que retardan la absorción intestinal de azúcares y grasas después de comer.",
       "Depuración botánica con neem: el neem (Azadirachta indica) es apreciado en la herbolaria tradicional por sus propiedades purificantes y reguladoras de la glucosa.",
@@ -3260,7 +3261,7 @@ window.manualData.productos = [
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, enfermedad renal o hepática grave, o bajo tratamiento con antidiabéticos, antihipertensivos o anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar justo antes o durante las comidas principales ricas en carbohidratos para moderar picos de glucosa y proteger la mucosa gástrica del sabor amargo del neem.",
     "interactions": "Contiene tres potentes reguladores glucémicos naturales (neem, nopal y ácido alfa lipoico); si se combina con medicamentos antidiabéticos (metformina, sulfonilureas, insulina), puede causar hipoglucemia severa. Requiere supervisión médica estrecha y ajuste de dosis. Espaciar al menos 2 horas de otros fármacos.",
-    "packageContent": "9 cápsulas"
+    "packageContent": "9 cápsulas (confirmar en envase físico si corresponde a 90 cápsulas)"
   },
   {
     "id": 119,
@@ -3792,7 +3793,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/rinichi.jpg",
     "shortDesc": "Palo azul, cola de caballo y pelos de elote con zinc y selenio para drenar líquidos retenidos, limpiar arenillas en riñones y calmar el ardor urinario.",
-    "ingredients": "Palo azul, cola de caballo, cabellos de elote (estimado 300 mg cada uno), zinc (~10 mg), selenio (~55 µg) por porción.",
+    "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 µg aprox.) por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. Mantener hidratación adecuada.",
@@ -4134,7 +4135,7 @@ window.manualData.productos = [
     "benefitSummary": "L-Triptófano con L-Teanina y Flor de Azahar para conciliar el sueño rápido, quitar la ansiedad nocturna y despertar de buen humor",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/TRIPTOFANO1.jpg",
-    "shortDesc": "Cápsulas que combinan L-Triptófano (200 mg), L-Teanina (100 mg), extracto de flor de azahar y magnesio. La combinación ideal para personas que sufren de insomnio por rumiación mental, despertares frecuentes o que despiertan irritables y sin descanso.",
+    "shortDesc": "Cápsulas nocturnas que combinan L-Triptófano (300 mg), L-Teanina (100 mg), extracto de flor de azahar (100 mg) y vitamina D3. Pensadas para quienes llegan a la cama con la mente acelerada o despiertan a medianoche y buscan un descanso tranquilo.",
     "researchNote": {
       "focus": "Relajación y transición al descanso",
       "sources": [
@@ -4157,9 +4158,9 @@ window.manualData.productos = [
     "timing": "Antes de dormir o con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente antes de dormir.",
     "benefits": [
-      "Inducción natural al sueño: el triptófano promueve la producción de serotonina y melatonina para quedarse dormido con rapidez sin generar adicción.",
-      "Calma mental con Teanina y Azahar: apagan las ondas de alerta cerebral y disipan la ansiedad acumulada durante el día, ayudando a relajarse y prepararse para dormir plácidamente.",
-      "Relajación muscular nocturna: el magnesio evita contracturas y sacudidas musculares involuntarias al momento de conciliar el descanso."
+      "Transición natural hacia el sueño: los 300 mg de L-triptófano apoyan la producción natural de serotonina y melatonina nocturna sin generar hábito.",
+      "Calma mental con teanina y azahar: ayudan a bajar las revoluciones y disipar la tensión mental del día para relajarse y prepararse para dormir plácidamente.",
+      "Respaldo nocturno complementario con vitamina D3: apoya el bienestar general en el descanso sin provocar pesadez al despertar."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, trastornos hepáticos o bajo tratamiento con antidepresivos de prescripción médica, ansiolíticos, hipnóticos o anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar preferentemente 30 a 60 minutos antes de dormir con agua o un refrigerio ligero a base de carbohidratos (como fruta o galleta) que favorece el paso del triptófano al cerebro; evitar cenas con exceso de proteínas puras que compiten por su absorción.",
@@ -4617,7 +4618,7 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/FIX-UZEN-scaled.png",
     "shortDesc": "Gel tópico de 240 g con árnica concentrada, sulfato de glucosamina, mentol natural y salicilato de metilo. Brinda un alivio frío-calor instantáneo sobre rodillas inflamadas, contracturas de cuello, dolor lumbar y articulaciones rígidas.",
-    "ingredients": "Agua, extracto de árnica (Heterotheca inuloides), salicilato de metilo, glucosamina, trietanolamina, ácido esteárico, carbomero, glicerina, monoesterato de sorbitan, aceite mineral, mentol natural, alcohol, parafina, alcohol bencílico, DMDM hidantoína, fenoxietanol, hidroxiacetofenona, color azul CLORURO DE MAGNESIO 250 gr.",
+    "ingredients": "Agua, extracto de árnica (Heterotheca inuloides), salicilato de metilo, glucosamina, trietanolamina, ácido esteárico, carbómero, glicerina, monoestearato de sorbitán, aceite mineral, mentol natural, alcohol, parafina, alcohol bencílico, DMDM hidantoína, fenoxietanol, hidroxiacetofenona, color azul.",
     "serving": "Aplicación tópica según necesidad",
     "timing": "Según necesidad, 2-3 veces al día",
     "intakeInstructions": "Aplicar una cantidad suficiente de gel sobre la zona afectada. Masajear suavemente hasta que se absorba completamente. Repetir 2-3 veces al día según sea necesario. Lavar las manos después de cada aplicación. Uso exclusivamente tópico, no ingerir.",
@@ -4705,16 +4706,16 @@ window.manualData.productos = [
     "benefitSummary": "Té herbal respiratorio en sobres con bugambilia, gordolobo, eucalipto, saúco y tejocote para despejar el pecho",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/TE-ABANGREEN-scaled.png",
-    "shortDesc": "Infusión tradicional mexicana en prácticos sobres para preparar caliente. Reúne el quinteto botánico clásico (bugambilia, gordolobo, eucalipto, saúco y fruto de tejocote) para abrir el pecho, calmar la tos y reconfortar la garganta adolorida.",
+    "shortDesc": "Infusión tradicional mexicana en prácticos sobres para preparar caliente. Reúne eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo para abrir el pecho, calmar la tos y reconfortar la garganta irritada.",
     "ingredients": "Eucalipto (Eucalyptus), tejocote (Crataegus mexicana), gordolobo (Verbascum thapsus), tabachín (Caesalpinia pulcherrima), sáuco (Sambucus nigra), propóleo.",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
     "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
-      "Abre las vías respiratorias y despeja el pecho: los vapores aromáticos de eucalipto y saúco calientes aflojan la congestión bronquial y nasal.",
-      "Calma la tos seca y la carraspera: la flor de bugambilia y el gordolobo aportan sustancias emolientes que suavizan la tráquea irritada.",
-      "Favorece la expectoración natural: el fruto de tejocote y el gordolobo ayudan a expulsar flemas acumuladas tras días de resfriado.",
-      "Bebida tibia reconfortante para la noche: ideal para tomar bien caliente con una cucharadita de miel antes de dormir para descansar sin tos."
+      "Abre las vías respiratorias y despeja el pecho: los vapores tibios de eucalipto y saúco ayudan a respirar con mayor alivio.",
+      "Calma la tos seca y la carraspera: el gordolobo y el tabachín suavizan la garganta irritada cuando cuesta hablar o pasar saliva.",
+      "Apoyo para soltar flemas: el fruto de tejocote y el gordolobo ayudan a despejar la congestión tras días de resfriado.",
+      "Confort apícola nocturno con propóleo: ideal para tomar tibia antes de dormir (evitar en alergia a productos de abeja o embarazo)."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Personas con alergia a productos apícolas (propóleo) deben evitar su consumo.",
     "foodInteractions": "Tomar caliente o tibio después de las comidas o por la tarde/noche para descongestionar las vías respiratorias; no requiere precauciones dietéticas especiales.",
@@ -5237,16 +5238,16 @@ window.manualData.productos = [
     "benefitSummary": "Complejo regenerador celular con calostro bovino, reishi, astrágalo, espirulina y fo-ti para vitalidad profunda",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/CELULAS-MADRE.png",
-    "shortDesc": "Cápsulas revitalizantes que combinan calostro bovino rico en inmunoglobulinas con hongo reishi, raíz de astrágalo, espirulina pura y fo-ti. Diseñadas para activar las defensas, regenerar tejidos agotados y acelerar la recuperación física tras cirugías mayores, postoperatorios o tratamientos como quimioterapia y radioterapia.",
-    "ingredients": "Calostro bovino (150 mg), Astrágalo (Astragalus lucidum) (50 mg), Hongo Reishi (Ganoderma lucidum) (50 mg), Alga Espirulina (Spirulina maxima) (30 mg), FO-TI (Polygonum multiflorum) (25 mg).",
+    "shortDesc": "Cápsulas revitalizantes con calostro bovino, hongo reishi, raíz de astrágalo, alga espirulina y fo-ti. Fórmula enfocada en apoyar las defensas, vitalidad y recuperación física de adultos en etapas de desgaste.",
+    "ingredients": "Calostro bovino (150 mg), Astrágalo (Astragalus membranaceus) (50 mg), Hongo Reishi (Ganoderma lucidum) (50 mg), Alga Espirulina (Spirulina maxima) (30 mg), Fo-Ti (Polygonum multiflorum) (25 mg).",
     "serving": "1 cápsula al día",
     "timing": "Con alimentos",
     "intakeInstructions": "Adultos y niños mayores de 12 años: Tomar 1 cápsula de Células Madre al día, con alimentos. No exceder la dosis diaria recomendada.",
     "benefits": [
-      "Regeneración celular con calostro bovino: aporta factores biológicos y anticuerpos que estimulan la reparación de tejidos y blindan el sistema inmune.",
-      "Longevidad y vigor con Fo-Ti y Reishi: adaptógenos tradicionales que combaten el envejecimiento celular, calman la tensión nerviosa y devuelven el vigor al cuerpo.",
-      "Nutrición oxigenante con espirulina: aporta clorofila vegetal, aminoácidos y hierro natural que revitalizan la sangre y combaten el cansancio extremo.",
-      "Resistencia física con astrágalo: fortalece los órganos vitales y acelera la recuperación de personas convalecientes, adultos mayores o pacientes saliendo de cirugías mayores y tratamientos desgastantes como quimioterapia."
+      "Defensas y mucosa intestinal con calostro bovino: aporta inmunoglobulinas y proteínas de soporte para la vitalidad diaria.",
+      "Vigor y descanso frente al desgaste: el hongo reishi y el fo-ti acompañan la resistencia física ante jornadas pesadas.",
+      "Nutrición verde con espirulina: aporta aminoácidos, clorofila y micronutrientes naturales de fácil aprovechamiento.",
+      "Respaldo de astrágalo: apoya las defensas estacionales y la recuperación de adultos tras periodos exigentes (en tratamientos médicos serios, consultar siempre al médico)."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 12 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes (especialmente derivados lácteos y hongos).",
     "foodInteractions": "Tomar por la mañana con el desayuno y abundante agua para facilitar la hidratación y digestión de las microalgas ricas en clorofila y oligoelementos.",
@@ -5414,10 +5415,9 @@ window.manualData.productos = [
     "timing": "Oral, directamente",
     "intakeInstructions": "Ingerir directamente el contenido de la ampolleta. EN NINGÚN CASO DEBERÁ INYECTARSE.",
     "benefits": [
-      "Aporte concentrado de complejo B (B1, B2, B3, B5, B6, B9 y B12): ayuda a aprovechar los alimentos para obtener energía y cuidar los nervios en épocas de desgaste.",
-      "Vitaminas C, E, A y D3 añadidas: suma vitamina C (50 mg), vitamina E (60 mg), vitamina A (1,000 UI) y vitamina D3 (10 mcg = 400 UI) como respaldo diario.",
-      "Complemento de calcio, jalea real e inositol: aporta 100 mg de gluconato de calcio (~9 mg de calcio elemental), 5 mg de jalea real y 15 mg de inositol.",
-      "Formato líquido oral cómodo: se bebe directamente por la boca (adultos 1 ampolleta al día; niños 1 cada tercer día). Nunca inyectar."
+      "Acompaña el rendimiento cerebral y memoria: la combinación sinérgica de ácido glutámico, vitamina B1 y fosfato monosódico apoya el funcionamiento diario del cerebro durante jornadas de estudio y trabajo.",
+      "Energía y metabolismo nervioso: las vitaminas del complejo B (B1, B2, B3, B6 y B12) favorecen la transformación de los alimentos en energía y reducen la sensación de agotamiento.",
+      "Complemento de calcio, jalea real e inositol: aporta 100 mg de gluconato de calcio (aprox. 9 mg de calcio elemental), 5 mg de jalea real y 15 mg de inositol."
     ],
     "contraindications": "Contraindicado en personas con hipersensibilidad a las vitaminas del complejo B o alergia a productos apícolas (jalea real). Consultar con el médico durante el embarazo, lactancia o en menores de edad antes de su administración. No inyectar, uso exclusivo por vía oral.",
     "foodInteractions": "Tomar el contenido de la ampolleta por vía oral durante el desayuno o la comida principal; la presencia de alimentos con algo de grasa optimiza la absorción de las vitaminas A, D3 y E, y previene náuseas por las vitaminas del complejo B.",
@@ -5817,10 +5817,10 @@ window.manualData.productos = [
     "id": 207,
     "code": "7503021404916",
     "name": "2MR",
-    "benefitSummary": "Fórmula intensiva nocturna con Melatonina, GABA, Valeriana y Pasiflora para insomnio rebelde y despertares nocturnos",
+    "benefitSummary": "Melatonina (5 mg), L-triptófano (295 mg) y Rhodiola rosea (200 mg) para apoyar la conciliación del sueño y el descanso tras días de estrés",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/2MR.png",
-    "shortDesc": "Cápsulas de acción nocturna de máxima potencia que reúnen Melatonina, GABA, extracto de Valeriana, Pasiflora y L-Teanina. La solución definitiva para personas con insomnio crónico, dificultad para pegar el ojo o que se despiertan a las 3 de la mañana y ya no pueden dormir.",
+    "shortDesc": "Cápsulas nocturnas que combinan L-triptófano (295 mg), extracto de Rhodiola rosea (200 mg) y melatonina (5 mg). Diseñadas para ayudar a conciliar el sueño en personas con desajuste de horario o desgaste por estrés (revisar etiqueta física y no combinar con antidepresivos).",
     "researchNote": {
       "focus": "Conciliación del sueño y rutina de descanso nocturno",
       "sources": [
@@ -5843,9 +5843,9 @@ window.manualData.productos = [
     "timing": "Por la noche después de cenar",
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente por la noche después de cenar, o según indicación de un especialista.",
     "benefits": [
-      "Inducción rápida al sueño profundo: la melatonina sincroniza el reloj biológico para lograr un sueño pesado en menos de 30 minutos.",
-      "Cero despertares a medianoche: la valeriana y el GABA prolongan las fases de sueño profundo, evitando interrupciones nocturnas.",
-      "Despertar lúcido y descansado: no deja sensación de pesadez ni aturdimiento matutino, permitiendo iniciar el día con la mente fresca."
+      "Conciliación rápida del descanso: los 5 mg de melatonina ayudan a regular el reloj del sueño cuando cuesta conciliarlo.",
+      "Apoyo natural para dormir mejor: los 295 mg de L-triptófano sirven como base para la producción nocturna de melatonina y serotonina.",
+      "Manejo del desgaste por estrés: la Rhodiola rosea acompaña la adaptación ante días intensos; se aconseja tomar solo bajo revisión si se es sensible a adaptógenos nocturnos."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda en menores de 18 años.",
     "foodInteractions": "Tomar con una cena ligera o 30 a 60 minutos antes de ir a dormir acompañado de medio vaso de agua; evitar el consumo simultáneo de alcohol, cafeína o estimulantes.",
@@ -6505,15 +6505,15 @@ window.manualData.productos = [
     "benefitSummary": "Gomitas masticables de Omega 3 infantil con DHA, EPA y vitaminas para atención escolar, memoria y desarrollo cerebral",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/OMEGA-KIDS.avif",
-    "shortDesc": "Gomitas sabor frutal con ácidos grasos Omega-3 (DHA y EPA), vitamina C y vitamina E. Especialmente formuladas para niños en etapa escolar: nutren las células cerebrales, mejoran la concentración en clases y apoyan el desarrollo visual y cognitivo.",
+    "shortDesc": "Gomitas sabor frutal con Omega-3 de salmón noruego (EPA y DHA) y vitamina E. Formuladas para niños desde los 6 años para apoyar el enfoque escolar, el aprendizaje y el cuidado visual diario.",
     "ingredients": "Aceite de Salmón Noruego, Vitamina E, Azúcar, Glucosa, Grenetina, Agua, Ácido Cítrico, Saborizante. Contiene derivados de pescado.",
     "serving": "4 gomitas al día (8 g)",
     "timing": "Después de los alimentos, preferentemente por la mañana",
     "intakeInstructions": "Ingerir 4 gomitas una vez al día, después de los alimentos, de preferencia por la mañana. Masticar bien antes de tragar. Recomendado a partir de 6 años.",
     "benefits": [
-      "Nutrición cerebral y concentración en clases: el DHA es el bloque constructor del cerebro infantil, apoyando el enfoque y el aprendizaje escolar.",
-      "Desarrollo visual y neuronal: el EPA y las vitaminas C y E protegen los tejidos oculares y cerebrales del desgaste diario.",
-      "Rico sabor frutal sin olor a pescado: deliciosas gomitas masticables que los niños disfrutan tomar a diario sin protestar."
+      "Enfoque y aprendizaje escolar: los ácidos grasos Omega-3 del aceite de salmón nutren las membranas cerebrales en etapa escolar.",
+      "Apoyo visual y antioxidante infantil: el DHA y la vitamina E cuidan los ojos y tejidos del desgaste cotidiano.",
+      "Rico sabor frutal sin olor a pescado: presentación práctica de 120 gomitas masticables fáciles de dar todos los días."
     ],
     "contraindications": "Contiene derivados de pescado. Contraindicado en personas con alergia confirmada al pescado o mariscos. Contiene un desecante no ingerible dentro del envase; mantener fuera del alcance de los niños.",
     "foodInteractions": "Tomar siempre acompañado de alimentos (desayuno o comida) para asegurar una absorción óptima de los ácidos grasos omega-3 y evitar el retrogusto o malestar digestivo.",
@@ -6917,20 +6917,20 @@ window.manualData.productos = [
     "id": 243,
     "code": "7506022802583",
     "name": "PULMOBRON MIEL",
-    "benefitSummary": "Jarabe con propóleo, equinácea, cebolla morada, ajo y 9 plantas medicinales para un alivio respiratorio integral",
+    "benefitSummary": "Jarabe herbolario con 14 extractos de plantas, ajo, cebolla morada y propóleo en base frutal para despejar tos, flemas y garganta",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/PULMOBRON.webp",
-    "shortDesc": "La fórmula herbolaria más completa para las vías respiratorias. Reúne ajo, cebolla morada, equinácea, propóleo, gordolobo, tomillo, saúco y malva en base de miel para cortar resfriados, ablandar flemas espesas y desinflamar la garganta.",
+    "shortDesc": "Fórmula herbolaria líquida en jarabe de frutas (220 ml) con ajo, cebolla morada, equinácea, propóleo, gordolobo, saúco, eucalipto, tomillo y malva. Pensada para suavizar la garganta irritada, ayudar a aflojar flemas y reconfortar vías respiratorias.",
     "ingredients": "Agua, Jarabe de Frutas (Fructuosa), Glucosa, Propóleo, Sauco, Gordolobo (Hoja, Flor, Raíz), Cebolla Morada, Equinácea, Limón Deshidratado, Ajo, Eucalipto, Bugambilia Flor, Malva Silvestre, Tomillo Semilla, Romero y Menta.",
     "serving": "Adultos: 1 cucharada sopera (10 ml). Niños: 1 cucharadita cafetera (5 ml).",
     "timing": "Cualquier momento del día",
     "intakeInstructions": "Adultos: Tomar 1 cucharada sopera (10 ml) como suplemento alimenticio. Niños: Tomar 1 cucharadita cafetera (5 ml). Puede tomarse con té de preferencia.",
     "benefits": [
-      "Poderoso cuarteto antimicrobiano: ajo, cebolla morada, propóleo y equinácea actúan juntos como un potente antibiótico y antiviral natural para frenar el catarro.",
-      "Expectorante profundo de flemas retenidas: el gordolobo (hoja, flor y raíz), saúco y malva silvestre desprenden y fluidifican la mucosidad del pecho.",
-      "Calma los accesos de tos y dolor al tragar: la bugambilia y el tomillo calman los espasmos de tos seca y desinfectan las paredes de la garganta.",
-      "Descongestión inmediata de nariz y pecho: el eucalipto, romero y menta despejan las vías aéreas proporcionando una respiración fresca y ligera.",
-      "Rico sabor a miel y limón: endulzado naturalmente con jarabe de frutas y miel, ideal para tomar solo o añadido a un té caliente."
+      "Apoyo herbal integral en catarros: reúne ajo, cebolla morada, propóleo y equinácea para respaldar el cuidado respiratorio en cambios de clima.",
+      "Ayuda a desprender flemas acumuladas: el gordolobo, el saúco y la malva suavizan y facilitan la expulsión de mucosidad.",
+      "Confort para la tos seca y garganta: la bugambilia y el tomillo ayudan a calmar la carraspera y la molestia al tragar.",
+      "Respiración fresca en pecho y nariz: el eucalipto, romero y menta aportan sensación despejada al respirar.",
+      "Agradable sabor frutal listo para tomar: preparado con jarabe de frutas, útil para tomar directo o mezclado en té tibio."
     ],
     "contraindications": "No consumir en menores de 3 años ni en mujeres embarazadas. Puede cristalizarse; calentar al baño maría para recuperar su estado original.",
     "foodInteractions": "Tomar con o después de los alimentos, o disuelto en una taza de té tibio para fluidificar flemas y calmar la garganta; evitar tomar inmediatamente antes de recostarse si padece reflujo gastroesofágico.",
@@ -7022,15 +7022,15 @@ window.manualData.productos = [
     "benefitSummary": "Gomitas multivitamínicas para niños con vitaminas A, C, D, E y Complejo B para defensas, energía y crecimiento",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/FORTI-Q-OSITOS-.webp",
-    "shortDesc": "Gomitas en forma de ositos con un perfil balanceado de vitaminas A, C, D3, E, ácido fólico y complejo B. Diseñadas para niños con poco apetito, desgaste escolar o bajas defensas, asegurando los micronutrientes indispensables para su crecimiento y vitalidad.",
+    "shortDesc": "Gomitas en forma de ositos con ácido glutámico, L-lisina, zinc, calcio, omega 3, vitamina C y complejo B (sin vitaminas A, D ni E). Diseñadas para niños con poco apetito, desgaste escolar o necesidad de complemento nutricional diario.",
     "ingredients": "Ácido Glutámico, L-Lisina, Vitaminas B1, B2, B3, B6, B12, Ácido Fólico, Vitamina C, Zinc, Calcio, Omega 3, Sucralosa, gelificantes, sabores (fresa y zarzamora), colorantes.",
     "serving": "2 gomitas al día",
     "timing": "Preferentemente con el desayuno o el almuerzo",
     "intakeInstructions": "Masticar completamente cada gomita antes de tragar. No tragar enteras para evitar riesgos de atragantamiento en infantes.",
     "benefits": [
-      "Crecimiento y defensas fuertes: las vitaminas C, D3 y A blindan el sistema inmune infantil contra resfriados y apoyan huesos densos.",
-      "Energía física y apetito saludable: las vitaminas del complejo B transforman los alimentos en energía activa y previenen el desgano matutino.",
-      "Formato divertido en gomitas: presentación rendidora de 110 ositos masticables de agradable sabor frutal sin conservadores dañinos."
+      "Defensas y nutrición diaria infantil: la vitamina C, el zinc y el calcio acompañan el cuidado inmune y el desarrollo diario en etapa escolar.",
+      "Energía física y rendimiento escolar: el complejo B completo (B1, B2, B3, B6, B12 y ácido fólico), el ácido glutámico, la L-lisina y el omega 3 respaldan el aprendizaje y el ánimo activo.",
+      "Formato práctico en 110 gomitas masticables: sabor frambuesa-fresa sin azúcar añadido (endulzado con sucralosa)."
     ],
     "contraindications": "No administrar a niños menores de 3 años sin supervisión médica. Contraindicado en caso de alergia a alguno de los componentes. Precaución en fenilcetonuria. Supervisar el masticado completo para evitar atragantamiento.",
     "foodInteractions": "Ofrecer con el desayuno o la comida; masticar completamente antes de tragar. No consumir inmediatamente antes de cepillarse los dientes para proteger el esmalte dental.",
@@ -7438,7 +7438,7 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/11/BARIA-SURE.webp",
     "shortDesc": "Fórmula de alta gama diseñada para personas con cirugía bariátrica (bypass o manga gástrica), osteoporosis o mala absorción digestiva. Aporta 1,500 mg de citrato de calcio de asimilación óptima, proteína de suero para evitar pérdida de masa muscular y 15 cepas probióticas que regeneran la flora intestinal.",
-    "ingredients": "Citrato de Calcio (~1500 mg por porción), Concentrado de Proteína de Suero de Leche (WPC), 15 Cepas Probióticas (mezcla patentada de Lactobacillus, Bifidobacterium y Bacillus coagulans), Inulina de Agave, Saborizante natural a fresa, Edulcorante (sin azúcar añadido).",
+    "ingredients": "Citrato de Calcio (aprox. 1,500 mg por porción), Concentrado de Proteína de Suero de Leche (WPC), 15 Cepas Probióticas (mezcla patentada de Lactobacillus, Bifidobacterium y Bacillus coagulans), Inulina de Agave, Saborizante natural a fresa, Edulcorante (sin azúcar añadido).",
     "serving": "15 g (aproximadamente 2 cucharadas dosificadoras) al día",
     "timing": "Puede tomarse con o sin alimentos. Se sugiere con alimentos ligeros por la mañana o media tarde.",
     "intakeInstructions": "Disolver 15 g en 240-250 ml de agua purificada o leche (animal o vegetal). Mezclar vigorosamente hasta homogeneizar. No mezclar en líquidos calientes.",
@@ -7462,17 +7462,17 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/PLATA-COLOIDAL.webp",
     "shortDesc": "Solución líquida de plata coloidal al 10 ppm para limpieza y cuidado de la piel. Por precaución de salud se debe evitar su consumo por vía oral.",
     "ingredients": "Plata elemental (Ag⁰ + Ag⁺) en suspensión coloidal (10 ppm), Agua purificada.",
-    "serving": "Adultos: ½ a 1 cucharadita (2.5-5 ml) de 1 a 2 veces al día. Niños: ¼ a ½ cucharadita (1.25-2.5 ml) de 1 a 2 veces al día.",
-    "timing": "En ayunas (30 min antes o 2 h después de alimentos)",
-    "intakeInstructions": "Mantener bajo la lengua 30-60 segundos antes de tragar (vía sublingual). No usar utensilios metálicos; emplear plástico, vidrio o cerámica.",
+    "serving": "Uso externo únicamente (aspersión local en piel o enjuague bucal sin tragar)",
+    "timing": "1 a 2 veces al día sobre zona limpia (NO ingerir)",
+    "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO; NO INGERIR. En piel intacta: rociar directo o aplicar con gasa estéril limpia sobre raspones leves y dejar secar al aire. En higiene bucal o encías: hacer buches de 20 a 30 segundos y ESCUPIR por completo sin tragar. Nunca administrar por vía oral ni usar en niños pequeños, embarazo o lactancia.",
     "benefits": [
       "Aporta plata elemental purificada en suspensión acuosa para aplicaciones externas y de superficie.",
       "Ayuda en la higiene y limpieza de zonas cutáneas que requieren cuidado localizado.",
       "Por recomendaciones sanitarias se debe evitar su consumo por vía oral y no utilizarse como remedio ingerido."
     ],
-    "contraindications": "No consumir de forma continua o vitalicia (riesgo de argiria). Contraindicado en embarazo, lactancia, insuficiencia renal o hepática, e hipersensibilidad a la plata.",
-    "foodInteractions": "Tomar diluida en agua alejada de los alimentos (al menos 30 minutos antes o 2 horas después de comer) para no interferir con la microbiota intestinal normal.",
-    "interactions": "Puede reducir de forma significativa la absorción y efectividad de antibióticos (como quinolonas y tetraciclinas), levotiroxina para la tiroides y penicilamina; separar al menos 4 horas de cualquier medicamento prescrito y consultar al médico.",
+    "contraindications": "Uso externo únicamente; prohibida la ingestión oral continua por riesgo de acumulación (argiria). No usar en embarazo, lactancia ni niños pequeños, ni aplicar dentro de heridas profundas o quemaduras graves sin indicación médica.",
+    "foodInteractions": "Producto de uso tópico y enjuague externo sin tragar; no interactúa con alimentos.",
+    "interactions": "No usar en ojos ni heridas abiertas profundas sin supervisión médica; evitar su uso por vía oral junto con antibióticos, levotiroxina o cualquier medicamento prescrito.",
     "packageContent": "500 ml"
   },
   {

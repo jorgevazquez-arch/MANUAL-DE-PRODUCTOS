@@ -68,7 +68,7 @@
         64: "Fitmingo Vainilla (510 g): proteína vegetal integral para mujeres que buscan mucho más que un suplemento deportivo tradicional. Su aporte de myo-inositol, D-chiro inositol, ácido hialurónico y zinc la convierte en la opción predilecta para clientes con desajustes hormonales (como ovario poliquístico), acné o que buscan tonificar sin lácteos. Se distingue de las proteínas veganas convencionales por su enfoque estético y de salud hormonal.",
         66: "Flor-Essence (500 ml): fórmula líquida tradicional de 8 plantas depurativas (bardana, acedera, olmo, cardo santo); tomar a sorbos en agua tibia para desintoxicación profunda y drenaje celular.",
         67: "Fungone (60 cápsulas): complejo de 7 hongos adaptógenos (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Turkey Tail y Melena de León); el blindaje con beta-glucanos para elevar defensas y vitalidad física.",
-        68: "GABA con Complejo B y Minerales (60 cápsulas): fórmula relajante que combina 1200 mg de GABA con zinc, selenio y vitaminas B5 y B12 para aquietar la mente sobrecargada. Recomendado para personas con estrés continuo, nerviosismo o pensamientos acelerados que impiden conciliar el sueño. Aporta serenidad sin provocar somnolencia pesada ni embotamiento al despertar.",
+        68: "GABA con Complejo B y Minerales (30 cápsulas): fórmula relajante que combina 1200 mg de GABA con zinc, selenio y vitaminas B5 y B12 para aquietar la mente sobrecargada. Recomendado para personas con estrés continuo, nerviosismo o pensamientos acelerados que impiden conciliar el sueño. Aporta serenidad sin provocar somnolencia pesada ni embotamiento al despertar.",
         69: "Gentilax (50 tabletas): laxante estimulante clásico en tabletas (60 mg); tomar 1 a 2 tabletas antes de acostarse para aliviar estreñimiento ocasional de 2 a 3 días. Uso de rescate puntual (no continuo).",
         70: "Ajo, ginkgo, lecitina de soya, vitamina C y resveratrol. Enfoque cognitivo, circulatorio y antioxidante. Porción de 3 cápsulas; 30 porciones por envase y 30 días de rendimiento con una porción diaria.",
         71: "Glutamine Fear (300 g): 100% L-glutamina pura micronizada con 60 servicios de 5 g. Esencial para atletas que entrenan a diario con gran volumen o cargas pesadas y terminan con dolores musculares prolongados o bajas defensas. También es muy solicitada por clientes que sufren de permeabilidad intestinal o gastritis. Se combina perfectamente en el batido post-entreno junto con proteína de suero o creatina.",
@@ -88,7 +88,7 @@
         85: "Zinc L-carnosina (50 mg, aporta 15 mg de zinc) con jengibre e inulina. El suplemento clínico ideal para proteger y cicatrizar la mucosa gástrica en gastritis crónica o estómago muy sensible.",
         86: "Leucaps: suplemento especializado para el cuidado de los ojos y la vista cansada. Aporta luteína y zeaxantina puras de extracto de cempasúchil para proteger la mácula contra el desgaste de pantallas de computadora o celular. Muy recomendado para estudiantes, oficinistas y adultos mayores que sienten ardor ocular o vista borrosa al final del día.",
         87: "L-TIROSINA (60 cápsulas): aminoácido clave para mantener el estado de alerta, la memoria de trabajo y el buen ánimo en temporadas de alta exigencia mental o laboral. Reforzado con arándano azul antioxidante y vitamina C para proteger las neuronas del desgaste diario. Es la mejor alternativa para estudiantes y profesionistas que buscan agudeza mental sin recurrir a cafeína.",
-        88: "Maca Negra Pura en Polvo (250 g): la variedad andina de mayor potencia para deportistas y personas con fatiga crónica. Eleva el vigor y la potencia sexual, aumenta la masa muscular y aporta resistencia física extrema para agregar directo a licuados matutinos.",
+        88: "Maca Negra Pura en Polvo (150 g): variedad andina concentrada ideal para agregar directo a licuados matutinos en personas con desgaste físico, fatiga diaria o entrenamiento regular.",
         89: "Maca, Jengibre y Damiana (60 cápsulas): estimulante botánico tradicional para encender el deseo sexual en hombres y mujeres. La damiana de California activa la sensibilidad pélvica, la maca combate el desgano físico y el jengibre calienta el cuerpo y activa la circulación.",
         90: "Maca 90 Cápsulas (Trilogía Amarilla, Roja y Negra): el tratamiento andino más completo para 3 meses de energía continua. Combina la potencia muscular de la maca negra, la protección prostática y ósea de la maca roja y el balance diario de la amarilla, reforzadas con pimienta negra.",
         91: "MAGNESIO BLEND (120 cápsulas): opción económica de 1 cápsula al día (4 meses) que reúne citrato (150 mg), gluconato (150 mg) y óxido (150 mg) para complementar músculos y nervios. Confirmar en el envase físico cuánto magnesio elemental aporta (450 mg es el peso de las sales).",
@@ -120,7 +120,7 @@
         117: "NAD + Resveratrol (90 cápsulas): aporta 300 mg de NAD, 50 mg de resveratrol y 50 mg de baya de acai en 1 cápsula al día con alimentos grasos (3 meses) para acompañar la energía celular diaria. Revisar anticoagulantes y fármacos hepáticos.",
         118: "NEEM CON NOPAL: fórmula botánica tradicional de 3 cápsulas al día con alimentos que reúne neem (750 mg), nopal (600 mg) y ácido alfa lipoico (150 mg). Confirmar el contenido físico del envase antes de vender (la ficha registra 9 cápsulas); no juntar con Ácido Alfa Lipoico (#17) ni Dyneem (#195).",
         119: "NMN Advanced con Resveratrol (30 cápsulas): 1 cápsula al día con desayuno (1 mes) que reúne NMN (300 mg), trans-resveratrol (100 mg), astrágalo (100 mg), quercetina (45 mg) y pimienta negra (5 mg) para energía celular y antioxidantes. Revisar anticoagulantes e inmunosupresores por piperina y resveratrol.",
-        120: "OMEGA 3 NANO FEAR (60 cápsulas): la dosis de choque intensiva de salmón puro, alcanzando 1,800 mg de EPA y DHA puros por porción diaria. Es la opción predilecta para clientes con análisis de laboratorio que reportan triglicéridos muy elevados o que requieren desinflamar arterias y articulaciones con potencia clínica. A diferencia de aceites genéricos de bajo aporte, esta fórmula concentra activos marinos con alto respaldo de vitamina E.",
+        120: "OMEGA 3 NANO FEAR (90 softgels): la dosis de choque intensiva de salmón puro, alcanzando 1,800 mg de EPA y DHA puros por porción diaria. Es la opción predilecta para clientes con análisis de laboratorio que reportan triglicéridos muy elevados o que requieren desinflamar arterias y articulaciones con potencia clínica. A diferencia de aceites genéricos de bajo aporte, esta fórmula concentra activos marinos con alto respaldo de vitamina E.",
         122: "OMEGA 3 SALMON OIL (100 cápsulas): la opción clásica, noble y más económica para mantenimiento cardiovascular y lubricación de rodillas. Con 1,000 mg de aceite de salmón y 150 mg de vitamina E por cápsula, ofrece 100 días de protección diaria a un precio muy accesible. Recomendado para personas que no consumen pescado regularmente y buscan un preventivo confiable para corazón, piel y articulaciones.",
         123: "OMEGA NORDIC 3000 (90 cápsulas): aceite purificado con certificación noruega EPAX® libre de mercurio que aporta 1,500 mg de EPA+DHA (900 mg EPA / 600 mg DHA) en 3 cápsulas al día (30 días). Comparar contra Omega 3 Nano Fear (#120, 1,800 mg) y revisar anticoagulantes o aspirina.",
         124: "On-C-Len (60 tabletas): fórmula antioxidante celular profunda con reishi, shiitake, guanábana, té verde y diente de león; para soporte nutricional avanzado en personas con alto desgaste celular.",
@@ -164,11 +164,11 @@
         163: "ASHWA + MAG COMPLEX: fórmula dual antiestrés que asocia extracto de ashwagandha adaptógena con magnesio y L-teanina para equilibrar el sistema nervioso. Diseñado para personas sometidas a tensión nerviosa constante, sobrecarga de trabajo y descanso deficiente. Ayuda a desacelerar el ritmo al final del día y favorece un sueño reparador continuo.",
         164: "Aloe Vera, Nopal y Cuachalalate (1 L): copita líquida para tomar antes de los alimentos o antes de dormir si hay reflujo nocturno y agruras.",
         165: "Té verde en sobres individuales. Infusión antioxidante ligera para acompañar el metabolismo y la energía diaria.",
-        166: "D3 5000 UI (60 cápsulas): la dosis de choque recomendada cuando los análisis de laboratorio salen bajos o hay descalcificación avanzada. Viene formulada en perlas con base de aceite de oliva para asegurar que el cuerpo la absorba de inmediato; excelente para tomar con el desayuno y elevar defensas y fuerza ósea rápidamente.",
+        166: "D3 5000 UI (90 cápsulas): la dosis de choque recomendada cuando los análisis de laboratorio salen bajos o hay descalcificación avanzada. Viene formulada en perlas con base de aceite de oliva para asegurar que el cuerpo la absorba de inmediato; excelente para tomar con el desayuno y elevar defensas y fuerza ósea rápidamente.",
         167: "FIX UZEN Gel (250 g): el gel analgésico de masaje por excelencia para el botiquín del hogar o deportistas. Combina la potencia fría del mentol y el calor del salicilato de metilo con árnica y glucosamina; ideal para frotar en rodillas crujientes, cuello tieso por estrés o contracturas musculares después de hacer esfuerzo.",
         168: "HPR Pros Green (60 cápsulas): terapia prostática avanzada de alta gama con licopeno concentrado, polen de flores y omega 3. Recomendado para hombres con inflamación prostática notable o dificultad urinaria persistente que buscan desinflamar y recuperar el flujo urinario pleno.",
         169: "Infusión de uso tradicional para calma y descanso. La ficha enumera nueve plantas aunque el nombre comercial diga 7 azahares; conservar la composición declarada y distinguirla de extractos o cápsulas.",
-        170: "Té Abangreen (30 sobres): infusión caliente tradicional mexicana con bugambilia, gordolobo, eucalipto, saúco y tejocote; para tomar bien caliente con miel antes de dormir y abrir el pecho.",
+        170: "Té Abangreen (30 sobres): infusión caliente tradicional mexicana con eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo para abrir el pecho y calmar la tos antes de dormir.",
         171: "Té de árnica en sobres individuales. Infusión tradicional de uso suave para acompañar el confort muscular y articular.",
         172: "Té Cuachalalate en infusión: pura corteza troceada para tomar caliente tras la comida; su función específica es apagar el ardor gástrico, reflujo y acidez.",
         173: "Té Hoja Sen (30 sobres): infusión tradicional de hoja de sen puro; estimulante herbal de rescate para estreñimiento puntual de varios días. Tomar 1 taza caliente por la noche; uso máximo de 7 días seguidos.",
@@ -177,7 +177,7 @@
         176: "Té Manzanilla orgánica: infusión suave sin cafeína; su función es relajar cólicos, retortijones digestivos y calmar el estómago nervioso.",
         177: "TÉ RINICHI (30 sobres): la tisana diurética de cabecera que reúne lo mejor de la herbolaria tradicional mexicana (pingüica, palo azul, cola de caballo y pelo de elote). Ideal para tomar 1 taza caliente o preparar un litro de agua de uso durante el día para deshinchar tobillos, desinflamar el vientre por líquidos atrapados y mantener limpios los riñones sin químicos agresivos.",
         178: "Quercetin (60 cápsulas): 1,000 mg de quercetina pura por porción; el flavonoide maestro para calmar alergias respiratorias (estornudos, picazón de ojos) y desinflamar vías bronquiales.",
-        179: "Bacao Green Jarabe (240 ml): jarabe con aceite de hígado de bacalao, propóleo y vitaminas A y D; reconstituyente pulmonar ideal para niños y adultos propensos a enfermarse en invierno.",
+        179: "Bacao Green Jarabe (340 ml): jarabe con aceite de hígado de bacalao, vitaminas A y D, minerales y plantas respiratorias; reconstituyente ideal para niños y adultos en temporada de frío.",
         180: "PURE INOSITOL POWDER (50 g): polvo neutro 100 % puro de inositol sin saborizantes para disolver 5 g (1 cucharadita) al día con alimentos (rinde 10 días por envase). Distinguirlo de Inositol Powder en cápsulas (#79) y de Myo + D-Chiro Inositol Powder de 300 g proporción 40:1 (#53).",
         181: "MAGNESIUM BISGLYCINATE (120 cápsulas): aporta 400 mg de magnesio elemental quelado con 20 mg de inulina en 4 cápsulas al día (30 días) sin soltar el estómago. Distinguir de Glicinato 90 cápsulas (#228, 250 mg en 1 cápsula) y vigilar función renal al superar 350 mg suplementarios diarios.",
         182: "Moroizy Gel: gel corporal de aplicación tópica con 7 extractos herbolarios (castaño de indias, hamamelis, árnica, centella, ginkgo, manzanilla y saúco). Diseñado para personas que trabajan muchas horas paradas, sufren de piernas hinchadas o calor en pantorrillas al final de la jornada. Se aplica con masaje suave de tobillos hacia muslos para reactivar la circulación y brindar descanso fresco.",
@@ -186,7 +186,7 @@
         185: "Astrágalo (30 cápsulas): extracto de raíz de Astragalus membranaceus (320 mg); tónico milenario para personas que se enferman seguido del pecho o garganta y sufren de fatiga continua.",
         186: "Calostro Bovino (30 cápsulas): calostro liofilizado en cápsulas fáciles de tomar; ideal para elevar defensas basales, regenerar la barrera intestinal y recuperar fuerza física.",
         187: "Células Madre (30 cápsulas): calostro bovino con espirulina, hongo reishi, astrágalo y fo-ti; revitalizante celular para adultos mayores, personas convalecientes o con defensas bajas.",
-        188: "Extracto de Propóleo Abagreen (60 ml): propóleo líquido concentrado con gotero; desinfecta y cicatriza la garganta irritada, aftas y amígdalas inflamadas. Tomar directo, en agua tibia o gárgaras.",
+        188: "Extracto de Propóleo Abagreen (30 ml): propóleo líquido concentrado con gotero; desinfecta y cicatriza la garganta irritada, aftas y amígdalas inflamadas. Tomar directo, en agua tibia o gárgaras.",
         189: "Té Jounkins Lax: infusión de cenizo, toronjil y pasiflora; su función es calmar el colon irritable y el estreñimiento derivado de tensión nerviosa o estrés.",
         190: "Demograss LX+: fórmula digestiva con ciruela pasa, linaza y piña; pensada específicamente para combatir el estreñimiento pertinaz.",
         191: "Creatina Refresher Lemon Twist (300 g): fórmula avanzada que une creatina monohidratada con electrolitos del lago de Utah, sal rosa, glicinato de magnesio y vitaminas C, D3 y B12. Diseñada para deportistas que buscan tomar su creatina en una bebida refrescante durante o después de entrenar, evitando tener que comprar electrolitos por separado. A diferencia de las las creatinas monohidratadas puras sin sabor, se bebe con agua fría como un delicioso hidratante cítrico sin azúcar.",
@@ -199,7 +199,7 @@
         198: "Pulpa pura de aloe vera con vitamina C de Prosa: básico para proteger la mucosa gástrica contra irritantes y favorecer una evacuación natural y suave.",
         199: "D MASTER PLATINUM (15 cápsulas): tratamiento concentrado de choque para desintoxicación dual (urinaria y digestiva). Combina la fuerza antiséptica urinaria de la gayuba (uva ursi) y la jamaica con el poder depurativo intestinal de la sábila y la linaza. Diseñado para personas que sienten pesadez abdominal, retención de líquidos y molestias urinarias simultáneas, requiriendo un rescate express de 15 días con solo 1 cápsula al día.",
         200: "D Master: 7 plantas en cápsulas (linaza, nopal, piña, té verde, malva); digestivo completo para tomar 1 cápsula al día y mantener vientre plano.",
-        201: "Cuatecomate Jarabe (1 L): tradicional jarabe mexicano de pulpa de cuatecomate con bugambilia y gordolobo; presentación rendidora para tos añeja, fumadores y personas con debilidad bronquial.",
+        201: "Cuatecomate Jarabe (1 L): tradicional jarabe mexicano de frutos de cuatecomate con eucalipto y gordolobo; presentación rendidora en adultos para tos con flema acumulada (contiene 1.9% de alcohol y sacarosa; no en embarazo, lactancia ni niños).",
         202: "Super Colostrum NOW (90 cápsulas): potente fórmula que une 1,000 mg de calostro con arabinogalactano de alerce, hoja de olivo y astrágalo; máxima protección celular para personas con defensas muy vulnerables.",
         203: "Nopsor Pomada 125 g: tratamiento tópico de rescate para placas gruesas, resequedad extrema y descamación severa en codos, rodillas o cuero cabelludo. Reúne alquitrán de hulla con ácido salicílico y 8 hierbas mexicanas depurativas para remover escamas y devolver suavidad a la piel. Aplicar por las noches en capa generosa sobre las áreas afectadas durante períodos cortos de hasta 4 días continuos.",
         204: "CARTÍLAGO PRONAT (135 cápsulas): 100% cartílago de tiburón puro de la prestigiada marca Pronat, en una presentación rendidora de 90 cápsulas con 45 gratis. Es la elección predilecta para clientes leales a remedios naturales tradicionales que buscan proteger rodillas y cadera con nutrientes marinos genuinos y sin ningún químico añadido.",
@@ -232,7 +232,7 @@
         231: "Tónico Indio Tzapotlatena: extracto hidroalcohólico concentrado de plantas amargas; tomar 1 copita para asentar el estómago tras comidas copiosas.",
         232: "Cacao orgánico en polvo sin azúcar añadido. Fuente natural de antioxidantes y magnesio para licuados, avena o repostería saludable.",
         233: "Dieters Drink (120 capletas): combinación de sen con malva protectora; la opción en capletas para quienes buscan la fuerza depurativa del sen pero con mucílagos que suavizan cólicos y facilitan el vaciado.",
-        234: "Suplemento líquido infantil con omega y vitaminas. Presentación práctica y agradable pensada para el desarrollo y defensas de los niños.",
+        234: "Actikroll para Niños (250 ml): jarabe infantil con jalea real, ácido glutámico y complejo B pensado para abrir el apetito y apoyar el ánimo escolar de los niños (contiene azúcares añadidos).",
         235: "Nopal Prosa: 150 cápsulas de nopal 100% puro; fuente de fibra económica para atrapar grasas y controlar glucosa tras las comidas.",
         236: "Sábila y Nopal Prosa (150 cápsulas): opción práctica y económica en pastillas para llevar en el bolso y evitar agruras y pesadez al comer fuera.",
         237: "AJO 150 CAPS PROSA: el clásico de mostrador para el cuidado circulatorio y la presión alta en un formato tradicional y muy económico de 150 cápsulas. Elaborado con 100% bulbo de ajo deshidratado puro por los laboratorios Prosa, permite tomar ajo diariamente sin el desagradable sabor picante en la boca. Recomendado para personas mayores que buscan un remedio natural noble y confiable para toda la familia.",
@@ -253,7 +253,7 @@
         252: "Bloom Pre-Workout (175 g): fórmula de pre-entrenamiento completa que combina bombeo (citrulina y remolacha), resistencia (beta-alanina) y energía enfocada (guaraná con teanina y tirosina). Perfecta para atletas de crossfit, gimnasio o deportes funcionales que necesitan un extra de motivación y fuerza para arrancar su sesión. Gracias a la L-teanina, entrega una energía limpia y enfocada evitando los temblores o choques de fatiga típicos de otros pre-entrenos genéricos.",
         253: "Moringa, Romero y Hoja de Guayaba: trío botánico rico en polifenoles y quercetina para acompañar el metabolismo de la glucosa y aportar antioxidantes celulares en una presentación práctica de cápsulas.",
         254: "Yumel Tasay Inka en gotas (30 ml): extracto hidroalcohólico de corteza de Guatteria gaumeri para diluir en agua; orientada a la fluidez biliar y pesadez en el cuadrante derecho.",
-        255: "Pro Propóleo y Menta (30 g): perlas masticables que se deshacen en la boca liberando propóleo y mentol; alivio balsámico portátil para calmar carraspera, tos seca y garganta rasposa en cualquier momento.",
+        255: "Pro Propóleo y Menta (30 g): perlas solubles para dejar disolver lento en la boca (sin masticar), liberando propóleo y mentol para calmar carraspera, tos seca y voz cansada.",
         256: "Pasiflora como único ingrediente vegetal activo, en perlas con 3 g de sacarosa por porción. Uso tradicional para calma y descanso; la ficha no declara la cantidad de extracto de pasiflora.",
         257: "Tiamina Jarabe GN+Vida (340 ml): complejo B líquido con espinaca y ácido glutámico; excelente para abrir el apetito, combatir el desgano y recuperar vitalidad en niños y adultos mayores.",
         258: "GEL CORPORAL XIHUITL: la pomada verde tradicional mexicana llevada a fórmula moderna en gel de rápida absorción. Su mezcla magistral de alcanfor, trementina, árnica y garra del diablo es la más potente para desinflamar reumas, calmar ciática, dolores lumbares agudos y enfriamientos musculares desde la primera aplicación.",
@@ -363,7 +363,7 @@
     // Explicit pairs only. A shared guide alone never establishes complementarity.
     // Proteínas sin creatina declarada: no extender a proteína de res (35),
     // cuya ficha ya declara creatina, ni a mezclas con otros activos.
-    const sportProteinIds = [111, 112, 113, 134, 135, 158];
+    const sportProteinIds = [24, 111, 112, 113, 134, 135, 158, 219, 220];
     const complementPairs = [
         ...[7, 8].flatMap(id => sportProteinIds.map(proteinId => [id, proteinId])),
         [125, 108],
@@ -413,7 +413,8 @@
         'ansiedad', 'insomnio', 'depresion_apoyo', 'migrana', 'fibromialgia', 'fatiga_cronica', 'hipotiroidismo', 'hipertiroidismo', 'neuropatia_periferica', 'tdah', 'epilepsia', 'crisis_nerviosismo_panico',
         'artritis_reumatoide', 'osteoporosis', 'sarcopenia_fragilidad', 'fijacion_calcio_oseo', 'ciatica',
         'psoriasis_vitiligo', 'post_cirugia_bariatrica', 'post_cirugia_general', 'urticaria', 'defensas_bajas',
-        'quistes_miomas', 'caida_cabello_fem', 'caida_cabello_masc', 'disfuncion_libido', 'prostata', 'menopausia', 'irregularidad_menstrual', 'somp', 'dismenorrea', 'lactancia_produccion_leche', 'matriz_fria_dismenorrea'
+        'quistes_miomas', 'caida_cabello_fem', 'caida_cabello_masc', 'disfuncion_libido', 'prostata', 'menopausia', 'irregularidad_menstrual', 'somp', 'dismenorrea', 'lactancia_produccion_leche', 'matriz_fria_dismenorrea',
+        'herpes_labial_aftas', 'salud_intima_femenina'
     ]);
     padecimientos.forEach(guide => {
         if (clinicalReviewGuides.has(guide.id) && !guide.safetyNote) {
@@ -421,9 +422,9 @@
         } else if (['diabetes_tipo2', 'resistencia_insulina', 'somp'].includes(guide.id) && !guide.safetyNote) {
             guide.safetyNote = 'Elegir una opción según la necesidad, sin juntar por rutina berberina, canela con cromo e inositoles. Revisar los medicamentos y el control del azúcar en sangre antes de añadir un suplemento.';
         } else if (['ansiedad', 'insomnio'].includes(guide.id)) {
-            guide.safetyNote = 'Elegir una fórmula para calma o descanso, sin juntar varias por rutina. Magnesium PM y triptófano con teanina repiten ingredientes. Si la persona toma antidepresivos, medicamentos para dormir u otros tratamientos, revisar la combinación con su médico o farmacéutico.';
+            guide.safetyNote = 'Elegir una fórmula para calma o descanso, sin juntar varias por rutina. Magnesium PM, triptófano con teanina y 5-HTP repiten o suman efecto serotoninérgico. Si tomas antidepresivos, medicamentos para dormir u otros tratamientos, revisar la combinación con tu médico o farmacéutico.';
         } else if (guide.id === 'depresion_apoyo') {
-            guide.safetyNote = 'No suspender ni sustituir antidepresivos recetados. Evitar juntar Magnesium PM, triptófano con teanina y hierba de San Juan (EXTRACTO DPRS) entre sí o con medicamentos: la hierba de San Juan interactúa con antidepresivos, anticonceptivos, anticoagulantes y otros fármacos incluso separando horarios.';
+            guide.safetyNote = 'No suspender ni sustituir antidepresivos recetados. Evitar juntar Magnesium PM, triptófano con teanina, 5-HTP y hierba de San Juan (EXTRACTO DPRS) entre sí o con medicamentos: la hierba de San Juan reduce el efecto de antidepresivos, anticonceptivos, anticoagulantes y otros fármacos incluso separando horarios.';
         }
     });
     const aliases = {
@@ -458,6 +459,8 @@
         prostata: ['prostata', 'prostata inflamada', 'orinar frecuente noche'],
         congestion_nasal_sinusal: ['sinusitis', 'sinusitis aguda', 'sinusitis cronica', 'nariz tapada'],
         alergias_respiratorias: ['rinitis', 'rinitis alergica', 'alergia estacional'],
+        asma_diagnosticada: ['asma', 'asma bronquial', 'sibilancias', 'silbido en el pecho', 'ahogo'],
+        epoc_diagnosticada: ['epoc', 'enfisema', 'bronquitis cronica', 'fumador'],
         tos_irritacion_garganta: ['tos seca', 'tos cronica', 'tos postinfecciosa', 'faringitis', 'faringitis aguda', 'dolor de garganta', 'garganta irritada'],
         gastritis_ulcera: ['gastritis aguda', 'gastritis cronica', 'ardor estomacal', 'ulcera', 'ulcera peptica', 'dolor de estomago', 'boca del estomago', 'ardor en el estomago', 'estomago irritado', 'helicobacter', 'pylori'],
         indigestion: ['indigestión', 'dispepsia', 'empacho', 'mala digestión', 'digestión lenta', 'digestión pesada', 'pesadez después de comer', 'me cayó pesada la comida', 'llenura después de comer', 'eructos', 'indigesto'],
@@ -478,8 +481,8 @@
         sobrepeso_metabolico: ['sobrepeso', 'obesidad', 'sindrome metabolico', 'grasa abdominal', 'grasa visceral', 'metabolismo lento', 'bajar medidas'],
         control_peso: ['bajar de peso', 'obesidad', 'control de peso', 'adelgazar', 'perder peso', 'quemar grasa', 'quemador de grasa', 'ansiedad por comer', 'retencion de liquidos'],
         hipertension: ['presion alta', 'hipertension', 'presion arterial alta', 'hipertension arterial', 'tension alta', 'presion elevada', 'subida de presion'],
-        enfermedad_renal: ['bienestar urinario', 'limpiar rinones', 'desinflamar rinones', 'dolor de rinon', 'orina turbia', 'vias urinarias'],
-        enfermedad_renal_diagnosticada: ['enfermedad renal', 'insuficiencia renal', 'dano renal', 'rinon danado', 'creatinina alta', 'falla renal', 'erc'],
+        enfermedad_renal: ['bienestar urinario', 'limpiar rinones', 'orina turbia', 'vias urinarias'],
+        enfermedad_renal_diagnosticada: ['enfermedad renal', 'insuficiencia renal', 'dano renal', 'rinon danado', 'creatinina alta', 'falla renal', 'erc', 'dolor de rinon', 'desinflamar rinones'],
         calculos_renales: ['piedras en el rinon', 'piedras en los rinones', 'calculos en el rinon', 'arenillas', 'arenilla en la orina', 'litiasis renal', 'colico nefritico'],
         inflamacion_edema: ['retencion de liquidos', 'edema', 'hinchazon', 'pies hinchados', 'tobillos hinchados', 'liquidos retenidos'],
         anemia: ['anemia', 'hierro bajo', 'falta de hierro', 'hemoglobina baja', 'ferritina baja', 'globulos rojos bajos', 'palidez', 'anemia ferropenica'],
@@ -524,7 +527,11 @@
         caspa_cuero_cabelludo: ['caspa', 'dermatitis seborreica', 'cuero cabelludo graso', 'descamacion cuero cabelludo'],
         piel_muy_seca: ['xerosis', 'xerosis cutanea', 'piel seca', 'resequedad severa', 'piel agrietada'],
         encias_sensibles_inflamadas: ['gingivitis', 'gingivitis leve', 'encias inflamadas', 'sangrado de encias', 'encias sensibles'],
-        hidratacion_electrolitos: ['deshidratacion', 'deshidratacion leve', 'electrolitos', 'sales minerales', 'sudoracion excesiva', 'golpe de calor', 'falta de potasio', 'potasio bajo', 'suero', 'rehidratacion']
+        hidratacion_electrolitos: ['deshidratacion', 'deshidratacion leve', 'electrolitos', 'sales minerales', 'sudoracion excesiva', 'golpe de calor', 'falta de potasio', 'potasio bajo', 'suero', 'rehidratacion'],
+        herpes_labial_aftas: ['herpes labial', 'fuegos', 'fuego labial', 'aftas', 'llagas en la boca', 'ulceras bucales', 'calentura labial'],
+        nutricion_vegetal_proteina: ['proteina vegana', 'plant based', 'vegetariano', 'vegano', 'sin lacteos', 'leche de soya', 'b12 vegana'],
+        unas_pestanas_cuidado: ['unas quebradizas', 'cuticulas', 'pestanas', 'aceite de pestanas', 'unas debiles', 'fortalecer unas'],
+        salud_intima_femenina: ['salud intima', 'flora vaginal', 'probioticos mujer', 'probioticos vaginales', 'infeccion vaginal apoyo', 'equilibrio intimo']
     };
     const productAliases = {
         68: ['gaba', 'acido gamma aminobutirico'],
@@ -626,7 +633,17 @@
         291: ['agua de arroz', 'agua de arroz jaloma', 'agua de arroz 5 en 1', 'jaloma agua de arroz', 'agua arroz 5 1'],
         292: ['aceite pestanas prosa', 'aceite para pestanas prosa', 'aceite para crecer y alargar sus pestanas', 'pestanas 4 en 1 prosa', 'prosa pestanas'],
         293: ['crema contorno de ojos prosa', 'contorno de ojos prosa', 'crema para contorno de ojos', 'contorno ojos 4 en 1 prosa', 'prosa contorno de ojos'],
-        294: ['agua de rosas', 'agua de rosas jaloma', 'agua de rosas alantoina', 'agua rosas 5 en 1', 'jaloma agua de rosas']
+        294: ['agua de rosas', 'agua de rosas jaloma', 'agua de rosas alantoina', 'agua rosas 5 en 1', 'jaloma agua de rosas'],
+        216: ['oregano y coco', 'aceite de oregano y coco'],
+        217: ['lisina', 'l lisina', 'lisina prowinner'],
+        218: ['5 htp', 'htp'],
+        248: ['forti q', 'forti q ositos'],
+        250: ['floradix', 'floradix fruity', 'floradix + h fruity'],
+        252: ['bloom', 'bloom pre workout', 'pre workout'],
+        257: ['tiamina jarabe', 'jarabe tiamina gn vida'],
+        259: ['factor women', 'fw factor women'],
+        269: ['jugo de noni', 'noni'],
+        274: ['guanabana', 'extracto liquido de guanabana']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

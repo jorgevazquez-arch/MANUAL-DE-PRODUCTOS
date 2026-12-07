@@ -117,8 +117,8 @@ test('Zennatura aparece primero en cada grupo sin clasificar Green Life o NOW co
             }
         }
     }
-    assert.equal(padecimientos.find(guide => guide.id === 'deficiencia_vitamina_d').comboPrincipal[0].id, 55);
-    assert.equal(padecimientos.find(guide => guide.id === 'control_peso').comboPrincipal[0].id, 132);
+    assert.equal(padecimientos.find(guide => guide.id === 'deficiencia_vitamina_d').comboPrincipal[0].id, 166);
+    assert.equal(padecimientos.find(guide => guide.id === 'control_peso').comboPrincipal[0].id, 75);
     assert.equal(padecimientos.find(guide => guide.id === 'tos_irritacion_garganta').comboPrincipal[0].id, 170);
 });
 
