@@ -103,7 +103,8 @@
     284,
     285,
     286,
-    287
+    287,
+    288
   ],
   "reviews": [
     {
@@ -1453,6 +1454,19 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 288,
+      "name": "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Crema facial y corporal nocturna sin filtros solares muy oclusiva con aceite mineral, glicerina, lanolina, colágeno y tepezcohuite en baja proporción (Del Indio Papago®, código 054503311071); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Crema de Tepezcohuite Noche - El Girasol (código 054503311071)",
+        "data/productos.js — producto id 288: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1487,7 +1501,8 @@
         284,
         285,
         286,
-        287
+        287,
+        288
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

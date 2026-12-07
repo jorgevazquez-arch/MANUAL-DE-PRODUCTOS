@@ -6836,6 +6836,12 @@ window.manualData.padecimientos = [
         "serving": "0.8 a 1.2 g (tamaño de una almendra o dos líneas en los dedos) de DÍA",
         "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios (NO usar de noche aunque la caja indique lo contrario). Evitar en embarazo, lactancia, <6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel grasa/con acné.",
         "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
+      },
+      {
+        "id": 288,
+        "serving": "Capa ligera nocturna (~0.4 a 0.5 g rostro; cantidad necesaria en zonas secas)",
+        "usage": "Aplicar ÚNICAMENTE de NOCHE sobre piel intacta muy seca (manos, codos, pies o rostro NO graso) y lavar al despertar. PROHIBIDO sobre heridas abiertas, acné/brotes, embarazo, lactancia o <3 años; hacer prueba de parche 48 h (contiene metilisotiazolinona, IPBC y lanolina).",
+        "rationale": "Crema nocturna sin filtros solares y muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, vitamina E y baja proporción de tepezcohuite para sellar humedad durante el sueño."
       }
     ],
     "lifestyleTips": [
@@ -6843,7 +6849,7 @@ window.manualData.padecimientos = [
       "Aplicar aceite corporal o crema dentro de los 3 minutos posteriores al baño, cuando la piel aún está ligeramente húmeda.",
       "Tomar agua de forma constante durante el día y revisar tiroides si la resequedad extrema se acompaña de cansancio y frío constante."
     ],
-    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico y no apliques cremas con filtro solar ni conservadores (como Tepezcohuite o Day Cream Blla) sobre piel abierta; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji, Suero de Día, Tepezcohuite FPS 15 o Day Cream Blla) solo para la mañana y las fórmulas nutritivas con cera de abeja o rosa mosqueta para la noche."
+    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado o signos de infección, consulta al médico y no apliques cremas con filtro solar ni conservadores (como Tepezcohuite FPS 15, Tepezcohuite Noche o Day Cream Blla) sobre piel abierta; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji, Suero de Día, Tepezcohuite FPS 15 o Day Cream Blla) solo para la mañana y las fórmulas nocturnas (Tepezcohuite Noche, cera de abeja o rosa mosqueta) para la noche."
   },
   {
     "id": "encias_sensibles_inflamadas",

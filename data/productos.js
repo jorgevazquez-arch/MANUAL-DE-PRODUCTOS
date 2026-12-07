@@ -8489,5 +8489,54 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "120 g (4 oz)"
+  },
+  {
+    "id": 288,
+    "code": "054503311071",
+    "name": "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE",
+    "benefitSummary": "Crema nocturna sin filtro solar muy oclusiva para piel seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y vitamina E",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-FACIAL-Y-CORPORAL-TEPEZCOHUITE.webp",
+    "shortDesc": "Crema emulsiva nocturna densa y sin filtros solares (Del Indio Papago® Crema de Noche, tarro vino, 60 g) con aceite mineral, glicerina y lanolina anhidra junto con colágeno hidrolizado, extracto de tepezcohuite y vitamina E en baja proporción. Sella la humedad durante el descanso en zonas muy resecas intactas; aunque el envase mencione acné o paño, NO es apta para piel con acné ni aclara manchas.",
+    "ingredients": "INCI declarado: Aqua (Water), Paraffinum Liquidum (Mineral Oil), Glycerin, Lanolin, Cetyl Alcohol, Stearic Acid, Triethanolamine, Ceteareth-20, Propylene Glycol, Hydrolyzed Collagen, Mimosa Tenuiflora Bark Extract (tepezcohuite), Tocopherol (Vitamin E), Methylisothiazolinone, Iodopropynyl Butylcarbamate, Parfum (Fragrance), Citric Acid. Libre de filtros solares; contiene lanolina ovina (no vegana) y conservadores metilisotiazolinona e IPBC; tepezcohuite y vitamina E aparecen al final de la lista (baja proporción).",
+    "serving": "Capa ligera nocturna (~0.4 a 0.5 g en rostro y cuello solo piel seca/normal; cantidad necesaria en manos, codos, rodillas o pies)",
+    "timing": "Exclusivamente de NOCHE antes de dormir (lavar por la mañana y aplicar protector solar de día)",
+    "intakeInstructions": "USO TÓPICO EXTERNO NOCTURNO; NO INGERIR. Por la noche, limpiar y secar suavemente la piel intacta y aplicar con masaje suave ascendente, evitando estrictamente ojos, mucosas y heridas abiertas. A la mañana siguiente lavar con limpiador suave para retirar el remanente oclusivo antes de la rutina diurna y protector solar. Realizar prueba de parche previa 48 h en antebrazo por metilisotiazolinona, lanolina y fragancia. NO usar en piel grasa, brotes de acné ni granos reventados.",
+    "benefits": [
+      "Sellado nocturno intenso en piel seca o áspera: el aceite mineral, la lanolina anhidra y la glicerina reducen la pérdida de agua durante el descanso en manos, codos, pies y zonas resecas intactas.",
+      "Suavidad superficial de líneas finas por resequedad: el colágeno hidrolizado forma una película humectante que deja la piel más lisa y flexible al tacto.",
+      "Apoyo botánico y antioxidante de soporte: incluye extracto de corteza de tepezcohuite y vitamina E en baja proporción para acompañar el cuidado nocturno de piel seca intacta.",
+      "Fórmula nocturna sin filtros solares: permite sellar encima de tónicos o sueros acuosos simples en pieles secas no grasas."
+    ],
+    "contraindications": "NO RECOMENDADA para acné activo, barros, espinillas o piel grasa/seborreica (pese a la etiqueta frontal; su base de aceite mineral, lanolina, alcohol cetílico y ácido esteárico puede tapar poros) ni posee activos despigmentantes reales para paño negro o melasma. PROHIBIDO sobre heridas abiertas, granos reventados, úlceras o quemaduras (contiene metilisotiazolinona, trietanolamina y fragancia). Contraindicado en alergia a metilisotiazolinona, IPBC, lanolina o fragancias. Evitar en menores de 3 años y en embarazo o lactancia (preferir emolientes libres de MI/IPBC y fragancia).",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "NO aplicar encima de retinoides tópicos (retinol, tretinoína, adapaleno) ni ácidos exfoliantes (AHA/BHA), ya que su base altamente oclusiva encierra y aumenta la irritación y el riesgo de dermatitis alérgica por metilisotiazolinona y fragancia. Evitar combinar con cosméticos que contengan bronopol u otros agentes nitrosantes por la presencia de trietanolamina.",
+    "researchNote": {
+      "focus": "Aceite mineral, glicerol nocturno, extracto de Mimosa tenuiflora y alergia por metilisotiazolinona",
+      "text": "Oclusión nocturna en piel seca frente a alertas de conservación y comedogenicidad: el aceite mineral, el glicerol y el colágeno tópico respaldan la retención hídrica en piel seca intacta y estudios piloto evaluaron extractos concentrados de Mimosa tenuiflora en piel lesionada, mientras revisiones dermatológicas alertan sobre dermatitis alérgica por metilisotiazolinona en cremas sin enjuague y falta de soporte clínico para acné o melasma.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Rawlings & Lombard, 2012): revisión del aceite mineral en hidratación y oclusión cutánea",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22994201/"
+        },
+        {
+          "title": "PubMed NIH (Fluhr et al., 2008): glicerol en hidratación y barrera epidérmica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18510666/"
+        },
+        {
+          "title": "PubMed NIH (Rivera-Arce et al., 2007): extracto de Mimosa tenuiflora (tepezcohuite) en piel lesionada",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17088036/"
+        },
+        {
+          "title": "PubMed NIH (Aguirre-Cruz et al., 2020): hidrolizados de colágeno en formulación tópica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32098294/"
+        },
+        {
+          "title": "PubMed NIH (Reeder et al., JAMA Dermatol 2023): alergia de contacto por metilisotiazolinona",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36652228/"
+        }
+      ]
+    },
+    "packageContent": "60 g"
   }
 ];

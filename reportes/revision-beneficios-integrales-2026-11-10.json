@@ -284,7 +284,8 @@
     284,
     285,
     286,
-    287
+    287,
+    288
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7899,6 +7900,18 @@
       ],
       "benefitSummary": "Crema facial diurna nutritiva con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (FPS 45+ declarado)",
       "shortDesc": "Crema facial nutritiva y humectante de uso exclusivamente diurno para piel seca o madura (120 g), con glicerina, colágeno, jalea real, placenta, vitamina E y dos filtros UV (octil metoxinamato y benzofenona). Su caja declara FPS 45+ sin certificación ISO de amplio espectro UVA largo; para sol intenso requiere bloqueador FPS 50+ encima."
+    },
+    {
+      "id": 288,
+      "ingredients": "INCI declarado: Aqua (Water), Paraffinum Liquidum (Mineral Oil), Glycerin, Lanolin, Cetyl Alcohol, Stearic Acid, Triethanolamine, Ceteareth-20, Propylene Glycol, Hydrolyzed Collagen, Mimosa Tenuiflora Bark Extract (tepezcohuite), Tocopherol (Vitamin E), Methylisothiazolinone, Iodopropynyl Butylcarbamate, Parfum (Fragrance), Citric Acid. Libre de filtros solares; contiene lanolina ovina (no vegana) y conservadores metilisotiazolinona e IPBC; tepezcohuite y vitamina E aparecen al final de la lista (baja proporción).",
+      "benefits": [
+        "Sellado nocturno intenso en piel seca o áspera: el aceite mineral, la lanolina anhidra y la glicerina reducen la pérdida de agua durante el descanso en manos, codos, pies y zonas resecas intactas.",
+        "Suavidad superficial de líneas finas por resequedad: el colágeno hidrolizado forma una película humectante que deja la piel más lisa y flexible al tacto.",
+        "Apoyo botánico y antioxidante de soporte: incluye extracto de corteza de tepezcohuite y vitamina E en baja proporción para acompañar el cuidado nocturno de piel seca intacta.",
+        "Fórmula nocturna sin filtros solares: permite sellar encima de tónicos o sueros acuosos simples en pieles secas no grasas."
+      ],
+      "benefitSummary": "Crema nocturna sin filtro solar muy oclusiva para piel seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y vitamina E",
+      "shortDesc": "Crema emulsiva nocturna densa y sin filtros solares (Del Indio Papago® Crema de Noche, tarro vino, 60 g) con aceite mineral, glicerina y lanolina anhidra junto con colágeno hidrolizado, extracto de tepezcohuite y vitamina E en baja proporción. Sella la humedad durante el descanso en zonas muy resecas intactas; aunque el envase mencione acné o paño, NO es apta para piel con acné ni aclara manchas."
     }
   ]
 }

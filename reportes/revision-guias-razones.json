@@ -4462,6 +4462,12 @@
       "group": "comboSecundario",
       "productId": 287,
       "rationale": "Crema emulsionada rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UV diurnos para nutrir piel seca o madura intacta sin pérdida rápida de humedad."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 288,
+      "rationale": "Crema nocturna sin filtros solares y muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, vitamina E y baja proporción de tepezcohuite para sellar humedad durante el sueño."
     }
   ],
   "notes": [
