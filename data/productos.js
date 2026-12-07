@@ -8709,7 +8709,7 @@ window.manualData.productos = [
   },
   {
     "id": 293,
-    "code": "",
+    "code": "7501734430109",
     "name": "CREMA PARA CONTORNO DE OJOS 4 EN 1 PROSA",
     "benefitSummary": "Crema emulsiva oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para suavizar resequedad y líneas finas del contorno de ojos (PROSA®, 15 g)",
     "category": "piel",
@@ -8754,7 +8754,7 @@ window.manualData.productos = [
   },
   {
     "id": 294,
-    "code": "",
+    "code": "759684900204",
     "name": "AGUA DE ROSAS + ALANTOÍNA 5 EN 1 JALOMA",
     "benefitSummary": "Tónico y bruma facial sin alcohol con glicerina, destilado de rosa damascena y alantoína para hidratar, calmar y suavizar la piel diaria (Jaloma®, 250 mL)",
     "category": "piel",

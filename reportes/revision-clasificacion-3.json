@@ -1531,9 +1531,9 @@
       "name": "CREMA PARA CONTORNO DE OJOS 4 EN 1 PROSA",
       "from": "piel",
       "to": "piel",
-      "reason": "Crema cosmética oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para piel periocular seca (PROSA®, 15 g); corresponde a piel.",
+      "reason": "Crema cosmética oclusiva con hialuronato de sodio, sorbitol, colágeno, elastina, cera de abejas y extractos botánicos para piel periocular seca (PROSA®, 15 g, código 7501734430109); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Crema para Contorno de Ojos PROSA - El Girasol (15 g, sin código registrado aún)",
+        "Guía Informativa | Crema para Contorno de Ojos PROSA - El Girasol (código 7501734430109)",
         "data/productos.js — producto id 293: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
@@ -1544,9 +1544,9 @@
       "name": "AGUA DE ROSAS + ALANTOÍNA 5 EN 1 JALOMA",
       "from": "piel",
       "to": "piel",
-      "reason": "Tónico y bruma facial acuosa sin alcohol con glicerina, destilado de Rosa damascena y alantoína para hidratar y calmar piel diaria (Jaloma®, 250 mL); corresponde a piel.",
+      "reason": "Tónico y bruma facial acuosa sin alcohol con glicerina, destilado de Rosa damascena y alantoína para hidratar y calmar piel diaria (Jaloma®, 250 mL, código 759684900204); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Agua de Rosas + Alantoína 5 en 1 - El Girasol (250 mL, sin código registrado aún)",
+        "Guía Informativa | Agua de Rosas + Alantoína 5 en 1 - El Girasol (código 759684900204)",
         "data/productos.js — producto id 294: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
