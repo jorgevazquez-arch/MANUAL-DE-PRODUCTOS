@@ -8672,7 +8672,7 @@ window.manualData.productos = [
   },
   {
     "id": 292,
-    "code": "",
+    "code": "7501734411405",
     "name": "ACEITE PARA CRECER Y ALARGAR SUS PESTAÑAS 4 EN 1 PROSA",
     "benefitSummary": "Aceite anhidro 4 en 1 para lubricar pestañas, prevenir quiebre por sequedad o rizador y desmaquillar rímel resistente al agua (PROSA®, 15 mL)",
     "category": "piel",

@@ -1518,9 +1518,9 @@
       "name": "ACEITE PARA CRECER Y ALARGAR SUS PESTAÑAS 4 EN 1 PROSA",
       "from": "piel",
       "to": "piel",
-      "reason": "Aceite cosmético anhidro para lubricación cuticular de pestañas y remoción de maquillaje resistente al agua (PROSA®, 15 mL); corresponde a piel.",
+      "reason": "Aceite cosmético anhidro para lubricación cuticular de pestañas y remoción de maquillaje resistente al agua (PROSA®, 15 mL, código 7501734411405); corresponde a piel.",
       "evidence": [
-        "Guía Informativa | Aceite para Pestañas 4 en 1 PROSA - El Girasol (15 mL, sin código registrado aún)",
+        "Guía Informativa | Aceite para Pestañas 4 en 1 PROSA - El Girasol (código 7501734411405)",
         "data/productos.js — producto id 292: nombre, ingredientes, descripción, beneficios y modo de uso"
       ],
       "confidence": "high",
