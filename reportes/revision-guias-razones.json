@@ -4468,6 +4468,12 @@
       "group": "comboSecundario",
       "productId": 288,
       "rationale": "Crema nocturna sin filtros solares y muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, vitamina E y baja proporción de tepezcohuite para sellar humedad durante el sueño."
+    },
+    {
+      "guideId": "piel_muy_seca",
+      "group": "comboSecundario",
+      "productId": 289,
+      "rationale": "Aceite anhidro muy concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) que sella la humedad tras el baño y suaviza zonas muy ásperas del cuerpo."
     }
   ],
   "notes": [

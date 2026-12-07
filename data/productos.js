@@ -8538,5 +8538,50 @@ window.manualData.productos = [
       ]
     },
     "packageContent": "60 g"
+  },
+  {
+    "id": 289,
+    "code": "7503000639704",
+    "name": "VITAMINA E 20,000 U.I. ACEITE SUAVIZANTE MONTIS",
+    "benefitSummary": "Aceite tópico anhidro de vitamina E acetato (20,000 U.I.) y germen de trigo para suavizar zonas muy secas o ásperas del cuerpo",
+    "category": "piel",
+    "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/VITAMINA-E.jpg",
+    "shortDesc": "Aceite cosmético anhidro de textura densa para uso tópico externo (Productos Montis, 32 mL) con vitamina E acetato (20,000 U.I. por frasco), aceite de germen de trigo rico en ácidos omega 3 y 6, emoliente base y fragancia. Suaviza codos, manos, cutículas y zonas muy resecas del cuerpo; no recomendado para rostro graso ni cicatrices frescas.",
+    "ingredients": "Tocopheryl Acetate (Vitamina E acetato, 20,000 U.I. por frasco de 32 mL / ≈ 625 U.I./mL), Triticum Vulgare (Wheat) Germ Oil (aceite de germen de trigo, fuente de ácidos grasos esenciales omega 3 y omega 6), Emoliente (identidad INCI no declarada en etiqueta) y Parfum (Fragancia). Fórmula anhidra sin agua ni conservadores antimicrobianos.",
+    "serving": "2 a 4 gotas (~0.1–0.2 mL) en zonas localizadas; 5 a 10 gotas (~0.3–0.5 mL) en áreas corporales amplias (solo uso tópico)",
+    "timing": "Mañana y/o noche (preferentemente de noche tras el baño sobre piel ligeramente húmeda)",
+    "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO; NO INGERIR. Aplicar sobre piel intacta y limpia, idealmente aún ligeramente húmeda tras el baño para ayudar a retener hidratación, dando suave masaje circular en zonas muy secas (manos, cutículas, codos, rodillas, abdomen o piernas; o mezclar 2–3 gotas en crema corporal). Por su textura muy densa y aceite de germen de trigo altamente comedogénico, reservar para cuerpo o zonas secas puntuales y evitar aplicarlo de forma generosa en rostro completo. Mantener cerrado, lejos del calor y la luz para prevenir rancidez.",
+    "benefits": [
+      "Emoliencia intensiva en zonas muy secas o agrietadas: el acetato de tocoferilo y la base oleosa suavizan áreas rígidas como codos, nudillos, rodillas y cutículas.",
+      "Nutrición de barrera con ácidos esenciales: el aceite de germen de trigo aporta omega 6 y omega 3 que ayudan a lubricar la piel descamada y reducir la sensación de tirantez.",
+      "Apoyo antioxidante en la superficie: combina vitamina E acetato con tocoferoles naturales del germen de trigo frente al desgaste diario de los lípidos superficiales.",
+      "Fórmula sin agua ni conservadores: al ser aceite anhidro, prescinde de parabenos e isotiazolinonas cuando se conserva protegido del calor y la luz."
+    ],
+    "contraindications": "Uso externo exclusivo; no ingerir. NO recomendado en rostro con piel grasa, mixta o tendencia al acné (el aceite de germen de trigo tiene índice comedogénico 5/5 y la vitamina E acetato muy concentrada puede obstruir poros). EVITAR sobre heridas abiertas o cicatrices quirúrgicas recientes (en piel recién cerrada puede provocar dermatitis de contacto alérgica, agravada por fragancia). Contraindicado en alergia al trigo (Triticum vulgare), tocoferoles o fragancias. En lactancia, evitar aplicar cerca del pezón para prevenir ingestión por el bebé.",
+    "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
+    "interactions": "NO aplicar encima de retinoides tópicos (retinol, tretinoína) ni ácidos exfoliantes (AHA/BHA) en el rostro, ya que la oclusión aumenta la irritación. NO mezclar directamente con el protector solar diurno para no diluir la película protectora (aplicar bloqueador FPS 50+ por separado en áreas expuestas al sol).",
+    "researchNote": {
+      "focus": "Vitamina E tópica, aceite de germen de trigo (omega 3/6) y precauciones en cicatrices frescas",
+      "text": "Emoliente lipídico con limitaciones clínicas en cicatrices: revisiones dermatológicas describen el uso emoliente y antioxidante de la vitamina E y de aceites vegetales ricos en ácido linoleico para restaurar lípidos de barrera, mientras una revisión sistemática sobre cicatrices recientes concluye falta de beneficio consistente frente a emolientes simples y advierte riesgo frecuente de dermatitis de contacto.",
+      "sources": [
+        {
+          "title": "PubMed NIH (Keen & Hassan, 2016): vitamina E en dermatología",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27559512/"
+        },
+        {
+          "title": "PubMed NIH (Lin et al., 2018): aceites vegetales ricos en ácido linoleico y reparación de barrera",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29280987/"
+        },
+        {
+          "title": "PubMed NIH (Tanaydin et al., 2016): revisión sistemática de vitamina E tópica en cicatrices",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26977069/"
+        },
+        {
+          "title": "PubMed NIH (Kosari et al., 2010): vitamina E y dermatitis alérgica de contacto",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20487657/"
+        }
+      ]
+    },
+    "packageContent": "32 mL"
   }
 ];

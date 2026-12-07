@@ -104,7 +104,8 @@
     285,
     286,
     287,
-    288
+    288,
+    289
   ],
   "reviews": [
     {
@@ -1467,6 +1468,19 @@
       ],
       "confidence": "high",
       "status": "keep"
+    },
+    {
+      "id": 289,
+      "name": "VITAMINA E 20,000 U.I. ACEITE SUAVIZANTE MONTIS",
+      "from": "piel",
+      "to": "piel",
+      "reason": "Aceite cosmético tópico anhidro con acetato de tocoferilo (20,000 U.I.) y aceite de germen de trigo para xerosis corporal (Productos Montis, código 7503000639704); corresponde a piel.",
+      "evidence": [
+        "Guía Informativa | Vitamina E 20,000 U.I. - El Girasol (código 7503000639704)",
+        "data/productos.js — producto id 289: nombre, ingredientes, descripción, beneficios y modo de uso"
+      ],
+      "confidence": "high",
+      "status": "keep"
     }
   ],
   "criteria": [
@@ -1502,7 +1516,8 @@
         285,
         286,
         287,
-        288
+        288,
+        289
       ],
       "issue": "Los HTML originales no están en la carpeta GUIAS WEB HTML. Se conserva clasificación con evidencia de la ficha actual del catálogo, asignando confidence medium por faltar documento original accesible."
     },

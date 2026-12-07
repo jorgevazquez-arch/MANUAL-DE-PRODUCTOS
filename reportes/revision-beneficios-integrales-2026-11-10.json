@@ -285,7 +285,8 @@
     285,
     286,
     287,
-    288
+    288,
+    289
   ],
   "criteria": "Beneficios breves en palabras cotidianas: para qué sirve el producto y cómo se complementan todos sus ingredientes. Sin comentarios de evidencia, mecanismos abstractos ni promesas de curación. Los ingredientes de preparación se explican por su función práctica.",
   "sources": [
@@ -7912,6 +7913,18 @@
       ],
       "benefitSummary": "Crema nocturna sin filtro solar muy oclusiva para piel seca intacta con aceite mineral, glicerina, lanolina, colágeno, tepezcohuite y vitamina E",
       "shortDesc": "Crema emulsiva nocturna densa y sin filtros solares (Del Indio Papago® Crema de Noche, tarro vino, 60 g) con aceite mineral, glicerina y lanolina anhidra junto con colágeno hidrolizado, extracto de tepezcohuite y vitamina E en baja proporción. Sella la humedad durante el descanso en zonas muy resecas intactas; aunque el envase mencione acné o paño, NO es apta para piel con acné ni aclara manchas."
+    },
+    {
+      "id": 289,
+      "ingredients": "Tocopheryl Acetate (Vitamina E acetato, 20,000 U.I. por frasco de 32 mL / ≈ 625 U.I./mL), Triticum Vulgare (Wheat) Germ Oil (aceite de germen de trigo, fuente de ácidos grasos esenciales omega 3 y omega 6), Emoliente (identidad INCI no declarada en etiqueta) y Parfum (Fragancia). Fórmula anhidra sin agua ni conservadores antimicrobianos.",
+      "benefits": [
+        "Emoliencia intensiva en zonas muy secas o agrietadas: el acetato de tocoferilo y la base oleosa suavizan áreas rígidas como codos, nudillos, rodillas y cutículas.",
+        "Nutrición de barrera con ácidos esenciales: el aceite de germen de trigo aporta omega 6 y omega 3 que ayudan a lubricar la piel descamada y reducir la sensación de tirantez.",
+        "Apoyo antioxidante en la superficie: combina vitamina E acetato con tocoferoles naturales del germen de trigo frente al desgaste diario de los lípidos superficiales.",
+        "Fórmula sin agua ni conservadores: al ser aceite anhidro, prescinde de parabenos e isotiazolinonas cuando se conserva protegido del calor y la luz."
+      ],
+      "benefitSummary": "Aceite tópico anhidro de vitamina E acetato (20,000 U.I.) y germen de trigo para suavizar zonas muy secas o ásperas del cuerpo",
+      "shortDesc": "Aceite cosmético anhidro de textura densa para uso tópico externo (Productos Montis, 32 mL) con vitamina E acetato (20,000 U.I. por frasco), aceite de germen de trigo rico en ácidos omega 3 y 6, emoliente base y fragancia. Suaviza codos, manos, cutículas y zonas muy resecas del cuerpo; no recomendado para rostro graso ni cicatrices frescas."
     }
   ]
 }

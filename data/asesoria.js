@@ -286,7 +286,8 @@
         285: "CREMA DE ARROZ ACLARANTE FITOMEX (50 mL): crema facial nocturna sin retinol ni hidroquinona con extracto de frijol polilla (Vigna aconitifolia), arroz, aceite de almendra dulce, cera de abeja y glicerina. Opción más suave en piel intolerante al retinol; usar solo de noche con FPS 50+ obligatorio de día y moderar en piel grasa.",
         286: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E FPS 15 (Del Indio Papago®, 60 g): crema diurna muy oclusiva con aceite mineral, glicerina, lanolina, colágeno, baja proporción de tepezcohuite y filtro UVB (FPS 15 declarado). Útil solo sobre piel muy seca intacta de día; prohibida en heridas abiertas, piel grasa/acné, embarazo, lactancia o <3 años (contiene metilisotiazolinona y lanolina).",
         287: "CREMA NUTRITIVA DAY CREAM 45+ FPS BLLA (120 g): crema facial diurna rica con glicerina, colágeno, jalea real, placenta, vitamina E y filtros UVB/UVA corta (sin cobertura UVA larga certificada). Usar exclusivamente de DÍA ignorando la indicación nocturna de la caja; evitar en embarazo, lactancia, <6 años, alergia apícola, parabenos o piel con acné.",
-        288: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE (Del Indio Papago®, 60 g): crema nocturna sin filtros solares, muy oclusiva (aceite mineral, glicerina, lanolina, colágeno y tepezcohuite/vitamina E en baja proporción). Útil de NOCHE en piel muy seca intacta; prohibida en acné, piel grasa, heridas abiertas, embarazo, lactancia o <3 años (contiene metilisotiazolinona e IPBC)."
+        288: "CREMA TEPEZCOHUITE / COLÁGENO Y VIT E NOCHE (Del Indio Papago®, 60 g): crema nocturna sin filtros solares, muy oclusiva (aceite mineral, glicerina, lanolina, colágeno y tepezcohuite/vitamina E en baja proporción). Útil de NOCHE en piel muy seca intacta; prohibida en acné, piel grasa, heridas abiertas, embarazo, lactancia o <3 años (contiene metilisotiazolinona e IPBC).",
+        289: "VITAMINA E 20,000 U.I. ACEITE SUAVIZANTE MONTIS (32 mL): aceite anhidro concentrado con vitamina E acetato y germen de trigo (omega 3 y 6) para sellar humedad tras el baño en zonas muy secas del cuerpo (codos, manos, rodillas). Evitar en rostro graso/acné, alergia al trigo y cicatrices recientes."
     };
 
     // Families identify alternatives to compare, not equivalent doses or a quality ranking.
@@ -351,7 +352,7 @@
         [87, 142],
         [239, 283, 286, 287],
         [282, 285],
-        [268, 288]
+        [268, 288, 289]
     ];
     // Explicit pairs only. A shared guide alone never establishes complementarity.
     // Proteínas sin creatina declarada: no extender a proteína de res (35),
@@ -391,7 +392,7 @@
         [277, 181], [278, 181], [279, 123],
         // Piel: rutina día + noche e hidratación sin alcohol
         [283, 282], [283, 285], [239, 282], [239, 285],
-        [284, 283], [284, 239], [284, 286], [284, 287], [284, 288],
+        [284, 283], [284, 239], [284, 286], [284, 287], [284, 288], [284, 289],
         [287, 282], [287, 285], [284, 268], [126, 284]
     ];
     const clinicalReviewGuides = new Set([
@@ -610,7 +611,8 @@
         285: ['crema de arroz', 'crema aclarante arroz', 'crema arroz fitomex', 'fitomex arroz'],
         286: ['crema de tepezcohuite', 'crema tepezcohuite', 'tepezcohuite crema', 'crema tepezcohuite colageno', 'tepezcohuite colageno vit e', 'crema tepezcohuite fps 15'],
         287: ['day cream blla', 'crema nutritiva day cream', 'day cream 45 fps', 'crema blla', 'crema nutritiva blla'],
-        288: ['crema tepezcohuite noche', 'crema de tepezcohuite noche', 'tepezcohuite noche', 'crema tepezcohuite colageno noche', 'tepezcohuite colageno vit e noche']
+        288: ['crema tepezcohuite noche', 'crema de tepezcohuite noche', 'tepezcohuite noche', 'crema tepezcohuite colageno noche', 'tepezcohuite colageno vit e noche'],
+        289: ['vitamina e aceite', 'vitamina e montis', 'aceite suavizante vitamina e', 'vitamina e 20 000 ui', 'aceite vitamina e montis']
     };
     const guideMatches = (guide, query) => window.manualSearch.guideNameMatches(guide, query);
     padecimientos.forEach(guide => { guide.searchAliases = aliases[guide.id] || []; });

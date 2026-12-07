@@ -1,8 +1,8 @@
 {
   "date": "2026-11-09",
-  "totalProducts": 285,
+  "totalProducts": 286,
   "changed": 67,
-  "kept": 218,
+  "kept": 219,
   "originalHtmlProducts": 267,
   "catalogOnlyProductIds": [
     271,
@@ -22,7 +22,8 @@
     285,
     286,
     287,
-    288
+    288,
+    289
   ],
   "before": {
     "metabolismo": 59,
@@ -40,7 +41,7 @@
   "after": {
     "metabolismo": 40,
     "digestivo": 47,
-    "piel": 20,
+    "piel": 21,
     "clinico": 24,
     "deportivo": 24,
     "nutricional": 38,
