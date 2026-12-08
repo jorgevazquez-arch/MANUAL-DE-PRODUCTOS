@@ -7,11 +7,11 @@ window.manualData.productos = [
     "benefitSummary": "Cloruro de magnesio en polvo para alivio de calambres, relajación muscular y energía diaria",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/CLORURO-MAGNESIO-250.jpg",
-    "shortDesc": "Cloruro de magnesio hexahidratado puro en polvo para disolver en agua. El formato tradicional y más económico para preparar en jarra, prevenir calambres nocturnos, soltar contracturas musculares y recargar la energía.",
-    "ingredients": "Cloruro de magnesio hexahidratado (MgCl₂·6H₂O), con trazas de calcio, hierro y vitamina A.",
+    "shortDesc": "Cloruro de magnesio puro en polvo para disolver en agua. El formato tradicional y más económico para preparar en jarra, prevenir calambres nocturnos, soltar contracturas musculares y recargar la energía.",
+    "ingredients": "Cloruro de magnesio hexahidratado, con trazas de calcio, hierro y vitamina A.",
     "serving": "4 g (1 cucharada dosificadora)",
     "timing": "Una vez al día, preferentemente con alimentos",
-    "intakeInstructions": "Disolver 4 g en 200-250 ml de agua o jugo. Consumir con alimentos.",
+    "intakeInstructions": "Disolver 4 g en 200 a 250 ml de agua o jugo. Consumir con alimentos.",
     "benefits": [
       "Alivio rápido de calambres y contracturas: el magnesio relaja las fibras musculares tensas y previene tirones dolorosos en piernas y espalda.",
       "Energía y vitalidad física: participa en más de 300 reacciones enzimáticas para obtener energía de los alimentos y combatir el cansancio.",
@@ -69,7 +69,7 @@ window.manualData.productos = [
     "ingredients": "Colágeno hidrolizado (péptidos de bajo peso molecular), vitamina C (ácido ascórbico), biotina.",
     "serving": "10 g (1 cucharada)",
     "timing": "Una vez al día, en ayunas o entre comidas",
-    "intakeInstructions": "Disolver 10 g (1 cucharada) en 200-300 ml de agua, jugo o bebida fría o templada. Consumir una vez al día.",
+    "intakeInstructions": "Disolver 10 g (1 cucharada) en 200 a 300 ml de agua, jugo o bebida fría o templada. Consumir una vez al día.",
     "benefits": [
       "Firmeza y elasticidad cutánea: el colágeno hidrolizado aporta péptidos de fácil absorción que ayudan a nutrir la piel y mantenerla tersa.",
       "Formación natural de tejidos: la vitamina C ayuda a formar el colágeno necesario para el mantenimiento de ligamentos, cartílagos y piel.",
@@ -159,7 +159,7 @@ window.manualData.productos = [
     "ingredients": "Creatina monohidratada 100% pura.",
     "serving": "5 g (1 cuchara medidora)",
     "timing": "Una vez al día, preferentemente después del entrenamiento",
-    "intakeInstructions": "Mezclar 5 g (1 cuchara) en 200-250 ml de agua o bebida de elección. Consumir una vez al día.",
+    "intakeInstructions": "Mezclar 5 g (1 cuchara) en 200 a 250 ml de agua o bebida de elección. Consumir una vez al día.",
     "benefits": [
       "Fuerza y potencia en cada serie: repone los depósitos de fosfocreatina muscular para mantener la máxima intensidad en levantamientos pesados y ejercicios de alta exigencia.",
       "Desarrollo y volumen muscular: favorece la hidratación celular dentro del músculo, creando un entorno óptimo para el crecimiento de masa magra y la síntesis de nuevas fibras.",
@@ -461,7 +461,7 @@ window.manualData.productos = [
     "ingredients": "Colágeno hidrolizado tipo 1 (9 g), arándano azul (800 mg), aloe vera (280 mg), omega 3 (400 mg EPA/DHA), ácido hialurónico (200 mg), vitamina E (50 mg) por porción.",
     "serving": "15 g (1 cuchara)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Disolver 15 g en 200-300 ml de agua, jugo o bebida vegetal. Consumir una vez al día.",
+    "intakeInstructions": "Disolver 15 g en 200 a 300 ml de agua, jugo o bebida vegetal. Consumir una vez al día.",
     "benefits": [
       "Nutrición y firmeza para la piel: aporta 9 gramos de colágeno hidrolizado tipo 1 para reponer aminoácidos esenciales y sostener la estructura de la piel.",
       "Hidratación y volumen de tejidos: el ácido hialurónico retiene agua en la matriz dérmica para brindar un efecto tensor y reducir la apariencia de resequedad.",
@@ -744,14 +744,14 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/04/ZN-–-AMP-ON-–-60-caps-600-mg-–-Render-–-V2-–-Marzo2026-2.jpg",
     "shortDesc": "Fórmula avanzada con Gynostemma, ácido clorogénico, hesperidina, ácido alfa lipoico, probióticos, fibra y minerales para activar el metabolismo y optimizar el aprovechamiento de alimentos.",
-    "ingredients": "α-Glucosil hesperidina (300 mg), inulina de agave (300 mg), Gynostemma pentaphyllum (200 mg), ácido clorogénico (200 mg), ácido alfa lipoico (100 mg), Bifidobacterium lactis (1 billón UFC), zinc (2.5 mg), cromo picolinato (25 µg) por porción.",
+    "ingredients": "alfa-glucosil hesperidina (300 mg), inulina de agave (300 mg), Gynostemma pentaphyllum (200 mg), ácido clorogénico (200 mg), ácido alfa lipoico (100 mg), Bifidobacterium lactis (1 billón UFC), zinc (2.5 mg), cromo picolinato (25 mcg) por porción.",
     "serving": "2 cápsulas (1.2 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
       "Activación del gasto energético: con extractos de gynostemma y ácido clorogénico que estimulan el ritmo metabólico y ayudan al cuerpo a utilizar grasas y azúcares como energía.",
       "Control del azúcar y nutrientes: el cromo (picolinato) y el zinc apoyan el procesamiento eficiente de carbohidratos y evitan picos de glucosa tras las comidas.",
-      "Protección celular avanzada: aporta hesperidina (α-glucosil hesperidina) y ácido alfa lipoico para resguardar los tejidos frente al estrés oxidativo de los excesos de azúcar.",
+      "Protección celular avanzada: aporta hesperidina (alfa-glucosil hesperidina) y ácido alfa lipoico para resguardar los tejidos frente al estrés oxidativo de los excesos de azúcar.",
       "Equilibrio intestinal y digestión ligera: la inulina de agave alimenta la microbiota beneficiosa mientras bifidobacterium lactis refuerza la barrera intestinal y previene inflamación estomacal."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedad renal o hepática, o bajo tratamiento con antidiabéticos, antihipertensivos o anticoagulantes deben consultar a un profesional de la salud.",
@@ -926,7 +926,7 @@ window.manualData.productos = [
     "ingredients": "Proteína de carne hidrolizada (23 g por porción), creatina natural (7,600 mg), taurina (3,000 mg), perfil de aminoácidos completo.",
     "serving": "33 g (1 medida)",
     "timing": "Antes o después del entrenamiento",
-    "intakeInstructions": "Diluir 33 g en 240-300 ml de agua fría o leche. Tomar antes o después del entrenamiento.",
+    "intakeInstructions": "Diluir 33 g en 240 a 300 ml de agua fría o leche. Tomar antes o después del entrenamiento.",
     "benefits": [
       "Construcción muscular con proteína de res: aporta 23 g de proteína de carne hidrolizada pura, rica en aminoácidos para la reparación y crecimiento de fibras musculares.",
       "Máxima potencia con alta dosis de creatina: contiene 7600 mg de creatina por porción para elevar la fuerza explosiva, la potencia en series pesadas y el volumen muscular.",
@@ -1023,7 +1023,7 @@ window.manualData.productos = [
     "ingredients": "Café tostado en grano (Coffea arabica), especias tradicionales (canela, clavo, anís estrella).",
     "serving": "15 g (2 cucharadas)",
     "timing": "Cualquier momento del día",
-    "intakeInstructions": "Disolver 15 g en 200-250 ml de agua caliente. Mezclar bien. Endulzar al gusto.",
+    "intakeInstructions": "Disolver 15 g en 200 a 250 ml de agua caliente. Mezclar bien. Endulzar al gusto.",
     "benefits": [
       "Sabor y aroma tradicional: combina grano arábico con canela, clavo y anís estrella para recrear la receta de café de olla de forma natural.",
       "Alerta y concentración matutina: la cafeína natural del café arábico ayuda a mantenerse activo, atento y con buen ánimo durante el día.",
@@ -1046,7 +1046,7 @@ window.manualData.productos = [
     "ingredients": "Café soluble, extracto de Ganoderma (500 mg), extracto de Shiitake (500 mg), mezcla de arándanos (cranberry, bilberry, blueberry) 2 mg por sobre.",
     "serving": "1 sobre (4.5 g)",
     "timing": "Preferentemente por la mañana",
-    "intakeInstructions": "Disolver 1 sobre en 200-250 ml de agua caliente. Endulzar al gusto.",
+    "intakeInstructions": "Disolver 1 sobre en 200 a 250 ml de agua caliente. Endulzar al gusto.",
     "benefits": [
       "Doble extracto de hongos funcionales: aporta 500 mg de Ganoderma y 500 mg de Shiitake por sobre para respaldar las defensas naturales del cuerpo.",
       "Energía y claridad mental rápida: café gourmet de disolución instantánea que disipa el cansancio y mejora la agudeza mental en segundos.",
@@ -1203,7 +1203,7 @@ window.manualData.productos = [
     "ingredients": "Citrato de magnesio (aporte de 500 mg de magnesio elemental por porción), colágeno hidrolizado (1.5 g por porción).",
     "serving": "10 g (1 cucharada)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Disolver 10 g en 200-300 ml de agua, jugo o leche vegetal. Consumir una vez al día.",
+    "intakeInstructions": "Disolver 10 g en 200 a 300 ml de agua, jugo o leche vegetal. Consumir una vez al día.",
     "benefits": [
       "Aporte alto en bebida (500 mg elementales): apoya la relajación de músculos, el sistema nervioso y un tránsito intestinal suave cuando un profesional indica esa cantidad.",
       "Cuidado de articulaciones y piel: el colágeno hidrolizado (1.5 g) aporta proteínas para cartílagos, tendones, ligamentos y piel.",
@@ -1302,7 +1302,7 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/cloruro.jpg",
     "shortDesc": "Cápsulas que combinan 240 mg de magnesio elemental con calcio y vitaminas C y D. Diseñadas para disfrutar de todos los beneficios del cloruro de magnesio para calambres y articulaciones sin el sabor metálico del polvo.",
-    "ingredients": "Magnesio elemental (240 mg, proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg), vitamina D (4 mg – probable error de etiqueta: 4 mcg) por porción. Confirmar aporte elemental real en etiqueta física.",
+    "ingredients": "Magnesio elemental (240 mg, proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg), vitamina D (4 mg: probable error de etiqueta: 4 mcg) por porción. Confirmar aporte elemental real en etiqueta física.",
     "serving": "2 cápsulas (1 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
@@ -1588,10 +1588,10 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Citrato de magnesio (aporte de magnesio elemental ≈ 70 mg) (500 mg), Rhodiola Rosea (extracto de raíz estandarizado en rosavinas y salidrósido) (450 mg), polen de abeja en polvo (50 mg).",
+    "ingredients": "Citrato de magnesio (aporte de magnesio elemental aproximadamente 70 mg) (500 mg), Rhodiola Rosea (extracto de raíz estandarizado en rosavinas y salidrósido) (450 mg), polen de abeja en polvo (50 mg).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para resultados óptimos en la adaptación al estrés y la vitalidad, se recomienda un uso continuo de al menos 4-8 semanas.",
+    "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para resultados óptimos en la adaptación al estrés y la vitalidad, se recomienda un uso continuo de al menos 4 a 8 semanas.",
     "benefits": [
       "Energía limpia contra el burnout: la Rhodiola reactiva las reservas de energía celular, eliminando la debilidad y el agotamiento mental por exceso de trabajo.",
       "Fuerza muscular sin contracturas: el citrato de magnesio quita el dolor y la pesadez muscular causada por tensión nerviosa acumulada.",
@@ -1722,7 +1722,7 @@ window.manualData.productos = [
     "ingredients": "Concentrado de proteína de soya, vitaminas (A, B1, B3, B5, B7, B9, C, D, E), selenio, aminoácidos (L-cisteína, L-metionina, L-leucina, L-valina, L-lisina), colágeno, queratina, sílice, ácido hialurónico.",
     "serving": "3 cápsulas al día",
     "timing": "Preferentemente con alimentos para mejorar la absorción",
-    "intakeInstructions": "Tomar 3 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 3 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Fortalecimiento de cabello y uñas: aporta queratina, concentrado de soya y aminoácidos azufrados L-cisteína y L-metionina para dar grosor a la fibra capilar.",
       "Firmeza y soporte dérmico: el colágeno, el ácido hialurónico y el sílice nutren la dermis, favoreciendo la retención de agua y la elasticidad tisular.",
@@ -1781,7 +1781,7 @@ window.manualData.productos = [
     "ingredients": "Proteína de chícharo, proteína de arroz, inulina de agave, myo-inositol, D-chiro inositol, ácido hialurónico, bisglicinato de zinc, vitamina D3, stevia, canela.",
     "serving": "34 g (1 medida)",
     "timing": "Post-entreno o entre comidas",
-    "intakeInstructions": "Mezclar 34 g en 250-300 ml de agua o bebida vegetal. Tomar una vez al día.",
+    "intakeInstructions": "Mezclar 34 g en 250 a 300 ml de agua o bebida vegetal. Tomar una vez al día.",
     "benefits": [
       "Nutrición muscular limpia y vegetal: combina proteína de chícharo y arroz para entregar un perfil completo de aminoácidos que tonifica y repara los músculos sin inflamar.",
       "Equilibrio hormonal con inositoles: aporta myo-inositol y D-chiro inositol que regulan los ciclos ováricos, combaten el acné y frenan los antojos dulces.",
@@ -1842,7 +1842,7 @@ window.manualData.productos = [
     "ingredients": "Hongo Reishi (Ganoderma lucidum), hongo Maitake (Grifola frondosa), hongo Chaga (Inonotus obliquus), hongo Shiitake (Lentinula edodes), hongo Cordyceps (Cordyceps sinensis), hongo Turkey Tail (Trametes versicolor), hongo Melena de León (Hericium erinaceus) en polvo.",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la dosis diaria recomendada. Para un uso prolongado (>3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la dosis diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Blindaje inmunológico con beta-glucanos: los polisacáridos naturales de los 7 hongos activan a los glóbulos blancos para una respuesta rápida y coordinada.",
       "Energía celular y resistencia física: el Cordyceps y el Chaga mejoran el aprovechamiento del oxígeno celular combatiendo el agotamiento y la fatiga diaria.",
@@ -1876,7 +1876,7 @@ window.manualData.productos = [
     "benefitSummary": "GABA (1200 mg) con Vitaminas B5, B12, Zinc y Selenio para frenar pensamientos acelerados, desesperación y taquicardia por estrés",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/GABA1.jpg",
-    "shortDesc": "Cápsulas de GABA puro (1,200 mg) reforzado con vitaminas del complejo B, zinc y selenio. Actúa como el freno de emergencia del sistema nervioso: apaga de inmediato la sensación de prisa interna, los pensamientos obsesivos y la desesperación ante sobrecargas emocionales.",
+    "shortDesc": "Cápsulas de GABA (1,200 mg) reforzado con vitaminas B5 y B12, zinc y selenio. Ayuda a bajar el ritmo cuando el estrés se acumula y cuesta desconectarse, acompañando la calma diaria sin dejar pesadez.",
     "researchNote": {
       "focus": "Relajación con apoyo nutricional para los nervios",
       "sources": [
@@ -1905,16 +1905,16 @@ window.manualData.productos = [
     "ingredients": "GABA (1200 mg), zinc (20 mg), selenio (100 mcg), vitamina B5 (20 mg), vitamina B12 (12 mcg) por porción.",
     "serving": "2 cápsulas (1.5 g)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
+    "intakeInstructions": "Tomar 2 cápsulas al día con alimentos. El envase de 90 cápsulas rinde 45 días.",
     "benefits": [
-      "Freno a la mente acelerada y al pánico: el GABA calma las señales de excitación en el cerebro, disipando la angustia y el desasosiego en minutos.",
-      "Protección del sistema nervioso: la vitamina B12 regenera la mielina de los nervios y la vitamina B5 combate el agotamiento suprarrenal.",
-      "Defensa antioxidante celular: el zinc y el selenio neutralizan los radicales libres producidos por el estrés emocional continuo."
+      "Calma para mente acelerada: el GABA ayuda a moderar la sobrecarga diaria y a bajar la inquietud en momentos de tensión.",
+      "Apoyo nutricional al sistema nervioso: aporta vitaminas B5 y B12 que acompañan el bienestar y equilibrio de los nervios.",
+      "Respaldo antioxidante diario: incluye zinc y selenio para proteger el organismo durante épocas de estrés continuo."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas bajo tratamiento con ansiolíticos, hipnóticos o anticonvulsivantes, o con condiciones médicas deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar por la tarde o noche con una cena ligera, 30 a 60 minutos antes de dormir; evitar consumir con café, bebidas energéticas o alcohol, ya que anulan su efecto relajante.",
     "interactions": "Potencia los efectos depresores del sistema nervioso central al combinarse con medicamentos sedantes, ansiolíticos (como clonazepam o alprazolam), hipnóticos, antidepresivos o anticonvulsivantes; consultar con el médico tratante.",
-    "packageContent": "30 cápsulas"
+    "packageContent": "90 cápsulas"
   },
   {
     "id": 69,
@@ -1925,9 +1925,9 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/gentilax.webp",
     "shortDesc": "Laxante estimulante de acción nocturna en tabletas. Formulado para activar el movimiento del intestino y facilitar una evacuación eficaz por la mañana en episodios de estreñimiento ocasional o digestión detenida.",
     "ingredients": "Fenolftaleína 60 mg por tableta.",
-    "serving": "1-2 tabletas (según indicación médica)",
+    "serving": "1 a 2 tabletas (según indicación médica)",
     "timing": "Antes de acostarse",
-    "intakeInstructions": "Tomar 1-2 tabletas antes de acostarse, según indicación médica. No usar por más de una semana.",
+    "intakeInstructions": "Tomar 1 a 2 tabletas antes de acostarse, según indicación médica. No usar por más de una semana.",
     "benefits": [
       "Activa de forma directa las contracciones del colon para desbloquear el tránsito detenido y facilitar la evacuación tras días sin poder ir al baño.",
       "Acción nocturna predecible: tomada antes de acostarse, actúa durante el reposo para permitir una evacuación cómoda y puntual al despertar.",
@@ -2010,7 +2010,7 @@ window.manualData.productos = [
     "ingredients": "L-Glutamina pura (5000 mg por porción).",
     "serving": "5 g (1 medida)",
     "timing": "Post-entreno o antes de dormir",
-    "intakeInstructions": "Diluir 5 g en 200-250 ml de agua fría. Consumir después del entrenamiento o antes de dormir.",
+    "intakeInstructions": "Diluir 5 g en 200 a 250 ml de agua fría. Consumir después del entrenamiento o antes de dormir.",
     "benefits": [
       "Recuperación muscular post-entrenamiento: repone rápidamente los niveles de glutamina plasmática consumidos durante sesiones de alta intensidad, mitigando el dolor muscular tardío.",
       "Protección contra el catabolismo: actúa como escudo anticatabólico para conservar el tejido muscular ganado ante entrenamientos exigentes o etapas de recorte calórico.",
@@ -2097,10 +2097,10 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/correjidos_0000_freepik__reflective-red-plastic-bottle-gently-tapered-shoul__80768.jpg",
     "shortDesc": "Superfrutas antioxidantes (goji y mango africano) con linaza, raíz de lima, piña, papaya, lecitina de soya y vitaminas B12, C y E para acelerar la quema de grasa, frenar el apetito y desinflamar el vientre.",
-    "ingredients": "Bayas de Goji (Lycium barbarum), mango africano (Irvingia gabonensis), linaza (Linum usitatissimum), raíz de lima, piña (Ananas comosus), papaya (Carica papaya), lecitina de soya, vitamina C, vitamina E, vitamina B12 (cianocobalamina) (6 µg), magnesio elemental (9 mg), calcio elemental (8 mg).",
+    "ingredients": "Bayas de Goji (Lycium barbarum), mango africano (Irvingia gabonensis), linaza (Linum usitatissimum), raíz de lima, piña (Ananas comosus), papaya (Carica papaya), lecitina de soya, vitamina C, vitamina E, vitamina B12 (cianocobalamina) (6 mcg), magnesio elemental (9 mg), calcio elemental (8 mg).",
     "serving": "1 cápsula al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Digestión activa y vientre plano: la linaza, la piña y la papaya aportan fibra soluble y enzimas que mejoran la digestión diaria.",
       "Control de peso y saciedad: el mango africano y las bayas de goji ayudan a regular los antojos y optimizar el metabolismo.",
@@ -2248,7 +2248,7 @@ window.manualData.productos = [
       "Cápsulas cómodas para llevar: envase de 120 cápsulas fácil de tomar con alimentos sin preparar bebidas."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con antidiabéticos o medicamentos que afectan el estado de ánimo deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar la cápsula junto con una comida principal y agua (pese al nombre comercial «Powder», esta presentación viene en cápsulas).",
+    "foodInteractions": "Tomar la cápsula junto con una comida principal y agua (pese al nombre comercial \"Powder\", esta presentación viene en cápsulas).",
     "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en pacientes que tomen antidiabéticos (metformina) o psicofármacos (litio, ISRS), consultar a su médico para monitoreo de glucosa y estabilidad, espaciando la toma al menos 2 horas.",
     "packageContent": "120 cápsulas"
   },
@@ -2352,7 +2352,7 @@ window.manualData.productos = [
       "Congestión muscular y energía limpia: promueve bombeos intensos y mayor plenitud muscular durante la rutina, en cápsulas prácticas y libres de estimulantes."
     ],
     "contraindications": "Personas con enfermedades hepáticas, renales, hipotensión arterial, mujeres embarazadas o en lactancia deben consultar a su médico.",
-    "foodInteractions": "Tomar preferentemente con el estómago vacío o alejada de comidas copiosas de proteína para evitar competencia en la absorción intestinal de aminoácidos, o unos 30-45 minutos antes del entrenamiento.",
+    "foodInteractions": "Tomar preferentemente con el estómago vacío o alejada de comidas copiosas de proteína para evitar competencia en la absorción intestinal de aminoácidos, o unos 30 a 45 minutos antes del entrenamiento.",
     "interactions": "Por ser precursora de óxido nítrico y promover vasodilatación, consultar con el médico en personas con medicación hipotensora (antihipertensivos) o fármacos para disfunción eréctil (como sildenafil), ya que puede potenciar la bajada de presión arterial.",
     "packageContent": "100 cápsulas"
   },
@@ -2700,7 +2700,7 @@ window.manualData.productos = [
     "ingredients": "Proteína de suero de leche, carbohidratos, fibra, grasas saludables.",
     "serving": "245 g (1 medida)",
     "timing": "Antes o después del entrenamiento",
-    "intakeInstructions": "Diluir 245 g en 500-700 ml de agua o leche. Tomar antes o después del entrenamiento.",
+    "intakeInstructions": "Diluir 245 g en 500 a 700 ml de agua o leche. Tomar antes o después del entrenamiento.",
     "benefits": [
       "Superávit calórico para ganar peso: proporciona una alta densidad de calorías limpias indispensables para personas con metabolismo acelerado o dificultad para subir de peso.",
       "Proteína de suero para crecimiento muscular: aporta proteína de suero de leche concentrada para alimentar las fibras musculares e inducir el crecimiento de masa magra.",
@@ -2723,7 +2723,7 @@ window.manualData.productos = [
     "ingredients": "Matcha orgánico en polvo (Camellia sinensis) 100%.",
     "serving": "2.5 g (1 cucharada)",
     "timing": "Por la mañana o al inicio de la jornada",
-    "intakeInstructions": "Mezclar 2.5 g en 240 ml de agua caliente (70-80°C) y batir hasta obtener espuma.",
+    "intakeInstructions": "Mezclar 2.5 g en 240 ml de agua caliente (70 a 80 grados) y batir hasta obtener espuma.",
     "benefits": [
       "Concentración y calma lúcida: la sinergia natural de cafeína y L-teanina estimula el enfoque mental sostenido sin provocar nerviosismo ni taquicardia.",
       "Abundantes antioxidantes EGCG: aporta catequinas concentradas que protegen las células contra el estrés oxidativo y estimulan el gasto calórico.",
@@ -2868,11 +2868,11 @@ window.manualData.productos = [
     "benefitSummary": "Vinagre con la 'madre' viva para digestión, pH y saciedad natural",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/ManzanaVinagre.jpg",
-    "shortDesc": "Vinagre de sidra de manzana crudo y sin filtrar, con «madre» viva y 5% de acidez para apoyar digestiones pesadas, suavizar subidas de azúcar después de comer y ayudar a sentir saciedad.",
+    "shortDesc": "Vinagre de sidra de manzana crudo y sin filtrar, con \"madre\" viva y 5% de acidez para apoyar digestiones pesadas, suavizar subidas de azúcar después de comer y ayudar a sentir saciedad.",
     "ingredients": "Vinagre de sidra de manzana (ácido acético natural 5%) con la 'madre'.",
     "serving": "15 ml (1 cucharada sopera)",
     "timing": "Antes de las comidas principales",
-    "intakeInstructions": "Diluir 15 ml en un vaso de agua (200-250 ml) y beber antes de las comidas. No consumir puro.",
+    "intakeInstructions": "Diluir 15 ml en un vaso de agua (200 a 250 ml) y beber antes de las comidas. No consumir puro.",
     "benefits": [
       "Con la 'madre' rica en probióticos y enzimas: conserva filamentos vivos de bacterias benéficas y nutrientes que favorecen la digestión y asimilación de alimentos.",
       "Control de glucosa y apetito: el ácido acético ralentiza la absorción de carbohidratos, evitando picos de azúcar y prolongando la sensación de saciedad tras comer.",
@@ -2880,7 +2880,7 @@ window.manualData.productos = [
       "Botella rendidora de vidrio: envase de 500 ml que preserva la pureza y frescura del vinagre para preparar aderezos saludables o diluir una cucharada en agua cada mañana."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con úlcera gástrica, reflujo severo, gastritis crónica, o bajo tratamiento con antidiabéticos, diuréticos ahorradores de potasio o anticoagulantes deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar 20 a 30 minutos antes de las comidas principales. Diluir siempre los 15 ml en un vaso grande de agua (200-250 ml); nunca beber directo para proteger el esmalte dental y la mucosa esofágica y gástrica.",
+    "foodInteractions": "Tomar 20 a 30 minutos antes de las comidas principales. Diluir siempre los 15 ml en un vaso grande de agua (200 a 250 ml); nunca beber directo para proteger el esmalte dental y la mucosa esofágica y gástrica.",
     "interactions": "El ácido acético puede potenciar medicamentos antidiabéticos (insulina, metformina) al reducir la glucosa posprandial. Puede alterar los niveles de potasio si se combina con diuréticos; consultar con su médico si toma fármacos de control crónico.",
     "packageContent": "500 ml"
   },
@@ -3111,7 +3111,7 @@ window.manualData.productos = [
       "Digestión excepcionalmente ligera: se disuelve sin esfuerzo en agua y se asimila con total suavidad gástrica, sin provocar sensación de pesadez ni inflamación abdominal."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. Personas con intolerancia a la leche deben evitar su consumo.",
-    "foodInteractions": "Tomar entre comidas o inmediatamente después del ejercicio, disuelta en 250-300 ml de agua o leche según los requerimientos calóricos.",
+    "foodInteractions": "Tomar entre comidas o inmediatamente después del ejercicio, disuelta en 250 a 300 ml de agua o leche según los requerimientos calóricos.",
     "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
     "packageContent": "1 kg"
   },
@@ -3251,7 +3251,7 @@ window.manualData.productos = [
     "ingredients": "Neem (750 mg), nopal (600 mg), ácido alfa lipoico (150 mg) por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. Confirmar en el frasco físico el total de cápsulas por envase antes de indicar duración.",
+    "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. El envase de 90 cápsulas rinde 30 días.",
     "benefits": [
       "Absorción lenta de carbohidratos: el nopal aporta fibra soluble y mucílagos que retardan la absorción intestinal de azúcares y grasas después de comer.",
       "Depuración botánica con neem: el neem (Azadirachta indica) es apreciado en la herbolaria tradicional por sus propiedades purificantes y reguladoras de la glucosa.",
@@ -3261,7 +3261,7 @@ window.manualData.productos = [
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, enfermedad renal o hepática grave, o bajo tratamiento con antidiabéticos, antihipertensivos o anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar justo antes o durante las comidas principales ricas en carbohidratos para moderar picos de glucosa y proteger la mucosa gástrica del sabor amargo del neem.",
     "interactions": "Contiene tres potentes reguladores glucémicos naturales (neem, nopal y ácido alfa lipoico); si se combina con medicamentos antidiabéticos (metformina, sulfonilureas, insulina), puede causar hipoglucemia severa. Requiere supervisión médica estrecha y ajuste de dosis. Espaciar al menos 2 horas de otros fármacos.",
-    "packageContent": "9 cápsulas (confirmar en envase físico si corresponde a 90 cápsulas)"
+    "packageContent": "90 cápsulas"
   },
   {
     "id": 119,
@@ -3271,12 +3271,12 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2025/09/NMN-1.png",
     "shortDesc": "Cápsulas con NMN (300 mg), trans-resveratrol (100 mg), astrágalo (100 mg), quercetina (45 mg) y extracto de pimienta negra (5 mg) para apoyar la vitalidad energética diaria y la protección celular.",
-    "ingredients": "β-Nicotinamida mononucleótido (NMN) 300 mg, trans-resveratrol 100 mg, astrágalo 100 mg, quercetina 45 mg, extracto de pimienta negra 5 mg por cápsula.",
+    "ingredients": "beta-nicotinamida mononucleótido (NMN) 300 mg, trans-resveratrol 100 mg, astrágalo 100 mg, quercetina 45 mg, extracto de pimienta negra 5 mg por cápsula.",
     "serving": "1 cápsula (550 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Precursor directo de NAD+: aporta 300 mg de NMN (β-nicotinamida mononucleótido) para acompañar los procesos diarios de energía celular.",
+      "Precursor directo de NAD+: aporta 300 mg de NMN (beta-nicotinamida mononucleótido) para acompañar los procesos diarios de energía celular.",
       "Polifenoles con trans-resveratrol y quercetina: reúne 100 mg de trans-resveratrol y 45 mg de quercetina para ayudar a defender las células del desgaste oxidativo.",
       "Respaldo herbal con astrágalo y pimienta negra: el astrágalo (100 mg) acompaña la vitalidad general y el extracto de pimienta negra (5 mg) facilita la absorción de la fórmula."
     ],
@@ -3293,7 +3293,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/Omega-Nano.png",
     "shortDesc": "Alta concentración de omega-3 de salmón con 1800 mg de EPA y DHA más vitamina E para una protección intensiva del corazón y la agilidad mental.",
-    "ingredients": "Aceite de salmón concentrado (Omega 3 total 2998.8 mg: EPA 1198.8 mg, DHA 601.2 mg), vitamina E (α-tocoferol) 100.8 mg por porción.",
+    "ingredients": "Aceite de salmón concentrado (Omega 3 total 2998.8 mg: EPA 1198.8 mg, DHA 601.2 mg), vitamina E (alfa-tocoferol) 100.8 mg por porción.",
     "serving": "3 softgels (3.6 g)",
     "timing": "Con alimentos que contengan grasas",
     "intakeInstructions": "Tomar 3 softgels al día con alimentos.",
@@ -3451,7 +3451,7 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/petalos-de-rosa-1.jpg",
     "shortDesc": "Cápsulas que reúnen vitamina C (300 mg), zinc (10 mg), cromo, fruto de naranja y pétalos de rosa. Una combinación diseñada para embellecer la piel, desvanecer imperfecciones, activar el colágeno y reforzar las defensas.",
-    "ingredients": "Vitamina C (300 mg), zinc (10 mg), cromo (22 µg), polvo de fruto de naranja, polvo de pétalos de rosa por cápsula.",
+    "ingredients": "Vitamina C (300 mg), zinc (10 mg), cromo (22 mcg), polvo de fruto de naranja, polvo de pétalos de rosa por cápsula.",
     "serving": "1 cápsula (1000 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
@@ -3681,7 +3681,7 @@ window.manualData.productos = [
     "ingredients": "Proteína de chícharo y arroz (22.3 g), BCAA's (6 g), probióticos (610 millones UFC), cacao en polvo por porción.",
     "serving": "30.5 g (1 scoop)",
     "timing": "Post-entreno o entre comidas",
-    "intakeInstructions": "Mezclar 30.5 g con 250-300 ml de agua o bebida vegetal.",
+    "intakeInstructions": "Mezclar 30.5 g con 250 a 300 ml de agua o bebida vegetal.",
     "benefits": [
       "Perfil proteico vegetal completo: combina proteína de chícharo y proteína de arroz para entregar 22.3 g de proteína vegetal que nutre y repara los músculos con suavidad digestiva.",
       "Fuerza y recuperación con BCAA: aporta 6 g de aminoácidos de cadena ramificada bcaa para estimular el desarrollo muscular y reducir el agotamiento tras el esfuerzo físico.",
@@ -3704,7 +3704,7 @@ window.manualData.productos = [
     "ingredients": "Proteína de chícharo y arroz (22.3 g), BCAA's (6 g), probióticos (610 millones UFC), extracto natural de vainilla y stevia por porción.",
     "serving": "30.5 g (1 scoop)",
     "timing": "Post-entreno o entre comidas",
-    "intakeInstructions": "Mezclar 30.5 g con 250-300 ml de agua o bebida vegetal.",
+    "intakeInstructions": "Mezclar 30.5 g con 250 a 300 ml de agua o bebida vegetal.",
     "benefits": [
       "Nutrición muscular completa: mezcla de chícharo y arroz orgánicos con BCAA que entrega 22 g de proteína limpia para construir y reparar tejido muscular magro.",
       "Delicioso sabor natural a vainilla: endulzada suavemente con extracto de stevia natural, sin azúcares añadidos ni regusto amargo.",
@@ -3793,7 +3793,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/rinichi.jpg",
     "shortDesc": "Palo azul, cola de caballo y pelos de elote con zinc y selenio para drenar líquidos retenidos, limpiar arenillas en riñones y calmar el ardor urinario.",
-    "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 µg aprox.) por porción.",
+    "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 mcg aprox.) por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. Mantener hidratación adecuada.",
@@ -3934,9 +3934,9 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/SIMILAXOL.webp",
     "shortDesc": "Tabletas laxantes de acción estimulante reforzada. Diseñadas para activar el tránsito intestinal detenido y proporcionar un alivio contundente en casos de estreñimiento severo u ocasional que no cede con fibra ni remedios comunes.",
     "ingredients": "Fenolftaleína amarilla SM 100 mg por tableta.",
-    "serving": "1-2 tabletas (según indicación)",
+    "serving": "1 a 2 tabletas (según indicación)",
     "timing": "Por la noche al acostarse",
-    "intakeInstructions": "Tomar 1-2 tabletas por la noche al acostarse. No usar por más de una semana.",
+    "intakeInstructions": "Tomar 1 a 2 tabletas por la noche al acostarse. No usar por más de una semana.",
     "benefits": [
       "Estimula de forma contundente la motilidad del colon para resolver el estreñimiento rebelde de varios días de evolución.",
       "Actúa durante la noche para brindar un alivio evacuatorio matutino desahogando la pesadez y distensión abdominal acumulada.",
@@ -4005,7 +4005,7 @@ window.manualData.productos = [
     "ingredients": "Pulpa de piña (20%), linaza (20%), té verde (20%), té rojo (20%), té blanco (20%).",
     "serving": "1 sobre (3 g) en 200 ml de agua caliente",
     "timing": "Preferentemente por la noche",
-    "intakeInstructions": "Colocar un sobre en agua caliente (65°C), esperar 3-5 minutos, endulzar al gusto. Tomar una taza al día.",
+    "intakeInstructions": "Colocar un sobre en agua caliente (65 grados), esperar 3 a 5 minutos y endulzar al gusto. Tomar una taza al día.",
     "benefits": [
       "Evacuación matutina puntual y vientre plano: la linaza y la piña movilizan suavemente el colon durante la noche para una evacuación placentera sin retortijones.",
       "Efecto termogénico y depurativo: los tés verde, rojo y blanco oxidan grasas y eliminan líquidos retenidos para deshinchar el cuerpo.",
@@ -4039,7 +4039,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/TIAMINA-ALEXYAC.webp",
     "shortDesc": "Tabletas energéticas con vitamina B1 (tiamina), vitamina E, ácido fólico, CoQ10, cafeína, guaraná, jalea real, polen, miel, lecitina de soya, calcio y magnesio para despejar el sueño y dar empuje diurno.",
     "ingredients": "Vitamina B1 (tiamina), vitamina E, ácido fólico, CoQ10, cafeína, jalea real, polen de flores, lecitina de soya, miel de abeja, guaraná, gluconato de calcio, sulfato de magnesio.",
-    "serving": "1-2 tabletas (500 mg c/u)",
+    "serving": "1 a 2 tabletas (500 mg c/u)",
     "timing": "Según indicación",
     "intakeInstructions": "Tomar de 1 a 2 tabletas al día.",
     "benefits": [
@@ -4175,17 +4175,17 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/ZenGreen1.jpg",
     "shortDesc": "Polvo verde multivitamínico y digestivo que combina tres tipos de fibra prebiótica, enzimas vegetales, probióticos vivos y 14 extractos botánicos desintoxicantes. Ideal para tomar cada mañana en agua o jugo verde para aplanar el abdomen, activar la digestión, eliminar toxinas y llenarse de energía limpia.",
-    "ingredients": "Inulina (1500 mg), FOS (1000 mg), fibra de acacia (500 mg), espinaca (200 mg), apio (200 mg), pepino (200 mg), nopal (200 mg), piña (300 mg), alfalfa (100 mg), extracto de té verde (200 mg), extracto de aloe vera (200 mg), cúrcuma (200 mg), jengibre (150 mg), extracto de alcachofa (100 mg), guaraná (100 mg), clorofila (50 mg), pimienta negra (5 mg), bromelina (30 mg), papaína (30 mg), enzimas vegetales (40 mg), Lactobacillus rhamnosus GG (3×10⁶ UFC), Bifidobacterium bifidum (2×10⁶ UFC) por porción.",
+    "ingredients": "Inulina (1500 mg), FOS (1000 mg), fibra de acacia (500 mg), espinaca (200 mg), apio (200 mg), pepino (200 mg), nopal (200 mg), piña (300 mg), alfalfa (100 mg), extracto de té verde (200 mg), extracto de aloe vera (200 mg), cúrcuma (200 mg), jengibre (150 mg), extracto de alcachofa (100 mg), guaraná (100 mg), clorofila (50 mg), pimienta negra (5 mg), bromelina (30 mg), papaína (30 mg), enzimas vegetales (40 mg), Lactobacillus rhamnosus GG (3 millones de UFC), Bifidobacterium bifidum (2 millones de UFC) por porción.",
     "serving": "1 medida (6 g)",
     "timing": "Preferentemente por la mañana en ayunas o con el desayuno",
-    "intakeInstructions": "Disolver 1 medida (6 g) en 250-300 ml de agua fría o zumo, removiendo hasta disolución completa. Consumir una vez al día.",
+    "intakeInstructions": "Disolver 1 medida (6 g) en 250 a 300 ml de agua fría o zumo, removiendo hasta disolución completa. Consumir una vez al día.",
     "benefits": [
       "Triple fibra y probióticos activos: la inulina, los FOS y la fibra de acacia nutren la flora intestinal junto con los probióticos vivos Lactobacillus rhamnosus GG y Bifidobacterium bifidum para un vientre plano.",
       "Digestión ligera con enzimas vegetales: la bromelina, la papaína y otras enzimas vegetales descomponen los alimentos rápidamente, mientras el jengibre, la cúrcuma, la alcachofa y el extracto de aloe vera reconfortan el estómago y la vesícula.",
       "Verdes desintoxicantes y energía natural: aporta espinaca, apio, pepino, nopal, piña y alfalfa con clorofila purificante, complementados con extracto de té verde y guaraná para activar la vitalidad diaria, y pimienta negra para máxima absorción."
     ],
     "contraindications": "No recomendado durante el embarazo o la lactancia sin consulta médica. Personas sensibles a la cafeína (presente en guaraná y té verde) deben tener precaución. Personas con trastornos hepáticos o que toman anticoagulantes deben consultar a un profesional de la salud. Por su contenido de cúrcuma y alcachofa, evitar sin valoración médica en obstrucción o cálculos biliares. Precaución en inmunosupresión grave por su contenido de probióticos. Consultar al médico en caso de enfermedad renal o antecedentes de cálculos de oxalato.",
-    "foodInteractions": "Disolver una medida en un vaso grande con agua (250-300 ml) o licuado y tomar por la mañana en ayunas o con el desayuno; mantener una adecuada hidratación a lo largo del día para permitir que la fibra prebiótica se expanda sin generar distensión.",
+    "foodInteractions": "Disolver una medida en un vaso grande con agua (250 a 300 ml) o licuado y tomar por la mañana en ayunas o con el desayuno; mantener una adecuada hidratación a lo largo del día para permitir que la fibra prebiótica se expanda sin generar distensión.",
     "interactions": "Por su contenido de probióticos, separar al menos 2 a 3 horas de antibióticos orales. La presencia de cúrcuma y alcachofa requiere consultar al médico si se toman medicamentos anticoagulantes o fármacos procesados por el hígado; en general, espaciar al menos 2 horas de cualquier medicamento oral.",
     "packageContent": "200 g",
     "researchNote": {
@@ -4285,7 +4285,7 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/CALCIUM-CITRATE1.jpg",
     "shortDesc": "Citrato de calcio orgánico con vitamina D3 y extracto de avena. La sal de calcio predilecta para personas con osteopenia, osteoporosis o fragilidad ósea que no toleran el carbonato de calcio comercial; se absorbe sin requerir ácido gástrico y no provoca gases ni estreñimiento.",
-    "ingredients": "Citrato de calcio (1,000 mg por porción), extracto de avena (Avena sativa L.) (20 mg), vitamina D3 (colecalciferol) (10 µg / 400 UI).",
+    "ingredients": "Citrato de calcio (1,000 mg por porción), extracto de avena (Avena sativa L.) (20 mg), vitamina D3 (colecalciferol) (10 mcg / 400 UI).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día, acompañadas de alimentos y un vaso de agua. Puede dividirse en una o dos tomas según preferencia.",
@@ -4387,10 +4387,10 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ZN-NUYO-RENDER-V3-AGOSTO2026.jpeg",
     "shortDesc": "Fórmula osteoarticular integral que combina MSM, glucosamina, cúrcuma, nogal, vitaminas y minerales para nutrir articulaciones, huesos y músculos desgastados.",
-    "ingredients": "Metilsulfonilmetano (MSM) (125 mg), glucosamina (100 mg), cúrcuma (Curcuma longa) (100 mg), nogal (Juglans regia) (50 mg), vitamina C (30 mg), calcio (40 mg), magnesio (30 mg), vitamina B2 (riboflavina) (2 mg), vitamina B6 (piridoxina) (2 mg), zinc (10 mg), hierro (5 mg), potasio (5 mg), vitamina B12 (cianocobalamina) (100 µg), fósforo (0.9 mg).",
+    "ingredients": "Metilsulfonilmetano (MSM) (125 mg), glucosamina (100 mg), cúrcuma (Curcuma longa) (100 mg), nogal (Juglans regia) (50 mg), vitamina C (30 mg), calcio (40 mg), magnesio (30 mg), vitamina B2 (riboflavina) (2 mg), vitamina B6 (piridoxina) (2 mg), zinc (10 mg), hierro (5 mg), potasio (5 mg), vitamina B12 (cianocobalamina) (100 mcg), fósforo (0.9 mg).",
     "serving": "1 cápsula al día",
     "timing": "Después de los alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente después de los alimentos, acompañada de agua. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente después de los alimentos, acompañada de agua. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Confort y flexibilidad articular: el msm, la glucosamina y la cúrcuma trabajan en conjunto para desinflamar las articulaciones, nutrir el cartílago y devolver la soltura al movimiento diario.",
       "Protección herbal y colágeno: el nogal complementa el aporte vegetal y la vitamina c favorece la formación natural de colágeno para cuidar tendones, ligamentos y cartílagos.",
@@ -4413,7 +4413,7 @@ window.manualData.productos = [
     "ingredients": "Concentrado de proteína vegetal (chícharo y arroz integral), cocoa, aminoácidos de cadena ramificada (leucina, isoleucina y valina), sabor natural cacao, sal rosa del Himalaya, probióticos (Lactobacillus acidophilus y Bifidobacterium bifidum) y stevia (Stevia rebaudiana).",
     "serving": "1 medida (39.5 g) al día",
     "timing": "Dentro de los 60 minutos posteriores al entrenamiento o como colación proteica",
-    "intakeInstructions": "Mezclar 1 medida (39.5 g) con 350 ml de agua fría o leche vegetal. Agitar en shaker durante 20-30 segundos hasta disolver. Se recomienda consumir de 1 a 2 porciones al día, dependiendo de las necesidades proteicas y nivel de actividad física.",
+    "intakeInstructions": "Mezclar 1 medida (39.5 g) con 350 ml de agua fría o leche vegetal. Agitar en shaker durante 20 a 30 segundos hasta disolver. Se recomienda consumir de 1 a 2 porciones al día, dependiendo de las necesidades proteicas y nivel de actividad física.",
     "benefits": [
       "Máximo aporte proteico vegetal: combina proteína de chícharo y arroz con leucina, isoleucina y valina para detonar la síntesis de proteína muscular.",
       "Sabor chocolate gourmet con cocoa y cacao: elaborado con polvo de cocoa y cacao fino de aroma endulzado con stevia natural y un toque de sal rosa.",
@@ -4481,7 +4481,7 @@ window.manualData.productos = [
     "ingredients": "Polvo de hoja de té verde (Camellia sinensis) (620 mg), polvo de raíz de zarzaparrilla (Smilax aristolochiaefolia) (100 mg), polvo de hoja de toronjil (Melissa officinalis) (100 mg), mezcla HGO: polvo de hoja de damiana de campo (Turnera diffusa), polvo de semilla de guaraná (Paullinia cupana) (10 mg), polvo de raíz de rodiola rosea (Rhodiola rosea) (3.4 mg), polvo de flor de castilla, polvo de fruto de schisandra (Schisandra chinensis).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente por la mañana",
-    "intakeInstructions": "Tomar 2 cápsulas al día, de preferencia por la mañana, acompañadas de suficiente agua. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 2 cápsulas al día, de preferencia por la mañana, acompañadas de suficiente agua. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Activación y energía limpia: el té verde y el guaraná aportan cafeína natural y polifenoles que ayudan a elevar el gasto energético y mantener el estado de alerta.",
       "Resistencia al estrés y fatiga: la rodiola, la schisandra y la damiana de campo actúan como adaptógenos vegetales que mejoran el rendimiento físico y mental ante jornadas demandantes.",
@@ -4576,7 +4576,7 @@ window.manualData.productos = [
     "ingredients": "Hojas de té verde (Camellia sinensis).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente por la mañana",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml) y dejar infusionar 3-5 minutos. Retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml) y dejar infusionar 3 a 5 minutos. Retirar el sobre y disfrutar.",
     "benefits": [
       "Antioxidantes protectores EGCG: rico en epigalocatequina galato (EGCG), un polifenol que protege a las células contra el daño de los radicales libres.",
       "Metabolismo y energía limpia: contiene una suave dosis de cafeína natural que estimula el gasto calórico diario y ayuda a mantener la mente activa y enfocada.",
@@ -4596,10 +4596,10 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2024/02/D3.jpg",
     "shortDesc": "Cápsulas de dosis intensiva con 5,000 UI de vitamina D3 pura diluida en aceite de oliva virgen. Diseñada para corregir deficiencias severas en sangre, acelerar la fijación de calcio en huesos frágiles y fortalecer músculos y articulaciones en personas mayores o con poco contacto solar.",
-    "ingredients": "Vitamina D3 (colecalciferol) (125 µg / 5000 UI), aceite de olivo (Olea europaea) (400 mg), avena en polvo (Avena sativa) (100 mg).",
+    "ingredients": "Vitamina D3 (colecalciferol) (125 mcg / 5000 UI), aceite de olivo (Olea europaea) (400 mg), avena en polvo (Avena sativa) (100 mg).",
     "serving": "1 cápsula al día",
     "timing": "Preferentemente con alimentos que contengan grasas",
-    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos que contengan grasas para optimizar la absorción. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos que contengan grasas para optimizar la absorción. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
       "Potencia restauradora de 5000 UI: dosis intensiva de colecalciferol que eleva con rapidez la vitamina D en sangre y maximiza la fijación de calcio en huesos y dientes.",
       "Base de aceite de oliva puro: al ser una vitamina liposoluble, el aceite de oliva asegura una absorción líquida óptima desde el primer momento de la ingesta.",
@@ -4620,8 +4620,8 @@ window.manualData.productos = [
     "shortDesc": "Gel tópico de 240 g con árnica concentrada, sulfato de glucosamina, mentol natural y salicilato de metilo. Brinda un alivio frío-calor instantáneo sobre rodillas inflamadas, contracturas de cuello, dolor lumbar y articulaciones rígidas.",
     "ingredients": "Agua, extracto de árnica (Heterotheca inuloides), salicilato de metilo, glucosamina, trietanolamina, ácido esteárico, carbómero, glicerina, monoestearato de sorbitán, aceite mineral, mentol natural, alcohol, parafina, alcohol bencílico, DMDM hidantoína, fenoxietanol, hidroxiacetofenona, color azul.",
     "serving": "Aplicación tópica según necesidad",
-    "timing": "Según necesidad, 2-3 veces al día",
-    "intakeInstructions": "Aplicar una cantidad suficiente de gel sobre la zona afectada. Masajear suavemente hasta que se absorba completamente. Repetir 2-3 veces al día según sea necesario. Lavar las manos después de cada aplicación. Uso exclusivamente tópico, no ingerir.",
+    "timing": "Según necesidad, 2 a 3 veces al día",
+    "intakeInstructions": "Aplicar una cantidad suficiente de gel sobre la zona afectada. Masajear suavemente hasta que se absorba completamente. Repetir 2 a 3 veces al día según sea necesario. Lavar las manos después de cada aplicación. Uso exclusivamente tópico, no ingerir.",
     "benefits": [
       "Efecto frío relajante: el mentol natural proporciona una sensación refrescante inmediata que distrae las terminaciones nerviosas y desvanece la pesadez muscular.",
       "Acción térmica y desinflamatoria local: el salicilato de metilo genera un calor reconfortante que activa el flujo sanguíneo local y afloja articulaciones entumecidas.",
@@ -4644,7 +4644,7 @@ window.manualData.productos = [
     "ingredients": "Polen de flores, Omega 3 (150 mg), vitamina E (50 mg), zinc (20 mg), licopeno (10 mg), vitamina B6 (10 mg), polen de flores, pelos de elote, perejil, buchu, pygeum (en cantidades no especificadas).",
     "serving": "1 cápsula al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos. No exceder la dosis diaria recomendada. Para un uso prolongado (>3 meses), consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos. No exceder la dosis diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
       "Reducción del tamaño prostático: el licopeno y el polen de flores actúan directamente sobre el tejido glandular para reducir la hinchazón y molestias.",
       "Desahogo urinario continuo: el pygeum, buchu y pelos de elote eliminan la retención de orina, permitiendo vaciar la vejiga sin esfuerzo ni dolor.",
@@ -4688,7 +4688,7 @@ window.manualData.productos = [
     "ingredients": "Yerbaniz (Tagetes lucida), flor de manzanilla (Chamaemelum nobile), zapote blanco (Casimiroa edulis), hojas de naranja/flor de azahar (Citrus aurantium), hierbabuena (Mentha spicata), pasiflora (Passiflora incarnata), flor de toronjil (Melissa officinalis), flor de manita (Chiranthodendron pentadactylon), flor de tila (Tilia alba).",
     "serving": "1 sobre (1.5 g) / 1 taza de infusión al día",
     "timing": "Preferentemente por la noche antes de dormir",
-    "intakeInstructions": "Colocar la bolsita en una taza, agregar agua caliente (200 ml) a 65°C, dejar infusionar 3-5 minutos, retirar la bolsita y disfrutar.",
+    "intakeInstructions": "Colocar la bolsita en una taza, agregar agua caliente (200 ml) a 65 grados, dejar infusionar 3 a 5 minutos, retirar la bolsita y disfrutar.",
     "benefits": [
       "Alivio inmediato de nervios alterados: sus aceites esenciales botánicos calman palpitaciones, angustia y tensión nerviosa tras un mal rato.",
       "Transición placentera al sueño: una taza caliente antes de acostarse relaja el cuerpo entero y ayuda a dormir sin interrupciones.",
@@ -4710,7 +4710,7 @@ window.manualData.productos = [
     "ingredients": "Eucalipto (Eucalyptus), tejocote (Crataegus mexicana), gordolobo (Verbascum thapsus), tabachín (Caesalpinia pulcherrima), sáuco (Sambucus nigra), propóleo.",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Abre las vías respiratorias y despeja el pecho: los vapores tibios de eucalipto y saúco ayudan a respirar con mayor alivio.",
       "Calma la tos seca y la carraspera: el gordolobo y el tabachín suavizan la garganta irritada cuando cuesta hablar o pasar saliva.",
@@ -4747,7 +4747,7 @@ window.manualData.productos = [
     "ingredients": "Hojas de árnica (Heterotheca inuloides Cass.).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Poder desinflamante botánico: infusión de flores de árnica para reconfortar el cuerpo adolorido tras golpes, torceduras o fatiga muscular intensa.",
       "Uso versátil en compresas o infusión: se puede tomar tibia o aplicar directamente en paños fríos sobre zonas con moretones o articulaciones cansadas.",
@@ -4770,7 +4770,7 @@ window.manualData.productos = [
     "ingredients": "Corteza de cuachalalate (Amphipterygium adstringens).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "20 a 30 minutos antes de comer o después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Apaga el fuego gástrico: la infusión caliente de corteza de cuachalalate neutraliza de inmediato la sensación de acidez y ardor en el estómago.",
       "Cicatrización tradicional de la mucosa: regenera los tejidos irritados de la boca del estómago provocados por comida irritante o estrés.",
@@ -4802,7 +4802,7 @@ window.manualData.productos = [
     "ingredients": "Hojas de sen (Senna alexandrina).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día (uso ocasional)",
     "timing": "Preferentemente por la noche antes de dormir",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar. Uso ocasional, no prolongar por más de 7 días consecutivos.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar. Uso ocasional, no prolongar por más de 7 días consecutivos.",
     "benefits": [
       "Estimula el movimiento natural del intestino para favorecer una evacuación completa y rápida tras días con dificultad para defecar.",
       "Se disfruta como una reconfortante infusión tibia antes de dormir para que actúe durante el descanso y surta efecto por la mañana.",
@@ -4838,7 +4838,7 @@ window.manualData.productos = [
     "ingredients": "Té verde (Camellia sinensis), raíz de jengibre (Zingiber officinale), canela (Cinnamomum verum).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Digestión ligera y placentera: el jengibre y la canela calientan el tubo digestivo y desinflaman el estómago tras comer.",
       "Antioxidantes y metabolismo: el té verde aporta catequinas que ayudan al metabolismo y dan vitalidad durante el día.",
@@ -4874,7 +4874,7 @@ window.manualData.productos = [
     "ingredients": "Raíz de jengibre (Zingiber officinale), raíz de cúrcuma (Curcuma longa).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Alivio inmediato de pesadez y gases: el calor del té disuelve la tensión digestiva y ayuda a expulsar los gases atrapados.",
       "Soporte biliar natural: la cúrcuma ayuda al hígado y la vesícula a procesar comidas grasosas o muy sazonadas.",
@@ -4906,7 +4906,7 @@ window.manualData.productos = [
     "ingredients": "Flores de manzanilla (Chamaemelum nobile) orgánicas.",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente por la noche o después de las comidas",
-    "intakeInstructions": "Calentar agua hasta punto de ebullición. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua hasta punto de ebullición. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Digestión suave y desinflamada: calma la pesadez de estómago después de comidas condimentadas y previene los retortijones.",
       "Alivio de gases y acidez: ayuda a disipar el ardor estomacal y expulsa los gases acumulados en el vientre.",
@@ -4943,7 +4943,7 @@ window.manualData.productos = [
     "ingredients": "Pingüica (Arctostaphylos pungens), palo azul (Cyclolepis genistoides), pelo de elote (Zea mays L.), cola de caballo (Equisetum arvense).",
     "serving": "1 sobre (2 g) / 1 taza de infusión al día",
     "timing": "Preferentemente después de las comidas",
-    "intakeInstructions": "Calentar agua a 65°C. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3-5 minutos, retirar el sobre y disfrutar.",
+    "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Eliminación de líquidos retenidos: la cola de caballo y los pelos de elote facilitan la diuresis suave para deshinchar piernas y vientre.",
       "Limpieza y desinflamación de la vejiga: la pingüica y el palo azul calman la irritación urinaria, combaten bacterias y refrescan el tracto renal.",
@@ -4963,10 +4963,10 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/QUERCETIN.png",
     "shortDesc": "Cápsulas de quercetina pura (1,000 mg por porción de 2 cápsulas). El bioflavonoide por excelencia para estabilizar las defensas respiratorias, calmar molestias estacionales por alérgenos y polvo, y proteger los vasos sanguíneos.",
-    "ingredients": "Quercetina (3,3′,4′,5,7-pentahidroxiflavona) (1000 mg por porción).",
+    "ingredients": "Quercetina (1000 mg por porción).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 2 cápsulas diariamente (1000 mg de quercetina), de preferencia con los alimentos. Consumir diariamente. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 2 cápsulas diariamente (1000 mg de quercetina), de preferencia con los alimentos. Consumir diariamente. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
       "Alivio natural de molestias por alérgenos y cambios de clima: ayuda a calmar estornudos, escurrimiento nasal y picazón de garganta por polen o polvo.",
       "Protección de vías respiratorias y pulmones: reconforta los bronquios y ayuda a mantener una respiración libre y sin opresión.",
@@ -5063,7 +5063,7 @@ window.manualData.productos = [
     "ingredients": "Bisglicinato de magnesio (aporta 400 mg de magnesio elemental por porción), inulina de agave (20 mg).",
     "serving": "4 cápsulas al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 4 cápsulas al día, preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (>3 meses), consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 4 cápsulas al día, preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
       "Máxima tolerancia digestiva sin efecto laxante: el quelato de bisglicinato no suelta el estómago ni provoca diarrea, siendo el mejor para estómagos sensibles.",
       "400 mg de magnesio elemental completo: dosis clínica integral para relajar el sistema neuromuscular, calmar la tensión y disminuir la fatiga diaria.",
@@ -5084,7 +5084,7 @@ window.manualData.productos = [
     "shortDesc": "Gel herbolario refrescante con castaño de indias, árnica, hamamelis y centella asiática para brindar alivio inmediato y descanso a piernas pesadas.",
     "ingredients": "Extractos de castaño de indias (Aesculus hippocastanum), hamamelis (Hamamelis virginiana), centella asiática (Centella asiatica), saúco (Sambucus), árnica (Arnica montana), manzanilla (Chamaemelum), ginkgo biloba (Ginkgo biloba), carbomero, salicilato de metilo.",
     "serving": "Aplicación tópica según necesidad",
-    "timing": "2-3 veces al día",
+    "timing": "2 a 3 veces al día",
     "intakeInstructions": "Aplicar sobre la zona afectada de 2 a 3 veces al día, masajeando suavemente hasta su absorción. Uso exclusivamente tópico, no ingerir. Evitar contacto con ojos y mucosas. Si se presenta irritación, suspender su uso.",
     "benefits": [
       "Descanso y ligereza en piernas: el castaño de indias y el hamamelis tonifican las venas superficiales y alivian la sensación de pesadez tras estar de pie.",
@@ -5107,7 +5107,7 @@ window.manualData.productos = [
     "shortDesc": "Gel descongestivo con castaño de indias, hamamelis y salicilato de metilo para relajar pantorrillas y reactivar la circulación en piernas fatigadas.",
     "ingredients": "Agua, extracto de castaño de indias (Aesculus hippocastanum), extracto de hamamelis (Hamamelis virginiana), extracto de centella asiática (Centella asiatica), extracto de ginkgo biloba (Ginkgo biloba), salicilato de metilo, carbómero.",
     "serving": "Aplicación tópica según necesidad",
-    "timing": "2-3 veces al día",
+    "timing": "2 a 3 veces al día",
     "intakeInstructions": "Aplicar sobre la piel limpia y seca de las zonas deseadas (como piernas o zonas de tensión) y realizar un masaje suave con movimientos circulares ascendentes hasta su completa absorción. Se recomienda aplicar de 2 a 3 veces al día. Uso exclusivamente tópico, no ingerir.",
     "benefits": [
       "Sensación de ligereza circulatoria: el castaño de indias y el hamamelis tonifican las paredes vasculares para disminuir la hinchazón y el ardor en piernas.",
@@ -5213,7 +5213,7 @@ window.manualData.productos = [
       "Toma cómoda en cápsulas: una sola cápsula al día con alimentos para mantener el sistema inmunológico activo sin necesidad de preparar polvos."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 12 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes (especialmente derivados lácteos).",
-    "foodInteractions": "Tomar con agua a temperatura ambiente o fría, preferentemente 30 minutos antes del desayuno o con una comida ligera; no mezclar con líquidos muy calientes (superiores a 50 °C) para evitar desnaturalizar las inmunoglobulinas.",
+    "foodInteractions": "Tomar con agua a temperatura ambiente o fría, preferentemente 30 minutos antes del desayuno o con una comida ligera; no mezclar con líquidos muy calientes (superiores a 50 grados) para evitar desnaturalizar las inmunoglobulinas.",
     "interactions": "Consultar con su médico si se encuentra bajo terapia inmunosupresora intensiva (como en pacientes trasplantados). No presenta interacciones medicamentosas desfavorables en personas sanas.",
     "researchNote": {
       "focus": "Calostro bovino liofilizado en la función inmune y la barrera digestiva",
@@ -5410,7 +5410,7 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/NEUROCEBRYL-COMPUESTO.webp",
     "shortDesc": "Ampolletas bebibles de uso exclusivamente oral (NO inyectar) con vitaminas del complejo B, vitaminas A, C, D3 y E, gluconato de calcio (100 mg), jalea real e inositol para periodos de agotamiento o dificultad para tragar pastillas.",
-    "ingredients": "Vitaminas del complejo B: Clorhidrato de Tiamina (B1) 15 mg, Riboflavina 5' Fosfato (B2) 18 mg, Clorhidrato de Piridoxina (B6) 10 mg, Cianocobalamina (B12) 12 µg, Niacinamida (B3) 20 mg, Ácido Pantoténico (B5) 20 mg, Ácido Fólico 400 µg. Vitaminas antioxidantes: Ácido Ascórbico (C) 50 mg, Alfatocoferol (E) 60 mg, Palmitato de Vitamina A 1000 UI, Colecalciferol (D3) 10 µg. Minerales y otros: Gluconato de Calcio 100 mg, Jalea Real Fresca 5 mg, Inositol 15 mg.",
+    "ingredients": "Vitaminas del complejo B: Clorhidrato de Tiamina (B1) 15 mg, Riboflavina 5' Fosfato (B2) 18 mg, Clorhidrato de Piridoxina (B6) 10 mg, Cianocobalamina (B12) 12 mcg, Niacinamida (B3) 20 mg, Ácido Pantoténico (B5) 20 mg, Ácido Fólico 400 mcg. Vitaminas antioxidantes: Ácido Ascórbico (C) 50 mg, Alfatocoferol (E) 60 mg, Palmitato de Vitamina A 1000 UI, Colecalciferol (D3) 10 mcg. Minerales y otros: Gluconato de Calcio 100 mg, Jalea Real Fresca 5 mg, Inositol 15 mg.",
     "serving": "Adultos: 1 ampolleta al día. Niños: 1 ampolleta cada tercer día.",
     "timing": "Oral, directamente",
     "intakeInstructions": "Ingerir directamente el contenido de la ampolleta. EN NINGÚN CASO DEBERÁ INYECTARSE.",
@@ -5531,7 +5531,7 @@ window.manualData.productos = [
     "ingredients": "Pulpa de piña (16%), linaza (14%), té verde, té rojo y té blanco (14% cada uno), aguaje peruano (14%) y corazón de alcachofa (14%).",
     "serving": "1 sobre (1 taza) al día, preferentemente por la noche",
     "timing": "Por la noche",
-    "intakeInstructions": "Colocar agua caliente a 65°C en una taza, agregar la bolsita y reposar de 3 a 5 minutos. Endulzar al gusto. Si es la primera vez, comenzar con la mitad de la dosis.",
+    "intakeInstructions": "Colocar agua caliente a 65 grados en una taza, agregar la bolsita y reposar de 3 a 5 minutos. Endulzar al gusto. Si es la primera vez, comenzar con la mitad de la dosis.",
     "benefits": [
       "Tránsito intestinal con piña, linaza y alcachofa: combina fibra de linaza, pulpa de piña y corazón de alcachofa para suavizar la digestión y aliviar el abdomen pesado.",
       "Mezcla de tres tés tradicionales (verde, rojo y blanco): aporta catequinas y cafeína natural leve para acompañar rutinas de control de peso.",
@@ -6048,7 +6048,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/L-CARNITINA-PROWINNER.png",
     "shortDesc": "L-carnitina pura en cápsulas para oxidar grasa acumulada, convertirla en energía para entrenar con potencia y definir los músculos.",
     "ingredients": "L-Carnitina 100% pura.",
-    "serving": "Niños >12 años: 1 caps, 2 veces/día. Adultos no deportistas: 1 caps con cada comida. Adultos deportistas: 2 caps con cada comida.",
+    "serving": "Niños mayores de 12 años: 1 caps, 2 veces/día. Adultos no deportistas: 1 caps con cada comida. Adultos deportistas: 2 caps con cada comida.",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar según la dosificación correspondiente a la edad y nivel de actividad física, con alimentos.",
     "benefits": [
@@ -6071,7 +6071,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/ACEITE-DE-OREGANO-Y-COCO-CAPS.png",
     "shortDesc": "Cápsulas de aceite esencial de orégano en base de coco virgen para purificar el sistema digestivo y proteger las defensas sin sabor picante.",
     "ingredients": "Aceite de coco (Cocos nucifera), Aceite esencial de orégano (Lippia graveolens).",
-    "serving": "Adultos: 1 cápsula, hasta 2 veces al día. Niños >7 años: 1 cápsula al día.",
+    "serving": "Adultos: 1 cápsula, hasta 2 veces al día. Niños mayores de 7 años: 1 cápsula al día.",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar según la dosificación correspondiente. Beber suficiente agua.",
     "benefits": [
@@ -6093,7 +6093,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/L-LISINA-PROWINNER.png",
     "shortDesc": "Cápsulas de L-Lisina 100% pura para frenar brotes de herpes labial, estimular la síntesis de colágeno firme y blindar el sistema inmune.",
     "ingredients": "L-Lisina 100% pura.",
-    "serving": "Niños >12 años: 1 caps, 2 veces/día. Adultos no deportistas: 1 caps con cada comida. Adultos deportistas: 2 caps con cada comida.",
+    "serving": "Niños mayores de 12 años: 1 caps, 2 veces/día. Adultos no deportistas: 1 caps con cada comida. Adultos deportistas: 2 caps con cada comida.",
     "timing": "Con el estómago vacío o entre comidas",
     "intakeInstructions": "Tomar según la dosificación correspondiente a la edad y nivel de actividad física, con el estómago vacío o entre comidas.",
     "benefits": [
@@ -6173,7 +6173,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/Isofear_Chocolate_2kg_1_4c878549-63bf-435f-8a4d-0c2b9d51ebf6.webp",
     "shortDesc": "Aislado de suero microfiltrado de flujo cruzado con péptidos hidrolizados, aminoácidos añadidos, L-carnitina y enzimas proteasas para máxima definición muscular en bote de 5 lb.",
     "ingredients": "Aislado de Proteína de Suero de leche Ionizada y Micro-filtrada, Péptidos de bajo peso molecular y Parcialmente Hidrolizados de Suero de Leche y Soya. L-Carnitina, Valina, Lisina, Iso-Leucina, Cloruro de Sodio, Sabor Natural y Artificial a Vainilla, Goma Xantana, Enzimas (Proteasa y Peptidasa), Sucralosa.",
-    "serving": "1-2 medidas (30 g cada una) en 360 ml de agua",
+    "serving": "1 a 2 medidas (30 g cada una) en 360 ml de agua",
     "timing": "Post-entreno o entre comidas",
     "intakeInstructions": "Mezclar de 1 a 2 medidas (30 g cada una) en 360 ml de tu bebida favorita. Agitar hasta disolver.",
     "benefits": [
@@ -6291,7 +6291,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/ACEITE-OREGANO-GOTERO-20-ML.webp",
     "shortDesc": "Aceite de orégano de máxima concentración con 80% garantizado de carvacrol en base de aceite de oliva. La fórmula más potente en gotas para cortar malestares de garganta, descongestionar y activar las defensas ante infecciones.",
     "ingredients": "Aceite de orégano (Lippia graveolens) 100% natural, estandarizado al 80% de carvacrol, aceite de oliva.",
-    "serving": "Adultos: 4 a 12 gotas, 2 veces al día. Niños >6 años: 1 a 2 gotas, 1-2 veces al día. Niños 2-6 años: 1 gota al día.",
+    "serving": "Adultos: 4 a 12 gotas, 2 veces al día. Niños mayores de 6 años: 1 a 2 gotas, 1 a 2 veces al día. Niños 2 a 6 años: 1 gota al día.",
     "timing": "Con alimentos",
     "intakeInstructions": "Diluir las gotas en agua, jugo o leche. No usar en menores de 2 años.",
     "benefits": [
@@ -6412,7 +6412,7 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/L-GLUTAMINE-NAG.jpg",
     "shortDesc": "Polvo soluble sabor frambuesa-limón que reúne los nutrientes más potentes para sellar y recuperar la barrera del estómago y el intestino: 2 g de L-glutamina, NAG, zinc L-carnosina, aloe vera, inulina y vitamina D3. Es el producto estrella para personas con intestino irritable, permeabilidad intestinal, acidez fuerte o digestión muy delicada.",
-    "ingredients": "Inulina de agave (2.58 g), L-Glutamina (2 g), N-Acetil-D-Glucosamina (NAG) (800 mg, origen no crustáceo), Aloe vera en polvo (100 mg), Zinc L-carnosina (100 mg, aporta 21 mg de zinc elemental), Vitamina D3 (10 µg), Sabor frambuesa-limón, Ácido cítrico, Glucósidos de esteviol.",
+    "ingredients": "Inulina de agave (2.58 g), L-Glutamina (2 g), N-Acetil-D-Glucosamina (NAG) (800 mg, origen no crustáceo), Aloe vera en polvo (100 mg), Zinc L-carnosina (100 mg, aporta 21 mg de zinc elemental), Vitamina D3 (10 mcg), Sabor frambuesa-limón, Ácido cítrico, Glucósidos de esteviol.",
     "serving": "1 scoop (6 g) al día",
     "timing": "Con alimentos, preferentemente con la comida principal",
     "intakeInstructions": "Mezclar 1 scoop (6 g) en 250 ml de agua, jugo o bebida de tu preferencia. Consumir 1 vez al día, preferentemente con alimentos.",
@@ -6662,7 +6662,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/ACTIKROLL.jpg",
     "shortDesc": "Jarabe infantil con jalea real, complejo B y ácido glutámico para abrir el apetito de inmediato, agilizar la memoria escolar y quitar el desgano en niños.",
     "ingredients": "Agua Purificada, Sacarosa, Fructosa, Glicerofosfato de Sodio, Jalea Real, Ácido Glutámico, Nicotinamida (B3), Pantotenato de Calcio (B5), Clorhidrato de piridoxina (B6), Riboflavina 5 fosfato (B2), Clorhidrato de tiamina (B1), Ácido Fólico, Cianocobalamina (B12), Propilenglicol, Ácido Cítrico, Metilparabeno sódico, Propilparabeno sódico, Sabor crema vainilla y Sabor tutifruti.",
-    "serving": "Niños 1-6 años: ½ cucharadita (2.5 ml) 3 veces al día. Niños >6 años: 1 cucharadita (5.0 ml) 3 veces al día.",
+    "serving": "Niños 1 a 6 años: ½ cucharadita (2.5 ml) 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml) 3 veces al día.",
     "timing": "Con alimentos",
     "intakeInstructions": "Agítese antes de usarse. Utilizar el vaso dosificador incluido. Niños de 1 a 6 años: ½ cucharadita (2.5 ml), 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml), 3 veces al día.",
     "benefits": [
@@ -6773,8 +6773,8 @@ window.manualData.productos = [
     "benefitSummary": "Dosis básicas diarias de B1, B2, B6 y B12 con 40 mg de magnesio",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/COMPLEJO-B-YPENZA.jpg",
-    "shortDesc": "Tabletas económicas de mantenimiento básico diario con vitamina B1 (324 µg), B2 (500 µg), B6 (412 µg), B12 (1.3 µg) y magnesio (40 mg) para complementar la alimentación cotidiana.",
-    "ingredients": "Vitamina B1 (Tiamina) 324 µg, Vitamina B2 (Riboflavina) 500 µg, Vitamina B6 (Piridoxina) 412 µg, Vitamina B12 (Cobalamina) 1.3 µg, Magnesio 40 mg, Celulosa Microcristalina.",
+    "shortDesc": "Tabletas económicas de mantenimiento básico diario con vitamina B1 (324 mcg), B2 (500 mcg), B6 (412 mcg), B12 (1.3 mcg) y magnesio (40 mg) para complementar la alimentación cotidiana.",
+    "ingredients": "Vitamina B1 (Tiamina) 324 mcg, Vitamina B2 (Riboflavina) 500 mcg, Vitamina B6 (Piridoxina) 412 mcg, Vitamina B12 (Cobalamina) 1.3 mcg, Magnesio 40 mg, Celulosa Microcristalina.",
     "serving": "1 tableta al día",
     "timing": "Preferentemente con alimentos",
     "intakeInstructions": "Tomar 1 tableta al día, preferentemente con alimentos.",
@@ -7083,7 +7083,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/FLORADIX-FRUITY.webp",
     "shortDesc": "Tónico alemán de hierro bivalente con vitamina C, complejo B y jugos frutales que combate el cansancio y nutre la sangre sin provocar estreñimiento.",
     "ingredients": "Hierro (de gluconato ferroso) 7.5 mg, Vitamina C (ácido ascórbico), Vitaminas B1, B2, B6, B12, Extracto acuoso de levadura, Extractos de zanahoria, espinaca, grama, alga marina, hibisco, Frutos de alcaravea (Carum carvi), Concentrados de jugos de fruta (pera, uva, grosella, zarzamora, cereza, naranja, remolacha, limón, manzana), Algarroba, Miel, Extracto de germen de trigo (contiene gluten).",
-    "serving": "Adultos: 10 ml dos veces al día. Niños (6-12 años): 10 ml una vez al día.",
+    "serving": "Adultos: 10 ml dos veces al día. Niños (6 a 12 años): 10 ml una vez al día.",
     "timing": "30 minutos antes de las comidas (desayuno y comida), en ayunas",
     "intakeInstructions": "Agitar vigorosamente antes de usar. Utilizar el vasito dosificador. No consumir directamente de la botella. Refrigerar después de abrir y consumir en 4 semanas.",
     "benefits": [
@@ -7105,10 +7105,10 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/COLOSTRUM-HUMBLE.jpg",
     "shortDesc": "Calostro bovino puro en polvo con 4,000 mg por porción y 20% garantizado de IgG (800 mg de anticuerpos puros). Fórmula soluble enriquecida con lactoferrina, factores biológicos y oligosacáridos para elevar las defensas, regenerar el intestino y recuperar fuerzas tras quimioterapia, radioterapia o antibióticos intensivos.",
-    "ingredients": "Calostro bovino en polvo (4000 mg por porción), estandarizado al 20% de Inmunoglobulinas G (IgG). Contiene trazas de IgA, IgM, lactoferrina, factores de crecimiento (IGF-1, IGF-2, TGF-β, EGF), polipéptidos ricos en prolina (PRPs) y oligosacáridos.",
+    "ingredients": "Calostro bovino en polvo (4000 mg por porción), estandarizado al 20% de Inmunoglobulinas G (IgG). Contiene trazas de IgA, IgM, lactoferrina, factores de crecimiento (IGF-1, IGF-2, TGF-beta, EGF), polipéptidos ricos en prolina (PRPs) y oligosacáridos.",
     "serving": "4 g (1 scoop, 4 medidas del dosificador) al día",
     "timing": "En ayunas (30 minutos antes del desayuno) o antes de dormir",
-    "intakeInstructions": "Mezclar 4 g (1 scoop / 4 medidas del dosificador) en 100-150 ml de agua natural, leche de almendras o batido frío. Agitar hasta disolver. No mezclar con líquidos calientes (superiores a 45-50°C) para no desnaturalizar las inmunoglobulinas.",
+    "intakeInstructions": "Mezclar 4 g (1 scoop / 4 medidas del dosificador) en 100 a 150 ml de agua natural, leche de almendras o batido frío. Agitar hasta disolver. No mezclar con líquidos calientes (superiores a 45 a 50 grados) para no desnaturalizar las inmunoglobulinas.",
     "benefits": [
       "La mayor concentración de anticuerpos (800 mg de IgG por porción): calostro puro de primera calidad estandarizado al 20% de inmunoglobulinas G para elevar las defensas al nivel más alto.",
       "Regeneración profunda de la pared intestinal: rico en lactoferrina y factores biológicos que sellan la barrera digestiva y reparan la mucosa desgastada por medicamentos agresivos, tratamientos para Helicobacter pylori, antibióticos de amplio espectro o quimioterapia y radioterapia.",
@@ -7144,8 +7144,8 @@ window.manualData.productos = [
     "shortDesc": "Pre-entreno integral con citrulina, beta alanina, remolacha roja, guaraná, aminoácidos de concentración y electrolitos para máxima potencia, bombeo y energía sin bajones.",
     "ingredients": "L-Citrulina, Citrulina Malato, Beta Alanina, Remolacha roja en polvo, Extracto de Guaraná (Paullinia cupana), L-Tirosina, L-Teanina, Triglicéridos de Cadena Media (MCT), Vitamina B6 (piridoxina), Vitamina B12 (cianocobalamina), Vitamina C (ácido ascórbico), Calcio, Sodio, Pimienta negra en polvo, Ácido cítrico, Saborizante, Dióxido de silicio, Silicato de calcio, Sucralosa, Acesulfame K.",
     "serving": "7 g (1 cucharada dosificadora) al día",
-    "timing": "15-30 minutos antes del entrenamiento",
-    "intakeInstructions": "Mezclar 7 g (1 cucharada) en 300 ml de agua fría. Agitar vigorosamente en shaker. Consumir 15-30 minutos antes del entrenamiento. No consumir entre 4 y 6 horas antes de dormir.",
+    "timing": "15 a 30 minutos antes del entrenamiento",
+    "intakeInstructions": "Mezclar 7 g (1 cucharada) en 300 ml de agua fría. Agitar vigorosamente en shaker. Consumir 15 a 30 minutos antes del entrenamiento. No consumir entre 4 y 6 horas antes de dormir.",
     "benefits": [
       "Bombeo muscular y flujo sanguíneo: combina L-citrulina, citrulina malato y remolacha roja en polvo para elevar el óxido nítrico, mejorar la oxigenación y lograr congestiones plenas.",
       "Resistencia muscular contra la fatiga: aporta beta alanina para amortiguar el ácido láctico en los músculos, permitiendo sostener repeticiones extra en entrenamientos de alta intensidad.",
@@ -7153,7 +7153,7 @@ window.manualData.productos = [
       "Soporte metabólico y electrolítico: los triglicéridos de cadena media (MCT), vitaminas B6, B12, vitamina C, calcio, sodio y pimienta negra optimizan la energía y la hidratación muscular."
     ],
     "contraindications": "Contraindicado en hipertensión, arritmias, enfermedad coronaria, infarto previo, ansiedad, trastornos de pánico, esquizofrenia, embarazo, lactancia y menores de 15 años.",
-    "foodInteractions": "Tomar disuelto en agua unos 20-30 minutos antes de la sesión de ejercicio; evitar tomar en ayunas si se presenta sensibilidad gástrica y no consumir por la tarde o noche para no interferir con el sueño.",
+    "foodInteractions": "Tomar disuelto en agua unos 20 a 30 minutos antes de la sesión de ejercicio; evitar tomar en ayunas si se presenta sensibilidad gástrica y no consumir por la tarde o noche para no interferir con el sueño.",
     "interactions": "Contiene estimulantes (guaraná) y vasodilatadores (L-citrulina); consultar en personas con medicación hipotensora o fármacos para disfunción eréctil (sildenafil); no combinar con antidepresivos IMAO, antiarrítmicos ni otras fuentes concentradas de cafeína.",
     "packageContent": "175 g"
   },
@@ -7167,7 +7167,7 @@ window.manualData.productos = [
     "shortDesc": "Trío botánico de hojas de moringa, romero y guayaba en cápsulas vegetales para acompañar comidas ricas en harinas y aliviar la pesadez digestiva.",
     "ingredients": "Hojas de Moringa (Moringa oleifera) en polvo, Hojas de Romero (Salvia rosmarinus) en polvo, Hojas de Guayaba (Psidium guajava L.) en polvo, Cápsula vegetal.",
     "serving": "1 cápsula al día",
-    "timing": "15-30 minutos antes o durante la comida más pesada del día (rica en carbohidratos)",
+    "timing": "15 a 30 minutos antes o durante la comida más pesada del día (rica en carbohidratos)",
     "intakeInstructions": "Ingerir 1 cápsula con un vaso de agua natural (200 ml). No exceder la dosis recomendada.",
     "benefits": [
       "Hoja de guayaba para moderar azúcares: rica en polifenoles que ayudan a frenar la absorción rápida de carbohidratos en el intestino tras comer.",
@@ -7190,7 +7190,7 @@ window.manualData.productos = [
     "shortDesc": "Extracto líquido puro de corteza de Yumel (Guatteria gaumeri). El remedio botánico tradicional más reconocido en México para fluidificar la bilis espesa, disolver lodo biliar, evitar la formación de cálculos y calmar el dolor punzante en el costado derecho tras comer grasas.",
     "ingredients": "Extracto líquido de corteza de Guatteria gaumeri (Yumel), Vehículo de extracción (base hidroalcohólica o glicerinada).",
     "serving": "20 gotas, 3 veces al día (máximo 60 gotas diarias)",
-    "timing": "15-20 minutos antes de los alimentos",
+    "timing": "15 a 20 minutos antes de los alimentos",
     "intakeInstructions": "Diluir 20 gotas en medio vaso de agua purificada. Tomar hasta 3 veces al día antes de los alimentos. No exceder la dosis sugerida.",
     "benefits": [
       "Descongestión de la vesícula y lodo biliar: fluidifica la bilis estancada y facilita su drenaje natural, aliviando cólicos y punzadas bajo las costillas.",
@@ -7226,7 +7226,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/PRO-PROLEO-Y-MENTA.jpg",
     "shortDesc": "Perlas solubles que combinan la acción protectora del propóleo con la frescura aromática de la menta. Se disuelven lentamente en la boca aliviando la garganta rasposa, el carraspeo constante y la voz cansada.",
     "ingredients": "Extracto de Propóleo, Extracto de Menta (Mentha sp.), Sacarosa (perlas de azúcar).",
-    "serving": "1 porción (3 g, aproximadamente 30 perlas), 1-4 veces al día",
+    "serving": "1 porción (3 g, aproximadamente 30 perlas), 1 a 4 veces al día",
     "timing": "A demanda, ante pérdida de confort faríngeo",
     "intakeInstructions": "Colocar las perlas en la boca y permitir que se disuelvan lentamente con la saliva. No masticar ni tragar enteras.",
     "benefits": [
@@ -7276,8 +7276,8 @@ window.manualData.productos = [
       ]
     },
     "ingredients": "Extracto de Pasiflora (Passiflora incarnata), Sacarosa (perlas de azúcar).",
-    "serving": "1 porción (3 g, aproximadamente 30 perlas), 1-3 veces al día",
-    "timing": "30-45 minutos antes de acostarse (para sueño) o en el momento de mayor exigencia mental (para estrés)",
+    "serving": "1 porción (3 g, aproximadamente 30 perlas), 1 a 3 veces al día",
+    "timing": "30 a 45 minutos antes de acostarse (para sueño) o en el momento de mayor exigencia mental (para estrés)",
     "intakeInstructions": "Colocar las perlas bajo la lengua y dejar que se disuelvan con la saliva (vía sublingual). Alternativamente, masticar o tragar con medio vaso de agua.",
     "benefits": [
       "Rescate rápido sin necesidad de agua: se disuelven bajo la lengua permitiendo una acción calmante inmediata ante crisis de angustia o estrés súbito.",
@@ -7298,7 +7298,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/TIAMINA-scaled.jpg",
     "shortDesc": "Jarabe reconstituyente con Vitamina B1 (tiamina pura). La vitamina esencial para el sistema nervioso periférico y la transformación de carbohidratos en energía: ideal para personas con debilidad muscular, hormigueo en extremidades, agotamiento físico o temblor fino por estrés o consumo de alcohol.",
     "ingredients": "Vitamina B1 (tiamina), Vitamina B6 (piridoxina), Vitamina B12 (cianocobalamina), Ácido Pantoténico (B5), Ácido Glutámico, Vitamina C, Vitamina E, Vitamina D, Extracto de hoja de espinaca, Extracto de semilla de maíz, Agua bidestilada.",
-    "serving": "Adultos: 5 ml (1 cucharadita) 4 veces al día (total 20 ml). Niños (4-12 años): 5 ml 2 veces al día (total 10 ml).",
+    "serving": "Adultos: 5 ml (1 cucharadita) 4 veces al día (total 20 ml). Niños (4 a 12 años): 5 ml 2 veces al día (total 10 ml).",
     "timing": "Espaciar las tomas; al menos dos de ellas deben coincidir con alimentos principales (desayuno y comida)",
     "intakeInstructions": "Agitar bien antes de usar. Utilizar la cucharita dosificadora.",
     "benefits": [
@@ -7334,7 +7334,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/XIHUITL.jpg",
     "shortDesc": "Ungüento en gel de máxima penetración con garra del diablo (Harpagophytum procumbens), árnica montana, castaño de indias, mentol y alcanfor. Diseñado para calmar dolores punzantes de ciática, sobrecargas musculares, reumas y rigidez articular severa.",
     "ingredients": "Salicilato de Metilo, Mentol, Alcanfor, Trementina, Aceites esenciales de Eucalipto y Guayacol, Extracto de Árnica (Arnica montana), Extracto de Garra del Diablo (Harpagophytum procumbens), Extracto de Castaño de Indias (Aesculus hippocastanum), Extracto de Centella Asiática, Extracto de Romero, Ajo, Cebolla, Apio, Yodo Orgánico, Clorofila, Éter, Aceite de Almendras, Vaselina, Carbomero, Liquigerm, Emulsificantes, Neutralizadores.",
-    "serving": "Aplicación tópica según necesidad, 2-3 veces al día",
+    "serving": "Aplicación tópica según necesidad, 2 a 3 veces al día",
     "timing": "Mañana, mediodía y noche (o según necesidad)",
     "intakeInstructions": "Aplicar la cantidad necesaria para cubrir la zona afectada y dar un masaje circular y ascendente durante 20 minutos o hasta su completa absorción. Lavar las manos exhaustivamente con agua y jabón después de cada aplicación. Uso exclusivamente tópico.",
     "benefits": [
@@ -7356,7 +7356,7 @@ window.manualData.productos = [
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/FACTOR-WOMEN-YPENZA.webp",
     "shortDesc": "Fórmula maestra femenina todo en uno para la menopausia: frena bochornos y sofocos, desinflama piernas pesadas y activa la energía física y el buen humor.",
-    "ingredients": "Isoflavonas de Soya (Glycine max), Dong Quai (Angelica sinensis), Black Cohosh (Actaea racemosa), Maca (Lepidium meyenii), Damiana de California (Turnera diffusa), Garañona (Castilleja tenuiflora), Butcher's Broom (Ruscus aculeatus), Castaño de Indias (Aesculus hippocastanum L.), Uva Roja (Vitis vinifera), Ginseng (Panax ginseng), Guaraná (Paullinia cupana), Acai (Euterpe oleracea mart), Canela (Cinnamomum zeylanicum), Semilla de Calabaza (Cucurbita pepo L.), Zarzaparrilla (Smilax aspera), Perejil (Petroselinum crispum), Vitamina B12 (cianocobalamina) 3 µg, Vitamina E (DL-Alfa Tocoferol) 5 mg, Jalea Real Liofilizada, Polen en polvo.",
+    "ingredients": "Isoflavonas de Soya (Glycine max), Dong Quai (Angelica sinensis), Black Cohosh (Actaea racemosa), Maca (Lepidium meyenii), Damiana de California (Turnera diffusa), Garañona (Castilleja tenuiflora), Butcher's Broom (Ruscus aculeatus), Castaño de Indias (Aesculus hippocastanum L.), Uva Roja (Vitis vinifera), Ginseng (Panax ginseng), Guaraná (Paullinia cupana), Acai (Euterpe oleracea mart), Canela (Cinnamomum zeylanicum), Semilla de Calabaza (Cucurbita pepo L.), Zarzaparrilla (Smilax aspera), Perejil (Petroselinum crispum), Vitamina B12 (cianocobalamina) 3 mcg, Vitamina E (DL-Alfa Tocoferol) 5 mg, Jalea Real Liofilizada, Polen en polvo.",
     "serving": "2 cápsulas al día (1400 mg)",
     "timing": "Por la mañana o al mediodía, siempre acompañadas de alimentos (evitar en ayunas)",
     "intakeInstructions": "Ingerir 2 cápsulas con un vaso grande de agua (mínimo 250 ml). No consumir por la noche (puede causar insomnio por Guaraná y Ginseng).",
@@ -7381,8 +7381,8 @@ window.manualData.productos = [
     "shortDesc": "Jarabe botánico tradicional con canela, anís y jengibre para quitar cólicos menstruales agudos, desinflamar el bajo vientre y regularizar el periodo.",
     "ingredients": "Fruto de Anís (Pimpinella anisum), Raíz de Jengibre (Zingiber officinale), Corteza de Canela (Cinnamomum ceylanicum), Agua purificada, Benzoato de Sodio (conservador), Ácido Cítrico (estabilizador).",
     "serving": "15 ml (1 cucharada sopera), 1 a 3 veces al día",
-    "timing": "15-20 minutos antes de los alimentos, en ayunas",
-    "intakeInstructions": "Agitar antes de usar. Medir 15 ml con el vaso o la cuchara dosificadora del producto; no usar una cuchara doméstica. Puede tomarse puro o diluido en 200-250 ml de agua (tibia o ambiente).",
+    "timing": "15 a 20 minutos antes de los alimentos, en ayunas",
+    "intakeInstructions": "Agitar antes de usar. Medir 15 ml con el vaso o la cuchara dosificadora del producto; no usar una cuchara doméstica. Puede tomarse puro o diluido en 200 a 250 ml de agua (tibia o ambiente).",
     "benefits": [
       "Alivio inmediato de cólicos y espasmos: la canela y el anís relajan los músculos uterinos, quitando los dolores punzantes del periodo.",
       "Regularización del flujo menstrual: ayuda a normalizar periodos atrasados, escasos o con coágulos, promoviendo un ciclo limpio y puntual.",
@@ -7401,10 +7401,10 @@ window.manualData.productos = [
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ACIDO-GLUTAMICO.jpg",
     "shortDesc": "Ampolletas bebibles de alta potencia que combinan ácido glutámico (combustible neuronal), ácido fólico, tiamina (B1), lecitina de soya y minerales. El reconstituyente cerebral más fuerte para estudiantes en exámenes, jornadas laborales extenuantes o personas con olvidos frecuentes y mente nublada.",
-    "ingredients": "Ácido Glutámico 500 mg, L-Glutamina 100 mg, Lecitina de Soya 500 mg, Vitamina B1 (tiamina) 800 µg, Vitamina B2 (riboflavina) 840 µg, Vitamina B3 (niacina) 11 mg, Vitamina B6 (piridoxina) 930 µg, Ácido Fólico (B9) 380 µg, Vitamina B12 (cobalamina) 2.1 µg, Calcio 300 mg, Magnesio 248 mg, Hierro 17 mg, Zinc 10 mg, Selenio 41 µg, L-Arginina 100 mg, L-Lisina 100 mg, Omega 3, 6, 9 100 mg, Vitamina A 568 µg, Vitamina C 60 mg, Vitamina D 5.6 µg, Vitamina E 11 µg.",
+    "ingredients": "Ácido Glutámico 500 mg, L-Glutamina 100 mg, Lecitina de Soya 500 mg, Vitamina B1 (tiamina) 800 mcg, Vitamina B2 (riboflavina) 840 mcg, Vitamina B3 (niacina) 11 mg, Vitamina B6 (piridoxina) 930 mcg, Ácido Fólico (B9) 380 mcg, Vitamina B12 (cobalamina) 2.1 mcg, Calcio 300 mg, Magnesio 248 mg, Hierro 17 mg, Zinc 10 mg, Selenio 41 mcg, L-Arginina 100 mg, L-Lisina 100 mg, Omega 3, 6, 9 100 mg, Vitamina A 568 mcg, Vitamina C 60 mg, Vitamina D 5.6 mcg, Vitamina E 11 mcg.",
     "serving": "1 ampolleta (10 ml) al día",
     "timing": "Por la mañana, durante o inmediatamente después del desayuno (nunca en ayunas)",
-    "intakeInstructions": "Agitar vigorosamente antes de abrir. Diluir el contenido en 100-150 ml de agua o jugo de cítricos. No consumir por la tarde/noche.",
+    "intakeInstructions": "Agitar vigorosamente antes de abrir. Diluir el contenido en 100 a 150 ml de agua o jugo de cítricos. No consumir por la tarde/noche.",
     "benefits": [
       "Combustible cerebral y memoria ágil: el ácido glutámico y la lecitina alimentan directamente a las neuronas para retener datos y enfocar la atención.",
       "Oxigenación y adiós al cansancio mental: la tiamina y el ácido fólico reactivan la circulación y el oxígeno en la cabeza, quitando la pesadez y la modorra.",
@@ -7441,7 +7441,7 @@ window.manualData.productos = [
     "ingredients": "Citrato de Calcio (aprox. 1,500 mg por porción), Concentrado de Proteína de Suero de Leche (WPC), 15 Cepas Probióticas (mezcla patentada de Lactobacillus, Bifidobacterium y Bacillus coagulans), Inulina de Agave, Saborizante natural a fresa, Edulcorante (sin azúcar añadido).",
     "serving": "15 g (aproximadamente 2 cucharadas dosificadoras) al día",
     "timing": "Puede tomarse con o sin alimentos. Se sugiere con alimentos ligeros por la mañana o media tarde.",
-    "intakeInstructions": "Disolver 15 g en 240-250 ml de agua purificada o leche (animal o vegetal). Mezclar vigorosamente hasta homogeneizar. No mezclar en líquidos calientes.",
+    "intakeInstructions": "Disolver 15 g en 240 a 250 ml de agua purificada o leche (animal o vegetal). Mezclar vigorosamente hasta homogeneizar. No mezclar en líquidos calientes.",
     "benefits": [
       "Citrato de calcio de asimilación óptima: aporta aproximadamente 1500 mg de citrato de calcio de fácil aprovechamiento, ideal para personas con bypass, manga gástrica o absorción delicada.",
       "Proteína de suero para masa muscular: la proteína WPC de alto valor biológico nutre la masa magra y evita la pérdida muscular durante dietas o tras cirugías.",
@@ -7461,7 +7461,7 @@ window.manualData.productos = [
     "category": "otros",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/PLATA-COLOIDAL.webp",
     "shortDesc": "Solución líquida de plata coloidal al 10 ppm para limpieza y cuidado de la piel. Por precaución de salud se debe evitar su consumo por vía oral.",
-    "ingredients": "Plata elemental (Ag⁰ + Ag⁺) en suspensión coloidal (10 ppm), Agua purificada.",
+    "ingredients": "Plata elemental en suspensión coloidal (10 ppm), Agua purificada.",
     "serving": "Uso externo únicamente (aspersión local en piel o enjuague bucal sin tragar)",
     "timing": "1 a 2 veces al día sobre zona limpia (NO ingerir)",
     "intakeInstructions": "USO TÓPICO EXTERNO EXCLUSIVO; NO INGERIR. En piel intacta: rociar directo o aplicar con gasa estéril limpia sobre raspones leves y dejar secar al aire. En higiene bucal o encías: hacer buches de 20 a 30 segundos y ESCUPIR por completo sin tragar. Nunca administrar por vía oral ni usar en niños pequeños, embarazo o lactancia.",
@@ -7508,15 +7508,15 @@ window.manualData.productos = [
     "shortDesc": "Cápsulas con 320 mg de zeolita clinoptilolita purificada de origen natural. Mineral microporoso con estructura de panal y carga negativa que actúa como un imán en el tubo digestivo: atrapa toxinas metabólicas, amonio, metales y gases de fermentación para eliminarlos de forma segura en las evacuaciones sin absorberse en la sangre.",
     "ingredients": "Zeolita (Clinoptilolita) 320 mg, Cápsula vegetal.",
     "serving": "1 cápsula al día",
-    "timing": "Con el estómago vacío, preferentemente 30-60 minutos antes del desayuno o justo antes de dormir",
-    "intakeInstructions": "Ingerir la cápsula entera con un vaso grande de agua (mínimo 250-300 ml). No exceder la dosis recomendada sin supervisión profesional.",
+    "timing": "Con el estómago vacío, preferentemente 30 a 60 minutos antes del desayuno o justo antes de dormir",
+    "intakeInstructions": "Ingerir la cápsula entera con un vaso grande de agua (mínimo 250 a 300 ml). No exceder la dosis recomendada sin supervisión profesional.",
     "benefits": [
       "Imán de toxinas en el intestino: su estructura porosa retiene sustancias de desecho y metales pesados para eliminarlos suavemente en las evacuaciones.",
       "Freno a la fermentación fétida y gases: fija el exceso de gases pútridos y acidez en el colon, reduciendo la distensión abdominal severa.",
       "Mineral purificado en cápsula vegetal: se toma con abundante agua para limpiar y desintoxicar el tracto digestivo de forma práctica y segura."
     ],
     "contraindications": "Contraindicado en embarazo, lactancia, menores de 12 años, íleo paralítico, obstrucción intestinal severa, estreñimiento crónico no tratado e insuficiencia renal grave.",
-    "foodInteractions": "Tomar con el estómago vacío, preferentemente 30 a 60 minutos antes del desayuno o al menos 2 horas después de la cena, siempre acompañado de un vaso grande de agua (mínimo 250-300 ml) para favorecer su tránsito y evitar constipación.",
+    "foodInteractions": "Tomar con el estómago vacío, preferentemente 30 a 60 minutos antes del desayuno o al menos 2 horas después de la cena, siempre acompañado de un vaso grande de agua (mínimo 250 a 300 ml) para favorecer su tránsito y evitar constipación.",
     "interactions": "Posee una alta capacidad de adsorción física que puede atrapar medicamentos en el tubo digestivo y anular o reducir drásticamente su absorción (incluyendo antibióticos, litio, hormonas tiroideas, antihipertensivos y suplementos minerales como hierro, zinc y calcio). Es mandatorio separar la toma al menos 2 a 3 horas antes o después de cualquier medicamento o suplemento, y consultar previamente al médico o farmacéutico.",
     "packageContent": "30 cápsulas",
     "researchNote": {
@@ -7609,10 +7609,10 @@ window.manualData.productos = [
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ACEITE-DE-ROSA-MOSQUETA.webp",
     "shortDesc": "Aceite puro de rosa mosqueta prensado en frío para atenuar cicatrices, regenerar zonas resecas y devolver suavidad y brillo natural a la piel.",
-    "ingredients": "Aceite de Rosa Mosqueta (Rosa moschata) 100% puro, obtenido por prensado en frío. Contiene ácido linoleico (40-50%), ácido linolénico (30-35%), ácido oleico (15-20%), trazas de ácido trans-retinoico, tocoferoles (Vitamina E) y fitoesteroles.",
-    "serving": "Aplicación tópica según necesidad, 1-3 veces al día",
+    "ingredients": "Aceite de Rosa Mosqueta (Rosa moschata) 100% puro, obtenido por prensado en frío. Contiene ácido linoleico (40 a 50%), ácido linolénico (30 a 35%), ácido oleico (15 a 20%), trazas de ácido trans-retinoico, tocoferoles (Vitamina E) y fitoesteroles.",
+    "serving": "Aplicación tópica según necesidad, 1 a 3 veces al día",
     "timing": "Preferentemente en la rutina nocturna. Si se usa de día, acompañar con protector solar.",
-    "intakeInstructions": "Aplicar 2-4 gotas sobre la zona deseada y masajear suavemente con movimientos circulares hasta la absorción total. Uso exclusivamente tópico. No ingerir.",
+    "intakeInstructions": "Aplicar 2 a 4 gotas sobre la zona deseada y masajear suavemente con movimientos circulares hasta la absorción total. Uso exclusivamente tópico. No ingerir.",
     "benefits": [
       "Regeneración dérmica y atenuación de marcas: su contenido natural de ácidos grasos esenciales y ácido trans-retinoico promueve el recambio celular y suaviza cicatrices.",
       "Nutrición lipídica profunda: los ácidos linoleico, linolénico y oleico reparan la barrera de humedad en zonas ásperas, estrías recientes y piel desvitalizada.",
@@ -8320,7 +8320,7 @@ window.manualData.productos = [
     "ingredients": "Agua purificada, extracto de hoja de sábila (aloe vera), glicerina, alantoína, reguladores hidratantes y conservadores suaves libres de alcohol y parabenos (contiene fragancia ligera).",
     "serving": "3 a 5 atomizaciones directas o con algodón, mañana y noche",
     "timing": "Mañana y noche tras limpiar la piel, y durante el día para refrescar",
-    "intakeInstructions": "Rociar a 15–20 cm del rostro o cuerpo limpios (con ojos cerrados), o pasar suavemente con un algodón. Dejar que se absorba antes de aplicar crema hidratante o protector solar. Si se usa de noche antes de una crema con retinol, esperar 5 a 10 minutos a que la piel seque por completo.",
+    "intakeInstructions": "Rociar a 15 a 20 cm del rostro o cuerpo limpios (con ojos cerrados), o pasar suavemente con un algodón. Dejar que se absorba antes de aplicar crema hidratante o protector solar. Si se usa de noche antes de una crema con retinol, esperar 5 a 10 minutos a que la piel seque por completo.",
     "benefits": [
       "Hidratación ligera al momento: el aloe vera y la glicerina captan humedad sin tapar poros ni dejar sensación pegajosa.",
       "Calma piel sensible o asoleada: la alantoína y la sábila suavizan zonas tirantes y dejan sensación fresca tras la limpieza o el calor.",
@@ -8454,8 +8454,8 @@ window.manualData.productos = [
     "shortDesc": "Crema facial nutritiva y rendidora de 120 g diseñada para la rutina de mañana en pieles secas o maduras. Reúne glicerina, colágeno, jalea real, extracto de placenta y vitamina E junto con filtros solares FPS 45+ para dejar el rostro suave, elástico y protegido durante el día.",
     "ingredients": "Agua destilada, glicerina, base emulsiva emoliente, colágeno, jalea real, extracto de placenta, octil metoxinamato, benzofenona, vitamina E, propilparabeno y fragancia (fórmula de origen animal; no vegana).",
     "serving": "Cantidad del tamaño de una almendra en rostro y cuello limpios",
-    "timing": "Solo de DÍA por la mañana, 15 a 20 minutos antes de salir (reaplicar cada 3–4 h en sol)",
-    "intakeInstructions": "Aplicar cada mañana sobre rostro y cuello limpios evitando los ojos, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol). Usar solo de día —aunque la caja diga día y noche— porque incluye filtros solares químicos. En playa o sol fuerte conviene reforzar encima con bloqueador amplio espectro FPS 50+.",
+    "timing": "Solo de DÍA por la mañana, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 h en sol)",
+    "intakeInstructions": "Aplicar cada mañana sobre rostro y cuello limpios evitando los ojos, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol). Usar solo de día (aunque la caja diga día y noche) porque incluye filtros solares químicos. En playa o sol fuerte conviene reforzar encima con bloqueador amplio espectro FPS 50+.",
     "benefits": [
       "Hidratación duradera en piel madura o seca: la glicerina, el colágeno y su crema rica devuelven confort y alivian la piel tirante desde la mañana.",
       "Nutrición y suavidad todo el día: la jalea real y el extracto de placenta dejan el rostro más terso, flexible y luminoso.",
@@ -8549,7 +8549,7 @@ window.manualData.productos = [
     "ingredients": "Vitamina E acetato (20,000 U.I. por frasco de 32 mL), aceite de germen de trigo (fuente de omega 3 y omega 6), emoliente base y fragancia. Fórmula sin agua ni parabenos.",
     "serving": "2 a 4 gotas en zonas puntuales o 5 a 10 gotas en áreas del cuerpo",
     "timing": "Mañana o noche, ideal justo después del baño sobre piel húmeda",
-    "intakeInstructions": "Uso externo únicamente. Aplicar unas gotas sobre piel limpia y ligeramente húmeda tras el baño con suave masaje en manos, cutículas, codos, rodillas o piernas (o mezclar 2–3 gotas en tu crema corporal). Por su textura rica, evitar untar de forma abundante en todo el rostro si es mixto o graso. Cerrar bien y guardar lejos del calor y la luz.",
+    "intakeInstructions": "Uso externo únicamente. Aplicar unas gotas sobre piel limpia y ligeramente húmeda tras el baño con suave masaje en manos, cutículas, codos, rodillas o piernas (o mezclar 2 a 3 gotas en tu crema corporal). Por su textura rica, evitar untar de forma abundante en todo el rostro si es mixto o graso. Cerrar bien y guardar lejos del calor y la luz.",
     "benefits": [
       "Suavidad inmediata en zonas difíciles: ablanda rápidamente la piel rígida, agrietada o áspera de codos, nudillos, rodillas y cutículas.",
       "Nutrición con omegas 3 y 6: el aceite de germen de trigo aporta ácidos grasos esenciales que reducen la resequedad y la tirantez.",
@@ -8594,7 +8594,7 @@ window.manualData.productos = [
     "ingredients": "100% aceite puro de semilla de Rosa mosqueta (Rosa rubiginosa / Rosa canina) prensado en frío sin refinar. Rico de forma natural en omega 6, omega 3, omega 9, vitamina E (tocoferoles), carotenoides y trazas naturales de ácido trans-retinoico. Sin fragancia ni excipientes.",
     "serving": "Rostro: 2 a 3 gotas; cuero cabelludo seco: 4 a 6 gotas; puntas: 1 gota",
     "timing": "Preferentemente de NOCHE (si se usa de día, proteger con FPS 50+)",
-    "intakeInstructions": "Uso tópico en piel y cabello; no ingerir. En el rostro, aplicar 2 a 3 gotas de noche sobre piel limpia y un poco húmeda con masaje suave (si se usa de día, esperar 5–10 min antes del bloqueador solar). Para puntas abiertas o resecas frotar 1 gota en la noche; en cuero cabelludo seco masajear 4–6 gotas y lavar con shampoo. Evitar tocar la piel con el gotero; usar en 3–6 meses tras abrir.",
+    "intakeInstructions": "Uso tópico en piel y cabello; no ingerir. En el rostro, aplicar 2 a 3 gotas de noche sobre piel limpia y un poco húmeda con masaje suave (si se usa de día, esperar 5 a 10 min antes del bloqueador solar). Para puntas abiertas o resecas frotar 1 gota en la noche; en cuero cabelludo seco masajear 4 a 6 gotas y lavar con shampoo. Evitar tocar la piel con el gotero; usar en 3 a 6 meses tras abrir.",
     "benefits": [
       "Atenúa marcas, cicatrices cerradas y estrías: sus ácidos esenciales y trazas naturales ayudan a unificar y suavizar la piel en cicatrices ya sanas y líneas de edad.",
       "Hidratación profunda de rápida absorción: rico en omegas 3, 6 y 9 que devuelven elasticidad y suavidad sin dejar cara brillante.",
@@ -8680,7 +8680,7 @@ window.manualData.productos = [
     "ingredients": "Extracto oleoso de sábila, aceite de jojoba, aceite de hueso de mamey, aceite de germen de trigo, tocoferol (vitamina E) y BHT como antioxidante protector. Fórmula 100% oleosa sin agua ni parabenos.",
     "serving": "1 sola gota repartida entre ambos ojos, retirando el exceso",
     "timing": "1 vez al día por la noche (como desmaquillante o tratamiento nocturno ligero)",
-    "intakeInstructions": "Uso externo en pestañas; no meter dentro del ojo ni ingerir. Tomar 1 gota con cepillo limpio para pestañas, algodón o yema del dedo limpia. Como desmaquillante: frotar suavemente para disolver el rímel y limpiar con algodón húmedo. De noche: pasar solo una cantidad mínima de medios a puntas sin empapar la raíz para que no entre al ojo; si entra, enjuagar con agua limpia o lágrimas artificiales. Desechar a los 6–12 meses tras abrir.",
+    "intakeInstructions": "Uso externo en pestañas; no meter dentro del ojo ni ingerir. Tomar 1 gota con cepillo limpio para pestañas, algodón o yema del dedo limpia. Como desmaquillante: frotar suavemente para disolver el rímel y limpiar con algodón húmedo. De noche: pasar solo una cantidad mínima de medios a puntas sin empapar la raíz para que no entre al ojo; si entra, enjuagar con agua limpia o lágrimas artificiales. Desechar a los 6 a 12 meses tras abrir.",
     "benefits": [
       "Menos quiebre y caída por resequedad: los aceites de hueso de mamey y germen de trigo suavizan las pestañas maltratadas por rizadores para ayudar a que conserven todo su largo natural.",
       "Brillo natural y desmaquillado sin tallar: el aceite de jojoba da suavidad ligera y disuelve hasta el rímel a prueba de agua sin arrancar pestañas.",
@@ -8717,7 +8717,7 @@ window.manualData.productos = [
     "ingredients": "Extractos de manzanilla, sábila, pepino, uva y papa, ácido hialurónico (hialuronato de sodio), colágeno, elastina, proteína de soya, vitamina E, sorbitol, cera de abejas y base emulsiva hidratante con conservadores cosméticos (no vegana).",
     "serving": "Cantidad mínima del tamaño de medio grano de arroz por ojo",
     "timing": "Mañana y noche sobre piel limpia alrededor del ojo",
-    "intakeInstructions": "Uso externo alrededor de los ojos únicamente. Tomar medio grano de arroz con la yema del dedo anular y dar toquecitos suaves sobre el hueso de la ojera y bajo la ceja, manteniendo distancia de 5 a 10 mm de las pestañas y el lagrimal para que no entre al ojo. Para mayor frescura matutina, guardarla en lugar fresco; de día esperar 5–10 minutos antes del corrector y acompañar con protector solar FPS 50+.",
+    "intakeInstructions": "Uso externo alrededor de los ojos únicamente. Tomar medio grano de arroz con la yema del dedo anular y dar toquecitos suaves sobre el hueso de la ojera y bajo la ceja, manteniendo distancia de 5 a 10 mm de las pestañas y el lagrimal para que no entre al ojo. Para mayor frescura matutina, guardarla en lugar fresco; de día esperar 5 a 10 minutos antes del corrector y acompañar con protector solar FPS 50+.",
     "benefits": [
       "Hidratación profunda que suaviza patitas de gallo secas: el ácido hialurónico y el sorbitol retienen agua en la zona fina de la ojera para alisar líneas de resequedad.",
       "Efecto tensor suave y piel más tersa: el colágeno, la elastina y la proteína de soya dejan el contorno más firme y liso al tacto.",
@@ -8762,7 +8762,7 @@ window.manualData.productos = [
     "ingredients": "Agua purificada, glicerina, destilado de Rosa damascena, alantoína, agentes hidratantes y conservadores suaves libres de alcohol y parabenos (contiene fragancia ligera).",
     "serving": "3 a 5 atomizaciones directas o en almohadilla de algodón",
     "timing": "Mañana y noche después de lavar el rostro, o de día para refrescar",
-    "intakeInstructions": "SOLO USO EXTERNO EN LA PIEL; NO INGERIR. Aplicar con algodón suave tras lavar el rostro o rociar a 15–20 cm con ojos y boca cerrados antes de tu crema hidratante (también sirve para refrescar de día). No reemplaza al jabón facial ni desmaquillante; en climas secos aplicar enseguida crema hidratante para sellar la humedad.",
+    "intakeInstructions": "SOLO USO EXTERNO EN LA PIEL; NO INGERIR. Aplicar con algodón suave tras lavar el rostro o rociar a 15 a 20 cm con ojos y boca cerrados antes de tu crema hidratante (también sirve para refrescar de día). No reemplaza al jabón facial ni desmaquillante; en climas secos aplicar enseguida crema hidratante para sellar la humedad.",
     "benefits": [
       "Hidratación inmediata y suave: la glicerina ayuda a mantener el rostro hidratado y cómodo desde la primera atomización.",
       "Calma floral que refresca al instante: el agua de rosas alivia la sensación de tirantez o enrojecimiento tras el lavado o el sol.",

@@ -211,7 +211,7 @@
       "guideId": "ansiedad",
       "group": "comboSecundario",
       "productId": 33,
-      "rationale": "Ashwagandha concentrada (995 mg) en cápsula vegetal con pimienta negra como alternativa más fuerte frente a la raíz simple de 500 mg (no juntar con 32 ni 163)."
+      "rationale": "Ashwagandha concentrada (995 mg) en cápsula vegetal con pimienta negra como alternativa más fuerte frente a la raíz simple de 500 mg (no juntar con Ashwaganda Root ni Ashwa + Mag Complex)."
     },
     {
       "guideId": "fatiga_burnout",
@@ -691,7 +691,7 @@
       "guideId": "quistes_miomas",
       "group": "comboPrincipal",
       "productId": 52,
-      "rationale": "Fórmula 40:1 en cápsulas Zennatura (Myo + D-Chiro Inositol con arándano) para apoyar la respuesta a la insulina y el ritmo hormonal del ovario."
+      "rationale": "Fórmula 40:1 en cápsulas Zennatura (myo y d-chiro Inositol con arándano) para apoyar la respuesta a la insulina y el ritmo hormonal del ovario."
     },
     {
       "guideId": "quistes_miomas",
@@ -727,7 +727,7 @@
       "guideId": "quistes_miomas",
       "group": "comboSecundario",
       "productId": 79,
-      "rationale": "Alternativa práctica de 500 mg de myo-inositol en una sola cápsula diaria para mantenimiento suave (no juntar con 52, 53 ni 180)."
+      "rationale": "Alternativa práctica de 500 mg de myo-inositol en una sola cápsula diaria para mantenimiento suave (no juntar con myo y d-chiro en cápsulas, polvo 40:1 ni Pure Inositol Powder)."
     },
     {
       "guideId": "quistes_miomas",
@@ -1399,7 +1399,7 @@
       "guideId": "hipertension",
       "group": "comboSecundario",
       "productId": 120,
-      "rationale": "Omega-3 concentrado (1,800 mg EPA+DHA) para quienes prefieren softgels."
+      "rationale": "Omega-3 concentrado (1,800 mg EPA y DHA) para quienes prefieren softgels."
     },
     {
       "guideId": "hipertension",
@@ -2605,7 +2605,7 @@
       "guideId": "caida_cabello_masc",
       "group": "comboSecundario",
       "productId": 168,
-      "rationale": "Fórmula masculina con pygeum, licopeno y 20 mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
+      "rationale": "Fórmula masculina con pygeum, licopeno y Aguaje Complex mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
     },
     {
       "guideId": "caida_cabello_masc",
@@ -2707,7 +2707,7 @@
       "guideId": "prostata",
       "group": "comboPrincipal",
       "productId": 168,
-      "rationale": "Combina pygeum, licopeno, omega-3, vitamina E, polen, pelos de elote y 20 mg de zinc para ayudar al chorro urinario nocturno."
+      "rationale": "Combina pygeum, licopeno, omega-3, vitamina E, polen, pelos de elote y Aguaje Complex mg de zinc para ayudar al chorro urinario nocturno."
     },
     {
       "guideId": "prostata",
@@ -2893,7 +2893,7 @@
       "guideId": "irregularidad_menstrual",
       "group": "comboSecundario",
       "productId": 79,
-      "rationale": "Opción sencilla de 1 cápsula diaria con 500 mg de myo-inositol puro como mantenimiento suave (no juntar con 52 ni 53)."
+      "rationale": "Opción sencilla de 1 cápsula diaria con 500 mg de myo-inositol puro como mantenimiento suave (no juntar con myo y d-chiro en cápsulas ni polvo 40:1)."
     },
     {
       "guideId": "irregularidad_menstrual",
@@ -3079,7 +3079,7 @@
       "guideId": "defensas_bajas",
       "group": "comboPrincipal",
       "productId": 184,
-      "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y 20 mg de zinc para proteger el cuerpo en épocas de contagios."
+      "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y Aguaje Complex mg de zinc para proteger el cuerpo en épocas de contagios."
     },
     {
       "guideId": "defensas_bajas",
@@ -3103,7 +3103,7 @@
       "guideId": "defensas_bajas",
       "group": "comboSecundario",
       "productId": 153,
-      "rationale": "Zinc elemental (20 mg) mineral clave para el buen desempeño de las defensas frente a infecciones frecuentes (no duplicar con Zenmun 184)."
+      "rationale": "Zinc elemental (20 mg) mineral clave para el buen desempeño de las defensas frente a infecciones frecuentes (no duplicar con Zenmun)."
     },
     {
       "guideId": "defensas_bajas",
@@ -3241,7 +3241,7 @@
       "guideId": "resfriado_comun",
       "group": "comboSecundario",
       "productId": 212,
-      "rationale": "Tableta directa de gluconato de zinc (20 mg) si el jengibre de 152 cae pesado o prefieres solo el mineral (no duplicar con 152)."
+      "rationale": "Tableta directa de gluconato de zinc (20 mg) si el jengibre de Zinc con Ginger cae pesado o prefieres solo el mineral (no duplicar con Zinc con Ginger)."
     },
     {
       "guideId": "resfriado_comun",
@@ -3865,7 +3865,7 @@
       "guideId": "osteoporosis",
       "group": "comboSecundario",
       "productId": 230,
-      "rationale": "Vitamina K2 pura MK-4 (100 mcg) para añadir por separado cuando ya tomas Vitamina D3 5000 UI (166) y quieres asegurar buena fijación ósea."
+      "rationale": "Vitamina K2 pura MK-4 (100 mcg) para añadir por separado cuando ya tomas Vitamina D3 5000 UI y quieres asegurar buena fijación ósea."
     },
     {
       "guideId": "osteoporosis",
@@ -5497,7 +5497,7 @@
       "guideId": "post_cirugia_general",
       "group": "comboPrincipal",
       "productId": 153,
-      "rationale": "Zinc elemental (20 mg) mineral indispensable para renovar la piel de la herida y sostener las defensas (no combinar de rutina con L-Glutamine + NAG 246)."
+      "rationale": "Zinc elemental (20 mg) mineral indispensable para renovar la piel de la herida y sostener las defensas (no combinar de rutina con L-Glutamine + NAG)."
     },
     {
       "guideId": "post_cirugia_general",
@@ -6505,7 +6505,7 @@
       "guideId": "soporte_keto_ayuno",
       "group": "comboPrincipal",
       "productId": 128,
-      "rationale": "Aporta 500 mg de potasio elemental junto con magnesio, calcio y vitamina B6 para cortar mareos, debilidad y calambres de la «gripe keto» por pérdida de sales."
+      "rationale": "Aporta 500 mg de potasio elemental junto con magnesio, calcio y vitamina B6 para cortar mareos, debilidad y calambres de la \"gripe keto\" por pérdida de sales."
     },
     {
       "guideId": "soporte_keto_ayuno",
@@ -7027,7 +7027,7 @@
       "guideId": "calambres_musculares_nocturnos",
       "group": "comboSecundario",
       "productId": 238,
-      "rationale": "Combina complejo B básico con 40 mg de magnesio para apoyar casos leves relacionados con cansancio nervioso y muscular."
+      "rationale": "Combina complejo B básico con Café Soluble con Ganoderma y Shiitake mg de magnesio para apoyar casos leves relacionados con cansancio nervioso y muscular."
     },
     {
       "guideId": "calambres_musculares_nocturnos",
@@ -7279,7 +7279,7 @@
       "guideId": "piel_muy_seca",
       "group": "comboPrincipal",
       "productId": 126,
-      "rationale": "Suma 500 mg de ácido hialurónico —molécula que retiene agua dentro de la dermis— junto con 10.5 g de colágeno para devolver suavidad y elasticidad desde el interior."
+      "rationale": "Suma 500 mg de ácido hialurónico (molécula que retiene agua dentro de la dermis) junto con 10.5 g de colágeno para devolver suavidad y elasticidad desde el interior."
     },
     {
       "guideId": "piel_muy_seca",

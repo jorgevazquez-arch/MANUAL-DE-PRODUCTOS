@@ -333,14 +333,14 @@
   "changes": [
     {
       "id": 1,
-      "ingredients": "Cloruro de magnesio hexahidratado (MgCl₂·6H₂O), con trazas de calcio, hierro y vitamina A.",
+      "ingredients": "Cloruro de magnesio hexahidratado, con trazas de calcio, hierro y vitamina A.",
       "benefits": [
         "Alivio rápido de calambres y contracturas: el magnesio relaja las fibras musculares tensas y previene tirones dolorosos en piernas y espalda.",
         "Energía y vitalidad física: participa en más de 300 reacciones enzimáticas para obtener energía de los alimentos y combatir el cansancio.",
         "Fórmula tradicional soluble y rendidora: permite preparar agua de magnesio para toda la semana; aporta pequeñas cantidades de calcio, hierro y vitamina A que enriquecen la mezcla."
       ],
       "benefitSummary": "Cloruro de magnesio en polvo para alivio de calambres, relajación muscular y energía diaria",
-      "shortDesc": "Cloruro de magnesio hexahidratado puro en polvo para disolver en agua. El formato tradicional y más económico para preparar en jarra, prevenir calambres nocturnos, soltar contracturas musculares y recargar la energía.",
+      "shortDesc": "Cloruro de magnesio puro en polvo para disolver en agua. El formato tradicional y más económico para preparar en jarra, prevenir calambres nocturnos, soltar contracturas musculares y recargar la energía.",
       "researchNote": {
         "focus": "Cloruro de magnesio en la función neuromuscular y el metabolismo energético",
         "text": "Propiedades del cloruro de magnesio hexahidratado: el ion magnesio (Mg2+) es el principal catión intracelular regulador del tono muscular, actuando como antagonista fisiológico del calcio para permitir la relajación muscular tras la contracción. El cloruro de magnesio presenta una elevada solubilidad acuosa que facilita su disociación y absorción pasiva en el intestino delgado.",
@@ -1096,11 +1096,11 @@
     },
     {
       "id": 29,
-      "ingredients": "α-Glucosil hesperidina (300 mg), inulina de agave (300 mg), Gynostemma pentaphyllum (200 mg), ácido clorogénico (200 mg), ácido alfa lipoico (100 mg), Bifidobacterium lactis (1 billón UFC), zinc (2.5 mg), cromo picolinato (25 µg) por porción.",
+      "ingredients": "alfa-glucosil hesperidina (300 mg), inulina de agave (300 mg), Gynostemma pentaphyllum (200 mg), ácido clorogénico (200 mg), ácido alfa lipoico (100 mg), Bifidobacterium lactis (1 billón UFC), zinc (2.5 mg), cromo picolinato (25 mcg) por porción.",
       "benefits": [
         "Activación del gasto energético: con extractos de gynostemma y ácido clorogénico que estimulan el ritmo metabólico y ayudan al cuerpo a utilizar grasas y azúcares como energía.",
         "Control del azúcar y nutrientes: el cromo (picolinato) y el zinc apoyan el procesamiento eficiente de carbohidratos y evitan picos de glucosa tras las comidas.",
-        "Protección celular avanzada: aporta hesperidina (α-glucosil hesperidina) y ácido alfa lipoico para resguardar los tejidos frente al estrés oxidativo de los excesos de azúcar.",
+        "Protección celular avanzada: aporta hesperidina (alfa-glucosil hesperidina) y ácido alfa lipoico para resguardar los tejidos frente al estrés oxidativo de los excesos de azúcar.",
         "Equilibrio intestinal y digestión ligera: la inulina de agave alimenta la microbiota beneficiosa mientras bifidobacterium lactis refuerza la barrera intestinal y previene inflamación estomacal."
       ],
       "shortDesc": "Fórmula avanzada con Gynostemma, ácido clorogénico, hesperidina, ácido alfa lipoico, probióticos, fibra y minerales para activar el metabolismo y optimizar el aprovechamiento de alimentos.",
@@ -1193,7 +1193,7 @@
       "shortDesc": "Frasco rendidor de 120 cápsulas con 500 mg de raíz pura de Ashwagandha en polvo (Withania somnifera). Tratamiento continuo para 4 meses que reduce los niveles de cortisol, frena la irritabilidad y permite llegar a la noche relajado para dormir sin sobresaltos.",
       "benefitSummary": "Raíz pura de Ashwagandha (500 mg) en frasco de 120 cápsulas para regular el cortisol, calmar la ansiedad diaria y dormir profundo (4 meses)",
       "researchNote": {
-        "focus": "Raíz de ashwagandha (Withania somnifera) en modulación del cortisol y resistencia al estrés",
+        "focus": "Uso tradicional de raíz de ashwagandha en polvo para calma y descanso",
         "text": "Withania somnifera (ashwagandha) es un adaptógeno ayurvédico tradicional cuyos withanólidos modulan la actividad del eje hipotálamo-hipófisis-adrenal (HPA), regulando los niveles de cortisol sérico y promoviendo la actividad de receptores gabaérgicos para inducir serenidad y resiliencia fisiológica ante estresores crónicos.",
         "sources": [
           {
@@ -1216,7 +1216,7 @@
       "shortDesc": "Fórmula intensiva con 995 mg de raíz de ashwagandha y piperina de pimienta negra para maximizar la absorción. Diseñada para personas con picos de ansiedad, mente que no se apaga por las noches, taquicardia por estrés o sensación constante de agobio.",
       "benefitSummary": "Ashwagandha concentrada (995 mg) con extracto de pimienta negra para ansiedad severa, mente acelerada y descanso inmediato",
       "researchNote": {
-        "focus": "Withania somnifera y piperina para reducción de cortisol, calma y sueño profundo",
+        "focus": "Uso tradicional de raíz de ashwagandha para calma y descanso, acompañada de pimienta negra",
         "text": "La raíz de Withania somnifera (995 mg) aporta withanólidos que disminuyen la hiperactividad del eje adrenérgico y favorecen la relajación neuromuscular. La piperina (5 mg) de Piper nigrum inhibe temporalmente la glucuronidación hepática e intestinal, optimizando la asimilación tisular de los fitocompuestos adaptógenos.",
         "sources": [
           {
@@ -1676,7 +1676,7 @@
     },
     {
       "id": 50,
-      "ingredients": "Magnesio elemental (240 mg, proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg), vitamina D (4 mg – probable error de etiqueta: 4 mcg) por porción. Confirmar aporte elemental real en etiqueta física.",
+      "ingredients": "Magnesio elemental (240 mg, proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg), vitamina D (4 mg: probable error de etiqueta: 4 mcg) por porción. Confirmar aporte elemental real en etiqueta física.",
       "benefits": [
         "Músculos relajados sin sabor amargo: apoya el descanso muscular y ayuda a prevenir calambres nocturnos en cápsula fácil de tragar.",
         "Aporte adicional de vitaminas C, D y calcio: añade pequeñas cantidades de vitamina C (10 mg), calcio (4 mg) y vitamina D (confirmar unidad en etiqueta física) como complemento diario.",
@@ -1910,7 +1910,7 @@
     },
     {
       "id": 58,
-      "ingredients": "Citrato de magnesio (aporte de magnesio elemental ≈ 70 mg) (500 mg), Rhodiola Rosea (extracto de raíz estandarizado en rosavinas y salidrósido) (450 mg), polen de abeja en polvo (50 mg).",
+      "ingredients": "Citrato de magnesio (aporte de magnesio elemental aproximadamente 70 mg) (500 mg), Rhodiola Rosea (extracto de raíz estandarizado en rosavinas y salidrósido) (450 mg), polen de abeja en polvo (50 mg).",
       "benefits": [
         "Energía limpia contra el burnout: la Rhodiola reactiva las reservas de energía celular, eliminando la debilidad y el agotamiento mental por exceso de trabajo.",
         "Fuerza muscular sin contracturas: el citrato de magnesio quita el dolor y la pesadez muscular causada por tensión nerviosa acumulada.",
@@ -2155,14 +2155,14 @@
       "id": 68,
       "ingredients": "GABA (1200 mg), zinc (20 mg), selenio (100 mcg), vitamina B5 (20 mg), vitamina B12 (12 mcg) por porción.",
       "benefits": [
-        "Freno a la mente acelerada y al pánico: el GABA calma las señales de excitación en el cerebro, disipando la angustia y el desasosiego en minutos.",
-        "Protección del sistema nervioso: la vitamina B12 regenera la mielina de los nervios y la vitamina B5 combate el agotamiento suprarrenal.",
-        "Defensa antioxidante celular: el zinc y el selenio neutralizan los radicales libres producidos por el estrés emocional continuo."
+        "Calma para mente acelerada: el GABA ayuda a moderar la sobrecarga diaria y a bajar la inquietud en momentos de tensión.",
+        "Apoyo nutricional al sistema nervioso: aporta vitaminas B5 y B12 que acompañan el bienestar y equilibrio de los nervios.",
+        "Respaldo antioxidante diario: incluye zinc y selenio para proteger el organismo durante épocas de estrés continuo."
       ],
-      "shortDesc": "Cápsulas de GABA puro (1,200 mg) reforzado con vitaminas del complejo B, zinc y selenio. Actúa como el freno de emergencia del sistema nervioso: apaga de inmediato la sensación de prisa interna, los pensamientos obsesivos y la desesperación ante sobrecargas emocionales.",
+      "shortDesc": "Cápsulas de GABA (1,200 mg) reforzado con vitaminas B5 y B12, zinc y selenio. Ayuda a bajar el ritmo cuando el estrés se acumula y cuesta desconectarse, acompañando la calma diaria sin dejar pesadez.",
       "benefitSummary": "GABA (1200 mg) con Vitaminas B5, B12, Zinc y Selenio para frenar pensamientos acelerados, desesperación y taquicardia por estrés",
       "researchNote": {
-        "focus": "GABA, vitaminas del complejo B y minerales en la relajación y el metabolismo celular",
+        "focus": "Relajación con apoyo nutricional para los nervios",
         "text": "El ácido gamma-aminobutírico (GABA) es el principal neurotransmisor inhibitorio en el sistema nervioso central, regulando la excitabilidad neuronal para frenar la sensación de sobrecarga y prisa mental. Las vitaminas B5 y B12 junto al zinc y selenio asisten como cofactores en la mielinización axonal y la protección enzimática antioxidante celular.",
         "sources": [
           {
@@ -2212,7 +2212,7 @@
       "shortDesc": "Cápsulas que combinan extracto de Ginkgo biloba con lecitina de soya, ajo desodorizado, vitamina C y resveratrol. Diseñadas para activar la microcirculación cerebral, despejar la niebla mental, calmar zumbidos en los oídos (tinnitus) y mejorar la retención de memoria en adultos.",
       "benefitSummary": "Ginkgo biloba con lecitina de soya, ajo, vitamina C y resveratrol para oxigenación cerebral, memoria y zumbido de oídos",
       "researchNote": {
-        "focus": "Flujo sanguíneo cerebral, soporte cognitivo y protección antioxidante celular",
+        "focus": "Cuidado cognitivo, circulatorio y antioxidante de una fórmula con cinco ingredientes",
         "text": "Ginkgo biloba aporta flavonoides glicosilados y terpenolactonas (ginkgólidos y bilobálido) que modulan el flujo microvascular cerebral y antagonizan el factor activador plaquetario. En combinación con resveratrol, lecitina de soya y ajo, promueve la oxigenación de tejidos cognitivos y protege las membranas lipídicas del daño oxidativo.",
         "sources": [
           {
@@ -2342,7 +2342,7 @@
     },
     {
       "id": 75,
-      "ingredients": "Bayas de Goji (Lycium barbarum), mango africano (Irvingia gabonensis), linaza (Linum usitatissimum), raíz de lima, piña (Ananas comosus), papaya (Carica papaya), lecitina de soya, vitamina C, vitamina E, vitamina B12 (cianocobalamina) (6 µg), magnesio elemental (9 mg), calcio elemental (8 mg).",
+      "ingredients": "Bayas de Goji (Lycium barbarum), mango africano (Irvingia gabonensis), linaza (Linum usitatissimum), raíz de lima, piña (Ananas comosus), papaya (Carica papaya), lecitina de soya, vitamina C, vitamina E, vitamina B12 (cianocobalamina) (6 mcg), magnesio elemental (9 mg), calcio elemental (8 mg).",
       "benefits": [
         "Digestión activa y vientre plano: la linaza, la piña y la papaya aportan fibra soluble y enzimas que mejoran la digestión diaria.",
         "Control de peso y saciedad: el mango africano y las bayas de goji ayudan a regular los antojos y optimizar el metabolismo.",
@@ -2351,7 +2351,7 @@
       "benefitSummary": "Goji, mango africano y enzimas frutales con vitaminas para digestión y control de peso",
       "shortDesc": "Superfrutas antioxidantes (goji y mango africano) con linaza, raíz de lima, piña, papaya, lecitina de soya y vitaminas B12, C y E para acelerar la quema de grasa, frenar el apetito y desinflamar el vientre.",
       "researchNote": {
-        "focus": "Superfrutas antioxidantes y aceleración metabólica",
+        "focus": "Antioxidantes botánicos y apoyo metabólico",
         "text": "Por qué combinar goji y mango africano: Lycium barbarum aporta polisacáridos antioxidantes, mientras Irvingia gabonensis ha sido estudiada en PubMed por su impacto en el metabolismo glucémico y lipídico.",
         "sources": [
           {
@@ -2682,7 +2682,7 @@
       "shortDesc": "Cápsulas de aminoácido puro L-Tirosina (500 mg). Es el precursor natural de la dopamina y noradrenalina: ideal para estudiantes en exámenes, profesionistas con alta demanda mental o personas con desgano, apatía y falta de enfoque por estrés prolongado.",
       "benefitSummary": "L-Tirosina pura de 500 mg para concentración mental, motivación y resistencia bajo presión o jornadas intensas",
       "researchNote": {
-        "focus": "L-tirosina en rendimiento cognitivo bajo demanda aguda y soporte antioxidante",
+        "focus": "Exigencia mental y cuidado antioxidante",
         "text": "La L-tirosina es el aminoácido precursor limitante en la síntesis de catecolaminas (dopamina y noradrenalina), manteniendo el rendimiento cognitivo y la flexibilidad atencional bajo condiciones de estrés agudo, frío o sobrecarga de tareas. El extracto de arándano azul (Vaccinium) y el ácido ascórbico brindan protección frente al estrés oxidativo derivado del hipermetabolismo neuronal.",
         "sources": [
           {
@@ -2969,7 +2969,7 @@
       "shortDesc": "Cápsulas con 1,000 mg de extracto puro del hongo adaptógeno Melena de León (Hericium erinaceus). Es el hongo nootrópico más venerado para disipar la niebla mental, estimular la regeneración de fibras nerviosas en neuropatías y proteger el eje intestino-cerebro.",
       "benefitSummary": "Hongo Melena de León puro (1,000 mg) para memoria, regeneración nerviosa, niebla mental y salud digestiva",
       "researchNote": {
-        "focus": "Hericium erinaceus (melena de león) y treonato de magnesio en memoria y plasticidad",
+        "focus": "Cuidado de la memoria con apoyo al funcionamiento nervioso",
         "text": "Hericium erinaceus (melena de león) contiene erinacinas y hericenonas que atraviesan la barrera hematoencefálica estimulando la síntesis del factor de crecimiento nervioso (NGF) y favoreciendo la plasticidad sináptica. En combinación con el L-treonato de magnesio, que eleva la concentración de magnesio en el líquido cefalorraquídeo, potencia la memoria de trabajo y la claridad mental.",
         "sources": [
           {
@@ -3118,7 +3118,7 @@
         "Acidez natural del 5% sin pasteurizar: conserva intactas las enzimas vivas y los ácidos orgánicos derivados de la fermentación natural de manzanas seleccionadas.",
         "Botella rendidora de vidrio: envase de 500 ml que preserva la pureza y frescura del vinagre para preparar aderezos saludables o diluir una cucharada en agua cada mañana."
       ],
-      "shortDesc": "Vinagre de sidra de manzana crudo y sin filtrar, con «madre» viva y 5% de acidez para apoyar digestiones pesadas, suavizar subidas de azúcar después de comer y ayudar a sentir saciedad.",
+      "shortDesc": "Vinagre de sidra de manzana crudo y sin filtrar, con \"madre\" viva y 5% de acidez para apoyar digestiones pesadas, suavizar subidas de azúcar después de comer y ayudar a sentir saciedad.",
       "benefitSummary": "Vinagre con la 'madre' viva para digestión, pH y saciedad natural",
       "researchNote": {
         "focus": "Ácido acético y fermentos del vinagre de sidra de manzana en digestión y respuesta glucémica",
@@ -3542,9 +3542,9 @@
     },
     {
       "id": 119,
-      "ingredients": "β-Nicotinamida mononucleótido (NMN) 300 mg, trans-resveratrol 100 mg, astrágalo 100 mg, quercetina 45 mg, extracto de pimienta negra 5 mg por cápsula.",
+      "ingredients": "beta-nicotinamida mononucleótido (NMN) 300 mg, trans-resveratrol 100 mg, astrágalo 100 mg, quercetina 45 mg, extracto de pimienta negra 5 mg por cápsula.",
       "benefits": [
-        "Precursor directo de NAD+: aporta 300 mg de NMN (β-nicotinamida mononucleótido) para acompañar los procesos diarios de energía celular.",
+        "Precursor directo de NAD+: aporta 300 mg de NMN (beta-nicotinamida mononucleótido) para acompañar los procesos diarios de energía celular.",
         "Polifenoles con trans-resveratrol y quercetina: reúne 100 mg de trans-resveratrol y 45 mg de quercetina para ayudar a defender las células del desgaste oxidativo.",
         "Respaldo herbal con astrágalo y pimienta negra: el astrágalo (100 mg) acompaña la vitalidad general y el extracto de pimienta negra (5 mg) facilita la absorción de la fórmula."
       ],
@@ -3567,7 +3567,7 @@
     },
     {
       "id": 120,
-      "ingredients": "Aceite de salmón concentrado (Omega 3 total 2998.8 mg: EPA 1198.8 mg, DHA 601.2 mg), vitamina E (α-tocoferol) 100.8 mg por porción.",
+      "ingredients": "Aceite de salmón concentrado (Omega 3 total 2998.8 mg: EPA 1198.8 mg, DHA 601.2 mg), vitamina E (alfa-tocoferol) 100.8 mg por porción.",
       "benefits": [
         "Potencia concentrada de EPA y DHA: aporta 1800 mg de ácidos grasos esenciales por porción diaria para reducir triglicéridos y optimizar la función cardíaca.",
         "Agilidad mental y cuidado visual: la alta proporción de DHA fortalece las membranas neuronales y cuida la salud de la retina.",
@@ -3706,7 +3706,7 @@
             "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/graviola"
           }
         ],
-        "focus": "Hongos Reishi y Shiitake con extractos botánicos para defensas y depuración celular"
+        "focus": "Hongos y plantas para complementar la alimentación y el bienestar digestivo"
       }
     },
     {
@@ -3765,7 +3765,7 @@
     },
     {
       "id": 127,
-      "ingredients": "Vitamina C (300 mg), zinc (10 mg), cromo (22 µg), polvo de fruto de naranja, polvo de pétalos de rosa por cápsula.",
+      "ingredients": "Vitamina C (300 mg), zinc (10 mg), cromo (22 mcg), polvo de fruto de naranja, polvo de pétalos de rosa por cápsula.",
       "benefits": [
         "Doble protección para piel y defensas: la vitamina C y el zinc son los dos nutrientes esenciales para una respuesta inmune fuerte y una piel sana.",
         "Rico en antioxidantes florales y frutales: los pétalos de rosa y la naranja aportan bioflavonoides que calman rojeces y protegen contra la contaminación.",
@@ -4084,7 +4084,7 @@
     },
     {
       "id": 139,
-      "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 µg aprox.) por porción.",
+      "ingredients": "Palo azul, cola de caballo, cabellos de elote (300 mg cada uno aprox.), zinc (10 mg aprox.), selenio (55 mcg aprox.) por porción.",
       "benefits": [
         "Eliminación de líquidos y ligereza: la cola de caballo y los pelos de elote facilitan la diuresis suave para deshinchar piernas, tobillos y bajo vientre.",
         "Alivio y desinflamación urinaria: el palo azul aporta flavonoides activos que calman de inmediato la irritación, la cistitis y la pesadez al orinar.",
@@ -4371,7 +4371,7 @@
       "shortDesc": "Cápsulas de Magnesio L-Treonato puro. Es la única forma de magnesio capaz de cruzar la barrera hematoencefálica para elevar los niveles de magnesio dentro del cerebro; mejora la memoria de corto y largo plazo, combate la lentitud mental y previene migrañas por estrés.",
       "benefitSummary": "Magnesio L-Treonato (Magtein) para memoria de trabajo, claridad cerebral, migrañas y concentración profunda",
       "researchNote": {
-        "focus": "L-treonato de magnesio en la elevación de magnesio cerebral y función sináptica",
+        "focus": "Funcionamiento nervioso y protección antioxidante",
         "text": "El L-treonato de magnesio es una forma quelada diseñada para cruzar selectivamente la barrera hematoencefálica, incrementando la densidad de sinapsis neuronales funcionales y modulando los receptores NMDA en el hipocampo para optimizar el aprendizaje y la retención de memoria. La vitamina C complementa la biodisponibilidad y neutraliza radicales libres intracelulares.",
         "sources": [
           {
@@ -4396,7 +4396,7 @@
       "shortDesc": "Cápsulas nocturnas que combinan L-Triptófano (300 mg), L-Teanina (100 mg), extracto de flor de azahar (100 mg) y vitamina D3. Pensadas para quienes llegan a la cama con la mente acelerada o despiertan a medianoche y buscan un descanso tranquilo.",
       "benefitSummary": "L-Triptófano con L-Teanina y Flor de Azahar para conciliar el sueño rápido, quitar la ansiedad nocturna y despertar de buen humor",
       "researchNote": {
-        "focus": "L-triptófano, L-teanina y flor de azahar en la conciliación del sueño y la relajación",
+        "focus": "Relajación y transición al descanso",
         "text": "El L-triptófano es el precursor metabólico de la serotonina y la melatonina pineal, favoreciendo el inicio fisiológico del ciclo de sueño. La L-teanina estimula la generación de ondas cerebrales alfa (8-12 Hz) asociadas a un estado de calma despierta sin sedación, mientras la flor de azahar (Citrus aurantium) aporta flavonoides de suave acción ansiolítica tradicional.",
         "sources": [
           {
@@ -4412,7 +4412,7 @@
     },
     {
       "id": 151,
-      "ingredients": "Inulina (1500 mg), FOS (1000 mg), fibra de acacia (500 mg), espinaca (200 mg), apio (200 mg), pepino (200 mg), nopal (200 mg), piña (300 mg), alfalfa (100 mg), extracto de té verde (200 mg), extracto de aloe vera (200 mg), cúrcuma (200 mg), jengibre (150 mg), extracto de alcachofa (100 mg), guaraná (100 mg), clorofila (50 mg), pimienta negra (5 mg), bromelina (30 mg), papaína (30 mg), enzimas vegetales (40 mg), Lactobacillus rhamnosus GG (3×10⁶ UFC), Bifidobacterium bifidum (2×10⁶ UFC) por porción.",
+      "ingredients": "Inulina (1500 mg), FOS (1000 mg), fibra de acacia (500 mg), espinaca (200 mg), apio (200 mg), pepino (200 mg), nopal (200 mg), piña (300 mg), alfalfa (100 mg), extracto de té verde (200 mg), extracto de aloe vera (200 mg), cúrcuma (200 mg), jengibre (150 mg), extracto de alcachofa (100 mg), guaraná (100 mg), clorofila (50 mg), pimienta negra (5 mg), bromelina (30 mg), papaína (30 mg), enzimas vegetales (40 mg), Lactobacillus rhamnosus GG (3 millones de UFC), Bifidobacterium bifidum (2 millones de UFC) por porción.",
       "benefits": [
         "Triple fibra y probióticos activos: la inulina, los FOS y la fibra de acacia nutren la flora intestinal junto con los probióticos vivos Lactobacillus rhamnosus GG y Bifidobacterium bifidum para un vientre plano.",
         "Digestión ligera con enzimas vegetales: la bromelina, la papaína y otras enzimas vegetales descomponen los alimentos rápidamente, mientras el jengibre, la cúrcuma, la alcachofa y el extracto de aloe vera reconfortan el estómago y la vesícula.",
@@ -4421,7 +4421,7 @@
       "benefitSummary": "Bebida verde con 3 fibras, 22 superalimentos, enzimas digestivas y probióticos para desinflamar y desintoxicar",
       "shortDesc": "Polvo verde multivitamínico y digestivo que combina tres tipos de fibra prebiótica, enzimas vegetales, probióticos vivos y 14 extractos botánicos desintoxicantes. Ideal para tomar cada mañana en agua o jugo verde para aplanar el abdomen, activar la digestión, eliminar toxinas y llenarse de energía limpia.",
       "researchNote": {
-        "focus": "Superfoods verdes, enzimas activas y probióticos para desinflamación y tránsito digestivo",
+        "focus": "Fórmulas verdes integrales para digestión y bienestar metabólico",
         "text": "Por qué Zen Greens es una fórmula completa: combina fibras fermentables de distinta velocidad (inulina, FOS y acacia) para alimentar la microbiota a lo largo de todo el colon. Las enzimas proteolíticas (bromelina de la piña y papaína de la papaya) facilitan la digestión gástrica, mientras que la mezcla de fitonutrientes verdes y té verde aporta antioxidantes polifenólicos para el metabolismo general.",
         "sources": [
           {
@@ -4489,7 +4489,7 @@
     },
     {
       "id": 154,
-      "ingredients": "Citrato de calcio (1,000 mg por porción), extracto de avena (Avena sativa L.) (20 mg), vitamina D3 (colecalciferol) (10 µg / 400 UI).",
+      "ingredients": "Citrato de calcio (1,000 mg por porción), extracto de avena (Avena sativa L.) (20 mg), vitamina D3 (colecalciferol) (10 mcg / 400 UI).",
       "benefits": [
         "Calcio noble que no estriñe: el citrato de calcio se asimila con total suavidad, evitando la pesadez, gases y estreñimiento típicos de otros calcios.",
         "Fijación activa con vitamina D3: aporta 400 UI de colecalciferol para depositar el mineral directamente en el hueso y frenar la pérdida de densidad ósea.",
@@ -4579,7 +4579,7 @@
     },
     {
       "id": 157,
-      "ingredients": "Metilsulfonilmetano (MSM) (125 mg), glucosamina (100 mg), cúrcuma (Curcuma longa) (100 mg), nogal (Juglans regia) (50 mg), vitamina C (30 mg), calcio (40 mg), magnesio (30 mg), vitamina B2 (riboflavina) (2 mg), vitamina B6 (piridoxina) (2 mg), zinc (10 mg), hierro (5 mg), potasio (5 mg), vitamina B12 (cianocobalamina) (100 µg), fósforo (0.9 mg).",
+      "ingredients": "Metilsulfonilmetano (MSM) (125 mg), glucosamina (100 mg), cúrcuma (Curcuma longa) (100 mg), nogal (Juglans regia) (50 mg), vitamina C (30 mg), calcio (40 mg), magnesio (30 mg), vitamina B2 (riboflavina) (2 mg), vitamina B6 (piridoxina) (2 mg), zinc (10 mg), hierro (5 mg), potasio (5 mg), vitamina B12 (cianocobalamina) (100 mcg), fósforo (0.9 mg).",
       "benefits": [
         "Confort y flexibilidad articular: el msm, la glucosamina y la cúrcuma trabajan en conjunto para desinflamar las articulaciones, nutrir el cartílago y devolver la soltura al movimiento diario.",
         "Protección herbal y colágeno: el nogal complementa el aporte vegetal y la vitamina c favorece la formación natural de colágeno para cuidar tendones, ligamentos y cartílagos.",
@@ -4733,7 +4733,7 @@
       "shortDesc": "Fórmula de alta sinergia que reúne extracto de Ashwagandha, Bisglicinato de Magnesio y L-Teanina. Diseñada para tomar durante el día y desarmar el estrés, calmar los nervios alterados y soltar la tensión del cuello sin provocar somnolencia.",
       "benefitSummary": "Ashwagandha con Bisglicinato de Magnesio y L-Teanina para control de estrés diurno, relajación muscular y mente despejada",
       "researchNote": {
-        "focus": "Sinergia de ashwagandha, L-teanina y magnesio en modulación del estrés y relajación somática",
+        "focus": "Estrés cotidiano, relajación y funcionamiento muscular",
         "text": "La sinergia de Withania somnifera con L-teanina y bisglicinato de magnesio proporciona modulación multimodal del estrés: reduce el cortisol circulante, incrementa la actividad gabaérgica central y relaja el tono neuromuscular periférico, favoreciendo una transición natural al descanso sin inducir dependencia.",
         "sources": [
           {
@@ -4799,7 +4799,7 @@
     },
     {
       "id": 166,
-      "ingredients": "Vitamina D3 (colecalciferol) (125 µg / 5000 UI), aceite de olivo (Olea europaea) (400 mg), avena en polvo (Avena sativa) (100 mg).",
+      "ingredients": "Vitamina D3 (colecalciferol) (125 mcg / 5000 UI), aceite de olivo (Olea europaea) (400 mg), avena en polvo (Avena sativa) (100 mg).",
       "benefits": [
         "Potencia restauradora de 5000 UI: dosis intensiva de colecalciferol que eleva con rapidez la vitamina D en sangre y maximiza la fijación de calcio en huesos y dientes.",
         "Base de aceite de oliva puro: al ser una vitamina liposoluble, el aceite de oliva asegura una absorción líquida óptima desde el primer momento de la ingesta.",
@@ -4898,7 +4898,7 @@
       "shortDesc": "Infusión en sobres individuales con la mezcla botánica tradicional de azahar, flor de tila, pasiflora, toronjil, manzanilla, menta y valeriana. El té de cabecera en los hogares mexicanos para calmar los nervios tras un susto o coraje y conciliar el sueño en familia.",
       "benefitSummary": "Infusión tradicional mexicana de 7 plantas calmantes con azahar, tila y valeriana para nervios alterados y descanso nocturno",
       "researchNote": {
-        "focus": "Fitoterapia tradicional de flores y hierbas relajantes para la tensión nerviosa y el descanso",
+        "focus": "Infusión tradicional para la calma y el descanso",
         "text": "Infusión herbolaria sinérgica rica en flavonoides apigénicos (manzanilla, tila), aceites esenciales con citral y citronelal (toronjil, azahar) y valepotriatos (valeriana). Estos compuestos actúan alostéricamente sobre el complejo receptor GABA-A y relajan el músculo liso gastrointestinal y vascular, induciendo sedación leve y alivio de somatizaciones nerviosas.",
         "sources": [
           {
@@ -5119,7 +5119,7 @@
     },
     {
       "id": 178,
-      "ingredients": "Quercetina (3,3′,4′,5,7-pentahidroxiflavona) (1000 mg por porción).",
+      "ingredients": "Quercetina (1000 mg por porción).",
       "benefits": [
         "Alivio natural de molestias por alérgenos y cambios de clima: ayuda a calmar estornudos, escurrimiento nasal y picazón de garganta por polen o polvo.",
         "Protección de vías respiratorias y pulmones: reconforta los bronquios y ayuda a mantener una respiración libre y sin opresión.",
@@ -5496,7 +5496,7 @@
     },
     {
       "id": 192,
-      "ingredients": "Vitaminas del complejo B: Clorhidrato de Tiamina (B1) 15 mg, Riboflavina 5' Fosfato (B2) 18 mg, Clorhidrato de Piridoxina (B6) 10 mg, Cianocobalamina (B12) 12 µg, Niacinamida (B3) 20 mg, Ácido Pantoténico (B5) 20 mg, Ácido Fólico 400 µg. Vitaminas antioxidantes: Ácido Ascórbico (C) 50 mg, Alfatocoferol (E) 60 mg, Palmitato de Vitamina A 1000 UI, Colecalciferol (D3) 10 µg. Minerales y otros: Gluconato de Calcio 100 mg, Jalea Real Fresca 5 mg, Inositol 15 mg.",
+      "ingredients": "Vitaminas del complejo B: Clorhidrato de Tiamina (B1) 15 mg, Riboflavina 5' Fosfato (B2) 18 mg, Clorhidrato de Piridoxina (B6) 10 mg, Cianocobalamina (B12) 12 mcg, Niacinamida (B3) 20 mg, Ácido Pantoténico (B5) 20 mg, Ácido Fólico 400 mcg. Vitaminas antioxidantes: Ácido Ascórbico (C) 50 mg, Alfatocoferol (E) 60 mg, Palmitato de Vitamina A 1000 UI, Colecalciferol (D3) 10 mcg. Minerales y otros: Gluconato de Calcio 100 mg, Jalea Real Fresca 5 mg, Inositol 15 mg.",
       "benefits": [
         "Acompaña el rendimiento cerebral y memoria: la combinación sinérgica de ácido glutámico, vitamina B1 y fosfato monosódico apoya el funcionamiento diario del cerebro durante jornadas de estudio y trabajo.",
         "Energía y metabolismo nervioso: las vitaminas del complejo B (B1, B2, B3, B6 y B12) favorecen la transformación de los alimentos en energía y reducen la sensación de agotamiento.",
@@ -5911,7 +5911,7 @@
       "shortDesc": "Cápsulas nocturnas que combinan L-triptófano (295 mg), extracto de Rhodiola rosea (200 mg) y melatonina (5 mg). Diseñadas para ayudar a conciliar el sueño en personas con desajuste de horario o desgaste por estrés (revisar etiqueta física y no combinar con antidepresivos).",
       "benefitSummary": "Melatonina (5 mg), L-triptófano (295 mg) y Rhodiola rosea (200 mg) para apoyar la conciliación del sueño y el descanso tras días de estrés",
       "researchNote": {
-        "focus": "Melatonina, L-triptófano y rhodiola en ritmos circadianos y despertar sin somnolencia",
+        "focus": "Conciliación del sueño y rutina de descanso nocturno",
         "text": "La melatonina exógena sincroniza el núcleo supraquiasmático hipotalámico regulando el ritmo circadiano de sueño-vigilia y reduciendo la latencia de conciliación del sueño. El L-triptófano sostiene la síntesis nocturna de neurotransmisores indólicos, mientras el extracto de Rhodiola rosea modula la respuesta neuroendocrina matutina para evitar el letargo residual.",
         "sources": [
           {
@@ -6213,7 +6213,7 @@
       "shortDesc": "Cápsulas de 5-Hidroxitriptófano puro (100 mg) extraído de semillas de Griffonia simplicifolia. Es el paso directo hacia la síntesis de serotonina: ideal para personas con decaimiento anímico, tristeza inexplicable, irritabilidad y antojos compulsivos de carbohidratos por la tarde.",
       "benefitSummary": "5-HTP puro de 100 mg (Griffonia simplicifolia) para levantar el ánimo, reducir la ansiedad por dulces y regular el sueño",
       "researchNote": {
-        "focus": "5-hidroxitriptofano (5-HTP) de Griffonia simplicifolia en biosíntesis de serotonina y saciedad",
+        "focus": "Apoyo al descanso y formación de serotonina",
         "text": "El 5-hidroxitriptofano (5-HTP) derivado de Griffonia simplicifolia atraviesa libremente la barrera hematoencefálica sin competir con otros aminoácidos neutros y se descarboxila directamente a serotonina (5-HT). Esta elevación de serotonina modula el tono afectivo, alivia la ansiedad vespertina y favorece la saciedad por carbohidratos, además de servir de sustrato para la melatonina nocturna.",
         "sources": [
           {
@@ -6470,7 +6470,7 @@
     },
     {
       "id": 246,
-      "ingredients": "Inulina de agave (2.58 g), L-Glutamina (2 g), N-Acetil-D-Glucosamina (NAG) (800 mg, origen no crustáceo), Aloe vera en polvo (100 mg), Zinc L-carnosina (100 mg, aporta 21 mg de zinc elemental), Vitamina D3 (10 µg), Sabor frambuesa-limón, Ácido cítrico, Glucósidos de esteviol.",
+      "ingredients": "Inulina de agave (2.58 g), L-Glutamina (2 g), N-Acetil-D-Glucosamina (NAG) (800 mg, origen no crustáceo), Aloe vera en polvo (100 mg), Zinc L-carnosina (100 mg, aporta 21 mg de zinc elemental), Vitamina D3 (10 mcg), Sabor frambuesa-limón, Ácido cítrico, Glucósidos de esteviol.",
       "benefits": [
         "Reparación y nutrición del intestino: la L-glutamina y la NAG alimentan y sellan las células de la pared intestinal para una digestión óptima.",
         "Escudo protector contra el ardor: el zinc L-carnosina y el aloe vera protegen la mucosa gástrica y calman la irritación de raíz.",
@@ -6529,7 +6529,7 @@
       "shortDesc": "Cápsulas vegetales con 250 mg de glicinato de magnesio y tallo de brócoli como apoyo suave en la rutina de relajación muscular y nocturna (confirmar magnesio elemental en la etiqueta física).",
       "benefitSummary": "Glicinato de magnesio con brócoli para relajación profunda, músculos y descanso nocturno",
       "researchNote": {
-        "focus": "Glicinato de magnesio en la calidad del sueño y la relajación neuromuscular",
+        "focus": "Músculos y nervios dentro de una rutina de relajación",
         "text": "Sinergia de magnesio y glicina en el descanso: la glicina actúa como neurotransmisor inhibitorio en el tronco encefálico y la médula espinal, disminuyendo la temperatura corporal central y favoreciendo la transición hacia el sueño de ondas lentas. En combinación con el magnesio, modula los receptores GABA y relaja el tono muscular somático.",
         "sources": [
           {
@@ -6789,13 +6789,13 @@
     },
     {
       "id": 238,
-      "ingredients": "Vitamina B1 (Tiamina) 324 µg, Vitamina B2 (Riboflavina) 500 µg, Vitamina B6 (Piridoxina) 412 µg, Vitamina B12 (Cobalamina) 1.3 µg, Magnesio 40 mg, Celulosa Microcristalina.",
+      "ingredients": "Vitamina B1 (Tiamina) 324 mcg, Vitamina B2 (Riboflavina) 500 mcg, Vitamina B6 (Piridoxina) 412 mcg, Vitamina B12 (Cobalamina) 1.3 mcg, Magnesio 40 mg, Celulosa Microcristalina.",
       "benefits": [
         "Complemento vitamínico básico: aporta vitaminas B1, B2, B6 y B12 en cantidades de mantenimiento diario para acompañar el aprovechamiento de alimentos.",
         "Aporte ligero de magnesio (40 mg): suma un complemento mineral suave para el funcionamiento cotidiano de músculos y nervios.",
         "Opción sencilla para uso diario: 1 tableta al día (60 tabletas = 2 meses); en deficiencias marcadas valorar presentaciones de mayor dosis."
       ],
-      "shortDesc": "Tabletas económicas de mantenimiento básico diario con vitamina B1 (324 µg), B2 (500 µg), B6 (412 µg), B12 (1.3 µg) y magnesio (40 mg) para complementar la alimentación cotidiana.",
+      "shortDesc": "Tabletas económicas de mantenimiento básico diario con vitamina B1 (324 mcg), B2 (500 mcg), B6 (412 mcg), B12 (1.3 mcg) y magnesio (40 mg) para complementar la alimentación cotidiana.",
       "benefitSummary": "Dosis básicas diarias de B1, B2, B6 y B12 con 40 mg de magnesio",
       "researchNote": {
         "focus": "Sinergia de vitaminas neurotropas del grupo B y magnesio en la función neuromuscular",
@@ -7098,7 +7098,7 @@
     },
     {
       "id": 251,
-      "ingredients": "Calostro bovino en polvo (4000 mg por porción), estandarizado al 20% de Inmunoglobulinas G (IgG). Contiene trazas de IgA, IgM, lactoferrina, factores de crecimiento (IGF-1, IGF-2, TGF-β, EGF), polipéptidos ricos en prolina (PRPs) y oligosacáridos.",
+      "ingredients": "Calostro bovino en polvo (4000 mg por porción), estandarizado al 20% de Inmunoglobulinas G (IgG). Contiene trazas de IgA, IgM, lactoferrina, factores de crecimiento (IGF-1, IGF-2, TGF-beta, EGF), polipéptidos ricos en prolina (PRPs) y oligosacáridos.",
       "benefits": [
         "La mayor concentración de anticuerpos (800 mg de IgG por porción): calostro puro de primera calidad estandarizado al 20% de inmunoglobulinas G para elevar las defensas al nivel más alto.",
         "Regeneración profunda de la pared intestinal: rico en lactoferrina y factores biológicos que sellan la barrera digestiva y reparan la mucosa desgastada por medicamentos agresivos, tratamientos para Helicobacter pylori, antibióticos de amplio espectro o quimioterapia y radioterapia.",
@@ -7237,7 +7237,7 @@
       "shortDesc": "Perlas homeopáticas de disolución sublingual con extracto puro de Pasiflora (Passiflora incarnata). El recurso de bolsillo por excelencia para llevar en el bolso, coche o trabajo: calma en minutos la opresión en el pecho, el susto repentino, la angustia y el temblor por nervios sin necesidad de agua.",
       "benefitSummary": "Perlas sublinguales de pasiflora pura para rescate inmediato ante ataques de pánico, susto, angustia y taquicardia por estrés",
       "researchNote": {
-        "focus": "Passiflora incarnata en el alivio de la inquietud nerviosa y formulación sublingual",
+        "focus": "Pasiflora de uso tradicional para calma y descanso",
         "text": "Passiflora incarnata contiene flavonoides como la crisina y el vitexín que actúan como agonistas parciales de los receptores benzodiacepínicos gabaérgicos, reduciendo la excitabilidad del sistema límbico. La administración perlingual en microglóbulos facilita una absorción mucosa rápida sin requerir digestión gástrica, ideal para episodios agudos de inquietud.",
         "sources": [
           {
@@ -7311,7 +7311,7 @@
     },
     {
       "id": 259,
-      "ingredients": "Isoflavonas de Soya (Glycine max), Dong Quai (Angelica sinensis), Black Cohosh (Actaea racemosa), Maca (Lepidium meyenii), Damiana de California (Turnera diffusa), Garañona (Castilleja tenuiflora), Butcher's Broom (Ruscus aculeatus), Castaño de Indias (Aesculus hippocastanum L.), Uva Roja (Vitis vinifera), Ginseng (Panax ginseng), Guaraná (Paullinia cupana), Acai (Euterpe oleracea mart), Canela (Cinnamomum zeylanicum), Semilla de Calabaza (Cucurbita pepo L.), Zarzaparrilla (Smilax aspera), Perejil (Petroselinum crispum), Vitamina B12 (cianocobalamina) 3 µg, Vitamina E (DL-Alfa Tocoferol) 5 mg, Jalea Real Liofilizada, Polen en polvo.",
+      "ingredients": "Isoflavonas de Soya (Glycine max), Dong Quai (Angelica sinensis), Black Cohosh (Actaea racemosa), Maca (Lepidium meyenii), Damiana de California (Turnera diffusa), Garañona (Castilleja tenuiflora), Butcher's Broom (Ruscus aculeatus), Castaño de Indias (Aesculus hippocastanum L.), Uva Roja (Vitis vinifera), Ginseng (Panax ginseng), Guaraná (Paullinia cupana), Acai (Euterpe oleracea mart), Canela (Cinnamomum zeylanicum), Semilla de Calabaza (Cucurbita pepo L.), Zarzaparrilla (Smilax aspera), Perejil (Petroselinum crispum), Vitamina B12 (cianocobalamina) 3 mcg, Vitamina E (DL-Alfa Tocoferol) 5 mg, Jalea Real Liofilizada, Polen en polvo.",
       "shortDesc": "Fórmula maestra femenina todo en uno para la menopausia: frena bochornos y sofocos, desinflama piernas pesadas y activa la energía física y el buen humor.",
       "benefitSummary": "Alivio integral de menopausia, circulación y vitalidad",
       "benefits": [
@@ -7370,7 +7370,7 @@
     },
     {
       "id": 261,
-      "ingredients": "Ácido Glutámico 500 mg, L-Glutamina 100 mg, Lecitina de Soya 500 mg, Vitamina B1 (tiamina) 800 µg, Vitamina B2 (riboflavina) 840 µg, Vitamina B3 (niacina) 11 mg, Vitamina B6 (piridoxina) 930 µg, Ácido Fólico (B9) 380 µg, Vitamina B12 (cobalamina) 2.1 µg, Calcio 300 mg, Magnesio 248 mg, Hierro 17 mg, Zinc 10 mg, Selenio 41 µg, L-Arginina 100 mg, L-Lisina 100 mg, Omega 3, 6, 9 100 mg, Vitamina A 568 µg, Vitamina C 60 mg, Vitamina D 5.6 µg, Vitamina E 11 µg.",
+      "ingredients": "Ácido Glutámico 500 mg, L-Glutamina 100 mg, Lecitina de Soya 500 mg, Vitamina B1 (tiamina) 800 mcg, Vitamina B2 (riboflavina) 840 mcg, Vitamina B3 (niacina) 11 mg, Vitamina B6 (piridoxina) 930 mcg, Ácido Fólico (B9) 380 mcg, Vitamina B12 (cobalamina) 2.1 mcg, Calcio 300 mg, Magnesio 248 mg, Hierro 17 mg, Zinc 10 mg, Selenio 41 mcg, L-Arginina 100 mg, L-Lisina 100 mg, Omega 3, 6, 9 100 mg, Vitamina A 568 mcg, Vitamina C 60 mg, Vitamina D 5.6 mcg, Vitamina E 11 mcg.",
       "benefits": [
         "Combustible cerebral y memoria ágil: el ácido glutámico y la lecitina alimentan directamente a las neuronas para retener datos y enfocar la atención.",
         "Oxigenación y adiós al cansancio mental: la tiamina y el ácido fólico reactivan la circulación y el oxígeno en la cabeza, quitando la pesadez y la modorra.",
@@ -7429,7 +7429,7 @@
     },
     {
       "id": 263,
-      "ingredients": "Plata elemental (Ag⁰ + Ag⁺) en suspensión coloidal (10 ppm), Agua purificada.",
+      "ingredients": "Plata elemental en suspensión coloidal (10 ppm), Agua purificada.",
       "benefits": [
         "Aporta plata elemental purificada en suspensión acuosa para aplicaciones externas y de superficie.",
         "Ayuda en la higiene y limpieza de zonas cutáneas que requieren cuidado localizado.",
@@ -7541,7 +7541,7 @@
       "shortDesc": "Ampolletas bebibles de pura raíz de Panax Ginseng rojo (2,400 mg por vial) endulzado con miel natural. El tónico adaptógeno más potente del mundo para levantar de inmediato a personas con debilidad extrema, decaimiento tras enfermedades o turnos extenuantes de trabajo.",
       "benefitSummary": "Panax Ginseng Rojo Coreano (2,400 mg) con miel en ampolletas para choque de energía física, vigor y resistencia al agotamiento",
       "researchNote": {
-        "focus": "Panax ginseng rojo en ergogenia celular, adaptación al esfuerzo y revitalización",
+        "focus": "Uso tradicional para vitalidad, cansancio y debilidad",
         "text": "La raíz de Panax ginseng rojo aporta ginsenósidos protopanaxadiol y protopanaxatriol que potencian la captación celular de glucosa, la fosforilación oxidativa mitocondrial y la síntesis de óxido nítrico endotelial. Esto se traduce en una mejora del rendimiento ergogénico, vasodilatación microvascular y disminución de la sensación subjetiva de agotamiento físico y mental.",
         "sources": [
           {
@@ -7557,7 +7557,7 @@
     },
     {
       "id": 268,
-      "ingredients": "Aceite de Rosa Mosqueta (Rosa moschata) 100% puro, obtenido por prensado en frío. Contiene ácido linoleico (40-50%), ácido linolénico (30-35%), ácido oleico (15-20%), trazas de ácido trans-retinoico, tocoferoles (Vitamina E) y fitoesteroles.",
+      "ingredients": "Aceite de Rosa Mosqueta (Rosa moschata) 100% puro, obtenido por prensado en frío. Contiene ácido linoleico (40 a 50%), ácido linolénico (30 a 35%), ácido oleico (15 a 20%), trazas de ácido trans-retinoico, tocoferoles (Vitamina E) y fitoesteroles.",
       "benefits": [
         "Regeneración dérmica y atenuación de marcas: su contenido natural de ácidos grasos esenciales y ácido trans-retinoico promueve el recambio celular y suaviza cicatrices.",
         "Nutrición lipídica profunda: los ácidos linoleico, linolénico y oleico reparan la barrera de humedad en zonas ásperas, estrías recientes y piel desvitalizada.",
@@ -7641,7 +7641,7 @@
       "shortDesc": "Fórmula para tomar por la mañana con extracto de Albizia, Bacopa monnieri, L-teanina y bisglicinato de magnesio. Diseñada para personas que necesitan trabajar con máxima serenidad pero con un enfoque y una retención mental impecables.",
       "benefitSummary": "Albizia y Bacopa con L-teanina y magnesio para calmar la mente sin angustia y potenciar la memoria",
       "researchNote": {
-        "focus": "Albizia julibrissin y Bacopa monnieri en modulación afectiva y soporte cognitivo",
+        "focus": "Calma y cuidado de la atención y la memoria",
         "text": "Albizia julibrissin modula la neurotransmisión serotoninérgica y neuroendocrina atenuando la ansiedad situacional. Bacopa monnieri aporta bacósidos A y B que facilitan la regeneración sináptica en neuronas hipocampales y la actividad colinérgica, mientras la L-teanina y el bisglicinato de magnesio inducen ritmos alfa cerebrales para promover una concentración lúcida sin nerviosismo.",
         "sources": [
           {
@@ -7674,7 +7674,7 @@
       "shortDesc": "Fórmula para tomar por la mañana o al mediodía con extracto de Albizia, Rhodiola rosea estandarizada, L-teanina y magnesio. Pensada para jornadas extenuantes con mucha presión y prisas, ayudando a rendir al 100% con la cabeza fría y sin agotamiento.",
       "benefitSummary": "Albizia y Rhodiola con L-teanina y magnesio para rendir bajo estrés extremo con energía limpia y sin nerviosismo",
       "researchNote": {
-        "focus": "Albizia y Rhodiola en resiliencia psicofísica ante el estrés continuado",
+        "focus": "Calma y vitalidad ante el estrés y el cansancio mental",
         "text": "La sinergia de Albizia julibrissin con el extracto estandarizado de Rhodiola rosea (3% salidrósido) ofrece modulación adaptogénica dual: alivia la percepción subjetiva de tensión emocional a la vez que estimula la bioenergética cerebral y la resistencia al cansancio físico. La L-teanina y el bisglicinato de magnesio previenen la sobreexcitación simpática garantizando una respuesta cardiovascular estable.",
         "sources": [
           {
