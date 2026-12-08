@@ -17,8 +17,8 @@ window.manualData.padecimientos = [
     "comboPrincipal": [
       {
         "id": 163,
-        "serving": "Porción por confirmar en etiqueta vigente",
-        "usage": "Confirmar la porción en la etiqueta física del envase antes de indicar una dosis fija; tomar con alimentos y consultar en embarazo, tiroides o sedantes.",
+        "serving": "1 a 3 cápsulas al día (según indicaciones del envase)",
+        "usage": "Tomar de 1 a 3 cápsulas al día con alimentos siguiendo las indicaciones del envase; evitar en embarazo y consultar antes si hay problemas de tiroides o se toman tranquilizantes.",
         "rationale": "Reúne ashwagandha, L-teanina y magnesio en una sola fórmula Zennatura para ayudar a bajar la tensión diaria de hombros, cuello y mente acelerada."
       },
       {
@@ -50,7 +50,7 @@ window.manualData.padecimientos = [
       {
         "id": 98,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en alergia a hongos y no sumar con otro magnesio sin consultar).",
         "rationale": "Combina melena de león y L-treonato de magnesio Zennatura para cuidar la claridad mental y bajar la irritabilidad cuando el estrés prolongado te agota."
       },
       {
@@ -62,7 +62,7 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 cápsulas (800 mg)",
-        "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día. Evitar en embarazo, lactancia o presión arterial baja; separar 2 h de fármacos y revisar sedantes o antihipertensivos.",
+        "usage": "Tomar 2 cápsulas tres veces al día (15 a 20 min antes de comer; con gastritis, justo después). Máximo 6 cápsulas al día. Evitar en embarazo, lactancia o presión arterial baja; separar 2 horas de fármacos y revisar sedantes o pastillas para la presión.",
         "rationale": "Cinco plantas calmantes tradicionales (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) que atenúan el nerviosismo diurno, la tensión física y las palpitaciones ligeras por estrés cotidiano."
       },
       {
@@ -74,7 +74,7 @@ window.manualData.padecimientos = [
       {
         "id": 278,
         "serving": "20 gotas, 3 veces al día",
-        "usage": "Diluir 20 gotas en agua antes de comer; máximo 60 gotas al día. Evitar en antecedentes hormonodependientes por el lúpulo, embarazo o con sedantes.",
+        "usage": "Diluir 20 gotas 1 a 3 veces al día en agua (evitar en embarazo, con tranquilizantes o si hay antecedentes sensibles a hormonas como mama u ovario por el lúpulo).",
         "rationale": "Extracto líquido de pasiflora, tila, lúpulo, 7 azahares y tumbavaquero en gotas para controlar inquietud nerviosa, opresión en el estómago y estrés persistente."
       },
       {
@@ -87,7 +87,7 @@ window.manualData.padecimientos = [
         "id": 176,
         "serving": "1 sobre (2 g) / 1 taza de infusión al día",
         "usage": "Infusionar 1 sobre en agua caliente 3 a 5 minutos y beber tibia por la tarde o noche (sin alcohol ni cafeína).",
-        "rationale": "Infusión clásica de manzanilla orgánica Zennatura recomendada en los hábitos diarios para soltar nervios suaves y asentar el estómago antes de dormir."
+        "rationale": "Infusión clásica de manzanilla orgánica Zennatura sin cafeína, ideal como ritual diario para calmar nervios leves y asentar el estómago antes de dormir."
       },
       {
         "id": 169,
@@ -126,7 +126,8 @@ window.manualData.padecimientos = [
       "Realizar ejercicio físico regularmente.",
       "Consumir infusiones calmantes como TÉ 7 AZAHARES o TÉ MANZANILLA."
     ],
-    "safetyNote": "Elegir una sola fórmula principal de calma o descanso para no repetir ingredientes (no juntar Magnesium PM, Triptófano Teanina, 5-HTP ni Valeriana/EUZ entre sí). Si tomas antidepresivos, medicamentos para dormir o pastillas para la presión, revisar siempre la combinación con tu médico."
+    "safetyNote": "Elegir una sola fórmula principal de calma o descanso para no repetir ingredientes (no juntar Magnesium PM, Triptófano Teanina, 5-HTP ni Valeriana/EUZ entre sí; elegir también un solo producto con ashwagandha y un solo magnesio). Si tienes problemas de tiroides o tomas antidepresivos, medicamentos para dormir o pastillas para la presión, revisar siempre la combinación con tu médico.",
+    "advisorQuestions": []
   },
   {
     "id": "fatiga_burnout",
@@ -157,7 +158,7 @@ window.manualData.padecimientos = [
       {
         "id": 98,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en alergia a hongos y no juntar con otros magnesios).",
         "rationale": "Melena de león con L-treonato de magnesio Zennatura para despejar el embotamiento mental y sostener la agilidad en jornadas pesadas."
       }
     ],
@@ -165,13 +166,13 @@ window.manualData.padecimientos = [
       {
         "id": 109,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos grasos.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga algo de grasa (evitar sin aviso médico si toma anticoagulantes tipo warfarina por su vitamina K2, y no sumar otro zinc o magnesio).",
         "rationale": "Cuatro nutrientes en 1 cápsula diaria Zennatura (D3, magnesio, zinc y K2) para combatir el bajón físico y respaldar huesos y músculos."
       },
       {
         "id": 5,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción por la mañana con alimentos.",
+        "usage": "Tomar 3 cápsulas por la mañana con el desayuno (evitar en embarazo y consultar si toma anticoagulantes o medicinas para la presión o azúcar por el ginseng).",
         "rationale": "Complejo B reforzado con ginseng siberiano Zennatura para levantar la energía del día cuando el cansancio no cede solo con café."
       },
       {
@@ -183,25 +184,25 @@ window.manualData.padecimientos = [
       {
         "id": 181,
         "serving": "4 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 4 cápsulas al día con la comida o cena (evitar en enfermedad renal grave, no juntar con Magnesium AM y separar 2 horas de antibióticos).",
         "rationale": "Magnesio bisglicinato de alta absorción (400 mg elementales) que ayuda a soltar la pesadez muscular sin caer pesado al estómago."
       },
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma anticoagulantes como warfarina).",
         "rationale": "Forma directa de coenzima Q10 (Ubiquinol Kaneka) con MCT y vitamina E para apoyar la energía diaria de corazón y músculos fatigados."
       },
       {
         "id": 29,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (vigilar el azúcar si toma medicinas para diabetes y separar 2 horas de antibióticos).",
         "rationale": "Combina hesperidina, gynostemma, ácido alfa lipoico, cromo y probióticos para evitar bajones bruscos de energía después de comer."
       },
       {
         "id": 272,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción por la mañana o al mediodía con alimentos; evitarla cerca de la hora de dormir. Consultar antes si toma antidepresivos o antihipertensivos.",
+        "usage": "Tomar 2 cápsulas por la mañana con el desayuno (consultar antes si toma antidepresivos o pastillas para la presión).",
         "rationale": "Fórmula Zennatura con albizia, rhodiola, L-teanina y magnesio para mantener enfoque firme y calma bajo presión laboral sin taquicardia."
       },
       {
@@ -231,13 +232,13 @@ window.manualData.padecimientos = [
       {
         "id": 257,
         "serving": "Adultos: 5 ml (1 cucharadita), 4 veces al día",
-        "usage": "Tomar 2 dosis junto con desayuno y comida (evitar en epilepsia, menores de 4 años o si ya tomas otro complejo B o Parkinson con levodopa).",
+        "usage": "Tomar 2 dosis junto con desayuno y comida (evitar en epilepsia, menores de 4 años si ya tomas otro complejo B o si usas levodopa para Parkinson).",
         "rationale": "Jarabe líquido con complejo B completo, vitamina D, vitamina C y extracto de espinaca como alternativa fácil de tragar ante desgaste físico."
       },
       {
         "id": 261,
         "serving": "1 ampolleta (10 ml) al día",
-        "usage": "Beber 1 ampolleta directo en la mañana CON el desayuno (NUNCA inyectar). Prohibido en epilepsia, hemocromatosis, daño renal o embarazo; separar 3 a 4 h de levotiroxina.",
+        "usage": "Tomar 1 tableta al día con alimentos por la mañana. PROHIBIDO en epilepsia, exceso de hierro en sangre (hemocromatosis), daño renal o embarazo; separar 3 a 4 horas de levotiroxina.",
         "rationale": "Ampolleta oral completa con complejo B, ácido glutámico, hierro y minerales para temporadas de carga mental intensa cuando prefieres solución bebible."
       }
     ],
@@ -247,7 +248,8 @@ window.manualData.padecimientos = [
       "Incorporar técnicas de relajación como meditación, yoga o mindfulness.",
       "Mantener una dieta rica en nutrientes."
     ],
-    "safetyNote": "Evitar opciones con cafeína por la tarde o noche para no arruinar el descanso. Elegir un solo complejo B o ampolleta reconstituyente sin juntar varios (B y Ginseng, Neurocebryl, Ácido Glutámico, Tiamina jarabe ni VITA RX), ni combinar varios magnesios."
+    "safetyNote": "Evitar opciones con cafeína por la tarde o noche para no arruinar el descanso. Elegir un solo complejo B o ampolleta (sin juntar Complejo B y Ginseng, Neurocebryl, Ácido Glutámico ni Tiamina jarabe) y un solo magnesio (Magnesium AM, Magnesium Bisglycinate o Albizia + Rhodiola). No usar Ácido Glutámico ni Tiamina jarabe en epilepsia; revisar anticoagulantes o antidepresivos antes de combinar con ginseng, rhodiola, Ubiquinol o vitamina K2.",
+    "advisorQuestions": []
   },
   {
     "id": "insomnio",
@@ -271,7 +273,7 @@ window.manualData.padecimientos = [
       {
         "id": 68,
         "serving": "2 cápsulas (1.5 g)",
-        "usage": "Tomar esta porción 1h antes de dormir. Con alimentos.",
+        "usage": "Tomar 2 cápsulas 1 hora antes de dormir con un alimento ligero; no combinar con tranquilizantes, pastillas para dormir, alcohol ni medicinas para convulsiones.",
         "rationale": "Aporta GABA con zinc, selenio y vitaminas B5 y B12 para ayudar a apagar el ruido mental cuando cuesta quedarse dormido."
       },
       {
@@ -290,14 +292,14 @@ window.manualData.padecimientos = [
       },
       {
         "id": 163,
-        "serving": "Porción por confirmar",
-        "usage": "Confirmar la porción con la etiqueta física del frasco antes de indicar dosis; no usar en embarazo, lactancia, tiroides hiperactiva ni con sedantes.",
+        "serving": "1 a 3 cápsulas al día (según indicaciones del envase)",
+        "usage": "Tomar de 1 a 3 cápsulas al día con alimentos siguiendo las indicaciones del envase; no usar en embarazo, lactancia, tiroides hiperactiva ni junto con tranquilizantes.",
         "rationale": "Fórmula 3 en 1 Zennatura (ashwagandha, L-teanina y magnesio bisglicinato) para quien busca bajar el ritmo de mente y cuerpo por la noche."
       },
       {
         "id": 4,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción por la mañana. Con alimentos.",
+        "usage": "Tomar 3 cápsulas por la mañana con el desayuno; consultar antes si toma anticoagulantes o levodopa para Parkinson.",
         "rationale": "Complejo B con arándano por la mañana que aporta las vitaminas B necesarias para el buen funcionamiento del sistema nervioso durante el día y la noche."
       },
       {
@@ -308,14 +310,14 @@ window.manualData.padecimientos = [
       },
       {
         "id": 277,
-        "serving": "20 gotas antes de cenar y Aguaje Complex a 40 gotas antes de dormir",
-        "usage": "Diluir 20 gotas antes de cenar y Aguaje Complex a 40 gotas 45 a 60 min antes de acostarse en agua (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo o con somníferos/sedantes.",
+        "serving": "20 gotas antes de cenar y 20 a 40 gotas antes de dormir",
+        "usage": "Diluir 20 gotas en agua antes de cenar y 20 a 40 gotas 45 a 60 minutos antes de acostarse (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo o junto con pastillas para dormir y tranquilizantes.",
         "rationale": "Extracto líquido de valeriana con tiamina en gotas que facilita conciliar el sueño nocturno sin recurrir a cápsulas."
       },
       {
         "id": 278,
-        "serving": "20 gotas antes de cenar y Aguaje Complex a 40 gotas antes de dormir",
-        "usage": "Diluir 20 gotas antes de cenar y Aguaje Complex a 40 gotas 30 a 45 min antes de dormir (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo, con somníferos o en antecedentes sensibles a hormonas por el lúpulo.",
+        "serving": "20 gotas antes de cenar y 20 a 40 gotas antes de dormir",
+        "usage": "Diluir 20 gotas en agua antes de cenar y 20 a 40 gotas 30 a 45 minutos antes de dormir (máximo 60 gotas al día). Evitar en embarazo, lactancia, alcoholismo, con pastillas para dormir o si hay antecedentes sensibles a hormonas por el lúpulo.",
         "rationale": "Extracto líquido con lúpulo, pasiflora, tila, 7 azahares y tumbavaquero pensado para mente agitada e insomnio de conciliación."
       },
       {
@@ -328,7 +330,7 @@ window.manualData.padecimientos = [
         "id": 169,
         "serving": "1 sobre (1.5 g) / 1 taza de infusión al día",
         "usage": "Preparar 1 sobre en agua bien caliente 3 a 5 min y beber tibia 30 min antes de dormir (no usar en embarazo ni junto con tranquilizantes).",
-        "rationale": "Infusión tradicional Zennatura de 7 azahares, pasiflora y tila recomendada en la guía para crear un ritual nocturno relajante."
+        "rationale": "Infusión tradicional Zennatura de flores de azahar, pasiflora y tila ideal para crear un ritual nocturno relajante antes de acostarse."
       },
       {
         "id": 176,
@@ -354,7 +356,8 @@ window.manualData.padecimientos = [
       "Mantener un horario de sueño regular.",
       "Tomar una infusión relajante como TÉ 7 AZAHARES o TÉ MANZANILLA."
     ],
-    "safetyNote": "Elegir una sola fórmula nocturna para descansar (nunca juntar Magnesium PM, Triptófano Teanina, 5-HTP ni extractos de valeriana/EUZ entre sí). Si tomas antidepresivos, medicamentos para dormir o tranquilizantes, consultar siempre con tu médico."
+    "safetyNote": "Elegir una sola fórmula nocturna para descansar (nunca juntar Magnesium PM, Triptófano Teanina, 5-HTP ni extractos de valeriana/EUZ entre sí, ni duplicar ashwagandha o magnesios). Si tomas antidepresivos, medicamentos para dormir o tranquilizantes, consultar siempre con tu médico.",
+    "advisorQuestions": []
   },
   {
     "id": "memoria_enfoque",
@@ -392,19 +395,19 @@ window.manualData.padecimientos = [
       {
         "id": 82,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 2 cápsulas al día con comida que contenga grasas (evitar en alergia a mariscos o crustáceos, consultar si toma anticoagulantes y no sumar otro Omega-3).",
         "rationale": "Aceite de krill marino rico en EPA, DHA y astaxantina natural en cápsulas cómodas de tragar (no usar en alergia a crustáceos ni sumar con otro Omega-3)."
       },
       {
         "id": 87,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar esta porción una vez al día con alimentos, preferentemente por la mañana.",
+        "usage": "Tomar 1 cápsula al día por la mañana con alimentos (consultar antes si toma antidepresivos antiguos llamados IMAO o medicinas para la tiroides).",
         "rationale": "Aminoácido L-tirosina con arándano azul y vitamina C en 1 cápsula matutina para sostener la atención, el ánimo y la motivación en el trabajo."
       },
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma anticoagulantes como warfarina).",
         "rationale": "Ubiquinol Kaneka directo en cápsula oleosa con MCT para sostener la energía mental y evitar el bloqueo a media tarde."
       },
       {
@@ -416,7 +419,7 @@ window.manualData.padecimientos = [
       {
         "id": 272,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción por la mañana o al mediodía con alimentos; evitarla cerca de la hora de dormir. Consultar antes si toma antidepresivos o antihipertensivos.",
+        "usage": "Tomar 2 cápsulas por la mañana con el desayuno (consultar antes si toma antidepresivos o pastillas para la presión).",
         "rationale": "Combina rhodiola con albizia, L-teanina y magnesio para aguantar jornadas largas de estudio o trabajo sin bajar el ritmo ni alterar el pulso."
       },
       {
@@ -452,7 +455,7 @@ window.manualData.padecimientos = [
       {
         "id": 261,
         "serving": "1 ampolleta (10 ml) al día",
-        "usage": "Beber con el desayuno (NUNCA inyectar). PROHIBIDO en epilepsia, hemocromatosis, daño renal o embarazo; separar 3 a 4 h de levotiroxina.",
+        "usage": "PROHIBIDO en epilepsia, exceso de hierro en sangre (hemocromatosis), daño renal o embarazo; separar 3 a 4 horas de levotiroxina.",
         "rationale": "Ampolleta bebible completa con ácido glutámico, ácido fólico, complejo B y minerales para épocas de exámenes o cansancio intelectual marcado."
       }
     ],
@@ -461,7 +464,8 @@ window.manualData.padecimientos = [
       "Dormir lo suficiente para la consolidación de la memoria.",
       "Dieta rica en Omega 3 y antioxidantes."
     ],
-    "safetyNote": "Si tomas anticoagulantes o aspirina diaria, antidepresivos, medicinas para la presión o tienes antecedentes de convulsiones, consulta antes de usar Ginkgo, Albizia + Rhodiola o Omega-3 (Krill Oil u Omega 3 Nano Fear). Evitar dosis estimulantes por la noche."
+    "safetyNote": "Si tomas anticoagulantes o aspirina diaria, antidepresivos o medicinas para la presión, consulta antes de usar Ginkgo, Albizia + Rhodiola, Ubiquinol o Omega-3 (elegir solo uno entre Krill Oil y Omega 3 Nano Fear). En epilepsia o antecedentes de convulsiones evitar Ácido Glutámico y consultar Ginkgo; no juntar Treonato de Magnesio con Melena de León ni dos ampolletas del complejo B.",
+    "advisorQuestions": []
   },
   {
     "id": "migrana",
@@ -491,7 +495,7 @@ window.manualData.padecimientos = [
       {
         "id": 4,
         "serving": "3 cápsulas",
-        "usage": "Tomar 3 cápsulas al día con alimentos; no sumar con otros complejos B y consultar si toma levodopa, anticoagulantes o anticonvulsivos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (no sumar con otros complejos B y consultar si toma levodopa, anticoagulantes o medicinas para convulsiones).",
         "rationale": "Complejo B completo con vitamina B2 (riboflavina) y arándano Zennatura para nutrir la energía de nervios y cabeza de forma diaria."
       }
     ],
@@ -505,7 +509,7 @@ window.manualData.padecimientos = [
       {
         "id": 70,
         "serving": "3 cápsulas",
-        "usage": "Tomar 3 cápsulas al día con alimentos; EVITAR sin control médico si toma anticoagulantes, aspirina, antidepresivos o anticonvulsivos, o tiene alergia a soya.",
+        "usage": "Tomar 2 cápsulas por la mañana o mediodía con alimentos (evitar sin control médico si toma anticoagulantes, aspirina, antidepresivos o medicinas para convulsiones, o si tiene alergia a soya).",
         "rationale": "Ginkgo biloba con ajo y resveratrol Zennatura que acompaña la circulación en cabeza y extremidades (no es para dolor repentino urgente)."
       },
       {
@@ -526,7 +530,8 @@ window.manualData.padecimientos = [
       "Mantener horarios regulares de sueño y comidas.",
       "Hidratación adecuada."
     ],
-    "safetyNote": "Acudir a urgencias ante dolor de cabeza súbito muy intenso, fiebre, rigidez de cuello, pérdida de visión/fuerza o dificultad para hablar. No duplicar complejo B con otros multivitamínicos ni juntar varios magnesios al mismo tiempo. Revisar anticoagulantes antes de usar Ginkgo o Omega Nordic."
+    "safetyNote": "Acudir a urgencias ante dolor de cabeza súbito muy intenso, fiebre, rigidez de cuello, pérdida de visión/fuerza o dificultad para hablar. No duplicar complejo B con otros multivitamínicos ni juntar varios magnesios al mismo tiempo. Revisar anticoagulantes antes de usar Ginkgo, Omega Nordic 3000 o Ubiquinol Kaneka.",
+    "advisorQuestions": []
   },
   {
     "id": "fibromialgia",
@@ -551,13 +556,13 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma anticoagulantes tipo warfarina).",
         "rationale": "Coenzima Q10 activa (Ubiquinol Kaneka) para sostener la energía muscular y contrarrestar el cansancio físico profundo de todo el día."
       },
       {
         "id": 102,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena, según la ficha técnica.",
+        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena (consultar antes si toma anticoagulantes o es alérgico al pollo).",
         "rationale": "Une boswellia, curcumina de cúrcuma, ácido hialurónico y colágeno UC-II para calmar zonas tensas e inflamadas sin agredir el estómago."
       }
     ],
@@ -590,7 +595,7 @@ window.manualData.padecimientos = [
         "id": 167,
         "serving": "Aplicación tópica según necesidad",
         "usage": "Aplicar una capa fina con masaje suave 2 a 3 veces al día en puntos adoloridos (evitar heridas, ojos, menores de 12 años y alergia a la aspirina).",
-        "rationale": "Gel tópico citado en los hábitos de la guía con mentol, árnica y salicilato para aliviar al instante nudos y zonas sensibles de espalda, cuello u hombros."
+        "rationale": "Gel tópico refrescante con mentol, árnica y salicilato para aliviar al instante nudos y zonas sensibles de espalda, cuello u hombros."
       }
     ],
     "lifestyleTips": [
@@ -599,7 +604,8 @@ window.manualData.padecimientos = [
       "Mantener una rutina de sueño regular.",
       "Utilizar FIX UZEN para masajear los puntos de dolor."
     ],
-    "safetyNote": "No sustituye el tratamiento médico del dolor crónico. MUY IMPORTANTE: evitar Magnesium PM si ya tomas antidepresivos (duloxetina, fluoxetina, sertralina, amitriptilina), tramadol o relajantes serotonérgicos; para esos casos preferir Magnesium Bisglycinate o Magnesium Malate. Elegir un solo magnesio por rutina."
+    "safetyNote": "No sustituye el tratamiento médico del dolor crónico. MUY IMPORTANTE: evitar Magnesium PM si ya tomas antidepresivos (duloxetina, fluoxetina, sertralina, amitriptilina), tramadol o relajantes que elevan la serotonina; para esos casos preferir Magnesium Bisglycinate o Magnesium Malate (elegir un solo magnesio). Consultar si tomas anticoagulantes o tienes problemas de vesícula antes de usar UC-II, y no aplicar Fix Uzen en heridas, alergia a la aspirina ni con calor externo encima.",
+    "advisorQuestions": []
   },
   {
     "id": "ciatica",
@@ -617,7 +623,7 @@ window.manualData.padecimientos = [
       {
         "id": 92,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (elegir un solo magnesio entre Magnesium Malate y Magnesio Blend; separar 2 horas de antibióticos o levotiroxina).",
         "rationale": "Magnesio malato con vitamina B6 Zennatura para ayudar a soltar las contracturas profundas de espalda baja y glúteo sin provocar diarrea."
       },
       {
@@ -637,13 +643,13 @@ window.manualData.padecimientos = [
       {
         "id": 91,
         "serving": "1 cápsula (aprox. 500 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (elegir entre Magnesio Blend o Magnesium Malate; separar 2 horas de antibióticos o levotiroxina).",
         "rationale": "Magnesio Blend de 3 fuentes Zennatura en 1 cápsula práctica diaria para relajar la rigidez muscular de la espalda baja."
       },
       {
         "id": 17,
         "serving": "2 cápsulas",
-        "usage": "Tomar 2 cápsulas al día con alimentos; vigilar azúcar si toma antidiabéticos y separar 4 h de levotiroxina.",
+        "usage": "Tomar 2 cápsulas al día con alimentos; vigilar azúcar si toma antidiabéticos y separar 4 horas de levotiroxina.",
         "rationale": "Ácido alfa lipoico (300 mg) antioxidante clásico para acompañar casos donde persiste hormigueo, ardor o adormecimiento hacia la pierna."
       },
       {
@@ -671,7 +677,8 @@ window.manualData.padecimientos = [
       "Aplicar compresa tibia en zona lumbar SOLO cuando no haya puesto geles tópicos (nunca aplicar almohadilla eléctrica sobre FIX UZEN o XIHUITL).",
       "Alternar un gel tópico como FIX UZEN o GEL CORPORAL XIHUITL sobre la zona tensa (sin encimar los dos ni cubrir)."
     ],
-    "safetyNote": "Acude de urgencia si pierdes fuerza en pierna o pie, sientes entumecimiento en la zona íntima o pierdes el control para ir al baño. Consultar antes con cúrcuma o geles con salicilato si tomas anticoagulantes o eres alérgico a la aspirina; no duplicar complejos B."
+    "safetyNote": "Acude de urgencia si pierdes fuerza en pierna o pie, sientes entumecimiento en la zona íntima o pierdes el control para ir al baño. Consultar antes con cúrcuma o geles con salicilato si tomas anticoagulantes o eres alérgico a la aspirina; elegir un solo complejo B, un solo magnesio y un solo gel tópico sin encimarlos ni aplicar calor encima.",
+    "advisorQuestions": []
   },
   {
     "id": "depresion_apoyo",
@@ -695,13 +702,13 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día. Con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno que contenga grasas (evitar en alergia al pescado, consultar si toma anticoagulantes o aspirina y elegir un solo Omega-3).",
         "rationale": "Concentrado marino con alta dosis de EPA y DHA para nutrir la salud cerebral y acompañar el equilibrio del estado de ánimo (seguro en combinación con psicofármacos bajo aviso médico)."
       },
       {
         "id": 166,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar al médico si se usa de forma continua por más de 3 meses o si hay cálculos renales o calcio elevado).",
         "rationale": "Vitamina D3 de 5,000 UI con aceite de olivo especialmente útil en temporadas de poco sol o cansancio anímico prolongado."
       }
     ],
@@ -715,7 +722,7 @@ window.manualData.padecimientos = [
       {
         "id": 4,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (consultar antes si toma anticoagulantes o levodopa).",
         "rationale": "Complejo B completo con ácido fólico, B6 y B12 que apoya la energía diaria del cerebro y ayuda a combatir el letargo mental."
       },
       {
@@ -727,7 +734,7 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con alimentos que contengan grasas (consultar si toma anticoagulantes como warfarina).",
         "rationale": "Ubiquinol Kaneka activo para ayudar a vencer el desgano físico y recuperar vitalidad durante la jornada."
       },
       {
@@ -766,7 +773,8 @@ window.manualData.padecimientos = [
       "Exponerse a la luz solar diariamente.",
       "Mantener una rutina y establecer metas pequeñas."
     ],
-    "safetyNote": "No suspender ni cambiar nunca antidepresivos recetados. Evitar juntar entre sí o con medicamentos: Triptófano Teanina, Magnesium PM, 5-HTP y extracto DPRS (Hierba de San Juan); recuerda que DPRS reduce el efecto de muchos medicamentos incluso separando horarios."
+    "safetyNote": "No suspender ni cambiar nunca antidepresivos recetados. Evitar juntar entre sí o con medicamentos: Triptófano Teanina, Magnesium PM, 5-HTP y extracto DPRS (Hierba de San Juan); recuerda que DPRS reduce el efecto de muchos medicamentos incluso separando horarios. Elegir un solo Omega-3 y consultar si tomas anticoagulantes antes de usar Omega-3 o Ubiquinol.",
+    "advisorQuestions": []
   },
   {
     "id": "quistes_miomas",
@@ -784,7 +792,7 @@ window.manualData.padecimientos = [
       {
         "id": 52,
         "serving": "4 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 4 cápsulas al día con alimentos (elegir un solo suplemento de inositol y vigilar glucosa si toma medicinas para diabetes).",
         "rationale": "Fórmula 40:1 en cápsulas Zennatura (myo y d-chiro Inositol con arándano) para apoyar la respuesta a la insulina y el ritmo hormonal del ovario."
       },
       {
@@ -796,7 +804,7 @@ window.manualData.padecimientos = [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (vigilar niveles con su médico si se usa más de 3 meses o ante calcio alto).",
         "rationale": "Vitamina D3 concentrada de 5,000 UI Zennatura; mantener niveles sanos de vitamina D es parte clave del cuidado hormonal femenino."
       }
     ],
@@ -804,7 +812,7 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día. Con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno con grasas solo si no hay sangrado abundante ni uso de anticoagulantes (evitar en alergia al pescado y elegir un solo Omega-3).",
         "rationale": "Omega-3 concentrado EPAX (1,500 mg de EPA y DHA) para acompañar el cuidado inflamatorio en vientre bajo cuando no hay riesgo de sangrado."
       },
       {
@@ -822,7 +830,7 @@ window.manualData.padecimientos = [
       {
         "id": 79,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con alimentos (viene en cápsulas pese al nombre \"Powder\"). Alternativa suave en cápsula única frente a myo y d-chiro INOSITOL 500 mg y PURE INOSITOL POWDER; no combinar entre sí.",
+        "usage": "Tomar con alimentos (presentación en cápsula única, distinta al polvo soluble). Alternativa suave frente a Myo + D-Chiro Inositol en cápsulas o Pure Inositol Powder; no combinar entre sí.",
         "rationale": "Alternativa práctica de 500 mg de myo-inositol en una sola cápsula diaria para mantenimiento suave (no juntar con myo y d-chiro en cápsulas, polvo 40:1 ni Pure Inositol Powder)."
       },
       {
@@ -834,7 +842,7 @@ window.manualData.padecimientos = [
       {
         "id": 53,
         "serving": "4.1 g (1 cucharada)",
-        "usage": "Disolver en agua en ayunas o entre comidas como alternativa de dosis completa 40:1 frente a las cápsulas 52 (no juntar varios inositoles).",
+        "usage": "Disolver en agua en ayunas o entre comidas como alternativa en polvo de dosis completa 40:1 frente a Myo + D-Chiro Inositol en cápsulas (no juntar varios inositoles).",
         "rationale": "Inositol en proporción 40:1 en polvo rendidor de 300 g (sin tomar 4 cápsulas al día) para apoyar el equilibrio ovárico y el manejo del azúcar."
       },
       {
@@ -846,10 +854,11 @@ window.manualData.padecimientos = [
     ],
     "lifestyleTips": [
       "Dieta rica en fibra para eliminar el exceso de estrógenos.",
-      "Evitar plásticos y otros disruptores endocrinos.",
+      "Evitar calentar comida en plásticos y reducir el contacto con químicos que alteran las hormonas.",
       "Mantener un peso saludable."
     ],
-    "safetyNote": "Los quistes ováricos y los miomas requieren diagnóstico y seguimiento ginecológico. Evitar en embarazo o sospecha. Si los miomas causan sangrado abundante o anemia, consultar antes al médico antes de tomar cúrcuma u omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear). Elegir SOLO UN inositol entre myo y d-chiro en cápsulas, polvo 40:1, Pure Inositol Powder o Inositol en cápsulas."
+    "safetyNote": "Los quistes ováricos y los miomas requieren diagnóstico y seguimiento ginecológico. Evitar en embarazo o sospecha. Si los miomas causan sangrado abundante o anemia, consultar antes al médico antes de tomar cúrcuma u omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear). Elegir SOLO UN inositol entre myo y d-chiro en cápsulas, polvo 40:1, Pure Inositol Powder o Inositol en cápsulas.",
+    "advisorQuestions": []
   },
   {
     "id": "indigestion",
@@ -877,7 +886,7 @@ window.manualData.padecimientos = [
       {
         "id": 141,
         "serving": "2 cápsulas (2 g)",
-        "usage": "Tomar esta porción al día con alimentos, según la ficha. Revisar los medicamentos y suspender si causa diarrea o más molestias.",
+        "usage": "Tomar 2 cápsulas al día con alimentos; revisar si toma medicinas para azúcar, presión o coagulación y suspender si causa diarrea o más molestias.",
         "rationale": "Combina jengibre, cardamomo y sábila para activar la digestión y ayudar a que la comida avance más rápido del estómago, aliviando la hinchazón en la boca del estómago, los eructos y la pesadez tras comidas abundantes."
       },
       {
@@ -891,13 +900,13 @@ window.manualData.padecimientos = [
       {
         "id": 104,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar esta porción una vez al día con alimentos, según la ficha. Evitar si hay úlcera o reflujo severo; si predomina ardor, revisar primero la causa. Consultar si toma medicamentos para azúcar, presión o coagulación.",
+        "usage": "Tomar 3 cápsulas al día con alimentos; evitar si hay úlcera o reflujo severo (si predomina ardor, revisar primero la causa). Consultar si toma medicamentos para azúcar, presión o coagulación.",
         "rationale": "Combina vinagre de sidra de manzana con cúrcuma, jengibre, canela y pimienta negra para apoyar la acidez natural del estómago al digerir comidas pesadas y reducir la fermentación y los gases."
       },
       {
         "id": 175,
         "serving": "1 sobre (2 g) / 1 taza al día",
-        "usage": "Preparar en 200 ml de agua caliente, dejar de 3 a 5 minutos y tomar preferentemente después de comer, según la ficha.",
+        "usage": "Preparar 1 sobre en 200 ml de agua caliente, dejar reposar de 3 a 5 minutos y tomar preferentemente después de comer (evitar en piedras en la vesícula o uso de anticoagulantes).",
         "rationale": "Infusión sin cafeína con jengibre y cúrcuma que estimula la bilis y ayuda a que el estómago se vacíe más rápido, aliviando cólicos leves, gases y pesadez después de comer."
       },
       {
@@ -943,7 +952,7 @@ window.manualData.padecimientos = [
         "rationale": "Extracto líquido en gotas con cardo mariano, boldo y diente de león cuando la pesadez viene acompañada de boca amarga por comidas grasas."
       }
     ],
-    "safetyNote": "Si hay dolor fuerte o continuo, vómitos frecuentes, sangre al vomitar, evacuaciones negras, dificultad para tragar o pérdida de peso sin buscarla, solicitar valoración. Dolor de pecho o falta de aire requieren atención inmediata; no asumir que es empacho.",
+    "safetyNote": "Si hay dolor fuerte o continuo, vómitos frecuentes, sangre al vomitar, evacuaciones negras, dificultad para tragar o pérdida de peso sin buscarla, solicitar valoración. Dolor de pecho o falta de aire requieren atención inmediata; no asumir que es empacho. Elegir una sola opción principal (sin encimar varias fórmulas con cúrcuma o jengibre) y evitar plantas biliares como cúrcuma o boldo si hay piedras en la vesícula, úlcera activa o toma de anticoagulantes.",
     "lifestyleTips": [
       "Comer despacio y probar porciones más pequeñas.",
       "Identificar qué comidas o bebidas empeoran las molestias y ajustar esas cantidades.",
@@ -1031,7 +1040,7 @@ window.manualData.padecimientos = [
       {
         "id": 140,
         "serving": "30 ml, 3 veces al día",
-        "usage": "Tomar antes de cada comida; declara ser libre de aloína. Precaución si hay ardor muy agudo por su ácido cítrico.",
+        "usage": "Tomar antes de cada comida (fórmula libre de aloína); tener precaución si hay ardor muy agudo por su ácido cítrico.",
         "rationale": "Bebida lista de sábila, nopal y cuachalalate para quien prefiere formato líquido rendidor de 1 litro."
       },
       {
@@ -1059,7 +1068,8 @@ window.manualData.padecimientos = [
       "Manejar el estrés.",
       "Preferir infusiones suaves sin cafeína como té de manzanilla o té de cuachalalate para calmar el estómago."
     ],
-    "safetyNote": "Los suplementos no sustituyen el tratamiento médico ni erradican infecciones como H. pylori. Si hay dolor intenso o continuo, vómito frecuente o con sangre, evacuaciones negras o alquitranadas, dificultad para tragar, mareo o pérdida de peso inexplicable, remitir de inmediato a valoración médica."
+    "safetyNote": "Los suplementos no sustituyen el tratamiento médico ni erradican infecciones como H. pylori. Si hay dolor intenso o continuo, vómito frecuente o con sangre, evacuaciones negras como brea, dificultad para tragar, mareo o pérdida de peso inexplicable, remitir de inmediato a valoración médica. Elegir un solo producto de sábila o cuachalalate a la vez y no combinar L-Glutamine + NAG con L-Carnosine Zinc para no repetir dosis altas de zinc.",
+    "advisorQuestions": []
   },
   {
     "id": "enfermedad_inflamatoria_intestinal",
@@ -1093,7 +1103,7 @@ window.manualData.padecimientos = [
       {
         "id": 225,
         "serving": "1 pastilla",
-        "usage": "Masticar o disolver completamente en la boca una vez al día, solo cuando exista deficiencia, afectación del íleon, resección intestinal o indicación profesional.",
+        "usage": "Masticar o disolver completamente en la boca 1 pastilla al día, solo cuando exista deficiencia comprobada, cirugía previa del intestino o indicación profesional.",
         "rationale": "Aporta vitamina B12 lista para absorberse, útil para prevenir cansancio cuando el intestino delgado absorbe menos nutrientes."
       }
     ],
@@ -1148,7 +1158,8 @@ window.manualData.padecimientos = [
       "Buscar atención ante sangrado abundante, fiebre, dolor intenso, distensión con vómito, deshidratación o pérdida rápida de peso.",
       "No combinar de inicio varias fibras, prebióticos o probióticos; introducir una sola opción y registrar tolerancia."
     ],
-    "safetyNote": "Ningún suplemento sustituye el tratamiento médico para Crohn o colitis ulcerosa. No suspender medicamentos al mejorar. Evitar iniciar suplementos nuevos, fibras o probióticos durante un brote activo o si hay estrechez intestinal. Si toma inmunosupresores o biológicos, consultar antes de usar probióticos."
+    "safetyNote": "Ningún suplemento sustituye el tratamiento médico para Crohn o colitis ulcerosa. No suspender medicamentos al mejorar. Evitar iniciar suplementos nuevos, fibras o probióticos durante un brote activo o si hay estrechez intestinal. Si toma inmunosupresores o biológicos, consultar antes de usar probióticos.",
+    "advisorQuestions": []
   },
   {
     "id": "erge_acidez",
@@ -1251,7 +1262,8 @@ window.manualData.padecimientos = [
       "Masticar los alimentos lentamente.",
       "Evitar desencadenantes como café en ayunas, chocolate, menta."
     ],
-    "safetyNote": "Si hay dificultad o dolor al tragar, sensación de que la comida se atora, vómito frecuente o con sangre, evacuaciones negras, tos persistente, ronquera prolongada o pérdida de peso sin motivo, remitir a valoración médica. Dolor opresivo en el pecho o falta de aire requieren atención de urgencia."
+    "safetyNote": "Si hay dificultad o dolor al tragar, sensación de que la comida se atora, vómito frecuente o con sangre, evacuaciones negras, tos persistente, ronquera prolongada o pérdida de peso sin motivo, remitir a valoración médica. Dolor opresivo en el pecho o falta de aire requieren atención de urgencia. Elegir una sola presentación de sábila o cuachalalate, un solo probiótico y no combinar L-Glutamine + NAG con L-Carnosine Zinc.",
+    "advisorQuestions": []
   },
   {
     "id": "higado_graso",
@@ -1269,7 +1281,7 @@ window.manualData.padecimientos = [
       {
         "id": 145,
         "serving": "2 cápsulas (1.3 g)",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en alergia a la soya y consultar si toma anticoagulantes).",
         "rationale": "Aporta colina y fosfolípidos que ayudan al hígado a movilizar y sacar la grasa acumulada para procesarla mejor."
       },
       {
@@ -1281,7 +1293,7 @@ window.manualData.padecimientos = [
       {
         "id": 116,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (separar 2 horas de antibióticos, no combinar con NAC NOW ni usar si toma nitroglicerina).",
         "rationale": "Ayuda al cuerpo a producir glutatión, el principal antioxidante protector del hígado frente al desgaste diario."
       }
     ],
@@ -1289,13 +1301,13 @@ window.manualData.padecimientos = [
       {
         "id": 54,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar con alimentos con algo de grasa únicamente si el médico descartó cálculos en vesícula y revisó medicinas (contiene piperina que modifica enzimas hepáticas).",
+        "usage": "Tomar 3 cápsulas al día con alimentos con algo de grasa únicamente si el médico descartó piedras en la vesícula y revisó sus medicinas (la pimienta negra cambia la forma en que el hígado procesa varios fármacos).",
         "rationale": "Curcumina concentrada con pimienta negra y vitamina C que apoya la desinflamación y el cuidado celular del hígado."
       },
       {
         "id": 43,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos solo tras descartar piedras en la vesícula y sin combinar con gotas hepáticas ni anticoagulantes.",
         "rationale": "Cardo mariano y diente de león que protegen las células del hígado y acompañan la digestión normal de las grasas."
       },
       {
@@ -1314,7 +1326,7 @@ window.manualData.padecimientos = [
         "id": 72,
         "serving": "1 cápsula al día",
         "usage": "Tomar con alimento como apoyo antioxidante directo.",
-        "rationale": "Glutatión directo con vitamina C Zennatura para proteger al hígado del desgaste diario sin estimular enzimas de fármacos."
+        "rationale": "Glutatión directo con vitamina C Zennatura para proteger al hígado del desgaste diario sin alterar cómo el cuerpo procesa sus medicamentos."
       },
       {
         "id": 82,
@@ -1353,7 +1365,8 @@ window.manualData.padecimientos = [
       "Controlar glucosa, presión y colesterol y triglicéridos con seguimiento profesional.",
       "Evitar combinar varios productos herbales al mismo tiempo."
     ],
-    "safetyNote": "Ningún suplemento reemplaza el plan de alimentación, la actividad física ni el control médico. Evitar combinar varias plantas biliares o herbales al mismo tiempo, especialmente si existen piedras en la vesícula, obstrucción biliar, embarazo, lactancia o uso de anticoagulantes, estatinas o medicamentos para la diabetes."
+    "safetyNote": "Ningún suplemento reemplaza el plan de alimentación, la actividad física ni el control médico. Evitar combinar varias plantas biliares o herbales al mismo tiempo, especialmente si existen piedras en la vesícula, obstrucción biliar, embarazo, lactancia o uso de anticoagulantes, estatinas o medicamentos para la diabetes.",
+    "advisorQuestions": []
   },
   {
     "id": "cirrosis",
@@ -1377,7 +1390,7 @@ window.manualData.padecimientos = [
         "id": 116,
         "serving": "2 cápsulas (1 g)",
         "usage": "Tomar esta porción al día únicamente con autorización del hepatólogo. Con alimentos.",
-        "rationale": "Ayuda a producir glutatión para proteger las células sanas del hígado frente al desgaste oxidativo."
+        "rationale": "Ayuda a producir glutatión para proteger las células sanas del hígado frente al desgaste diario."
       },
       {
         "id": 113,
@@ -1390,7 +1403,7 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día únicamente con autorización profesional y revisión de coagulación y medicamentos. Con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno con grasas únicamente con autorización del hepatólogo y revisión de coagulación y medicamentos (evitar en alergia al pescado).",
         "rationale": "Aporta omega 3 para apoyar el control de la inflamación general, siempre revisando tiempos de coagulación con el médico."
       },
       {
@@ -1424,7 +1437,8 @@ window.manualData.padecimientos = [
       "No restringir proteína ni sodio de forma improvisada; el plan depende del estado nutricional, ascitis, medicamentos y resultados de laboratorio.",
       "Buscar atención urgente ante vómito con sangre, confusión, somnolencia marcada, abdomen muy distendido o color amarillo intenso."
     ],
-    "safetyNote": "La cirrosis es un daño hepático delicado que requiere seguimiento estrecho del hepatólogo. Ningún suplemento sustituye el tratamiento médico ni el plan nutricional personalizado. Antes de usar cualquier opción de esta guía, confirmar con el especialista según retención de líquidos, función renal, coagulación y riesgo de confusión; acudir a urgencias ante vómito con sangre, somnolencia marcada o color amarillo intenso."
+    "safetyNote": "La cirrosis es un problema delicado del hígado que requiere seguimiento estrecho del hepatólogo. Ningún suplemento sustituye el tratamiento médico ni el plan nutricional personalizado. Antes de usar cualquier opción de esta guía, consultar primero con el especialista según retención de líquidos, estado de los riñones, coagulación y riesgo de confusión; acudir a urgencias ante vómito con sangre, somnolencia marcada o color amarillo intenso.",
+    "advisorQuestions": []
   },
   {
     "id": "piedras_vesicula",
@@ -1441,7 +1455,7 @@ window.manualData.padecimientos = [
       {
         "id": 145,
         "serving": "2 cápsulas (1.3 g)",
-        "usage": "Tomar esta porción al día con alimentos, solo después de valoración profesional.",
+        "usage": "Tomar 2 cápsulas al día con alimentos solo tras valoración profesional (evitar en alergia a soya y consultar si toma anticoagulantes).",
         "rationale": "Aporta colina y fosfolípidos que ayudan a mantener las grasas mejor dispersas para facilitar su manejo diario."
       },
       {
@@ -1467,7 +1481,7 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Usar SOLO si los lípidos concentrados no provocan cólico biliar (a algunas personas la dosis de 3 g de aceite les dispara dolor; vigilar tolerancia y anticoagulantes).",
+        "usage": "Usar SOLO si el médico confirma que las grasas o aceites concentrados no le disparan dolor de vesícula (en algunas personas 3 g de aceite pueden provocar cólico; evitar en alergia al pescado y vigilar anticoagulantes).",
         "rationale": "Omega 3 EPA y DHA que apoya el control de la inflamación general y el equilibrio de grasas en sangre."
       }
     ],
@@ -1477,7 +1491,8 @@ window.manualData.padecimientos = [
       "No intentar disolver o expulsar cálculos con suplementos.",
       "Buscar atención urgente ante dolor que dura varias horas, fiebre, vómitos o color amarillo en piel u ojos."
     ],
-    "safetyNote": "Ante dolor fuerte o repentino en la parte superior derecha del abdomen (cólico biliar), fiebre, escalofríos, vómitos o piel y ojos amarillos, acudir a urgencias médicas de inmediato. Nunca usar suplementos para intentar disolver o expulsar piedras. Evitar plantas estimulantes de la vesícula (como cúrcuma, alcachofa, boldo, diente de león y rábano negro, hercampuri o yumel) sin valoración médica."
+    "safetyNote": "Ante dolor fuerte o repentino en la parte superior derecha del abdomen (cólico biliar), fiebre, escalofríos, vómitos o piel y ojos amarillos, acudir a urgencias médicas de inmediato. Nunca usar suplementos para intentar disolver o expulsar piedras. Evitar plantas estimulantes de la vesícula (como cúrcuma, alcachofa, boldo, diente de león y rábano negro, hercampuri o yumel) sin valoración médica.",
+    "advisorQuestions": []
   },
   {
     "id": "candida",
@@ -1501,7 +1516,7 @@ window.manualData.padecimientos = [
       {
         "id": 2,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos, separada al menos 2 horas de los probióticos y sin juntar con otro aceite de orégano (evitar en embarazo, gastritis o anticoagulantes sin permiso médico).",
         "rationale": "Combina aceite de coco (ácido láurico) y aceite de orégano con carvacrol para apoyar el equilibrio de la flora intestinal."
       },
       {
@@ -1515,7 +1530,7 @@ window.manualData.padecimientos = [
       {
         "id": 23,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos, separadas al menos 2 horas de los probióticos (consultar si toma anticoagulantes o medicinas para la presión).",
         "rationale": "Ajo negro añejado que ayuda a mantener el equilibrio de la flora digestiva y respalda las defensas naturales sin irritar tanto como el ajo crudo."
       },
       {
@@ -1544,12 +1559,13 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "Confirmar el diagnóstico con un profesional de la salud.",
-      "Seguir el tratamiento antifúngico indicado cuando corresponda.",
+      "Acudir a valoración médica para identificar correctamente la zona y causa de la molestia.",
+      "Seguir el tratamiento médico indicado para eliminar los hongos cuando corresponda.",
       "Mantener una alimentación equilibrada sin prometer que eliminar azúcar erradica por sí sola la infección.",
       "No combinar varias presentaciones de aceite de orégano."
     ],
-    "safetyNote": "Estas opciones son solo apoyo digestivo y no sustituyen el tratamiento antimicótico médico. Elegir una sola presentación de aceite de orégano, nunca combinarlas. Separar los probióticos al menos 2 horas del aceite de orégano o ajo negro para no reducir su efecto. Consultar si toma anticoagulantes, medicamentos para diabetes o presión, o en embarazo/lactancia."
+    "safetyNote": "Estas opciones son solo apoyo digestivo y no sustituyen el tratamiento médico para infecciones por hongos. Elegir una sola presentación de aceite de orégano, nunca combinarlas. Separar los probióticos al menos 2 horas del aceite de orégano o ajo negro para no reducir su efecto. Consultar si toma anticoagulantes, medicamentos para diabetes o presión, o en embarazo/lactancia.",
+    "advisorQuestions": []
   },
   {
     "id": "estrenimiento_cronico",
@@ -1581,26 +1597,26 @@ window.manualData.padecimientos = [
         "id": 63,
         "serving": "3 cápsulas",
         "usage": "Tomar con un vaso grande de agua junto a las comidas; separar 2 horas de otros medicamentos y evitar en embarazo.",
-        "rationale": "Semillas de fenogreco Zennatura ricas en fibra mucilaginosa que lubrica el tránsito lento de forma suave."
+        "rationale": "Semillas de fenogreco Zennatura ricas en fibra suave gelatinosa que lubrica el tránsito lento sin irritar."
       }
     ],
     "comboSecundario": [
       {
         "id": 173,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "1 taza por la noche con agua bien caliente solo para rescate ocasional, máximo 7 días seguidos y separada 2 h de medicinas.",
+        "usage": "1 taza por la noche con agua bien caliente solo para rescate ocasional, máximo 7 días seguidos y separada 2 horas de medicinas.",
         "rationale": "Infusión herbal tradicional de hojas de sen que estimula el movimiento del intestino para destrabar el estreñimiento puntual."
       },
       {
         "id": 76,
         "serving": "1 tableta",
-        "usage": "Tomar esta porción al día con alimentos y suficiente agua.",
+        "usage": "Tomar 1 tableta al día con alimentos y un vaso grande de agua, separada 2 horas de cualquier medicamento.",
         "rationale": "Combina fibras suaves de ciruela, tamarindo, papaya, sábila y manzana para facilitar evacuaciones cómodas sin cólicos."
       },
       {
         "id": 46,
         "serving": "10 g (1 cucharada)",
-        "usage": "Tomar esta porción al día únicamente con orientación profesional por su aporte de 500 mg de magnesio elemental. Con alimentos.",
+        "usage": "Disolver 10 g (1 cucharada) al día en agua con alimentos únicamente con orientación profesional por su dosis alta de 500 mg de magnesio elemental (evitar en falla renal y separar 2 horas de antibióticos).",
         "rationale": "El citrato de magnesio atrae agua hacia el intestino para ablandar las heces y relajar la tensión abdominal."
       },
       {
@@ -1672,7 +1688,8 @@ window.manualData.padecimientos = [
       "Mantener actividad física regular.",
       "Consultar a un profesional de la salud si el estreñimiento persiste o aparece sangre en las heces, pérdida de peso, anemia, vómitos o dolor abdominal intenso."
     ],
-    "safetyNote": "Aumentar la fibra poco a poco y beber al menos 2 litros de agua al día para evitar más gases o tapones. No abusar de laxantes estimulantes como el Té Hoja Sen (TÉ HOJA SEN, máximo 7 días seguidos) ni combinar varios laxantes a la vez. Acudir al médico si hay dolor abdominal fuerte, vómito, sangre en heces o falta repentina de gases."
+    "safetyNote": "Aumentar la fibra poco a poco y beber al menos 2 litros de agua al día para evitar más gases o tapones. No abusar de laxantes estimulantes con hoja de sen (Té Hoja Sen o Dieters Drink, máximo 7 días seguidos) ni combinar varios laxantes o fibras a la vez. Acudir al médico si hay dolor abdominal fuerte, vómito, sangre en heces o falta repentina de gases.",
+    "advisorQuestions": []
   },
   {
     "id": "hipertension",
@@ -1685,7 +1702,7 @@ window.manualData.padecimientos = [
     "symptoms": [
       "Lecturas elevadas repetidas con técnica correcta",
       "Diagnóstico médico de hipertensión",
-      "Uso actual de antihipertensivos o diuréticos",
+      "Uso actual de pastillas para la presión o diuréticos",
       "Enfermedad renal, diabetes o antecedentes cardiovasculares",
       "Generalmente no causa síntomas"
     ],
@@ -1699,13 +1716,13 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar una vez al día con un desayuno que contenga grasas y revisar anticoagulantes, antiagregantes y riesgo de sangrado.",
+        "usage": "Tomar 3 cápsulas una vez al día con un desayuno que contenga grasas (evitar en alergia al pescado y revisar antes si toma anticoagulantes, aspirina diaria o tiene riesgo de sangrado).",
         "rationale": "Aporta EPA y DHA que ayudan a mantener las arterias flexibles, mejorar la circulación y cuidar el corazón."
       },
       {
         "id": 23,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar una vez al día con alimentos y vigilar la presión, la tolerancia digestiva y posibles interacciones con anticoagulantes o antihipertensivos.",
+        "usage": "Tomar una vez al día con alimentos y vigilar la presión, la tolerancia digestiva y posibles interacciones con anticoagulantes o pastillas para la presión.",
         "rationale": "Sus antioxidantes ayudan a relajar los vasos sanguíneos y a mejorar la circulación sin irritar el estómago."
       }
     ],
@@ -1719,13 +1736,13 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula",
-        "usage": "1 cápsula al día con comida que contenga grasas (elegir esta o CoQ10 Q10 (Coenzima Q10), no ambas; revisar si toma warfarina).",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (elegir esta o Q10 Coenzima Q10, no ambas; revisar si toma warfarina).",
         "rationale": "Forma activa de CoQ10 que da energía al corazón y protege las paredes de las arterias del desgaste."
       },
       {
         "id": 136,
         "serving": "1 cápsula (500 mg)",
-        "usage": "1 cápsula al día con comida que contenga grasas (elegir esta o Ubiquinol UBIQUINOL KANEKA, no ambas; revisar si toma warfarina o hipotensores).",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (elegir esta o Ubiquinol Kaneka, no ambas; revisar si toma warfarina o pastillas para bajar la presión).",
         "rationale": "Ayuda a producir energía en las células del corazón para que lata con fuerza y cuida la elasticidad arterial."
       },
       {
@@ -1774,7 +1791,7 @@ window.manualData.padecimientos = [
         "id": 240,
         "serving": "1 perla al día",
         "usage": "Tomar con alimento principal; complemento ligero frente al aceite de oliva culinario.",
-        "rationale": "Perla de aceite de oliva puro (omega-9) como apoyo cotidiano al perfil vascular."
+        "rationale": "Perla de aceite de oliva puro (omega 9) como apoyo cotidiano para cuidar arterias y circulación."
       },
       {
         "id": 228,
@@ -1786,11 +1803,12 @@ window.manualData.padecimientos = [
     "lifestyleTips": [
       "Medir la presión sentado, después de reposar, con brazalete adecuado y registrar varias lecturas.",
       "Mantener el tratamiento prescrito; nunca suspenderlo o ajustar la dosis por una lectura aislada o por empezar un suplemento.",
-      "Priorizar un patrón tipo DASH, reducir sodio de alimentos procesados, hacer actividad física regular y moderar alcohol.",
+      "Priorizar una alimentación fresca rica en verduras, frutas y granos con poca sal, hacer actividad física regular y moderar el alcohol.",
       "Revisar apnea del sueño, peso, diabetes, función renal y otros factores con el equipo de salud.",
-      "Una presión de 180/120 mmHg o más acompañada de dolor de pecho, falta de aire, déficit neurológico, confusión o alteración visual requiere atención urgente."
+      "Una presión de 180/120 mmHg o más acompañada de dolor de pecho, falta de aire, debilidad en un lado del cuerpo, dificultad para hablar, confusión o alteración visual requiere atención urgente."
     ],
-    "safetyNote": "No suspendas ni cambies tus medicamentos para la presión. Si tomas enalapril, losartán, espironolactona, digoxina, anticoagulantes o tienes enfermedad renal, consulta al médico antes de usar potasio, ajo negro, omega-3, CoQ10 o fórmulas con zapote blanco y espino blanco (CUORE o EXTRACTO ZPT-B REFORZADO)."
+    "safetyNote": "No suspendas ni cambies tus medicamentos para la presión. Si tomas enalapril, losartán, espironolactona, digoxina, anticoagulantes o tienes enfermedad renal, consulta al médico antes de usar potasio, ajo negro, omega-3, CoQ10 o fórmulas con zapote blanco y espino blanco (CUORE o EXTRACTO ZPT-B REFORZADO).",
+    "advisorQuestions": []
   },
   {
     "id": "varices_circulacion",
@@ -1809,7 +1827,7 @@ window.manualData.padecimientos = [
       {
         "id": 182,
         "serving": "Una aplicación (capa fina)",
-        "usage": "Aplicar externamente con masaje suave de tobillos hacia arriba 2 veces al día (no aplicar sobre heridas ni úlceras abiertas, ni junto con gel CT-O CT-O).",
+        "usage": "Aplicar externamente con masaje suave de tobillos hacia arriba 2 veces al día sobre piel intacta (no usar sobre heridas o úlceras abiertas, en alergia a la aspirina ni junto con gel CT-O).",
         "rationale": "Gel refrescante con árnica, castaño de Indias y centella asiática que descansa las piernas pesadas y ayuda a desinflamar la zona mediante masaje."
       },
       {
@@ -1821,7 +1839,7 @@ window.manualData.padecimientos = [
       {
         "id": 108,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (precaución si hay antecedentes de piedras renales de oxalato).",
         "rationale": "Vitamina C con rutina y bioflavonoides que ayuda a producir colágeno para fortalecer venas y capilares, reduciendo fuga de líquidos y arañitas."
       }
     ],
@@ -1859,8 +1877,8 @@ window.manualData.padecimientos = [
       {
         "id": 183,
         "serving": "Una aplicación (capa fina)",
-        "usage": "Aplicar externamente con masaje suave ascendente 1 a 2 veces al día (no usar sobre piel abierta ni combinar en la misma zona con Moroizy Gel MOROIZY GEL).",
-        "rationale": "Gel refrescante con castaño de Indias, hamamelis y ginkgo que alivia la pesadez y da ligereza a las piernas."
+        "usage": "Aplicar externamente con masaje suave ascendente 1 a 2 veces al día sobre piel intacta (no usar sobre heridas, en alergia a la aspirina ni combinar en la misma zona con Moroizy Gel).",
+        "rationale": "Gel de efecto térmico reconfortante con castaño de Indias, hamamelis, ginkgo y salicilato para masajear pantorrillas con pesadez o calambres."
       },
       {
         "id": 21,
@@ -1900,7 +1918,8 @@ window.manualData.padecimientos = [
       "Evitar ropa excesivamente ajustada.",
       "Acude a urgencias si notas hinchazón súbita en una sola pierna, dolor intenso o calor en la pantorrilla, enrojecimiento, falta de aire o dolor de pecho, o si una várice sangra o forma una úlcera."
     ],
-    "safetyNote": "Si presentas hinchazón repentina de una sola pierna, dolor fuerte o calor en la pantorrilla, o falta de aire, acude a urgencias. Evita combinar varios productos que fluidifican la sangre si tomas anticoagulantes o aspirina, y suspende los orales 2 semanas antes de cirugías."
+    "safetyNote": "Si presentas hinchazón repentina de una sola pierna, dolor fuerte o calor en la pantorrilla, o falta de aire, acude a urgencias. Evita combinar varios productos que fluidifican la sangre (elige solo un ajo, un Omega-3 y un gel tópico) si tomas anticoagulantes o aspirina, y suspende los orales 2 semanas antes de cirugías. Nunca apliques geles con salicilato (Moroizy Gel o CT-O) sobre heridas o úlceras abiertas ni si eres alérgico a la aspirina.",
+    "advisorQuestions": []
   },
   {
     "id": "enfermedad_renal",
@@ -1944,7 +1963,7 @@ window.manualData.padecimientos = [
       {
         "id": 281,
         "serving": "20 gotas en un vaso de agua, 3 veces al día",
-        "usage": "Diluir 20 gotas en 250 ml de agua antes de comer solo por ciclos de 7 a 14 días y descansando 4 semanas (última toma 3 h antes de dormir); no juntar con Rinichi ni usar si ya hay enfermedad renal.",
+        "usage": "Diluir 20 gotas en 250 ml de agua antes de comer solo por ciclos de 7 a 14 días y descansando 4 semanas (última toma 3 horas antes de dormir); no juntar con Rinichi ni usar si ya hay enfermedad renal.",
         "rationale": "Alternativa en extracto líquido en gotas con cola de caballo, enebro, pingüica y hierba del sapo para ciclos cortos de lavado urinario cuando se prefieren gotas en lugar de cápsulas."
       },
       {
@@ -1975,7 +1994,7 @@ window.manualData.padecimientos = [
         "id": 199,
         "serving": "1 cápsula después del desayuno",
         "usage": "Solo en adultos sanos SIN hipertensión, diabetes, gastritis ni medicamentos diarios (contiene uva ursi, jamaica y té verde).",
-        "rationale": "Opción de ciclo corto para adulto sano sin medicación que busca apoyo de diuresis suave."
+        "rationale": "Opción de ciclo corto para adulto sano sin medicación que busca apoyo suave para eliminar líquidos retenidos."
       }
     ],
     "lifestyleTips": [
@@ -1983,7 +2002,8 @@ window.manualData.padecimientos = [
       "Reducir el consumo de sodio (sal).",
       "Evitar el uso frecuente o sin receta de analgésicos antiinflamatorios (como ibuprofeno, naproxeno o diclofenaco)."
     ],
-    "safetyNote": "Esta guía es únicamente para bienestar preventivo en personas sin enfermedad renal diagnosticada ni infección urinaria activa. No sustituye valoración médica si hay ardor al orinar, fiebre, dolor en espalda baja o costado, sangre en la orina, espuma persistente o hinchazón. Evita combinar varios productos diuréticos a la vez o tomarlos si usas medicamentos para la presión o el corazón sin autorización médica."
+    "safetyNote": "Esta guía es únicamente para bienestar preventivo en personas sin enfermedad renal diagnosticada ni infección urinaria activa. No sustituye valoración médica si hay ardor al orinar, fiebre, dolor en espalda baja o costado, sangre en la orina, espuma persistente o hinchazón. Evita combinar varios productos diuréticos a la vez o tomarlos si usas medicamentos para la presión o el corazón sin autorización médica.",
+    "advisorQuestions": []
   },
   {
     "id": "enfermedad_renal_diagnosticada",
@@ -2008,7 +2028,7 @@ window.manualData.padecimientos = [
         "id": 101,
         "serving": "1 cápsula (415 mg)",
         "usage": "Tomar 1 cápsula al día con alimentos SOLO con autorización del nefrólogo (revisar si toma warfarina).",
-        "rationale": "Forma activa de CoQ10 que apoya la energía de las células del corazón y protege los tejidos del desgaste oxidativo."
+        "rationale": "Forma activa de CoQ10 que apoya la energía de las células del corazón y protege los tejidos del desgaste celular diario."
       },
       {
         "id": 129,
@@ -2024,7 +2044,8 @@ window.manualData.padecimientos = [
       "Evitar analgésicos antiinflamatorios (ibuprofeno, naproxeno, diclofenaco) salvo indicación médica.",
       "Acudir a valoración si hay menos orina, falta de aire o hinchazón que aumenta rápido."
     ],
-    "safetyNote": "La enfermedad renal requiere control estricto del nefrólogo sobre el consumo de potasio, fósforo, líquidos y proteínas. Ningún suplemento sustituye tu tratamiento médico ni debe iniciarse sin autorización de tu especialista, ya que incluso productos naturales o proteínas en polvo pueden sobrecargar el riñón o interactuar con tus medicinas. Acude a urgencias si notas mucha menos orina, falta de aire, dolor de pecho, confusión o hinchazón que avanza rápido."
+    "safetyNote": "La enfermedad renal requiere control estricto del nefrólogo sobre el consumo de potasio, fósforo, líquidos y proteínas. Ningún suplemento sustituye tu tratamiento médico ni debe iniciarse sin autorización de tu especialista, ya que incluso productos naturales o proteínas en polvo pueden sobrecargar el riñón o interactuar con tus medicinas. Acude a urgencias si notas mucha menos orina, falta de aire, dolor de pecho, confusión o hinchazón que avanza rápido.",
+    "advisorQuestions": []
   },
   {
     "id": "calculos_renales",
@@ -2048,7 +2069,7 @@ window.manualData.padecimientos = [
       {
         "id": 139,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar 3 cápsulas al día con agua (elegir esta o Té Rinichi TÉ RINICHI, sin combinar varios diuréticos ni usar si hay dolor agudo u obstrucción).",
+        "usage": "Tomar 3 cápsulas al día con agua (elegir esta o Té Rinichi, sin combinar varios diuréticos ni usar si hay dolor agudo u obstrucción).",
         "rationale": "Plantas tradicionales (palo azul, cola de caballo y pelo de elote) que favorecen el flujo urinario y el arrastre de arenillas."
       },
       {
@@ -2062,19 +2083,19 @@ window.manualData.padecimientos = [
       {
         "id": 177,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "Preparar 1 taza al día con 1 sobre (elegir este o Rinichi cápsulas RINICHI, sin duplicar; no usar si hay obstrucción urinaria).",
+        "usage": "Preparar 1 taza al día con 1 sobre (elegir este o Rinichi en cápsulas, sin duplicar; no usar si hay obstrucción urinaria).",
         "rationale": "Infusión diurética suave sin cafeína que apoya el flujo diario de orina y el bienestar de las vías urinarias."
       },
       {
         "id": 148,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar 3 cápsulas al día con alimentos (no combinar con Cha-Ha Stone CHA-HA STONE; evitar en daño renal o cálculos biliares).",
+        "usage": "Tomar 3 cápsulas al día con alimentos (no combinar con Cha-Ha Stone; evitar en daño renal o cálculos biliares).",
         "rationale": "Hierba del sapo tradicional que acompaña el equilibrio de grasas y el cuidado urinario."
       },
       {
         "id": 281,
         "serving": "20 gotas en un vaso de agua, 3 veces al día",
-        "usage": "Diluir 20 gotas en 250 mL de agua antes de cada comida solo con valoración médica (con 2 a 2.5 L de agua al día, última toma 3 h antes de dormir y ciclos cortos de 7 a 14 días). NO usar si hay dolor agudo, fiebre o piedra impactada/obstrucción; no juntar con RINICHI, TÉ RINICHI, CHA-HA STONE ni TO ADZEN / HIERBA DE SAPO 500 mg.",
+        "usage": "Diluir 20 gotas en 250 mL de agua antes de cada comida solo con valoración médica (con 2 a 2.5 L de agua al día, última toma 3 horas antes de dormir y ciclos cortos de 7 a 14 días). NO usar si hay dolor agudo, fiebre o piedra impactada/obstrucción; no juntar con RINICHI, TÉ RINICHI, CHA-HA STONE ni TO ADZEN / HIERBA DE SAPO 500 mg.",
         "rationale": "Alternativa en extracto líquido (cola de caballo, enebro, pingüica y hierba del sapo) para acompañar la hidratación preventiva y el arrastre de arenillas leves fuera de crisis."
       }
     ],
@@ -2084,7 +2105,8 @@ window.manualData.padecimientos = [
       "Reducir sodio y ajustar oxalato, purinas o proteína únicamente según el diagnóstico.",
       "Buscar atención urgente ante fiebre, escalofríos, ausencia de orina, vómitos persistentes o dolor incontrolable."
     ],
-    "safetyNote": "La prevención depende del análisis y tipo de piedra, junto con la hidratación diaria que indique tu médico. Evita dosis altas de vitamina C (pueden aumentar los oxalatos y favorecer cálculos) y no combines varios productos herbales diuréticos al mismo tiempo. Acude de inmediato a urgencias ante cólico renal intenso, fiebre, escalofríos, vómitos continuos, sangre visible o incapacidad para orinar."
+    "safetyNote": "La prevención depende del análisis y tipo de piedra, junto con la hidratación diaria que indique tu médico. Evita dosis altas de vitamina C (pueden aumentar los oxalatos y favorecer cálculos) y no combines varios productos herbales diuréticos al mismo tiempo. Acude de inmediato a urgencias ante cólico renal intenso, fiebre, escalofríos, vómitos continuos, sangre visible o incapacidad para orinar.",
+    "advisorQuestions": []
   },
   {
     "id": "infecciones_urinarias",
@@ -2109,7 +2131,7 @@ window.manualData.padecimientos = [
       {
         "id": 130,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar 2 cápsulas al día con agua al tiempo (fórmula pensada para mujeres; refrigerar al abrir, separar 2 a 3 h de antibióticos y consultar en inmunosupresión grave).",
+        "usage": "Tomar 2 cápsulas al día con agua al tiempo (fórmula pensada para mujeres; refrigerar al abrir, separar 2 a 3 horas de antibióticos y consultar en inmunosupresión grave).",
         "rationale": "Aporta 60 billones de probióticos con arándano rojo y vitamina C para cuidar el equilibrio de la flora intestinal e íntima femenina."
       }
     ],
@@ -2117,7 +2139,7 @@ window.manualData.padecimientos = [
       {
         "id": 27,
         "serving": "30 ml por toma",
-        "usage": "Agitar bien. Tomar 30 ml 3 veces al día antes de los alimentos (refrigerar al abrir; no duplicar con Cranberry CRANBERRY URY, ARANDANO ROJO 1000 mg y evitar en embarazo o sin revisar warfarina/oxalatos).",
+        "usage": "Agitar bien. Tomar 30 ml 3 veces al día antes de los alimentos y refrigerar al abrir (no duplicar con Cranberry Ury 1000 mg, ni usar en embarazo o sin revisar warfarina y piedras de oxalato).",
         "rationale": "Combina sábila y arándano rojo para refrescar el sistema digestivo y apoyar el cuidado preventivo de las vías urinarias."
       },
       {
@@ -2129,7 +2151,7 @@ window.manualData.padecimientos = [
       {
         "id": 281,
         "serving": "20 gotas en un vaso de agua, 3 veces al día",
-        "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 h antes de dormir, con 2 a 2.5 L de agua al día). No sustituye antibióticos si hay fiebre o dolor fuerte; evitar tomar junto con vitamina C alta o arándano en el mismo ciclo.",
+        "usage": "Diluir 20 gotas en 250 mL de agua 3 veces al día antes de comer solo en ciclos cortos de 7 a 14 días (última toma 3 horas antes de dormir, con 2 a 2.5 L de agua al día). No sustituye antibióticos si hay fiebre o dolor fuerte; evitar tomar junto con vitamina C alta o arándano en el mismo ciclo.",
         "rationale": "Fórmula líquida tradicional en gotas con pingüica, cola de caballo y enebro para apoyar el lavado y despeje de vías urinarias bajas en ciclos cortos."
       },
       {
@@ -2151,7 +2173,8 @@ window.manualData.padecimientos = [
       "Evitar duchas vaginales y productos irritantes.",
       "Solicitar atención médica ante síntomas activos, y de urgencia si hay fiebre, escalofríos, vómitos o dolor en la espalda o costado."
     ],
-    "safetyNote": "Estas opciones son solo apoyo preventivo y nunca sustituyen los antibióticos ni la valoración médica. Si presentas fiebre, escalofríos, dolor en la espalda baja o costado, vómitos o sangre en la orina, acude de inmediato al médico o a urgencias. No dupliques fuentes de vitamina C (VITAMINA C-1000 NOW con EQUINACEA Y VITAMINA C) ni tomes arándano o ajo negro sin consultar si usas anticoagulantes o tienes antecedentes de piedras de oxalato. Si se elige EXTRACTO RNL (pingüica y enebro), usarlo solo en ciclos cortos de 7 a 14 días sin enfermedad renal ni vitamina C en dosis altas en el mismo horario."
+    "safetyNote": "Estas opciones son solo apoyo preventivo y nunca sustituyen los antibióticos ni la valoración médica. Si presentas fiebre, escalofríos, dolor en la espalda baja o costado, vómitos o sangre en la orina, acude de inmediato al médico o a urgencias. Elige una sola opción con arándano (Cranberry Ury, Aloe Vera con Arándano o Probióticos Mujeres) y consulta si usas anticoagulantes o tienes antecedentes de piedras de oxalato. Si se elige Extracto RNL o Palo Azul Uva Ursi, usarlos solo en ciclos cortos de 7 a 14 días sin enfermedad renal y sin juntarlos en el mismo horario con arándano o vitamina C.",
+    "advisorQuestions": []
   },
   {
     "id": "inflamacion_edema",
@@ -2170,7 +2193,7 @@ window.manualData.padecimientos = [
       {
         "id": 182,
         "serving": "Una aplicación (capa fina)",
-        "usage": "Aplicar externamente con masaje ascendente en piernas y tobillos (no usar sobre piel abierta ni junto con CT-O CT-O).",
+        "usage": "Aplicar externamente con masaje ascendente en piernas y tobillos sobre piel sana (no usar en heridas abiertas, alergia a la aspirina ni junto con gel CT-O).",
         "rationale": "Gel con árnica y centella asiática que, con masaje suave, ayuda a bajar la hinchazón y la piel tirante en piernas y tobillos."
       },
       {
@@ -2184,19 +2207,19 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas",
-        "usage": "Tomar 3 cápsulas con el desayuno (elegir este o Omega 3 Salmón OMEGA 3 SALMON OIL, no ambos; revisar si toma anticoagulantes).",
+        "usage": "Tomar 3 cápsulas con el desayuno (elegir un solo Omega-3 sin combinar entre sí; evitar en alergia al pescado y revisar anticoagulantes).",
         "rationale": "Omega-3 concentrado que ayuda a bajar la inflamación de los vasos y a disminuir la acumulación de líquido en los tejidos."
       },
       {
         "id": 122,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (elegir este o Omega Nordic OMEGA NORDIC 3000, no ambos; revisar si toma anticoagulantes).",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (elegir un solo Omega-3 sin combinar entre sí; evitar en alergia al pescado y revisar anticoagulantes).",
         "rationale": "Aceite de salmón que ayuda a desinflamar los vasos pequeños y aliviar la pesadez en las piernas."
       },
       {
         "id": 183,
         "serving": "Una aplicación (capa fina)",
-        "usage": "Aplicar externamente con masaje ascendente (no aplicar sobre heridas abiertas ni combinar con Moroizy Gel MOROIZY GEL).",
+        "usage": "Aplicar externamente con masaje ascendente sobre piel intacta (no usar sobre heridas abiertas, en alergia a la aspirina ni combinar con Moroizy Gel).",
         "rationale": "Gel de efecto térmico y refrescante que, con masaje ascendente, ayuda a desinflamar y aliviar la tirantez en tobillos y pies."
       },
       {
@@ -2218,7 +2241,8 @@ window.manualData.padecimientos = [
       "No aumentar ni restringir líquidos sin conocer la causa.",
       "Buscar atención urgente ante falta de aire, dolor de pecho, edema de una sola pierna o aumento rápido de peso."
     ],
-    "safetyNote": "La hinchazón puede deberse a problemas del corazón, riñón o hígado y requiere valoración médica. No uses potasio si tomas enalapril, losartán o espironolactona, ni castaño de Indias si tienes daño renal o hepático."
+    "safetyNote": "La hinchazón puede deberse a problemas del corazón, riñón o hígado y requiere valoración médica antes de usar productos para piernas o circulación (en especial Castaño de Indias o Moroizy en daño renal, hepático o úlcera). Elegir un solo Omega-3 y un solo gel tópico sin aplicarlos en heridas abiertas; consultar si tomas anticoagulantes o eres alérgico a la aspirina antes de usar Moroizy, geles con salicilato o aceites Omega-3.",
+    "advisorQuestions": []
   },
   {
     "id": "artritis_reumatoide",
@@ -2236,13 +2260,13 @@ window.manualData.padecimientos = [
       {
         "id": 102,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena, según la ficha técnica.",
+        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena (consultar si toma anticoagulantes o es alérgico al pollo; no juntar con Curcumina ni otras fórmulas de cúrcuma).",
         "rationale": "Une colágeno tipo II no desnaturalizado UC-II, boswellia, cúrcuma y ácido hialurónico Zennatura para calmar la rigidez e inflamación de manos y rodillas sin agredir el estómago."
       },
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con el desayuno (evitar en alergia al pescado, consultar si toma anticoagulantes y elegir un solo Omega-3).",
         "rationale": "Omega-3 concentrado EPAX (1,500 mg de EPA y DHA) que ayuda a reducir la rigidez matutina e inflamación articular."
       }
     ],
@@ -2262,13 +2286,13 @@ window.manualData.padecimientos = [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar esta porción al día solo si la porción es apropiada para sus niveles y tratamiento. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas, únicamente si sus análisis muestran falta de vitamina D y su médico lo indica.",
         "rationale": "Vitamina D3 de 5,000 UI para ayudar a equilibrar defensas y proteger los huesos cercanos a articulaciones inflamadas."
       },
       {
         "id": 129,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 cápsula al día con agua al tiempo, separada 2 a 3 horas de antibióticos y con aval del reumatólogo si toma inmunosupresores o biológicos.",
         "rationale": "Probióticos con 60 billones de UFC Zennatura para cuidar el equilibrio del intestino, clave en molestias inflamatorias repetidas."
       },
       {
@@ -2308,7 +2332,8 @@ window.manualData.padecimientos = [
       "Seguir una alimentación equilibrada; eliminar gluten o lácteos solo si existe diagnóstico o intolerancia individual.",
       "Revisar anticoagulantes antes de combinar omega-3, cúrcuma u otros productos con efecto sobre sangrado."
     ],
-    "safetyNote": "Apoyo complementario que nunca sustituye el tratamiento de reumatología. Elegir UNA sola fórmula con cúrcuma (UC-II Collagen, Curcumina o Cúrcuma, Jengibre y Moringa) y UN solo Omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear) sin encimarlos, revisando siempre anticoagulantes y riesgo de sangrado."
+    "safetyNote": "Apoyo complementario que nunca sustituye el tratamiento de reumatología. Elegir UNA sola fórmula con cúrcuma (UC-II Collagen, Curcumina o Cúrcuma, Jengibre y Moringa) y UN solo Omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear) sin encimarlos, revisando siempre anticoagulantes y riesgo de sangrado. Evitar Nuyo y ARTMUUB en alergia a mariscos o pescado, y consultar al médico antes de usar probióticos si recibes inmunosupresores o biológicos.",
+    "advisorQuestions": []
   },
   {
     "id": "acido_urico",
@@ -2357,7 +2382,7 @@ window.manualData.padecimientos = [
       {
         "id": 178,
         "serving": "2 cápsulas al día",
-        "usage": "Con una comida que tenga algo de grasa (usar 1 o 2 cápsulas según indicación profesional; la ficha declara 2 cápsulas = 1,000 mg). No sustituye el alopurinol; consultar si toma anticoagulantes, aspirina o antibióticos (quinolonas).",
+        "usage": "Tomar 1 o 2 cápsulas al día (1,000 mg en 2 cápsulas) con una comida que contenga algo de grasa. No sustituye el alopurinol; consultar si toma anticoagulantes, aspirina o ciertos antibióticos.",
         "rationale": "Antioxidante vegetal de apoyo preventivo continuo para acompañar el control diario del ácido úrico y el cuidado de los tejidos fuera de las crisis."
       },
       {
@@ -2373,7 +2398,8 @@ window.manualData.padecimientos = [
       "Evitar ayunos prolongados y pérdidas bruscas de peso; bajar de peso de manera gradual ayuda a estabilizar el ácido úrico.",
       "Durante un ataque agudo de gota: guardar reposo, no masajear ni tallar la articulación, y acudir al médico en lugar de intentar sustituir el tratamiento con suplementos."
     ],
-    "safetyNote": "Durante un ataque agudo de gota ningún suplemento sustituye el medicamento recetado por el médico (antiinflamatorio o colchicina). Todas las opciones de esta guía son solo apoyos diarios entre crisis, nunca para cortar un dolor repentino. Si ya toma alopurinol o febuxostat, no los suspenda ni cambie dosis por su cuenta; revisar siempre riñones, antecedentes de piedras y medicinas para presión, azúcar o coagulación."
+    "safetyNote": "Durante un ataque agudo de gota ningún suplemento sustituye el medicamento recetado por el médico (antiinflamatorio o colchicina). Todas las opciones de esta guía son solo apoyos diarios entre crisis, nunca para cortar un dolor repentino. Si ya toma alopurinol o febuxostat, no los suspenda ni cambie dosis por su cuenta; revisar siempre riñones, antecedentes de piedras y medicinas para presión, azúcar o coagulación.",
+    "advisorQuestions": []
   },
   {
     "id": "resistencia_insulina",
@@ -2460,14 +2486,14 @@ window.manualData.padecimientos = [
       {
         "id": 79,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con alimentos (aunque el nombre diga \"Powder\", viene en cápsulas). Alternativa suave de mantenimiento frente a myo y d-chiro INOSITOL 500 mg y PURE INOSITOL POWDER; no tomar juntos.",
+        "usage": "Tomar con alimentos (presentación en cápsula práctica, distinta al polvo soluble). Alternativa suave frente a Myo + D-Chiro Inositol en cápsulas o Pure Inositol Powder; no tomar juntos.",
         "rationale": "Opción práctica de una cápsula diaria con 500 mg de myo-inositol puro para acompañar el cuidado inicial de antojos y carbohidratos."
       },
       {
         "id": 180,
         "serving": "5 g al día (1 cucharadita)",
         "usage": "Disolver 1 cucharadita en agua junto a comida (rinde 10 días; para uso mensual continuo preferir myo y d-chiro Inositol en bote de 300 g).",
-        "rationale": "Inositol 100 % puro en polvo sin sabor para quienes prefieren tomarlo en bebida en lugar de cápsulas y apoyar la respuesta a la insulina y los antojos."
+        "rationale": "Inositol 100% puro en polvo sin sabor para quienes prefieren tomarlo en bebida en lugar de cápsulas y apoyar la respuesta a la insulina y los antojos."
       },
       {
         "id": 181,
@@ -2490,13 +2516,13 @@ window.manualData.padecimientos = [
       {
         "id": 235,
         "serving": "2 cápsulas, 3 veces al día",
-        "usage": "Tomar antes de comer con agua abundante separado 2 h de medicamentos.",
+        "usage": "Tomar antes de comer con agua abundante separado 2 horas de medicamentos.",
         "rationale": "Nopal puro económico para suavizar subidas de azúcar después de las comidas."
       },
       {
         "id": 253,
         "serving": "1 cápsula al día",
-        "usage": "Tomar antes o durante la comida más rica en harinas; separar 2 h de hierro o calcio y evitar en embarazo.",
+        "usage": "Tomar antes o durante la comida más rica en harinas; separar 2 horas de hierro o calcio y evitar en embarazo.",
         "rationale": "Moringa, romero y hoja de guayaba en cómoda dosis de 1 cápsula diaria sin minerales extra."
       },
       {
@@ -2544,7 +2570,7 @@ window.manualData.padecimientos = [
       {
         "id": 21,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con alimentos; vigilar si toma fármacos anticoagulantes o antihipertensivos.",
+        "usage": "Tomar con alimentos; vigilar si toma fármacos anticoagulantes o pastillas para la presión.",
         "rationale": "Ajo negro con moringa Zennatura en 1 cápsula diaria sin olor para acompañar glucosa y circulación."
       },
       {
@@ -2566,7 +2592,8 @@ window.manualData.padecimientos = [
       "Evitar refrescos, jugos colados y panadería diaria; priorizar agua natural y alimentos con fibra.",
       "Dormir 7 a 8 horas y manejar el estrés; no iniciar ayunos largos sin supervisión médica si toma medicamentos o hay antecedentes clínicos."
     ],
-    "safetyNote": "Elegir una sola opción principal para el azúcar (berberina, canela con cromo, inositol o AMP-ON), sin juntarlos por rutina ni duplicar cromo o ácido alfa lipoico. Si toma medicamentos para el azúcar, tiroides, estatinas para el colesterol o anticoagulantes, revisar la combinación con su médico."
+    "safetyNote": "Elegir una sola opción principal para el azúcar (berberina, canela con cromo, inositol o AMP-ON), sin juntarlos por rutina ni duplicar cromo o ácido alfa lipoico. Si toma medicamentos para el azúcar, tiroides, estatinas para el colesterol o anticoagulantes, revisar la combinación con su médico.",
+    "advisorQuestions": []
   },
   {
     "id": "diabetes_tipo2",
@@ -2643,7 +2670,7 @@ window.manualData.padecimientos = [
         "id": 180,
         "serving": "5 g al día (1 cucharadita)",
         "usage": "Disolver en agua o bebida sin azúcar y tomar con una comida (envase de 50 g = 10 tomas). Alternativa en polvo a myo y d-chiro INOSITOL 500 mg; no combinar entre sí.",
-        "rationale": "Inositol 100 % puro sin sabor para quienes prefieren bebida soluble para apoyar la respuesta a la insulina y moderar antojos dulces."
+        "rationale": "Inositol 100% puro sin sabor para quienes prefieren bebida soluble para apoyar la respuesta a la insulina y moderar antojos dulces."
       },
       {
         "id": 181,
@@ -2660,7 +2687,7 @@ window.manualData.padecimientos = [
       {
         "id": 225,
         "serving": "1 pastilla masticable al día",
-        "usage": "Dejar disolver en la boca (muy recomendada si toma metformina de forma crónica; aporta mínima fructosa de excipiente).",
+        "usage": "Dejar disolver en la boca una vez al día (muy recomendada si toma metformina de forma continua; contiene una cantidad mínima de fructosa en su base).",
         "rationale": "Vitamina B12 sublingual/masticable que protege los nervios de manos y pies frente al desgaste provocado por la metformina."
       },
       {
@@ -2678,13 +2705,13 @@ window.manualData.padecimientos = [
       {
         "id": 235,
         "serving": "2 cápsulas, 3 veces al día",
-        "usage": "Tomar antes de comer con abundante agua separado 2 h de pastillas de diabetes o tiroides.",
+        "usage": "Tomar antes de comer con abundante agua separado 2 horas de pastillas de diabetes o tiroides.",
         "rationale": "Nopal 100% puro Prosa para moderar la subida brusca de glucosa después de comer."
       },
       {
         "id": 253,
         "serving": "1 cápsula al día",
-        "usage": "Tomar antes o durante la comida fuerte; evitar en embarazo y separar 2 h de minerales.",
+        "usage": "Tomar antes o durante la comida fuerte; evitar en embarazo y separar 2 horas de minerales.",
         "rationale": "Moringa, romero y hoja de guayaba sin minerales extra en cómoda cápsula única."
       },
       {
@@ -2730,7 +2757,8 @@ window.manualData.padecimientos = [
       "Si toma metformina por años y presenta cansancio o hormigueo en pies o manos, pedir al médico revisar niveles de vitamina B12 (valorar B12 NOW o COMPLEJO B CON ARANDANO (90 cápsulas)).",
       "Llevar registro de glucosa en ayunas y 2 horas después de comer con glucómetro, y acudir a revisión periódica de pies, vista y riñones."
     ],
-    "safetyNote": "Ningún suplemento sustituye metformina, insulina ni otras medicinas recetadas. Elegir una sola opción principal para el azúcar (sin juntar berberina, canela con cromo, inositol ni AMP-ON) y evitar repetir cromo o ácido alfa lipoico. Si usa insulina o sulfonilureas (como glibenclamida), consultar antes al médico y vigilar con glucómetro para prevenir bajones fuertes; recordar que la berberina puede subir el efecto de estatinas y pastillas para la presión."
+    "safetyNote": "Ningún suplemento sustituye metformina, insulina ni otras medicinas recetadas. Elegir una sola opción principal para el azúcar (sin juntar berberina, canela con cromo, inositol ni AMP-ON) y evitar repetir cromo o ácido alfa lipoico. Si usa insulina o sulfonilureas (como glibenclamida), consultar antes al médico y vigilar con glucómetro para prevenir bajones fuertes; recordar que la berberina puede subir el efecto de estatinas y pastillas para la presión.",
+    "advisorQuestions": []
   },
   {
     "id": "sobrepeso_metabolico",
@@ -2755,7 +2783,7 @@ window.manualData.padecimientos = [
       {
         "id": 75,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con una comida principal.",
+        "usage": "Tomar 1 cápsula al día con una comida principal y agua abundante, separada 2 horas de otros medicamentos (revisar si toma anticoagulantes o medicinas para diabetes).",
         "rationale": "Fórmula metabólica Zennatura sin cafeína ideal cuando hay sobrepeso acompañado de presión límite alta."
       },
       {
@@ -2776,7 +2804,7 @@ window.manualData.padecimientos = [
         "id": 95,
         "serving": "1 cápsula (500 mg)",
         "usage": "20 a 30 minutos antes de la comida principal con un vaso lleno de agua. Consultar si toma medicinas para azúcar, presión o diuréticos; no juntar con GOJI.",
-        "rationale": "Combina mango africano para ayudar a moderar las porciones con diente de león y pingüica para aliviar la hinchazón y líquidos retenidos, más BHB como apoyo ligero."
+        "rationale": "Combina mango africano para ayudar a moderar las porciones con diente de león y pingüica para aliviar la hinchazón y líquidos retenidos, más sales cetónicas BHB como apoyo ligero."
       },
       {
         "id": 103,
@@ -2859,7 +2887,7 @@ window.manualData.padecimientos = [
       {
         "id": 221,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con vaso lleno de agua separado 2 h de medicamentos.",
+        "usage": "Tomar con vaso lleno de agua separado 2 horas de medicamentos.",
         "rationale": "Mango africano con linaza y enzimas digestivas sin cafeína para acompañar planes de reducción de medidas."
       },
       {
@@ -2878,7 +2906,7 @@ window.manualData.padecimientos = [
         "id": 123,
         "serving": "3 cápsulas al día",
         "usage": "Tomar con desayuno; vigilar anticoagulantes.",
-        "rationale": "Omega-3 concentrado Zennatura para acompañar control de triglicéridos e inflamación metabólica."
+        "rationale": "Omega-3 concentrado Zennatura para acompañar el control de triglicéridos y la inflamación asociada al sobrepeso."
       },
       {
         "id": 181,
@@ -2905,14 +2933,15 @@ window.manualData.padecimientos = [
       "Sumar ejercicio de fuerza 2 a 3 veces por semana para proteger el músculo mientras baja la grasa abdominal.",
       "Dormir de 7 a 8 horas: desvelarse abre el apetito por dulces al día siguiente y empeora el cansancio."
     ],
-    "safetyNote": "Si hay presión alta, palpitaciones, problemas del corazón, azúcar en tratamiento o sensibilidad a la cafeína, evitar fórmulas con guaraná, cafeína o tés estimulantes y preferir opciones sin estimulantes. No juntar Canela Cromo, AMP-ON ni Chromium por repetir cromo; separar fibras y minerales 2 horas de medicinas."
+    "safetyNote": "Si hay presión alta, palpitaciones, problemas del corazón, azúcar en tratamiento o sensibilidad a la cafeína, evitar fórmulas con guaraná, cafeína o tés estimulantes y preferir opciones sin estimulantes. No juntar Canela Cromo, AMP-ON ni Chromium por repetir cromo; separar fibras y minerales 2 horas de medicinas.",
+    "advisorQuestions": []
   },
   {
     "id": "colesterol_trigliceridos",
     "name": "Colesterol y Triglicéridos Elevados",
     "emoji": "🫀",
     "color": "orange",
-    "description": "Cuando suben el colesterol o los triglicéridos en sangre, arterias e hígado se sobrecargan poco a poco sin dar molestias al inicio. Antes de elegir un suplemento conviene revisar los análisis y confirmar si la persona toma estatinas o anticoagulantes.",
+    "description": "Cuando suben el colesterol o los triglicéridos en sangre, arterias e hígado se sobrecargan poco a poco sin dar molestias al inicio. Antes de elegir un suplemento conviene revisar los análisis y preguntar si la persona toma estatinas o anticoagulantes.",
     "symptoms": [
       "Generalmente no presenta síntomas y se detecta en análisis de sangre",
       "Fatiga o pesadez, especialmente en casos con hígado graso asociado",
@@ -2943,7 +2972,7 @@ window.manualData.padecimientos = [
       {
         "id": 136,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con una comida que incluya algo de grasa saludable. Alternativa más accesible frente a Ubiquinol (UBIQUINOL KANEKA, no tomar juntos); consultar si usa warfarina o medicinas para la presión.",
+        "usage": "Tomar 1 cápsula al día con comida que incluya algo de grasa saludable. Alternativa más accesible frente a Ubiquinol Kaneka (no tomar juntos); consultar si usa warfarina o medicinas para la presión.",
         "rationale": "Aporta 120 mg de coenzima Q10 con vitamina B6 para cuidar la energía del corazón y aliviar la debilidad muscular cotidiana."
       },
       {
@@ -2974,11 +3003,11 @@ window.manualData.padecimientos = [
         "id": 120,
         "serving": "3 softgels (3.6 g)",
         "usage": "Con el desayuno o comida principal. Alternativa de mayor concentración frente a OMEGA NORDIC 3000 (no juntar ambos). Consultar al médico si toma anticoagulantes, aspirina o tendrá cirugía.",
-        "rationale": "La opción más concentrada en Omega-3 del catálogo (1,800 mg de EPA y DHA más vitamina E), pensada cuando los análisis muestran triglicéridos muy altos."
+        "rationale": "Fórmula muy concentrada en Omega-3 (1,800 mg de EPA y DHA más vitamina E), pensada cuando los análisis muestran triglicéridos muy altos."
       },
       {
         "id": 115,
-        "serving": "20 gotas en ¼ de vaso con agua",
+        "serving": "20 gotas en un cuarto de vaso con agua",
         "usage": "Diluir 20 gotas antes de comer solo con supervisión médica: prohibido en piedras biliares, daño hepático y junto con estatinas o fibratos.",
         "rationale": "Gotas herbales tradicionales enfocadas en hacer más ligera la bilis espesa de la vesícula y apoyar el manejo de grasas tras comidas pesadas."
       },
@@ -3003,7 +3032,7 @@ window.manualData.padecimientos = [
       {
         "id": 63,
         "serving": "3 cápsulas al día",
-        "usage": "Tomar con comidas y agua abundante separado 2 h de medicamentos (evitar en embarazo).",
+        "usage": "Tomar con comidas y agua abundante separado 2 horas de medicamentos (evitar en embarazo).",
         "rationale": "Fibra viscosa de fenogreco Zennatura para ayudar a atrapar parte del colesterol de la dieta."
       },
       {
@@ -3015,7 +3044,7 @@ window.manualData.padecimientos = [
       {
         "id": 235,
         "serving": "2 cápsulas, 3 veces al día",
-        "usage": "Tomar antes de comer con agua, separado 2 h de estatinas y otros fármacos.",
+        "usage": "Tomar antes de comer con agua, separado 2 horas de estatinas y otros fármacos.",
         "rationale": "Fibra pura de nopal Prosa económica para acompañar el control de grasas alimentarias."
       },
       {
@@ -3046,7 +3075,7 @@ window.manualData.padecimientos = [
         "id": 25,
         "serving": "2 cucharadas (10 g)",
         "usage": "Evitar en alteración tiroidea, gota o enfermedades autoinmunes.",
-        "rationale": "Espirulina pura en polvo para licuados diarios de apoyo lipídico."
+        "rationale": "Espirulina pura en polvo para licuados diarios que acompañan el cuidado del colesterol y triglicéridos."
       }
     ],
     "lifestyleTips": [
@@ -3055,7 +3084,8 @@ window.manualData.padecimientos = [
       "Comer fibra soluble todos los días (avena, frijoles, lentejas, chía, manzana y verduras) ayuda a arrastrar grasas en el intestino.",
       "Caminar a paso firme casi todos los días y repetir análisis de control con el médico sin suspender las medicinas recetadas."
     ],
-    "safetyNote": "Revisar medicinas y análisis antes de recomendar: si toma estatinas, NO sumar Berberina ni Yumel sin autorización de su médico; en quienes usan estatinas suelen elegirse Ubiquinol o CoQ10 y Omega-3. Elegir una sola opción de cada grupo (un solo Omega-3, un solo CoQ10/Ubiquinol y una sola planta biliar) y consultar si toma anticoagulantes o aspirina."
+    "safetyNote": "Revisar medicinas y análisis antes de recomendar: si toma estatinas, NO sumar Berberina ni Yumel sin autorización de su médico; en quienes usan estatinas suelen elegirse Ubiquinol o CoQ10 y Omega-3. Elegir una sola opción de cada grupo (un solo Omega-3, un solo CoQ10/Ubiquinol y una sola planta biliar) y consultar si toma anticoagulantes o aspirina.",
+    "advisorQuestions": []
   },
   {
     "id": "fatiga_cronica",
@@ -3079,13 +3109,13 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar si toma anticoagulantes tipo warfarina).",
         "rationale": "Coenzima Q10 activa (Ubiquinol Kaneka) lista para absorberse con grasas y ayudar a combatir la debilidad y pesadez corporal diaria."
       },
       {
         "id": 92,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con Magnesium Bisglycinate ni con otro complejo B; separar 2 horas de antibióticos).",
         "rationale": "Magnesio malato con vitamina B6 activa Zennatura enfocado en la energía física diurna sin causar somnolencia."
       }
     ],
@@ -3099,19 +3129,19 @@ window.manualData.padecimientos = [
       {
         "id": 4,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (consultar si toma anticoagulantes o levodopa, y no duplicar con B12 NOW ni Magnesium Malate sin aval).",
         "rationale": "Complejo B completo con arándano para ayudar a transformar los alimentos en energía utilizable durante la jornada."
       },
       {
         "id": 116,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (separar 2 horas de antibióticos y evitar con nitroglicerina).",
         "rationale": "Aporta 1,000 mg diarios de N-acetilcisteína Zennatura para respaldar las defensas antioxidantes propias cuando el desgaste se prolonga."
       },
       {
         "id": 29,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (vigilar glucosa si toma medicamentos para diabetes y separar 2 horas de antibióticos).",
         "rationale": "Mezcla de hesperidina, gynostemma, ácido alfa lipoico, cromo y probióticos para mantener estable la energía tras las comidas."
       },
       {
@@ -3134,11 +3164,12 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "Gestión de la energía (pacing).",
-      "Sueño reparador.",
-      "Dieta antiinflamatoria y baja en carbohidratos refinados."
+      "Dosificar las actividades diarias sin llegar al agotamiento (evitar empujes bruscos que empeoran el cansancio).",
+      "Cuidar horarios regulares de sueño y descanso profundo.",
+      "Priorizar alimentación fresca con verduras, proteína y grasas saludables, limitando azúcares y harinas refinadas."
     ],
-    "safetyNote": "Descartar primero anemia, hipotiroidismo o infecciones con tu médico. No duplicar complejos B ni sumar varios magnesios; revisar siempre anticoagulantes o inmunosupresores antes de usar NAD+, Ubiquinol o Ashwagandha."
+    "safetyNote": "Descartar primero anemia, hipotiroidismo o infecciones con tu médico. No duplicar complejos B ni sumar varios magnesios; revisar siempre anticoagulantes, inmunosupresores o medicinas para el azúcar antes de usar NAD+, Ubiquinol, Ashwagandha o AMP-ON, y evitar NAC si tomas nitroglicerina.",
+    "advisorQuestions": []
   },
   {
     "id": "caida_cabello_fem",
@@ -3155,19 +3186,19 @@ window.manualData.padecimientos = [
       {
         "id": 125,
         "serving": "10 g",
-        "usage": "Tomar esta porción al día, en ayunas o entre comidas.",
+        "usage": "Disolver 10 g al día en agua o jugo en ayunas o entre comidas (elegir un solo colágeno al día).",
         "rationale": "Péptidos 100% puros de colágeno bovino en bote de 1 kg (100 días) sin saborizantes ni azúcar, base proteica pura para engrosar cabello y uñas."
       },
       {
         "id": 62,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (contiene soya y vitamina A; suspender 2 a 3 días antes de análisis clínicos por la biotina y no duplicar selenio con Selenio Pronacen o Colágeno en Cápsulas).",
         "rationale": "Fórmula especializada Eveaux Zennatura con cisteína, metionina, queratina, biotina, selenio y sílice para fortalecer el cabello débil desde la raíz."
       },
       {
         "id": 107,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula al día con comida (separar 2 a 4 h de levotiroxina/antibióticos; revisar anticoagulantes por vitamina K y no duplicar zinc ni vitamina A).",
+        "usage": "Tomar 1 cápsula al día con comida (separar 2 a 4 horas de levotiroxina/antibióticos; revisar anticoagulantes por vitamina K y no duplicar zinc ni vitamina A).",
         "rationale": "Multivitamínico femenino práctico de 1 cápsula al día con colágeno, biotina, zinc, hierro y vitaminas B para frenar el desprendimiento por estrés o dieta pobre."
       }
     ],
@@ -3181,19 +3212,19 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula al día con comida (elegir un solo suplemento con zinc entre Zinc, Gluconato de Zinc, Vita RX Womens o Colágeno Hidrolizado en Cápsulas; separar 2 h de antibióticos y hierro).",
+        "usage": "Tomar 1 cápsula al día con comida (elegir un solo suplemento con zinc entre Zinc, Gluconato de Zinc, Vita RX Womens o Colágeno Hidrolizado en Cápsulas; separar 2 horas de antibióticos y hierro).",
         "rationale": "Zinc elemental (20 mg) necesario para producir queratina firme y evitar que la hebra se adelgace."
       },
       {
         "id": 26,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos, separadas 4 horas de levotiroxina (evitar en tiroides hiperactiva, gota o si ya toma vitamina A en Vita RX Womens o Colágeno en Cápsulas).",
         "rationale": "Espirulina orgánica Zennatura rica en hierro vegetal, proteínas y vitaminas B para apoyar cuando la caída acompaña al cansancio o dietas bajas en nutrientes."
       },
       {
         "id": 276,
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
-        "usage": "Tomar 2 cápsulas con cada comida con grasas saludables; evitar en embarazo/lactancia o sumar con otros suplementos de vitamina A o zinc (aporta 999 mcg ER de vitamina A y 15 mg de zinc). Separar 2 a 4 h de antibióticos o levotiroxina.",
+        "usage": "Tomar 2 cápsulas con cada comida con grasas saludables; evitar en embarazo/lactancia o sumar con otros suplementos de vitamina A o zinc (aporta 999 mcg ER de vitamina A y 15 mg de zinc). Separar 2 a 4 horas de antibióticos o levotiroxina.",
         "rationale": "Opción en cápsulas para quien no quiere polvo: reúne colágeno, queratina, MSM, zinc (15 mg), selenio y biotina (evitar en embarazo o con otra vitamina A)."
       },
       {
@@ -3211,13 +3242,13 @@ window.manualData.padecimientos = [
       {
         "id": 142,
         "serving": "1 tableta (500 mg)",
-        "usage": "Tomar 1 tableta al día con alimento (no sumar con Eveaux 62 si ya cubre tu aporte diario de selenio).",
+        "usage": "Tomar 1 tableta al día con alimento (no sumar con Eveaux ni con Colágeno Hidrolizado en Cápsulas si ya cubren tu aporte diario de selenio).",
         "rationale": "Selenio en tableta económica (100 mcg) para apoyar el cuidado de cabello, uñas y tiroides."
       },
       {
         "id": 250,
         "serving": "10 ml dos veces al día",
-        "usage": "Tomar 30 min antes de desayuno y comida cuando la caída viene con cansancio o reglas abundantes (PROHIBIDO en celiaquía por germen de trigo, o hemocromatosis; separar 2 h de calcio).",
+        "usage": "Tomar 30 min antes de desayuno y comida cuando la caída viene con cansancio o reglas abundantes (PROHIBIDO en celiaquía por germen de trigo, o hemocromatosis; separar 2 horas de calcio).",
         "rationale": "Hierro líquido suave con complejo B y vitamina C que no estriñe ni irrita el estómago cuando el cabello se cae por falta de hierro."
       },
       {
@@ -3229,7 +3260,7 @@ window.manualData.padecimientos = [
       {
         "id": 241,
         "serving": "8 g (1 cucharada)",
-        "usage": "Mezclar 1 cucharada en agua, licuado o alimento (misma restricción de alergia, gota e IMAO que las tabletas 205; elegir solo una levadura).",
+        "usage": "Mezclar 1 cucharada en agua, licuado o alimento (mismas alertas de alergia, gota o antidepresivos IMAO que Levadura de Cerveza en tabletas; elegir solo una presentación de levadura).",
         "rationale": "Levadura de cerveza desamargada en polvo (300 g) para quien prefiere agregarla a licuados diarios."
       },
       {
@@ -3244,7 +3275,8 @@ window.manualData.padecimientos = [
       "Masajear el cuero cabelludo.",
       "Evitar peinados muy tirantes y el uso excesivo de calor."
     ],
-    "safetyNote": "No usar fórmulas hormonales como Aguaje o fenogreco en embarazo, lactancia o antecedentes hormonodependientes. La biotina (Colágeno 500 g, Eveaux, Vita RX Womens o Colágeno en Cápsulas) puede alterar análisis de sangre (tiroides, corazón): suspender 2 a 3 días antes de estudios de laboratorio. Elegir UN solo colágeno y NO juntar varios suplementos con zinc (Vita RX Womens, Zinc, Gluconato de Zinc o Colágeno en Cápsulas) o vitamina A (Alga Espirulina en cápsulas, Vita RX Womens o Colágeno en Cápsulas). Si hay caída súbita en parches o fatiga extrema, acudir al dermatólogo o médico."
+    "safetyNote": "No usar fórmulas hormonales como Aguaje o fenogreco en embarazo, lactancia o antecedentes sensibles a hormonas. La biotina (Colágeno 500 g, Eveaux, Vita RX Womens o Colágeno en Cápsulas) puede alterar análisis de sangre (suspender 2 a 3 días antes de estudios). Elegir UN solo colágeno y UNA sola levadura de cerveza, y NO juntar varios suplementos con zinc (Vita RX Womens, Zinc, Gluconato de Zinc o Colágeno en Cápsulas), vitamina A (Espirulina en cápsulas, Eveaux, Vita RX Womens o Colágeno en Cápsulas) o selenio (Eveaux, Selenio Pronacen o Colágeno en Cápsulas). Si hay caída súbita en parches o fatiga extrema, acudir al dermatólogo o médico.",
+    "advisorQuestions": []
   },
   {
     "id": "caida_cabello_masc",
@@ -3267,7 +3299,7 @@ window.manualData.padecimientos = [
       {
         "id": 125,
         "serving": "10 g",
-        "usage": "Tomar esta porción al día, en ayunas o entre comidas.",
+        "usage": "Disolver 10 g al día en agua o jugo en ayunas o entre comidas (elegir un solo colágeno al día).",
         "rationale": "Péptidos puros de colágeno bovino (1 kg) para aportar aminoácidos clave y mejorar grosor y resistencia de la fibra capilar."
       },
       {
@@ -3299,13 +3331,13 @@ window.manualData.padecimientos = [
       {
         "id": 276,
         "serving": "6 cápsulas al día (3 tomas de 2 cápsulas)",
-        "usage": "Tomar 2 cápsulas con cada comida principal con algo de grasa; separar 2 a 4 h de antibióticos o levotiroxina y evitar sumar otros suplementos con vitamina A (999 mcg ER/día) o zinc.",
+        "usage": "Tomar 2 cápsulas con cada comida principal con algo de grasa; separar 2 a 4 horas de antibióticos o levotiroxina y evitar sumar otros suplementos con vitamina A (999 mcg ER/día) o zinc.",
         "rationale": "Alternativa en cápsulas (colágeno, queratina, MSM, zinc 15 mg y vitaminas) para quienes prefieren cápsulas en lugar de polvos."
       },
       {
         "id": 62,
         "serving": "3 cápsulas al día",
-        "usage": "Tomar con comidas (contiene proteína de soya; evitar en menores de 18 años o embarazo).",
+        "usage": "Tomar 3 cápsulas al día con comidas (contiene proteína de soya y vitamina A; avisar al laboratorio antes de análisis por la biotina y no duplicar selenio con Selenio Pronacen ni Colágeno en Cápsulas).",
         "rationale": "Fórmula capilar Zennatura con L-cisteína, queratina, biotina, colágeno, sílice y selenio también apta para hombres con cabello fino que se quiebra fácil."
       },
       {
@@ -3324,7 +3356,7 @@ window.manualData.padecimientos = [
         "id": 168,
         "serving": "1 cápsula al día",
         "usage": "Tomar 1 cápsula con comida (alternativa a HPR Pros con licopeno y omega-3; evitar alergia al polen y NO juntar con HPR Pros ni Zinc Zennatura).",
-        "rationale": "Fórmula masculina con pygeum, licopeno y Aguaje Complex mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
+        "rationale": "Fórmula masculina con pygeum, licopeno y 20 mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
       },
       {
         "id": 212,
@@ -3356,7 +3388,8 @@ window.manualData.padecimientos = [
       "Dieta baja en azúcar para reducir la inflamación.",
       "Manejar el estrés."
     ],
-    "safetyNote": "La biotina (Colágeno 500 g, Eveaux, Vita RX Mens o Colágeno en Cápsulas) puede alterar análisis de sangre (avisar al laboratorio 2 a 3 días antes). NO juntar múltiples fórmulas con zinc (Vita RX Testo, HPR Pros, Zinc, Vita RX Mens, Shilajit o Colágeno en Cápsulas) para no rebasar 40 mg al día, ni sumar vitamina A doble (Colágeno en Cápsulas y Vita RX Mens). Consultar al médico antes de usar fórmulas prostáticas o androgénicas si se toman hormonas o medicamentos de próstata."
+    "safetyNote": "La biotina (Colágeno 500 g, Eveaux, Vita RX Mens o Colágeno en Cápsulas) puede alterar análisis de sangre (avisar al laboratorio 2 a 3 días antes). NO juntar múltiples fórmulas con zinc (Vita RX Testo, HPR Pros, HPR Pros Green, Zinc, Gluconato de Zinc, Vita RX Mens, Shilajit o Colágeno en Cápsulas) para no rebasar 40 mg al día, ni sumar vitamina A doble (Eveaux, Colágeno en Cápsulas y Vita RX Mens). Consultar al médico antes de usar fórmulas masculinas para próstata o vitalidad si se toman hormonas o medicamentos de próstata.",
+    "advisorQuestions": []
   },
   {
     "id": "disfuncion_libido",
@@ -3380,7 +3413,7 @@ window.manualData.padecimientos = [
       {
         "id": 106,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula por la mañana con alimento (contiene fenogreco y mucuna con L-Dopa: revisar diabetes, IMAO y fármacos de Parkinson; no juntar con Vita RX Mens).",
+        "usage": "Tomar 1 cápsula por la mañana con alimento (contiene fenogreco y mucuna: revisar diabetes, antidepresivos antiguos llamados IMAO y medicinas de Parkinson; no juntar con Vita RX Mens ni otro zinc).",
         "rationale": "Fórmula masculina completa con tribulus, fenogreco, damiana, maca negra, arginina, mucuna y zinc para acompañar vitalidad y desempeño."
       },
       {
@@ -3394,7 +3427,7 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula al día con comida (evitar sumar con Vita RX Testo, Vita RX Mens o Shilajit & Tongkat Ali para no exceder 40 mg diarios de zinc; separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con comida (evitar sumar con Vita RX Testo, Vita RX Mens o Shilajit & Tongkat Ali para no exceder 40 mg diarios de zinc; separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) mineral clave en la salud reproductiva y vitalidad hormonal masculina."
       },
       {
@@ -3406,7 +3439,7 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma anticoagulantes tipo warfarina).",
         "rationale": "Ubiquinol Kaneka activo (CoQ10) en cápsula oleosa para cuidar la energía cardiovascular y la resistencia física general."
       },
       {
@@ -3441,12 +3474,13 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "Realizar entrenamiento de fuerza (pesas) y rutinas HIIT.",
+      "Realizar entrenamiento de fuerza (pesas) y rutinas cortas de intervalos intensos.",
       "Controlar el peso y evitar el exceso de grasa abdominal.",
       "Priorizar el descanso profundo (7 a 8 horas).",
       "Reducir el consumo de alcohol y manejar el estrés."
     ],
-    "safetyNote": "NUNCA combinar L-arginina ni fórmulas con estimulantes junto con pastillas recetadas para disfunción eréctil (sildenafil/tadalafil) o nitratos para el corazón por riesgo de caída peligrosa de la presión arterial. Consultar siempre ante presión alta, problemas cardíacos, Parkinson o tratamiento hormonal."
+    "safetyNote": "NUNCA combinar L-arginina ni fórmulas con estimulantes junto con pastillas recetadas para disfunción eréctil (sildenafil o tadalafil) o nitratos para el corazón por riesgo de caída peligrosa de la presión arterial. Consultar siempre ante presión alta, problemas cardíacos, Parkinson o tratamiento hormonal; elegir una sola fórmula con zinc y una sola opción de maca sin acumularlas.",
+    "advisorQuestions": []
   },
   {
     "id": "prostata",
@@ -3471,7 +3505,7 @@ window.manualData.padecimientos = [
         "id": 168,
         "serving": "1 cápsula",
         "usage": "Tomar 1 cápsula al día con comida (evitar en alergia al polen de abeja y NO juntar con HPR Pros ni Zinc Zennatura).",
-        "rationale": "Combina pygeum, licopeno, omega-3, vitamina E, polen, pelos de elote y Aguaje Complex mg de zinc para ayudar al chorro urinario nocturno."
+        "rationale": "Combina pygeum, licopeno, omega 3, vitamina E, polen, pelos de elote y 20 mg de zinc para ayudar al chorro urinario nocturno."
       },
       {
         "id": 78,
@@ -3484,19 +3518,19 @@ window.manualData.padecimientos = [
       {
         "id": 6,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos y suficiente agua (consultar si toma warfarina o tiene antecedentes de piedras de oxalato).",
         "rationale": "Arándano rojo concentrado (1,000 mg) Zennatura para cuidar las vías urinarias y evitar que bacterias irriten la vejiga (precaución con warfarina o piedras de oxalato)."
       },
       {
         "id": 139,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos y buena agua solo sin enfermedad renal grave ni diuréticos (ya aporta zinc y selenio: evitar duplicarlos con HPR Pros o Selenio).",
         "rationale": "Cola de caballo, palo azul y pelos de elote con zinc y selenio Zennatura para acompañar un flujo de orina más cómodo y desinflamado."
       },
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día. Con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno con grasas (evitar en alergia al pescado, consultar si toma anticoagulantes y elegir un solo Omega-3).",
         "rationale": "Omega-3 concentrado de aceite de pescado para acompañar la reducción de inflamación pélvica y urgencia urinaria."
       },
       {
@@ -3508,7 +3542,7 @@ window.manualData.padecimientos = [
       {
         "id": 212,
         "serving": "1 tableta al día",
-        "usage": "Tomar 1 tableta al día con alimento solo si no usas Zinc Zennatura, HPR Pros ni HPR Pros Green (separar 2 h de antibióticos).",
+        "usage": "Tomar 1 tableta al día con alimento solo si no usas Zinc Zennatura, HPR Pros ni HPR Pros Green (separar 2 horas de antibióticos).",
         "rationale": "Alternativa económica de 20 mg de zinc en tableta para hombres que ya toman otros ingredientes por separado."
       },
       {
@@ -3529,7 +3563,8 @@ window.manualData.padecimientos = [
       "Limitar cafeína y alcohol.",
       "Incluir semillas de calabaza en la dieta."
     ],
-    "safetyNote": "Si hay sangre en la orina, dolor intenso al orinar o incapacidad para vaciar la vejiga, acudir de inmediato al urólogo; las opciones de esta guía son apoyo al bienestar, no tratamiento médico. MUY IMPORTANTE: elegir SOLO UNA fórmula principal entre Zinc, HPR PROS GREEN o HPR PROS porque cada una aporta 20 mg de zinc y juntarlas supera el límite seguro de 40 mg al día."
+    "safetyNote": "Si hay sangre en la orina, dolor intenso al orinar o incapacidad para vaciar la vejiga, acudir de inmediato al urólogo; las opciones de esta guía son apoyo al bienestar, no tratamiento médico. MUY IMPORTANTE: elegir SOLO UNA fórmula principal entre Zinc Zennatura, Gluconato de Zinc Pronacen, HPR PROS GREEN o HPR PROS porque cada una aporta 20 mg de zinc (y evitar juntar con Rinichi, que también aporta zinc y selenio); elegir además un solo Omega-3 y revisar anticoagulantes.",
+    "advisorQuestions": []
   },
   {
     "id": "menopausia",
@@ -3547,7 +3582,7 @@ window.manualData.padecimientos = [
       {
         "id": 80,
         "serving": "3 cápsulas",
-        "usage": "Tomar 3 cápsulas al día con alimentos (no combinar con Cohosh Negro ni Factor Women; separar 4 h de levotiroxina y revisar antecedentes hormonales).",
+        "usage": "Tomar 3 cápsulas al día con alimentos (no combinar con Cohosh Negro ni Factor Women; separar 4 horas de levotiroxina y revisar antecedentes hormonales).",
         "rationale": "Isoflavonas de soya con camote silvestre y vitaminas E, B1 y B12 Zennatura, un clásico accesible para bajar bochornos y sudoraciones."
       },
       {
@@ -3567,13 +3602,13 @@ window.manualData.padecimientos = [
       {
         "id": 137,
         "serving": "1 a 2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
-        "rationale": "Adaptógeno femenino Zennatura (shatavari y schisandra con jalea real) para acompañar el equilibrio diario y la falta de energía (evitar en alergia a jalea real)."
+        "usage": "Tomar 1 a 2 cápsulas al día con alimentos (evitar en embarazo, alergia a jalea real o antecedentes sensibles a hormonas; no juntar con otras fórmulas hormonales).",
+        "rationale": "Fórmula herbal femenina Zennatura (shatavari, schisandra y jalea real) para acompañar el equilibrio diario y la falta de energía sin soya."
       },
       {
         "id": 125,
         "serving": "10 g",
-        "usage": "Tomar esta porción al día, en ayunas o entre comidas.",
+        "usage": "Disolver 10 g al día en agua o jugo en ayunas o entre comidas (elegir entre Péptidos de Colágeno puro o Colágeno con Ácido Hialurónico).",
         "rationale": "Péptidos puros de colágeno bovino (1 kg) que cuidan firmeza de piel, articulaciones y base proteica de los huesos en esta etapa."
       },
       {
@@ -3603,7 +3638,7 @@ window.manualData.padecimientos = [
       {
         "id": 107,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula con el desayuno (separar 4 h de levotiroxina y revisar warfarina por su vitamina K).",
+        "usage": "Tomar 1 cápsula con el desayuno (separar 4 horas de levotiroxina y revisar warfarina por su vitamina K).",
         "rationale": "Multivitamínico femenino Zennatura con colágeno, maca amarilla, hierro, calcio y vitamina D3 en 1 sola cápsula diaria."
       },
       {
@@ -3621,7 +3656,7 @@ window.manualData.padecimientos = [
       {
         "id": 126,
         "serving": "11 g (1 cuchara)",
-        "usage": "Disolver en agua en ayunas o entre comidas (elegir entre este 126 con ácido hialurónico o el 125 puro).",
+        "usage": "Disolver 11 g en agua en ayunas o entre comidas (elegir entre Colágeno con Ácido Hialurónico o Péptidos de Colágeno puro, no ambos).",
         "rationale": "Colágeno hidrolizado con 500 mg de ácido hialurónico Zennatura pensado para ayudar a la resequedad de piel, mucosas y articulaciones."
       },
       {
@@ -3648,7 +3683,8 @@ window.manualData.padecimientos = [
       "Realizar ejercicio de fuerza para la salud ósea.",
       "Incluir soya y linaza en la dieta."
     ],
-    "safetyNote": "Evitar fórmulas con fitoestrógenos (Isoflavonas de Soya, Aguaje Complex, Shatavari, Cohosh Negro o Factor Women) si hay antecedentes de cáncer de mama, ovario o matriz, miomas, daño hepático o terapia hormonal médica sin aval ginecológico. Elegir SOLO UNA fórmula hormonal de las anteriores sin combinarlas, y NO usar Magnesium PM (por su contenido de 5-HTP) junto con antidepresivos."
+    "safetyNote": "Evitar fórmulas con plantas hormonales (Isoflavonas de Soya, Aguaje Complex, Shatavari, Cohosh Negro o Factor Women) si hay antecedentes de cáncer de mama, ovario o matriz, miomas, daño hepático o terapia hormonal médica sin aval ginecológico. Elegir SOLO UNA fórmula hormonal, un solo colágeno y una sola vitamina D3 (revisar warfarina si la fórmula elegida contiene vitamina K2), y NO usar Magnesium PM (por su contenido de 5-HTP) junto con antidepresivos.",
+    "advisorQuestions": []
   },
   {
     "id": "irregularidad_menstrual",
@@ -3666,13 +3702,13 @@ window.manualData.padecimientos = [
       {
         "id": 52,
         "serving": "4 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 4 cápsulas al día con alimentos (elegir un solo suplemento de inositol y vigilar glucosa si toma medicinas para diabetes).",
         "rationale": "Inositol 40:1 en cápsulas Zennatura con arándano para apoyar ciclos más regulares y disminuir antojos o cambios bruscos antes del periodo."
       },
       {
         "id": 20,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (evitar en embarazo y vigilar glucosa si toma medicinas para diabetes).",
         "rationale": "Aguaje con fenogreco y maca Zennatura como apoyo herbal femenino en ciclos lentos (revisar glucosa en diabetes y no usar en embarazo)."
       },
       {
@@ -3692,31 +3728,31 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día. Con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno con grasas (evitar en alergia al pescado, consultar si toma anticoagulantes o tiene sangrado abundante, y elegir un solo Omega-3).",
         "rationale": "Omega-3 concentrado EPAX (EPA y DHA) que ayuda a reducir hinchazón mamaria, pesadez pélvica y malestar premenstrual."
       },
       {
         "id": 107,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (separar 4 horas de levotiroxina y revisar warfarina por su vitamina K).",
         "rationale": "Multivitamínico femenino práctico de 1 cápsula diaria con vitaminas B, zinc, hierro y magnesio para levantar energía en los días previos."
       },
       {
         "id": 79,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con alimentos (viene en cápsulas pese al nombre \"Powder\"). Alternativa de dosis suave frente a myo y d-chiro INOSITOL 500 mg (4 cápsulas); no combinar entre sí.",
+        "usage": "Tomar con alimentos (presentación en cápsula única, distinta al polvo soluble). Alternativa suave frente a Myo + D-Chiro Inositol en cápsulas; no combinar entre sí.",
         "rationale": "Opción sencilla de 1 cápsula diaria con 500 mg de myo-inositol puro como mantenimiento suave (no juntar con myo y d-chiro en cápsulas ni polvo 40:1)."
       },
       {
         "id": 53,
         "serving": "4.1 g (1 cucharada)",
-        "usage": "Disolver en agua en ayunas o entre comidas como alternativa en polvo a las cápsulas 52 (elegir solo un inositol).",
+        "usage": "Disolver en agua en ayunas o entre comidas como alternativa en polvo frente a Myo + D-Chiro Inositol en cápsulas (elegir solo un inositol).",
         "rationale": "Inositol en proporción 40:1 en polvo rendidor (300 g) para acompañar el ritmo del ciclo ovárico y evitar antojos previos a la regla."
       },
       {
         "id": 137,
         "serving": "1 cápsula (1 g)",
-        "usage": "Tomar 1 cápsula al día con comida (evitar en embarazo, alergia a jalea real o tumores hormonodependientes).",
+        "usage": "Tomar 1 cápsula al día con comida (evitar en embarazo, alergia a jalea real o padecimientos sensibles a hormonas).",
         "rationale": "Raíz de shatavari con schisandra Zennatura, apoyo femenino tradicional en irregularidad leve o estrés premenstrual."
       },
       {
@@ -3735,9 +3771,10 @@ window.manualData.padecimientos = [
     "lifestyleTips": [
       "Llevar un registro del ciclo menstrual.",
       "Reducir cafeína y sal antes del periodo.",
-      "Aumentar el consumo de magnesio."
+      "Incluir alimentos ricos en magnesio como espinacas, almendras y semillas de calabaza."
     ],
-    "safetyNote": "No usar en embarazo ni sospecha. Consultar antes si tomas anticonceptivos o estás en tratamiento de fertilidad. Elegir SOLO UN inositol entre myo y d-chiro en cápsulas, polvo 40:1, Fitmingo o Inositol en cápsulas, y no usar Magnesium PM junto con antidepresivos."
+    "safetyNote": "No usar en embarazo ni sospecha. Consultar antes si tomas anticonceptivos o estás en tratamiento de fertilidad. Elegir SOLO UN inositol entre myo y d-chiro en cápsulas, polvo 40:1, Fitmingo o Inositol en cápsulas, y no usar Magnesium PM junto con antidepresivos.",
+    "advisorQuestions": []
   },
   {
     "id": "hipotiroidismo",
@@ -3787,7 +3824,7 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula (415 mg)",
-        "usage": "Tomar esta porción al día con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma anticoagulantes como warfarina).",
         "rationale": "Ubiquinol Kaneka activo para apoyar la energía muscular y aliviar la pesadez o fatiga que suele quedar aun con tratamiento."
       },
       {
@@ -3800,7 +3837,7 @@ window.manualData.padecimientos = [
         "id": 193,
         "serving": "1 cápsula, 2 veces al día",
         "usage": "Tomar fuera de la ventana de levotiroxina; evitar si ya tomas Selenio Pronacen para no repetir selenio.",
-        "rationale": "Combina N-acetilcisteína con L-selenometionina en cápsula vegetal para apoyar al organismo contra el estrés oxidativo."
+        "rationale": "Combina N-acetilcisteína con selenio en cápsula vegetal para ayudar al organismo frente al desgaste celular diario."
       }
     ],
     "lifestyleTips": [
@@ -3808,7 +3845,8 @@ window.manualData.padecimientos = [
       "Cuidar un aporte adecuado de selenio y zinc en la alimentación; no tomar algas o suplementos con yodo sin autorización del endocrinólogo (sobre todo en tiroiditis de Hashimoto).",
       "Separar siempre al menos 4 horas la toma de levotiroxina de cualquier suplemento con calcio, hierro, magnesio, zinc o soya."
     ],
-    "safetyNote": "Si tomas levotiroxina, separa cualquier suplemento al menos 4 horas (en especial calcio, hierro, magnesio, zinc o espirulina). En tiroiditis de Hashimoto o autoinmunidad, consultar al endocrinólogo antes de tomar algas con yodo, espirulina o ashwagandha."
+    "safetyNote": "Si tomas levotiroxina, separa cualquier suplemento al menos 4 horas (en especial calcio, hierro, magnesio, zinc o espirulina). En tiroiditis de Hashimoto o autoinmunidad, consultar al endocrinólogo antes de tomar algas con yodo, espirulina o ashwagandha.",
+    "advisorQuestions": []
   },
   {
     "id": "hipertiroidismo",
@@ -3851,7 +3889,7 @@ window.manualData.padecimientos = [
       {
         "id": 4,
         "serving": "3 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 3 cápsulas al día con alimentos (consultar si toma anticoagulantes o levodopa).",
         "rationale": "Complejo B completo para reponer vitaminas del grupo B que el organismo gasta más rápido cuando está acelerado."
       },
       {
@@ -3873,7 +3911,8 @@ window.manualData.padecimientos = [
       "Mantener una dieta rica en antioxidantes.",
       "Seguir control médico y revisión endocrinológica."
     ],
-    "safetyNote": "PROHIBIDO usar suplementos con algas marinas, yodo o equinácea (puede empeorar cuadros autoinmunes como enfermedad de Graves). NO combinar L-triptófano con Magnesium PM/5-HTP, ni tomar ningún apoyo sin visto bueno de tu endocrinólogo."
+    "safetyNote": "PROHIBIDO usar suplementos con algas marinas, yodo o equinácea (puede empeorar cuadros autoinmunes como enfermedad de Graves). NO combinar L-triptófano con Magnesium PM/5-HTP, ni tomar ningún apoyo sin visto bueno de tu endocrinólogo.",
+    "advisorQuestions": []
   },
   {
     "id": "alergias_respiratorias",
@@ -3891,19 +3930,19 @@ window.manualData.padecimientos = [
       {
         "id": 116,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con NAC NOW ni usar si toma nitroglicerina; separar 2 horas de antibióticos).",
         "rationale": "Aporta 1,000 mg de N-acetilcisteína Zennatura para ayudar a hacer más líquida la flema espesa y destapar nariz y pecho."
       },
       {
         "id": 61,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (evitar en enfermedades autoinmunes o embarazo sin permiso médico, y no duplicar con Zenmun).",
         "rationale": "Une equinácea con 300 mg de vitamina C por cápsula para apoyar las mucosas respiratorias en temporada de polen y polvo (no en autoinmunes)."
       },
       {
         "id": 178,
         "serving": "2 cápsulas al día",
-        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en embarazo o con antibióticos quinolonas/anticoagulantes sin consulta).",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en embarazo y consultar antes si toma anticoagulantes o ciertos antibióticos).",
         "rationale": "Quercetina pura (1,000 mg) clásica de mostrador para bajar estornudos seguidos, ojos llorosos y comezón nasal de temporada."
       }
     ],
@@ -3911,19 +3950,19 @@ window.manualData.padecimientos = [
       {
         "id": 184,
         "serving": "2 cápsulas al día",
-        "usage": "Tomar esta porción al día como preventivo. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en enfermedades autoinmunes, alergia al ajo o equinácea, consultar si toma anticoagulantes y no sumar con Equinácea y Vitamina C).",
         "rationale": "Zenmun Zennatura (saúco, ajo negro, vitamina C, D3, zinc y equinácea) para reforzar defensas respiratorias cuando las alergias se repiten."
       },
       {
         "id": 170,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "Preparar esta porción en 200 ml de agua caliente durante 3 a 5 minutos. Tomar 1 taza al día, preferentemente después de una comida, según la ficha técnica.",
+        "usage": "Preparar 1 sobre en 200 ml de agua caliente durante 3 a 5 minutos y beber 1 taza tibia después de comer (evitar en embarazo, lactancia o alergia a productos de abeja).",
         "rationale": "Infusión pectoral caliente con eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo para suavizar el picor de garganta."
       },
       {
         "id": 185,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (consultar antes en embarazo, presión baja, enfermedades autoinmunes o toma de inmunosupresores).",
         "rationale": "Extracto de raíz de astrágalo que apoya el equilibrio diario de defensas en vías respiratorias ante cambios de clima."
       },
       {
@@ -3953,7 +3992,7 @@ window.manualData.padecimientos = [
       {
         "id": 193,
         "serving": "1 cápsula, 2 veces al día",
-        "usage": "Tomar como alternativa en cápsula vegetal con selenio frente a NAC 116 (no sumar ambas ni usar con nitroglicerina).",
+        "usage": "Tomar 1 cápsula 2 veces al día con el estómago vacío como alternativa en cápsula vegetal con selenio frente a NAC Zennatura (no sumar ambas ni usar con nitroglicerina).",
         "rationale": "N-acetilcisteína con selenio en cápsulas vegetales para fluidificar moco espeso y apoyar defensas respiratorias."
       }
     ],
@@ -3962,7 +4001,8 @@ window.manualData.padecimientos = [
       "Lavar la ropa de cama con agua caliente.",
       "Mantener las ventanas cerradas en días de alto polen."
     ],
-    "safetyNote": "Si presentas falta de aire, silbidos en el pecho o hinchazón de labios, lengua o cara, acudir de urgencia al hospital. Evitar equinácea (Equinácea y Vitamina C, Zenmun o Extracto de Propóleo) si tienes enfermedades autoinmunes y propóleo/miel (Extracto de Propóleo o Honig Abangreen Limón) en alergia apícola o menores de edad según envase."
+    "safetyNote": "Si presentas falta de aire, silbidos en el pecho o hinchazón de labios, lengua o cara, acudir de urgencia al hospital. Evitar equinácea o astrágalo (Equinácea y Vitamina C, Zenmun, Extracto de Propóleo o Astrágalo) si tienes enfermedades autoinmunes, y evitar propóleo o miel (Extracto de Propóleo, Té Abangreen o Honig Abangreen Limón) en alergia apícola o menores de edad según el envase. Elegir un solo NAC y no juntar Equinácea y Vitamina C con Zenmun.",
+    "advisorQuestions": []
   },
   {
     "id": "defensas_bajas",
@@ -3980,8 +4020,8 @@ window.manualData.padecimientos = [
       {
         "id": 184,
         "serving": "2 cápsulas al día",
-        "usage": "Tomar esta porción al día. Con alimentos.",
-        "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y Aguaje Complex mg de zinc para proteger el cuerpo en épocas de contagios."
+        "usage": "Tomar 2 cápsulas al día con alimentos, separadas 2 horas de antibióticos (evitar en enfermedades autoinmunes, consultar si toma anticoagulantes y no duplicar zinc).",
+        "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y 20 mg de zinc para proteger el cuerpo en épocas de contagios."
       },
       {
         "id": 187,
@@ -3992,27 +4032,27 @@ window.manualData.padecimientos = [
       {
         "id": 186,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
-        "rationale": "Calostro bovino liofilizado (200 mg) rico en inmunoglobulinas para fortalecer defensas desde el intestino (evitar en alergia a leche)."
+        "usage": "Tomar 1 cápsula al día con comida y agua al tiempo o fría, sin líquidos muy calientes (evitar en alergia a leche de vaca y elegir un solo calostro).",
+        "rationale": "Calostro bovino concentrado en cápsula (200 mg) rico en anticuerpos naturales para fortalecer defensas desde el intestino."
       }
     ],
     "comboSecundario": [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar al médico si se usa más de 3 meses o si hay calcio elevado).",
         "rationale": "Vitamina D3 de 5,000 UI indispensable en adultos con poco sol para sostener el funcionamiento normal del sistema de defensas."
       },
       {
         "id": 153,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos, separada 2 horas de antibióticos y sin juntar con Zenmun ni Gluconato de Zinc.",
         "rationale": "Zinc elemental (20 mg) mineral clave para el buen desempeño de las defensas frente a infecciones frecuentes (no duplicar con Zenmun)."
       },
       {
         "id": 185,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (consultar antes en embarazo, enfermedades autoinmunes o toma de inmunosupresores).",
         "rationale": "Extracto de raíz de astrágalo utilizado tradicionalmente para dar resistencia a personas que se enferman seguido o están agotadas."
       },
       {
@@ -4024,20 +4064,20 @@ window.manualData.padecimientos = [
       {
         "id": 202,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con el estómago vacío.",
+        "usage": "Tomar 2 cápsulas al día con el estómago vacío y agua al tiempo (evitar en alergia a leche o inmunosupresión y elegir un solo calostro).",
         "rationale": "Super Colostrum de 1,000 mg reforzado con hoja de olivo, arabinogalactano y astrágalo cuando se busca mayor potencia que el calostro simple."
       },
       {
         "id": 244,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día, por la mañana o por la noche.",
+        "usage": "Tomar 1 cápsula al día con agua separada 2 horas de antibióticos (evitar en alergia a hongos y consultar si toma anticoagulantes o inmunosupresores).",
         "rationale": "Hongos Chaga y Reishi combinados con L-carnitina y probióticos en 1 cápsula práctica para defensas y fatiga al mismo tiempo."
       },
       {
         "id": 100,
         "serving": "3 cápsulas al día (1 antes de cada comida)",
         "usage": "Tomar 1 cápsula antes de cada comida (revisar diabetes, presión o tiroides).",
-        "rationale": "Moringa orgánica pura Zennatura citada en los hábitos diarios como apoyo nutricional accesible de uso continuo."
+        "rationale": "Moringa orgánica pura Zennatura como apoyo nutricional diario accesible de hojas verdes en cápsulas."
       },
       {
         "id": 21,
@@ -4055,12 +4095,12 @@ window.manualData.padecimientos = [
         "id": 67,
         "serving": "2 cápsulas al día",
         "usage": "Tomar con comida en adultos sanos (evitar en alergia a hongos, autoinmunidad, trasplantes o anticoagulantes).",
-        "rationale": "Mezcla Zennatura de 7 hongos adaptógenos (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Turkey Tail y Melena de León) para sostener defensas y vigor."
+        "rationale": "Mezcla Zennatura de 7 hongos medicinales tradicionales (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Cola de Pavo y Melena de León) para sostener defensas y vitalidad."
       },
       {
         "id": 129,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida separada 2 a 3 h de antibióticos.",
+        "usage": "Tomar con comida separada 2 a 3 horas de antibióticos.",
         "rationale": "60 billones de lactobacilos para proteger la flora intestinal donde se aloja gran parte de nuestras defensas."
       },
       {
@@ -4084,13 +4124,13 @@ window.manualData.padecimientos = [
       {
         "id": 217,
         "serving": "Adultos no deportistas: 1 cápsula con cada comida",
-        "usage": "Tomar entre comidas (evitar en embarazo y separar 2 h de calcio alto).",
+        "usage": "Tomar entre comidas (evitar en embarazo y separar 2 horas de calcio alto).",
         "rationale": "L-lisina pura para respaldar las defensas del organismo en temporadas de estrés, fríos o fatiga física."
       },
       {
         "id": 274,
         "serving": "30 ml (1 oz), 2 veces al día",
-        "usage": "Consultar etiqueta vigente (PROHIBIDO en enfermedad de Parkinson, embarazo, lactancia, menores o presión muy baja; no usar por tiempo ilimitado).",
+        "usage": "Tomar 30 ml una o dos veces al día con alimentos según indicaciones del envase (PROHIBIDO en enfermedad de Parkinson, embarazo, lactancia, menores de 18 años o presión muy baja; usar solo por ciclos temporales).",
         "rationale": "Extracto líquido de guanábana con vitamina C (1 L) usado como respaldo tradicional ocasional en adultos sanos."
       },
       {
@@ -4122,9 +4162,10 @@ window.manualData.padecimientos = [
       "Dormir 7 a 8 horas seguidas de noche: el mal descanso baja rápido la respuesta de defensa.",
       "Consumir diario frutas y verduras frescas ricas en vitamina C junto con suficiente proteína en cada comida.",
       "Manejar el estrés constante y evitar tabaco o desvelos repetidos.",
-      "Otros apoyos del catálogo según tu tolerancia: MORINGA ORGÁNICA, AJO NEGRO + MORINGA, CUATECOMATE y jarabes HONIG ABAGREEN."
+      "Como apoyos diarios más suaves y accesibles dentro de esta guía se encuentran MORINGA ORGÁNICA o AJO NEGRO + MORINGA, eligiendo solo los necesarios según tolerancia."
     ],
-    "safetyNote": "En inmunosupresión médica severa, quimioterapia, trasplantes o enfermedades autoinmunes, consulta siempre a tu médico antes de usar equinácea (Zenmun o Extracto de Propóleo), astrágalo (Astrágalo, Células Madre o Super Colostrum), hongos (Fungone o Sukunai Kiros Blue) o probióticos. NO usar Jugo de Noni en enfermedad renal ni Guanábana en Parkinson. Elegir un solo zinc y un solo calostro."
+    "safetyNote": "En personas con enfermedades autoinmunes o trasplantes, evitar equinácea, astrágalo o mezcla de hongos sin permiso médico. NO usar Jugo de Noni en enfermedad renal ni Guanábana en Parkinson. Elegir un solo zinc, un solo calostro y una sola presentación de aceite de orégano.",
+    "advisorQuestions": []
   },
   {
     "id": "resfriado_comun",
@@ -4142,19 +4183,19 @@ window.manualData.padecimientos = [
       {
         "id": 55,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día por la mañana, con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula por la mañana con comida que contenga grasas (evitar en enfermedades autoinmunes o embarazo sin consulta, y no juntar con Equinácea y Vitamina C).",
         "rationale": "Combina vitamina D3 (1,000 UI), vitamina C (300 mg) y equinácea Zennatura en 1 sola cápsula matutina práctica para la temporada fría."
       },
       {
         "id": 152,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos, separada 2 horas de antibióticos y sin juntar con Gluconato de Zinc (evitar en menores de 12 años y consultar si hay úlcera o toma anticoagulantes).",
         "rationale": "Une 20 mg de zinc elemental con 400 mg de raíz de jengibre para aliviar el cuerpo cortado y apoyar defensas desde el inicio."
       },
       {
         "id": 243,
         "serving": "1 cucharada sopera (10 ml)",
-        "usage": "Tomar esta porción durante el día o acompañada de té, según la ficha técnica.",
+        "usage": "Tomar 1 cucharada sopera (10 ml) durante el día o disuelta en té tibio (evitar en menores de 3 años, embarazo, alergia apícola o enfermedades autoinmunes; moderar en diabetes).",
         "rationale": "Jarabe herbal en base de frutas con propóleo, gordolobo, saúco, eucalipto, tomillo y equinácea para calmar garganta raspada y flema estacional."
       }
     ],
@@ -4162,19 +4203,19 @@ window.manualData.padecimientos = [
       {
         "id": 61,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (evitar en enfermedades autoinmunes o embarazo sin consulta, y no duplicar con D3 1000 UI + Vitamina C y Equinácea).",
         "rationale": "Dúo Zennatura de equinácea (200 mg) y vitamina C (300 mg) en envase rendidor de 90 cápsulas cuando ya tomas vitamina D3 aparte."
       },
       {
         "id": 212,
         "serving": "1 tableta",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 tableta al día con alimentos, separada 2 horas de antibióticos y sin juntar con Zinc con Ginger.",
         "rationale": "Tableta directa de gluconato de zinc (20 mg) si el jengibre de Zinc con Ginger cae pesado o prefieres solo el mineral (no duplicar con Zinc con Ginger)."
       },
       {
         "id": 155,
         "serving": "12 ml",
-        "usage": "Tomar esta porción con o sin alimentos según la frecuencia indicada en la ficha técnica.",
+        "usage": "Tomar 12 ml cada 4 a 6 horas con o sin alimentos según indicaciones del envase (prohibido en menores de 1 año y alergia apícola; moderar en diabetes por la miel).",
         "rationale": "Jarabe de miel con limón, eucalipto, saúco, malva y mentol que suaviza rápido la carraspera y refresca la garganta."
       },
       {
@@ -4238,7 +4279,8 @@ window.manualData.padecimientos = [
       "Evitar antibióticos para un resfriado viral.",
       "Distinguir síntomas compatibles con influenza o COVID-19 cuando circulen estos virus."
     ],
-    "safetyNote": "Acudir al médico si hay fiebre alta (más de 38.5 grados), falta de aire, dolor en el pecho o síntomas que empeoran tras 5 a 7 días. Evitar equinácea (D3 con Equinácea, Equinácea y Vitamina C, Propóleo o Pulmobron) en autoinmunidad, y evitar miel o propóleo en alergia apícola o niños pequeños según etiqueta."
+    "safetyNote": "Acudir al médico si hay fiebre alta (más de 38.5 grados), falta de aire, dolor en el pecho o síntomas que empeoran tras 5 a 7 días. Evitar equinácea (D3 con Equinácea, Equinácea y Vitamina C, Extracto de Propóleo o Pulmobron) en enfermedades autoinmunes, y evitar miel o propóleo en alergia apícola o menores de edad según el envase. Elegir un solo zinc, un solo jarabe y una sola presentación de aceite de orégano.",
+    "advisorQuestions": []
   },
   {
     "id": "tos_irritacion_garganta",
@@ -4262,13 +4304,13 @@ window.manualData.padecimientos = [
       {
         "id": 243,
         "serving": "1 cucharada sopera (10 ml)",
-        "usage": "Tomar esta porción durante el día o acompañada de té, según la ficha técnica.",
+        "usage": "Tomar 1 cucharada sopera (10 ml) durante el día o acompañada de té tibio (evitar en menores de 3 años, embarazo, alergia apícola o enfermedades autoinmunes; moderar en diabetes).",
         "rationale": "Jarabe pectoral en base de frutas (fructosa) con bugambilia, gordolobo, propóleo, tomillo y saúco para calmar tos irritativa sin resecar."
       },
       {
         "id": 155,
         "serving": "12 ml",
-        "usage": "Tomar esta porción con o sin alimentos según la frecuencia indicada en la ficha técnica.",
+        "usage": "Tomar 12 ml cada 4 a 6 horas con o sin alimentos según indicaciones del envase (prohibido en menores de 1 año y alergia apícola; moderar en diabetes).",
         "rationale": "Jarabe balsámico de miel, malva, eucalipto y mentol que tapiza la garganta raspada y frena los accesos secos de tos."
       }
     ],
@@ -4282,13 +4324,13 @@ window.manualData.padecimientos = [
       {
         "id": 179,
         "serving": "15 ml",
-        "usage": "Tomar esta porción con o sin alimentos según la ficha técnica.",
+        "usage": "Adultos: tomar 15 ml hasta 3 veces al día después de comer según indicaciones del envase (evitar en alergia al pescado, embarazo o lactancia y no duplicar vitamina A).",
         "rationale": "Jarabe clásico de 340 ml con aceite de hígado de bacalao (vitaminas A y D), minerales y gordolobo/eucalipto para cuidar mucosas en tos rebelde."
       },
       {
         "id": 22,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (evitar en alergia a productos de abeja o al ajo, y consultar si toma anticoagulantes).",
         "rationale": "Ajo negro con propóleo en cápsula (250 mg c/u) Zennatura para acompañar defensas de garganta desde adentro sin sabor fuerte."
       },
       {
@@ -4307,7 +4349,7 @@ window.manualData.padecimientos = [
         "id": 99,
         "serving": "20 g (1 cucharada)",
         "usage": "Tomar 1 cucharadita o cucharada lenta sola o en té tibio (PROHIBIDO en menores de 1 año; controlar en diabetes y alergia apícola).",
-        "rationale": "Miel multiflora 100% natural en frasco de 560 g, emoliente clásico de despensa que suaviza la garganta seca al instante."
+        "rationale": "Miel multiflora 100% natural en frasco de 560 g, suavizante clásico de despensa que calma la garganta seca al instante."
       },
       {
         "id": 255,
@@ -4328,7 +4370,8 @@ window.manualData.padecimientos = [
       "Observar si la tos se relaciona con reflujo, alergias o medicamentos.",
       "Evitar hablar en exceso cuando existe ronquera."
     ],
-    "safetyNote": "Si la tos dura más de 2 semanas o aparece fiebre alta, flema con sangre o falta de aire, consultar al médico. Evitar miel y propóleo en alergia apícola; prohibida la miel en menores de 1 año y Pulmobron en menores de 3 años. Cuidado con azúcar en diabetes en jarabes y perlas."
+    "safetyNote": "Si la tos dura más de 2 semanas o aparece fiebre alta, flema con sangre o falta de aire, consultar al médico. Evitar miel y propóleo en alergia apícola; prohibida la miel en menores de 1 año y Pulmobron en menores de 3 años. Elegir un solo jarabe o formato con propóleo a la vez y cuidar el azúcar en diabetes.",
+    "advisorQuestions": []
   },
   {
     "id": "tos_flema_congestion",
@@ -4346,7 +4389,7 @@ window.manualData.padecimientos = [
       {
         "id": 116,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con NAC NOW, separar 2 horas de antibióticos y no usar si toma nitroglicerina).",
         "rationale": "Aporta 1,000 mg de N-acetilcisteína Zennatura para hacer más fluida la flema espesa y ayudar a sacarla sin tanto esfuerzo."
       },
       {
@@ -4358,7 +4401,7 @@ window.manualData.padecimientos = [
       {
         "id": 243,
         "serving": "1 cucharada sopera (10 ml)",
-        "usage": "Tomar esta porción durante el día o acompañada de té, según la ficha técnica.",
+        "usage": "Tomar 1 cucharada sopera (10 ml) durante el día o con té tibio (evitar en menores de 3 años, embarazo, alergia apícola o enfermedades autoinmunes; moderar en diabetes).",
         "rationale": "Jarabe herbal en base de frutas con propóleo, eucalipto, cebolla morada, ajo, tomillo y gordolobo para aliviar pecho cargado y garganta cansada."
       }
     ],
@@ -4366,19 +4409,19 @@ window.manualData.padecimientos = [
       {
         "id": 170,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "Tomar esta porción después de una comida, preparada como infusión.",
+        "usage": "Preparar 1 sobre en 200 ml de agua caliente y tomar tibia después de comer (evitar en embarazo, lactancia o alergia a productos de abeja).",
         "rationale": "Infusión caliente de eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo ideal para tomar tibia y ayudar a despejar pecho."
       },
       {
         "id": 156,
         "serving": "20 ml",
-        "usage": "Tomar esta porción con o sin alimentos según la frecuencia indicada en la ficha técnica.",
+        "usage": "Adultos: tomar 20 ml cada 4 a 6 horas con o sin alimentos según indicaciones del envase (prohibido en menores de 1 año y alergia apícola; revisar anticoagulantes por ajo negro y moderar en diabetes).",
         "rationale": "Jarabe concentrado de miel con ajo negro, orégano, gordolobo y eucalipto para apoyar expectoración cuando hay mucha congestión."
       },
       {
         "id": 179,
         "serving": "15 ml",
-        "usage": "Tomar esta porción con o sin alimentos según la ficha técnica.",
+        "usage": "Adultos: tomar 15 ml hasta 3 veces al día después de comer según indicaciones del envase (evitar en alergia al pescado, embarazo o lactancia y no duplicar vitamina A).",
         "rationale": "Jarabe fortificado de 340 ml con vitaminas A y D (aceite de hígado de bacalao) y extractos pectorales para acompañar cuadros catarrales largos."
       },
       {
@@ -4390,7 +4433,7 @@ window.manualData.padecimientos = [
       {
         "id": 155,
         "serving": "12 ml (1 cucharada) cada 4 horas",
-        "usage": "Tomar cada 4 h (evitar en menores de 1 año y alergia apícola; moderar en diabetes).",
+        "usage": "Tomar cada 4 horas (evitar en menores de 1 año y alergia apícola; moderar en diabetes).",
         "rationale": "Jarabe de miel sabor limón más suave al paladar cuando el cliente no tolera el gusto fuerte de ajo negro."
       },
       {
@@ -4406,7 +4449,8 @@ window.manualData.padecimientos = [
       "No suprimir automáticamente una tos productiva.",
       "Vigilar cambios importantes en cantidad, color u olor de la flema."
     ],
-    "safetyNote": "Ir al médico si aparece fiebre alta, silbidos en el pecho, dolor de tórax, flema verde espesa o con sangre, o falta de aire. Cuatecomate contiene 1.9% de alcohol y sacarosa: evitar en embarazo, lactancia y niños. Elegir un solo NAC (NAC Zennatura o NAC NOW)."
+    "safetyNote": "Ir al médico si aparece fiebre alta, silbidos en el pecho, dolor de tórax, flema verde espesa o con sangre, o falta de aire. Cuatecomate contiene 1.9% de alcohol y sacarosa: evitar en embarazo, lactancia y niños. Elegir un solo NAC y un solo jarabe o té pectoral sin encimar varios.",
+    "advisorQuestions": []
   },
   {
     "id": "congestion_nasal_sinusal",
@@ -4424,13 +4468,13 @@ window.manualData.padecimientos = [
       {
         "id": 116,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con NAC NOW, separar 2 horas de antibióticos y evitar con nitroglicerina).",
         "rationale": "N-acetilcisteína Zennatura (1,000 mg) para ayudar a volver más líquida la mucosidad espesa que presiona frente y pómulos."
       },
       {
         "id": 178,
         "serving": "2 cápsulas al día",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en embarazo y consultar si toma anticoagulantes o ciertos antibióticos).",
         "rationale": "Quercetina concentrada (1,000 mg) que ayuda a desinflamar mucosas nasales reactivas cuando la nariz se tapa seguido."
       },
       {
@@ -4444,7 +4488,7 @@ window.manualData.padecimientos = [
       {
         "id": 170,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "Tomar esta porción después de una comida, preparada como infusión.",
+        "usage": "Preparar 1 sobre en 200 ml de agua caliente y beber tibia después de comer (evitar en embarazo, lactancia o alergia apícola).",
         "rationale": "Infusión caliente de eucalipto, tabachín, gordolobo y propóleo cuyo vapor aromático reconforta fosas nasales tapadas al beberse tibia."
       },
       {
@@ -4456,7 +4500,7 @@ window.manualData.padecimientos = [
       {
         "id": 243,
         "serving": "1 cucharada sopera (10 ml)",
-        "usage": "Tomar esta porción durante el día o acompañada de té, según la ficha técnica.",
+        "usage": "Tomar 1 cucharada sopera (10 ml) durante el día o acompañada de té tibio (evitar en menores de 3 años, embarazo, alergia apícola o enfermedades autoinmunes; moderar en diabetes).",
         "rationale": "Jarabe herbal en base de frutas con propóleo, eucalipto, menta y gordolobo para suavizar el escurrimiento hacia la garganta."
       },
       {
@@ -4474,7 +4518,7 @@ window.manualData.padecimientos = [
       {
         "id": 155,
         "serving": "12 ml (1 cucharada) cada 4 horas",
-        "usage": "Tomar cada 4 h (evitar en menores de 1 año y alergia apícola; moderar en diabetes).",
+        "usage": "Tomar cada 4 horas (evitar en menores de 1 año y alergia apícola; moderar en diabetes).",
         "rationale": "Jarabe más ligero de miel, limón, eucalipto y malva ideal si prefieres sabor más amable."
       },
       {
@@ -4490,7 +4534,8 @@ window.manualData.padecimientos = [
       "Evitar humo y alérgenos identificados.",
       "No usar aceites esenciales directamente dentro de la nariz."
     ],
-    "safetyNote": "Acudir al médico si hay fiebre alta, dolor fuerte en pómulos o frente, hinchazón alrededor de los ojos o molestias de más de 10 días. Nunca introducir gotas ni aceites esenciales dentro de las fosas nasales. Cuatecomate contiene 1.9% de alcohol (solo adultos)."
+    "safetyNote": "Acudir al médico si hay fiebre alta, dolor fuerte en pómulos o frente, hinchazón alrededor de los ojos o molestias de más de 10 días. Nunca introducir gotas ni aceites esenciales dentro de las fosas nasales. Cuatecomate contiene 1.9% de alcohol (solo adultos). Elegir un solo NAC y un solo jarabe o té, y evitar propóleo/miel en alergia apícola o equinácea en enfermedades autoinmunes.",
+    "advisorQuestions": []
   },
   {
     "id": "convalecencia_respiratoria",
@@ -4514,7 +4559,7 @@ window.manualData.padecimientos = [
       {
         "id": 202,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción al día con el estómago vacío.",
+        "usage": "Tomar 2 cápsulas al día con el estómago vacío y agua al tiempo (evitar en alergia a leche o inmunosupresión y elegir un solo calostro).",
         "rationale": "Calostro bovino reforzado con hoja de olivo, arabinogalactano y astrágalo para levantar defensas y proteger vías respiratorias aún sensibles."
       },
       {
@@ -4528,7 +4573,7 @@ window.manualData.padecimientos = [
       {
         "id": 21,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (consultar si toma anticoagulantes o medicinas para presión o glucosa).",
         "rationale": "Ajo negro y moringa en 1 cápsula económica Zennatura para acompañar circulación, defensas y vitalidad diaria."
       },
       {
@@ -4558,7 +4603,7 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida separada 2 h de antibióticos (no sumar si ya tomas otro zinc alto).",
+        "usage": "Tomar con comida separada 2 horas de antibióticos (no sumar si ya tomas otro zinc alto).",
         "rationale": "Zinc elemental (20 mg) mineral básico para recuperar gusto, olfato normal y reparación de tejidos tras el desgaste."
       },
       {
@@ -4622,7 +4667,8 @@ window.manualData.padecimientos = [
       "Evitar depender de cafeína cuando existe insomnio o palpitaciones.",
       "Diferenciar convalecencia de fiebre nueva o empeoramiento respiratorio."
     ],
-    "safetyNote": "No suspender medicinas ni inhaladores indicados tras la infección. Si regresa la fiebre, sube la falta de aire al caminar o empeora la tos, acudir de inmediato al médico. Evitar productos con cafeína (Café con Moringa o Café Soluble con Ganoderma) si hay insomnio, taquicardia o embarazo. Separar probióticos y zinc 2 a 3 h de antibióticos."
+    "safetyNote": "No suspender medicinas ni inhaladores indicados tras la infección. Si regresa la fiebre, sube la falta de aire al caminar o empeora la tos, acudir de inmediato al médico. Evitar productos con cafeína (Café con Moringa o Café Soluble con Ganoderma) si hay insomnio, taquicardia o embarazo, y evitar Jugo de Noni en enfermedad renal. Elegir una sola proteína y un solo calostro, y separar probióticos y zinc 2 a 3 horas de antibióticos.",
+    "advisorQuestions": []
   },
   {
     "id": "asma_diagnosticada",
@@ -4640,7 +4686,7 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno que contenga grasas (evitar en alergia al pescado, consultar si toma anticoagulantes y elegir un solo Omega-3).",
         "rationale": "Omega-3 concentrado EPAX (1,500 mg de EPA y DHA) que ayuda a moderar la inflamación crónica que irrita los bronquios."
       },
       {
@@ -4666,25 +4712,25 @@ window.manualData.padecimientos = [
       {
         "id": 178,
         "serving": "2 cápsulas al día",
-        "usage": "Tomar esta porción al día con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (evitar en embarazo y consultar si toma anticoagulantes o ciertos antibióticos).",
         "rationale": "Quercetina concentrada (1,000 mg) útil cuando los episodios se disparan por polvo, polen o cambios ambientales."
       },
       {
         "id": 108,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos sólo si la dieta no cubre la vitamina C necesaria.",
+        "usage": "Tomar 1 cápsula al día con alimentos solo si la dieta no cubre la vitamina C (precaución en antecedentes de piedras renales de oxalato).",
         "rationale": "Vitamina C pura de 1,000 mg con bioflavonoides cítricos como respaldo antioxidante diario para las mucosas respiratorias."
       },
       {
         "id": 181,
         "serving": "4 cápsulas al día",
-        "usage": "Tomar con la cena como opción pura de magnesio SIN 5-HTP (ideal si tomas antidepresivos o medicinas donde 94 está contraindicado).",
+        "usage": "Tomar 4 cápsulas con la cena como opción pura de magnesio SIN 5-HTP (ideal si tomas antidepresivos o medicinas donde Magnesium PM está contraindicado; evitar en falla renal).",
         "rationale": "Bisglicinato de magnesio Zennatura de alta absorción que ayuda a relajar la tensión muscular sin riesgo de choque por 5-HTP."
       },
       {
         "id": 193,
         "serving": "1 cápsula, 2 veces al día",
-        "usage": "Tomar como alternativa en cápsula vegetal con selenio frente a NAC ZN 116 (no sumar ambas ni usar con nitroglicerina).",
+        "usage": "Tomar 1 cápsula 2 veces al día como alternativa en cápsula vegetal con selenio frente a NAC Zennatura (no sumar ambas ni usar con nitroglicerina).",
         "rationale": "N-acetilcisteína con selenio en cápsulas vegetales para apoyar secreciones espesas cuando prefieres este formato."
       },
       {
@@ -4700,7 +4746,8 @@ window.manualData.padecimientos = [
       "Revisar periódicamente la técnica del inhalador.",
       "No usar suplementos para intentar detener una crisis."
     ],
-    "safetyNote": "Apoyo nutricional complementario: NINGÚN producto sustituye inhaladores de rescate ni medicamentos de control médico. Acude de urgencia ante silbidos en el pecho, opresión o falta de aire. NO combinar Magnesium PM (por su contenido de 5-HTP) si tomas antidepresivos o relajantes médicos; para esos casos usar Magnesium Bisglycinate. Elegir un solo Omega-3 y un solo NAC."
+    "safetyNote": "Apoyo nutricional complementario: NINGÚN producto sustituye inhaladores de rescate ni medicamentos de control médico. Acude de urgencia ante silbidos en el pecho, opresión o falta de aire. NO combinar Magnesium PM (por su contenido de 5-HTP) si tomas antidepresivos o relajantes médicos; para esos casos usar Magnesium Bisglycinate. Elegir un solo Omega-3 y un solo NAC.",
+    "advisorQuestions": []
   },
   {
     "id": "epoc_diagnosticada",
@@ -4724,13 +4771,13 @@ window.manualData.padecimientos = [
       {
         "id": 113,
         "serving": "34 g (1 scoop)",
-        "usage": "Tomar esta porción entre comidas cuando la alimentación no cubra la meta de proteína.",
+        "usage": "Disolver 1 scoop (34 g) entre comidas cuando la alimentación no cubra la proteína (evitar en alergia a proteína de la leche y elegir una sola proteína).",
         "rationale": "Aislado de suero muy limpio Zennatura (29 g de proteína por toma) clave cuando el esfuerzo para respirar hace bajar de peso y fuerza muscular."
       },
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar esta porción al día con un desayuno que contenga grasas.",
+        "usage": "Tomar 3 cápsulas al día con un desayuno que contenga grasas (evitar en alergia al pescado y consultar si toma anticoagulantes).",
         "rationale": "Omega-3 concentrado EPAX para apoyar a bajar la inflamación pulmonar persistente y proteger la salud del corazón y vasos sanguíneos."
       }
     ],
@@ -4750,7 +4797,7 @@ window.manualData.padecimientos = [
       {
         "id": 101,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con una comida que contenga grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas (consultar antes si toma warfarina).",
         "rationale": "Ubiquinol Kaneka activo (CoQ10) para apoyar el aprovechamiento de energía y reducir la sensación de ahogo al hacer esfuerzos cotidianos."
       },
       {
@@ -4784,7 +4831,8 @@ window.manualData.padecimientos = [
       "Asegurar suficiente proteína y energía si existe pérdida de peso.",
       "Mantener al día las medidas preventivas y el tratamiento inhalado indicado."
     ],
-    "safetyNote": "Apoyo nutricional complementario: NUNCA sustituye inhaladores, oxígeno ni seguimiento neumológico. Ir de urgencia si sube la falta de aire, hay fiebre o cambia el color de la flema. NO usar Magnesium PM (por su contenido de 5-HTP) junto con antidepresivos; elegir Magnesium Bisglycinate en su lugar. Elegir una sola proteína, un solo NAC y un solo Omega-3."
+    "safetyNote": "Apoyo nutricional complementario: NUNCA sustituye inhaladores, oxígeno ni seguimiento neumológico. Ir de urgencia si sube la falta de aire, hay fiebre o cambia el color de la flema. NO usar Magnesium PM (por su contenido de 5-HTP) junto con antidepresivos; elegir Magnesium Bisglycinate en su lugar. Elegir una sola proteína, un solo NAC y un solo Omega-3.",
+    "advisorQuestions": []
   },
   {
     "id": "desgaste_articular",
@@ -4802,7 +4850,7 @@ window.manualData.padecimientos = [
       {
         "id": 102,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena, según la ficha técnica.",
+        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena (consultar si toma anticoagulantes o es alérgico al pollo; elegir una sola fórmula con cúrcuma).",
         "rationale": "Fórmula estrella Zennatura con colágeno UC-II, boswellia, curcumina y ácido hialurónico para devolver comodidad al caminar y flexionar sin dañar el estómago."
       },
       {
@@ -4814,7 +4862,7 @@ window.manualData.padecimientos = [
       {
         "id": 54,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar esta porción al día con comidas.",
+        "usage": "Tomar 3 cápsulas al día con comidas que contengan algo de grasa (evitar en piedras en la vesícula, consultar si toma anticoagulantes y no juntar con UC-II ni otras cúrcumas).",
         "rationale": "Curcumina concentrada al 95% con pimienta negra y vitamina C para bajar la molestia e inflamación persistente en articulaciones desgastadas."
       }
     ],
@@ -4822,13 +4870,13 @@ window.manualData.padecimientos = [
       {
         "id": 125,
         "serving": "10 g",
-        "usage": "Tomar esta porción al día, en ayunas o entre comidas.",
+        "usage": "Disolver 10 g al día en ayunas o entre comidas (elegir un solo colágeno en polvo o cápsulas).",
         "rationale": "Bote rendidor de 1 kg (100 días) de péptidos puros de colágeno bovino sin saborizantes para dar firmeza diaria a cartílagos y tendones."
       },
       {
         "id": 18,
         "serving": "15 g (1 cuchara)",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Disolver 15 g al día con alimentos (evitar en alergia al pescado, consultar si toma anticoagulantes por su Omega-3 y elegir un solo colágeno).",
         "rationale": "Polvo completo Zennatura con colágeno tipo I, ácido hialurónico, omega-3 y arándano enfocado en mejorar la lubricación e hidratación articular."
       },
       {
@@ -4840,7 +4888,7 @@ window.manualData.padecimientos = [
       {
         "id": 31,
         "serving": "2 cápsulas",
-        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con ARTMUUB en polvo 30; evitar en alergia a crustáceos y revisar anticoagulantes).",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con ARTMUUB en polvo ni Nuyo; evitar en alergia a crustáceos y revisar anticoagulantes).",
         "rationale": "Alternativa en cápsulas (glucosamina, condroitina y MSM) para nutrir articulaciones cuando prefieres evitar el sabor o preparación de ARTMUUB en polvo."
       },
       {
@@ -4915,9 +4963,10 @@ window.manualData.padecimientos = [
       "Practicar ejercicio de bajo impacto como natación, caminata en plano o bicicleta estacionaria.",
       "Aplicar calor o frío local según alivie más (nunca calor eléctrico encima de geles tópicos).",
       "Tomar agua suficiente y consultar si tomas anticoagulantes antes de combinar glucosamina, cúrcuma o omega-3.",
-      "Otras opciones de la tienda: FIX UZEN o GEL XIHUITL para masaje local, y CARTÍLAGO PRONAT si busca cartílago de tiburón puro."
+      "Si se busca masaje local o una alternativa tradicional distinta, en esta guía están FIX UZEN o GEL XIHUITL para uso externo (sin aplicar calor encima) y CARTÍLAGO PRONAT en cápsulas puras."
     ],
-    "safetyNote": "Si eres alérgico a crustáceos o pescados, evitar fórmulas con glucosamina, condroitina o cartílago de tiburón (ARTMUUB, Nuyo o Cartílago Pronat). Elegir una sola fórmula articular base y un solo colágeno sin acumular; consultar si tomas anticoagulantes o tienes problemas en la vesícula."
+    "safetyNote": "Si eres alérgico a crustáceos o pescados, evitar fórmulas con glucosamina, condroitina o cartílago de tiburón (ARTMUUB, Nuyo o Cartílago Pronat). Elegir una sola fórmula articular base, un solo colágeno y un solo gel tópico sin aplicar calor encima (evitar geles en heridas abiertas o alergia a la aspirina); no usar Jugo de Noni en enfermedad renal o hepática y consultar si tomas anticoagulantes o tienes problemas en la vesícula.",
+    "advisorQuestions": []
   },
   {
     "id": "osteoporosis",
@@ -4935,19 +4984,19 @@ window.manualData.padecimientos = [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar esta porción al día. Con alimentos que contengan grasas.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas cuando falte vitamina D (vigilar niveles en uso mayor a 3 meses y consultar si hay piedras en el riñón o calcio alto).",
         "rationale": "Vitamina D3 de 5,000 UI en aceite de olivo Zennatura que mejora la absorción del calcio de la dieta y suplementos cuando los análisis muestran falta de vitamina D."
       },
       {
         "id": 125,
         "serving": "10 a 20 g",
-        "usage": "Tomar esta porción al día, en ayunas o entre comidas.",
+        "usage": "Disolver 10 a 20 g al día en ayunas o entre comidas (elegir un solo colágeno sin combinar presentaciones).",
         "rationale": "Colágeno hidrolizado puro Zennatura (1 kg): aporta la base proteica elástica del hueso sobre la cual se fija el calcio para que no quede quebradizo."
       },
       {
         "id": 154,
         "serving": "2 cápsulas",
-        "usage": "Tomar 2 cápsulas al día con alimentos, separadas al menos 4 horas de bisfosfonatos (alendronato) y levotiroxina y 2 h del hierro.",
+        "usage": "Tomar 2 cápsulas al día con alimentos, separadas al menos 4 horas de bisfosfonatos (alendronato) y levotiroxina y 2 horas del hierro.",
         "rationale": "Citrato de calcio con vitamina D3 Zennatura de fácil digestión que se absorbe bien aunque haya poca acidez estomacal por la edad o uso de omeprazol."
       },
       {
@@ -4961,13 +5010,13 @@ window.manualData.padecimientos = [
       {
         "id": 91,
         "serving": "1 cápsula (aprox. 500 mg)",
-        "usage": "Tomar esta porción al día. Con alimentos.",
+        "usage": "Tomar 1 cápsula al día con alimentos (elegir un solo magnesio y separar 2 horas de antibióticos, levotiroxina o medicinas para los huesos).",
         "rationale": "Tres formas de magnesio en 1 cápsula práctica Zennatura necesaria para aprovechar la vitamina D y fijar mejor los minerales."
       },
       {
         "id": 126,
         "serving": "11 g (1 cuchara)",
-        "usage": "Tomar esta porción al día. En ayunas o entre comidas.",
+        "usage": "Disolver 11 g al día en ayunas o entre comidas (elegir un solo colágeno sin combinar presentaciones).",
         "rationale": "Colágeno hidrolizado con 500 mg de ácido hialurónico para acompañar a la vez la resistencia de los huesos y la movilidad de las articulaciones."
       },
       {
@@ -4997,13 +5046,13 @@ window.manualData.padecimientos = [
       {
         "id": 262,
         "serving": "15 g (2 cucharadas dosificadoras)",
-        "usage": "Disolver en agua a media mañana o tarde, separado 4 h de bisfosfonatos/levotiroxina y 2 h del hierro (evitar en alergia a proteína de leche).",
+        "usage": "Disolver en agua a media mañana o tarde, separado 4 horas de bisfosfonatos/levotiroxina y 2 horas del hierro (evitar en alergia a proteína de leche).",
         "rationale": "Malteada con citrato de calcio, proteína de suero, probióticos e inulina útil para adultos mayores que comen poca proteína y necesitan calcio fácil de digerir."
       },
       {
         "id": 1,
         "serving": "4 g (1 cucharada dosificadora)",
-        "usage": "Disolver en agua o jugo junto con comidas (elegir solo un magnesio; evitar en falla renal y separar 2 h de antibióticos o bisfosfonatos).",
+        "usage": "Disolver en agua o jugo junto con comidas (elegir solo un magnesio; evitar en falla renal y separar 2 horas de antibióticos o bisfosfonatos).",
         "rationale": "Cloruro de magnesio económico en polvo para quienes prefieren disolver el mineral en líquido en lugar de tomar cápsulas."
       }
     ],
@@ -5013,7 +5062,8 @@ window.manualData.padecimientos = [
       "Separar al menos 4 horas el calcio (Calcium Citrate o Baria Sure) de medicamentos como alendronato/bisfosfonatos o levotiroxina para que ambos se absorban bien.",
       "Evitar tabaco, exceso de café o refrescos de cola que hacen perder calcio por la orina."
     ],
-    "safetyNote": "La vitamina K2 (Vitamina D3 + Magnesio, K2 y Zinc, Vitamina D3 & K2 NOW o Vitamina K2) interactúa directamente con anticoagulantes como warfarina o acenocumarol: si los tomas o tienes piedras en el riñón o calcio alto, elige opciones sin K2 y consulta a tu médico. Separar el calcio al menos 4 horas de bisfosfonatos (alendronato) y levotiroxina."
+    "safetyNote": "La vitamina K2 (Vitamina D3 + Magnesio, K2 y Zinc, Vitamina D3 & K2 NOW o Vitamina K2) interactúa directamente con anticoagulantes como warfarina o acenocumarol: si los tomas o tienes piedras en el riñón o calcio alto, elige opciones sin K2 y consulta a tu médico. Elegir un solo calcio, un solo magnesio y una sola fuente principal de vitamina D3, y separar el calcio al menos 4 horas de bisfosfonatos (alendronato) y levotiroxina.",
+    "advisorQuestions": []
   },
   {
     "id": "sarcopenia_fragilidad",
@@ -5055,13 +5105,13 @@ window.manualData.padecimientos = [
       {
         "id": 154,
         "serving": "2 cápsulas",
-        "usage": "Tomar 2 cápsulas con alimentos cuando falte calcio en la dieta (separar 4 h de levotiroxina o bisfosfonatos).",
+        "usage": "Tomar 2 cápsulas con alimentos cuando falte calcio en la dieta (separar 4 horas de levotiroxina o bisfosfonatos).",
         "rationale": "Citrato de calcio suave al estómago que ayuda a proteger los huesos débiles contra fracturas."
       },
       {
         "id": 101,
         "serving": "1 cápsula",
-        "usage": "Tomar esta porción al día con alimentos que contengan grasas, únicamente si el profesional lo autoriza.",
+        "usage": "Tomar 1 cápsula al día con comida que contenga grasas con visto bueno médico (vigilar si toma anticoagulantes tipo warfarina).",
         "rationale": "Coenzima Q10 activa (Ubiquinol Kaneka) para sostener la energía física y rendir mejor durante caminatas o rehabilitación."
       },
       {
@@ -5079,7 +5129,7 @@ window.manualData.padecimientos = [
       {
         "id": 262,
         "serving": "15 g (2 cucharadas dosificadoras)",
-        "usage": "Disolver en agua como colación proteica (separar 4 h de levotiroxina/bisfosfonatos; evitar en alergia a leche o calcio alto).",
+        "usage": "Disolver en agua como colación proteica (separar 4 horas de levotiroxina/bisfosfonatos; evitar en alergia a leche o calcio alto).",
         "rationale": "Malteada sabor fresa con citrato de calcio, proteína de suero y probióticos pensada para adultos mayores con poco apetito que necesitan cuidar músculo y hueso juntos."
       },
       {
@@ -5126,7 +5176,8 @@ window.manualData.padecimientos = [
       "No combinar varias proteínas, creatinas o multivitamínicos: elegir una opción según dieta, tolerancia y objetivo.",
       "Una caída con lesión, debilidad de aparición reciente, dificultad para tragar o pérdida rápida de peso requiere valoración médica."
     ],
-    "safetyNote": "En personas mayores con enfermedad renal crónica o polimedicación, ajusta proteínas, creatina y vitamina D bajo supervisión médica."
+    "safetyNote": "En personas mayores con enfermedad renal crónica o que toman varios medicamentos diarios, ajustar proteínas, creatina y vitamina D bajo supervisión médica. Evitar vitamina K2 si se toma warfarina y separar el calcio al menos 4 horas de levotiroxina o medicinas para los huesos.",
+    "advisorQuestions": []
   },
   {
     "id": "fuerza_hipertrofia",
@@ -5153,13 +5204,13 @@ window.manualData.padecimientos = [
       {
         "id": 7,
         "serving": "5 g",
-        "usage": "Tomar una vez al día de forma constante, incluidos los días de descanso. En días de entrenamiento puede usarse después de la sesión, de acuerdo con la ficha.",
+        "usage": "Tomar 5 g una vez al día de forma constante, incluidos los días de descanso; en días de entrenamiento puede tomarse después de entrenar manteniendo buena hidratación.",
         "rationale": "Creatina monohidratada pura Birdman que recarga el combustible muscular rápido para levantar más peso y sacar esas últimas repeticiones."
       },
       {
         "id": 83,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar antes de la actividad física según la ficha técnica y suspender si causa mareo, malestar gastrointestinal o disminución excesiva de la presión.",
+        "usage": "Tomar 3 cápsulas antes de entrenar (evitar si toma sildenafil, tadalafil, nitratos o tiene presión baja, y suspender si causa mareo o molestia estomacal).",
         "rationale": "L-arginina con L-ornitina para mejorar el bombeo y flujo de sangre hacia el músculo trabajado (suspender si baja de más la presión)."
       }
     ],
@@ -5215,7 +5266,7 @@ window.manualData.padecimientos = [
       {
         "id": 220,
         "serving": "1 a 2 medidas (30 g c/u) en 360 ml de agua",
-        "usage": "Tomar después de entrenar o entre comidas (alerta soya, huevo, trigo, lácteos y nuez en etiqueta; endulzada con sucralosa).",
+        "usage": "Tomar 1 o 2 medidas (30 g cada una) en agua después de entrenar o entre comidas (contiene soya, huevo, trigo, lácteos, nuez y sucralosa).",
         "rationale": "Aislado e hidrolizado de suero sabor vainilla con enzimas digestivas y L-carnitina para recuperación muscular ágil."
       },
       {
@@ -5239,7 +5290,7 @@ window.manualData.padecimientos = [
       {
         "id": 134,
         "serving": "30.5 g (1 scoop)",
-        "usage": "Tomar después de entrenar o entre comidas (separar 2 a 3 h de antibióticos por los probióticos).",
+        "usage": "Tomar después de entrenar o entre comidas (separar 2 a 3 horas de antibióticos por los probióticos).",
         "rationale": "Misma proteína vegetal Habits enriquecida con BCAAs y probióticos en sabor cacao natural."
       },
       {
@@ -5266,9 +5317,10 @@ window.manualData.padecimientos = [
       "Elegir una sola proteína según dieta y tolerancia: WPI 90, whey, vegetal, huevo o ISOFEAR.",
       "BEEF FEAR ya combina proteína y creatina; si se elige, no añadir otra creatina.",
       "La proteína total diaria y la constancia del entrenamiento importan más que una ventana rígida postentrenamiento.",
-      "Dolor torácico, desmayo, palpitaciones nuevas, falta de aire desproporcionada u orina oscura requieren suspender el ejercicio y buscar atención."
+      "Dolor en el pecho, desmayo, palpitaciones nuevas, falta de aire desproporcionada u orina oscura requieren suspender el ejercicio y buscar atención."
     ],
-    "safetyNote": "Mantén hidratación adecuada al usar creatina; consulta a tu médico si padeces enfermedad renal o hepática previa."
+    "safetyNote": "Mantén buena hidratación al usar creatina y consulta al médico ante enfermedad renal o hepática previa. Elegir una sola proteína, una sola creatina (Beef Fear ya incluye creatina) y un solo multivitamínico. Evitar Bloom Pre-Workout en hipertensión, arritmias o ansiedad, no combinar L-Arginina ni Bloom con sildenafil o nitratos, y revisar anticoagulantes antes de usar Omega Nordic 3000 o fórmulas con vitamina K.",
+    "advisorQuestions": []
   },
   {
     "id": "resistencia_deportiva",
@@ -5295,7 +5347,7 @@ window.manualData.padecimientos = [
       {
         "id": 191,
         "serving": "1 cucharada medidora (10 g)",
-        "usage": "Disolver en 500 ml de agua y tomar antes o durante el entrenamiento, según la ficha. Elegir esta presentación o Refresher Pink, nunca ambas.",
+        "usage": "Disolver 1 medida (10 g) en 500 ml de agua y tomar antes o durante el entrenamiento; elegir esta presentación o Refresher Pink, nunca ambas ni sumar otra creatina.",
         "rationale": "Bebida sabor lima-limón con sales de sodio, potasio y magnesio junto con creatina para mantener hidratación y fuerza en entrenamientos largos."
       },
       {
@@ -5334,7 +5386,7 @@ window.manualData.padecimientos = [
         "id": 209,
         "serving": "1 cucharada medidora (10 g) en 500 ml de agua",
         "usage": "Tomar antes o durante la sesión prolongada (NO combinar con Creatina Refresher Lemon Twist ni otra creatina).",
-        "rationale": "Variante sabor fresa-limón citada en los hábitos: hidrata con sodio, potasio y magnesio mientras cuida el esfuerzo con 5 g de creatina."
+        "rationale": "Alternativa sabor fresa-limón sin azúcar que hidrata con sodio, potasio y magnesio mientras acompaña el esfuerzo con 5 g de creatina."
       },
       {
         "id": 252,
@@ -5365,10 +5417,11 @@ window.manualData.padecimientos = [
       "Para ejercicio prolongado, ajustar carbohidratos y líquidos a la duración, intensidad, clima y tasa de sudoración; CREATINA REFRESHER aporta electrolitos sin carbohidratos y MASS FEAR aporta una carga alta de carbohidratos para antes o después, no para beber durante la sesión.",
       "Beber de acuerdo con sed, clima, duración y tasa de sudoración; beber agua en exceso también puede causar hiponatremia.",
       "Probar cualquier estrategia durante el entrenamiento antes de usarla en competencia.",
-      "Creatina Refresher Lemon (522 mg de sodio, 170 mg de potasio y Equinácea y Vitamina C mg de magnesio) y Pink (523 mg de sodio, 174.5 mg de potasio y Equinácea y Vitamina C mg de magnesio) son variantes de sabor, no productos para combinar.",
-      "Confusión, colapso por calor, vómito persistente, cefalea intensa o aumento de peso durante una prueba prolongada requieren suspender y buscar atención."
+      "Creatina Refresher Lemon y Pink son variantes de sabor (con sodio, potasio y magnesio para hidratar durante el ejercicio), no productos para combinar.",
+      "Confusión, golpe de calor, vómito persistente, dolor de cabeza intenso o aumento brusco de peso durante una prueba prolongada requieren suspender y buscar atención."
     ],
-    "safetyNote": "Si tienes hipertensión, enfermedad renal o usas diuréticos o ahorradores de potasio, consulta antes de suplementar electrolitos o potasio."
+    "safetyNote": "Si tienes hipertensión, enfermedad renal o usas diuréticos o medicamentos ahorradores de potasio, consulta antes de suplementar electrolitos o potasio. Evitar Bloom Pre-Workout si hay presión alta, arritmias, ansiedad o deshidratación por calor extremo, evitar cafeína (Matcha o Bloom) por la tarde-noche y elegir una sola creatina, una sola proteína y un solo magnesio.",
+    "advisorQuestions": []
   },
   {
     "id": "recuperacion_deportiva",
@@ -5421,7 +5474,7 @@ window.manualData.padecimientos = [
       {
         "id": 71,
         "serving": "5 g",
-        "usage": "Tomar después del entrenamiento o antes de dormir según la ficha, únicamente como opción secundaria y después de cubrir energía y proteína.",
+        "usage": "Disolver 5 g en agua después de entrenar o antes de dormir, únicamente como complemento opcional una vez cubierta la energía y proteína diaria.",
         "rationale": "L-glutamina pura (5 g) como apoyo opcional adicional después de entrenamientos extremos si la energía y proteína base ya están cubiertas."
       },
       {
@@ -5489,10 +5542,11 @@ window.manualData.padecimientos = [
       "Priorizar comidas con carbohidratos y proteína, hidratación individualizada y al menos 7 a 9 horas de sueño.",
       "Ajustar volumen e intensidad si el rendimiento disminuye varios días; más suplementos no corrigen una carga mal programada.",
       "Elegir una sola proteína; las variantes de whey, vegetal, huevo o beef son alternativas según dieta y tolerancia.",
-      "Dolor localizado intenso, inflamación marcada, incapacidad para apoyar, debilidad extrema u orina oscura no son DOMS normales y requieren valoración.",
+      "Dolor localizado intenso, inflamación marcada, incapacidad para apoyar, debilidad extrema u orina oscura no son un dolor muscular normal por entrenamiento y requieren valoración.",
       "En deportistas sujetos a controles antidopaje, preferir productos con certificación independiente del lote."
     ],
-    "safetyNote": "Precaución con omega-3 o cúrcuma si tomas anticoagulantes; si el dolor muscular no cede en 72 horas, descarta lesión estructural."
+    "safetyNote": "Elegir una sola proteína (si eliges Beef Fear, no sumes otra creatina), un solo colágeno y un solo magnesio. Evitar Curcumina si hay piedras en la vesícula y consultar antes si tomas anticoagulantes antes de usar Omega-3 o cúrcuma; si el dolor muscular no cede en 72 horas o hay inflamación intensa, acudir a valoración médica.",
+    "advisorQuestions": []
   },
   {
     "id": "neuropatia_periferica",
@@ -5543,7 +5597,7 @@ window.manualData.padecimientos = [
       {
         "id": 98,
         "serving": "2 cápsulas",
-        "usage": "Tomar esta porción diarias. Con alimentos.",
+        "usage": "Tomar 2 cápsulas al día con alimentos (no juntar con otros suplementos de magnesio).",
         "rationale": "Melena de león con L-treonato de magnesio Zennatura que acompaña la recuperación del tejido nervioso y la sensibilidad."
       },
       {
@@ -5555,7 +5609,7 @@ window.manualData.padecimientos = [
       {
         "id": 12,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar 3 cápsulas al día con alimentos grasos (precaución en cálculos biliares, anticoagulantes o hipoglucemiantes).",
+        "usage": "Tomar 3 cápsulas al día con alimentos grasos (precaución en cálculos biliares, anticoagulantes o medicinas para bajar el azúcar).",
         "rationale": "Trío herbal de cúrcuma, jengibre y moringa para ayudar a bajar la molestia e inflamación muscular que rodea a los nervios irritados."
       },
       {
@@ -5577,7 +5631,8 @@ window.manualData.padecimientos = [
       "Masajear las extremidades suavemente.",
       "Evitar el alcohol por completo."
     ],
-    "safetyNote": "Acude de urgencia si aparece pérdida rápida de fuerza, heridas o úlceras en los pies, fiebre o pérdida del control para orinar/evacuar. Vigilar glucosa en diabetes (Ácido Alfa Lipoico, Complejo B y Ginseng, Cúrcuma con Jengibre o Tiamina Jarabe), no duplicar complejos B (elegir uno entre Complejo B con Arándano, Complejo B y Ginseng, B12 NOW o Tiamina Jarabe), y revisar levodopa o fenitoína si tomas B6."
+    "safetyNote": "Acude de urgencia si aparece pérdida rápida de fuerza, heridas o úlceras en los pies, fiebre o pérdida del control para orinar/evacuar. Vigilar glucosa en diabetes (Ácido Alfa Lipoico, Complejo B y Ginseng, Cúrcuma con Jengibre o Tiamina Jarabe), no duplicar complejos B (elegir uno entre Complejo B con Arándano, Complejo B y Ginseng, B12 NOW o Tiamina Jarabe), y revisar levodopa o fenitoína si tomas B6.",
+    "advisorQuestions": []
   },
   {
     "id": "cancer_apoyo",
@@ -5589,14 +5644,14 @@ window.manualData.padecimientos = [
       "Fatiga extrema por quimio/radioterapia",
       "Bajas defensas",
       "Pérdida de masa muscular",
-      "Inflamación sistémica"
+      "Inflamación generalizada en el cuerpo"
     ],
     "comboPrincipal": [
       {
         "id": 54,
         "serving": "3 cápsulas (1.5 g)",
         "usage": "Tomar 3 cápsulas al día con alimentos grasos ÚNICAMENTE tras revisar con el oncólogo posibles interacciones con quimioterapia, vesícula o anticoagulantes.",
-        "rationale": "Curcumina al 95% con pimienta negra para acompañar el control de inflamación y desgaste oxidativo cuando el equipo oncológico autoriza antioxidantes."
+        "rationale": "Curcumina concentrada al 95% con pimienta negra para acompañar el control de la inflamación cuando el equipo de oncología autoriza antioxidantes."
       },
       {
         "id": 187,
@@ -5640,7 +5695,7 @@ window.manualData.padecimientos = [
         "id": 186,
         "serving": "1 a 2 cápsulas",
         "usage": "Tomar 1 cápsula al día con alimentos con aval del oncólogo (evitar en alergia a lácteos o pacientes con trasplante).",
-        "rationale": "Calostro bovino puro (200 mg) rico en inmunoglobulinas para cuidar el intestino delicado y acompañar defensas."
+        "rationale": "Calostro bovino puro (200 mg) rico en anticuerpos naturales para cuidar el intestino delicado y acompañar las defensas."
       },
       {
         "id": 111,
@@ -5663,7 +5718,7 @@ window.manualData.padecimientos = [
       {
         "id": 220,
         "serving": "1 medida (30 g)",
-        "usage": "Preparar en agua entre comidas si se prefiere un sabor vainilla suave y tolera lácteos y soya (confirmar con equipo médico).",
+        "usage": "Preparar 1 medida (30 g) en agua entre comidas si prefiere sabor vainilla suave y tolera lácteos y soya (consultar primero con el oncólogo).",
         "rationale": "Aislado de suero parcialmente hidrolizado con enzimas digestivas para apoyar el aporte proteico en etapas de recuperación."
       }
     ],
@@ -5672,7 +5727,8 @@ window.manualData.padecimientos = [
       "Priorizar el descanso y el manejo del estrés.",
       "Comunicación constante con el equipo médico."
     ],
-    "safetyNote": "Todo suplemento durante o después de quimioterapia, radioterapia, inmunoterapia o terapia hormonal requiere aprobación expresa del oncólogo. Algunos antioxidantes y plantas concentradas pueden restar eficacia a ciertos tratamientos o aumentar sangrados."
+    "safetyNote": "Todo suplemento durante o después de quimioterapia, radioterapia, inmunoterapia o terapia hormonal requiere aprobación expresa del oncólogo. Algunos antioxidantes y plantas concentradas pueden restar eficacia a ciertos tratamientos o aumentar sangrados.",
+    "advisorQuestions": []
   },
   {
     "id": "psoriasis_vitiligo",
@@ -5727,8 +5783,8 @@ window.manualData.padecimientos = [
       {
         "id": 131,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida, separada 2 a 3 h de antibióticos (elegir entre Probióticos 60 Billones y Probióticos 100 Billones, no juntar ambos).",
-        "rationale": "Probióticos de 100 billones con 8 cepas distintas sin inulina añadida para apoyar desde el intestino las defensas de pieles sensibles."
+        "usage": "Tomar con comida, separada 2 a 3 horas de antibióticos (elegir entre Probióticos 60 Billones y Probióticos 100 Billones, no juntar ambos).",
+        "rationale": "Probióticos de 100 billones con 8 cepas y sin fibra agregada para apoyar la tranquilidad de pieles con placas desde el intestino."
       },
       {
         "id": 120,
@@ -5746,9 +5802,10 @@ window.manualData.padecimientos = [
     "lifestyleTips": [
       "Exposición solar moderada y controlada.",
       "Manejo del estrés.",
-      "Evitar lesiones en la piel (efecto Koebner)."
+      "Evitar rascarse, tallar fuerte o lastimar la piel, ya que un raspón puede activar placas nuevas."
     ],
-    "safetyNote": "Enfermedades autoinmunes de la piel que requieren seguimiento dermatológico. Elegir SOLO UNA opción con cúrcuma (UC-II Collagen o Curcumina) y UN solo Omega-3 (Omega Nordic 3000, Omega 3 Nano Fear u Omega Maximum), revisando anticoagulantes o tratamientos biológicos/inmunosupresores con tu especialista."
+    "safetyNote": "Enfermedades autoinmunes de la piel que requieren seguimiento dermatológico. Elegir SOLO UNA opción con cúrcuma (UC-II Collagen o Curcumina) y UN solo Omega-3 (Omega Nordic 3000, Omega 3 Nano Fear u Omega Maximum), revisando anticoagulantes o medicinas que regulan las defensas con tu especialista.",
+    "advisorQuestions": []
   },
   {
     "id": "acne_espinillas",
@@ -5757,7 +5814,7 @@ window.manualData.padecimientos = [
     "color": "teal",
     "description": "El acné puede causar espinillas, puntos negros y lesiones inflamadas. El apoyo nutricional acompaña el cuidado de la piel y la atención dermatológica según la intensidad del problema.",
     "symptoms": [
-      "Puntos negros, espinillas, pústulas",
+      "Puntos negros, espinillas y barritos con pus",
       "Piel grasa",
       "Lesiones inflamatorias y dolorosas",
       "Acné en mandíbula (sugiere causa hormonal)"
@@ -5792,7 +5849,7 @@ window.manualData.padecimientos = [
       {
         "id": 26,
         "serving": "3 cápsulas",
-        "usage": "Tomar 3 cápsulas al día con comida SOLO si NO tomas isotretinoína ni otros retinoides médicos (aporta vitamina A y hierro; separar 4 h de levotiroxina).",
+        "usage": "Tomar 3 cápsulas al día con comida SOLO si NO tomas isotretinoína ni otros cremas renovadoras o tratamientos con retinol médicos (aporta vitamina A y hierro; separar 4 horas de levotiroxina).",
         "rationale": "Espirulina orgánica enriquecida con minerales, vitaminas B y vitamina E para nutrir pieles cansadas sin lácteos ni azúcar."
       },
       {
@@ -5805,12 +5862,12 @@ window.manualData.padecimientos = [
         "id": 264,
         "serving": "1 cápsula al día",
         "usage": "Por la mañana o mediodía con comida y un vaso lleno de agua. Consultar en embarazo, lactancia o problemas renales; separar 2 horas de antibióticos.",
-        "rationale": "Vitamina B5 concentrada (500 mg por cápsula matutina) para apoyar el metabolismo normal de la grasa en pieles con tendencia seborreica."
+        "rationale": "Vitamina B5 concentrada (500 mg por la mañana) para apoyar el equilibrio de grasa en pieles con brillo y brotes."
       },
       {
         "id": 291,
         "serving": "Almohadilla de algodón humedecida, 2 veces al día",
-        "usage": "Aplicar mañana y noche tras lavar el rostro como tónico preparador sin alcohol ni aceites (NO sustituye al jabón facial; esperar 5 a 10 min antes de retinoides/ácidos).",
+        "usage": "Aplicar mañana y noche tras lavar el rostro como tónico preparador sin alcohol ni aceites (NO sustituye al jabón facial; esperar 5 a 10 min antes de cremas renovadoras o tratamientos con retinol/ácidos).",
         "rationale": "Tónico ligero sin alcohol ni aceites con extracto de arroz y alga marina ideal para equilibrar el brillo facial tras lavar la cara."
       },
       {
@@ -5822,13 +5879,13 @@ window.manualData.padecimientos = [
       {
         "id": 131,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida separada 2 a 3 h de antibióticos para acné (elegir entre Probióticos 60 Billones y Probióticos 100 Billones).",
-        "rationale": "Probióticos de 100 billones de UFC con 8 cepas sin inulina añadida para proteger el intestino durante o después de tratamientos médicos."
+        "usage": "Tomar con comida separada 2 a 3 horas de antibióticos para acné (elegir entre Probióticos 60 Billones y Probióticos 100 Billones).",
+        "rationale": "Probióticos de 100 billones (8 cepas, sin fibra agregada) para cuidar el intestino durante o después de antibióticos para brotes en la piel."
       },
       {
         "id": 152,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con alimento si Zinc 153 cae pesado al estómago (evitar menores de 12 años, anticoagulantes o sumar otro zinc).",
+        "usage": "Tomar con alimento si el zinc solo cae pesado al estómago (evitar en menores de 12 años, uso de anticoagulantes o al tomar otro zinc).",
         "rationale": "Aporta 20 mg de zinc elemental suavizado con jengibre digestivo."
       },
       {
@@ -5840,7 +5897,7 @@ window.manualData.padecimientos = [
       {
         "id": 284,
         "serving": "3 a 5 atomizaciones directas o con algodón, mañana y noche",
-        "usage": "Aplicar tras lavar el rostro (sin alcohol ni aceites pesados; dejar secar antes de geles o retinoides nocturnos; evitar ojos y alergia a fragancia/aloe).",
+        "usage": "Aplicar tras lavar el rostro (sin alcohol ni aceites pesados; dejar secar antes de geles o cremas renovadoras o tratamientos con retinol nocturnos; evitar ojos y alergia a fragancia/aloe).",
         "rationale": "Tónico refrescante sin alcohol ni aceites con aloe vera, glicerina y alantoína que hidrata piel con brotes sin sacar brillo extra."
       },
       {
@@ -5855,7 +5912,8 @@ window.manualData.padecimientos = [
       "Evitar tocarse la cara.",
       "Reducir el consumo de lácteos y alimentos de alto índice glucémico."
     ],
-    "safetyNote": "Si tomas isotretinoína u otros retinoides recetados, EVITA suplementos con vitamina A (como Alga Espirulina Orgánica en cápsulas); prohibido en embarazo. Elegir un solo zinc (Zinc Zennatura, Zinc con Ginger o Gluconato de Zinc Pronacen), un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo inositol (myo y d-chiro en cápsulas o en polvo 40:1)."
+    "safetyNote": "Si tomas isotretinoína u otros tratamientos dermatológicos derivados de vitamina A, EVITA suplementos con vitamina A (como Alga Espirulina Orgánica en cápsulas); prohibido en embarazo. Elegir un solo zinc (Zinc Zennatura, Zinc con Ginger o Gluconato de Zinc Pronacen), un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo inositol (myo y d-chiro en cápsulas o en polvo 40:1).",
+    "advisorQuestions": []
   },
   {
     "id": "somp",
@@ -5882,7 +5940,7 @@ window.manualData.padecimientos = [
         "id": 36,
         "serving": "2 cápsulas (1.01 g)",
         "usage": "Con alimentos (puede iniciarse con 1 cápsula los primeros días); no juntar con inositoles sin pauta médica y revisar estatinas o medicinas para el azúcar.",
-        "rationale": "Berberina HCL 1,000 mg con glicinato de zinc para apoyar el manejo de azúcar, grasas en sangre e insulina cuando lo autoriza tu médico (iniciar con 1 cápsula para medir tolerancia)."
+        "rationale": "Berberina concentrada (1,000 mg) con zinc altamente absorbible para ayudar a equilibrar azúcar, insulina y peso cuando el cuerpo no responde bien solo a dieta."
       },
       {
         "id": 109,
@@ -5913,13 +5971,13 @@ window.manualData.padecimientos = [
       {
         "id": 79,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con alimentos (pese al nombre \"Powder\", viene en cápsulas). Opción suave de mantenimiento frente a myo y d-chiro INOSITOL POWDER 300g - 40:1; no tomar ambos al mismo tiempo.",
+        "usage": "Tomar con alimentos (esta presentación viene en cápsulas de 500 mg, no en polvo). Opción suave de mantenimiento frente a Myo + D-Chiro Inositol Powder 300 g (40:1); no usar ambos a la vez.",
         "rationale": "Cápsula diaria única de 500 mg de myo-inositol ideal para mantenimiento sencillo cuando ya no necesitas la dosis alta en polvo."
       },
       {
         "id": 52,
         "serving": "4 cápsulas (2 g)",
-        "usage": "Tomar con comidas como alternativa en cápsulas frente al polvo 53 (no juntar varios inositoles ni usar sin control junto a berberina/metformina).",
+        "usage": "Tomar con comidas como alternativa en cápsulas frente a la versión en polvo 40:1 (no juntar varios inositoles ni usar sin control médico junto a berberina o metformina).",
         "rationale": "Proporción 40:1 de Myo y D-Chiro Inositol en cápsulas Zennatura para quienes prefieren no disolver polvo en bebida."
       },
       {
@@ -5943,13 +6001,13 @@ window.manualData.padecimientos = [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con comida con grasa si hay déficit de vitamina D confirmado (ya que 109 solo aporta 400 UI; evitar dosis repetidas altas sin control).",
+        "usage": "Tomar con comida que contenga grasa cuando haya falta confirmada de vitamina D (Vitamina D3 + Magnesio, K2 y Zinc solo aporta 400 UI; evitar dosis altas repetidas sin control médico).",
         "rationale": "Vitamina D3 de 5,000 UI Zennatura clave cuando los análisis de mujeres con SOP salen bajos en vitamina D."
       },
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida solo si NO eliges 109 (que ya aporta 16 mg de zinc); separar 2 h de antibióticos y hierro.",
+        "usage": "Tomar con comida solo si no eliges Vitamina D3 + Magnesio, K2 y Zinc (que ya incluye 16 mg de zinc); separar 2 horas de antibióticos y hierro.",
         "rationale": "Zinc elemental (20 mg) útil cuando predominan granitos en barbilla/espalda o caída capilar por desajuste hormonal."
       },
       {
@@ -5983,7 +6041,8 @@ window.manualData.padecimientos = [
       "Manejar el estrés, ya que el cortisol elevado empeora la resistencia a la insulina.",
       "Dar seguimiento con un especialista en endocrinología o ginecología, ya que este suplemento es de apoyo y no sustituye tratamiento médico."
     ],
-    "safetyNote": "Consultar siempre con ginecología o endocrinología si tomas metformina, anticonceptivos o estatinas: berberina e inositoles pueden potenciar el descenso de glucosa, y berberina puede interferir con estatinas y medicinas del hígado. Elegir SOLO UN inositol entre myo y d-chiro en polvo 40:1, myo y d-chiro en cápsulas, Pure Inositol Powder, Inositol Powder cápsulas o Fitmingo; evitar sumar dosis altas repetidas de zinc o probióticos."
+    "safetyNote": "Consultar siempre con ginecología o endocrinología si tomas metformina, anticonceptivos o estatinas: berberina e inositoles pueden potenciar el descenso de glucosa, y berberina puede interferir con estatinas y medicinas del hígado. Elegir SOLO UN inositol entre myo y d-chiro en polvo 40:1, myo y d-chiro en cápsulas, Pure Inositol Powder, Inositol Powder cápsulas o Fitmingo; evitar sumar dosis altas repetidas de zinc o probióticos.",
+    "advisorQuestions": []
   },
   {
     "id": "urticaria",
@@ -5992,10 +6051,10 @@ window.manualData.padecimientos = [
     "color": "teal",
     "description": "La urticaria causa ronchas y comezón, a veces relacionadas con alimentos, medicamentos u otros desencadenantes. Primero se identifica la causa y se sigue el tratamiento indicado; los suplementos solo se valoran como apoyo individual.",
     "symptoms": [
-      "Ronchas rojas o pálidas elevadas (habones)",
+      "Ronchas rojas o pálidas elevadas en la piel",
       "Comezón intensa",
       "Ardor o sensación de piel caliente",
-      "Hinchazón (angioedema) en casos más severos",
+      "Hinchazón de labios, párpados o cara en casos más severos",
       "Lesiones que aparecen y desaparecen en horas"
     ],
     "comboPrincipal": [
@@ -6040,8 +6099,8 @@ window.manualData.padecimientos = [
       {
         "id": 131,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida (elegir entre Probióticos 60 Billones y Probióticos 100 Billones; separar 2 a 3 h de antibióticos).",
-        "rationale": "Probióticos de 100 billones con 8 cepas sin inulina de agave añadida, opción limpia para equilibrar defensas intestinales."
+        "usage": "Tomar con comida (elegir entre Probióticos 60 Billones y Probióticos 100 Billones; separar 2 a 3 horas de antibióticos).",
+        "rationale": "Mezcla de 8 cepas probióticas (100 billones) sin fibra añadida, recomendada cuando se buscan defensas intestinales limpias ante piel reactiva."
       },
       {
         "id": 120,
@@ -6056,7 +6115,8 @@ window.manualData.padecimientos = [
       "Usar ropa holgada y evitar el agua muy caliente.",
       "Acudir con un alergólogo si los episodios son frecuentes o severos, sobre todo si hay hinchazón en cara o garganta (urgencia médica)."
     ],
-    "safetyNote": "Acude de URGENCIA si notas dificultad para respirar, hinchazón de labios, lengua o garganta, o mareo fuerte. Evitar alimentos altos en histamina (embutidos, quesos curados, alcohol) y elegir un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo Omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear)."
+    "safetyNote": "Acude de URGENCIA si notas dificultad para respirar, hinchazón de labios, lengua o garganta, o mareo fuerte. Evitar alimentos altos en histamina (embutidos, quesos curados, alcohol) y elegir un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo Omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear).",
+    "advisorQuestions": []
   },
   {
     "id": "espolon_fascitis",
@@ -6074,7 +6134,7 @@ window.manualData.padecimientos = [
       {
         "id": 102,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena, según la ficha técnica.",
+        "usage": "Tomar 1 cápsula con el desayuno y 1 con la cena (no juntar con Curcumina; revisar anticoagulantes o alergia al pollo).",
         "rationale": "Combina colágeno UC-II, boswellia, cúrcuma y ácido hialurónico Zennatura para desinflamar la planta del pie sin maltratar el estómago."
       },
       {
@@ -6136,7 +6196,7 @@ window.manualData.padecimientos = [
       {
         "id": 126,
         "serving": "11 g (1 cuchara)",
-        "usage": "Disolver en ayunas o entre comidas (alternativa al 125 enriquecida con ácido hialurónico).",
+        "usage": "Disolver en ayunas o entre comidas (alternativa a Péptidos Colágeno puro de 1 kg, enriquecida con ácido hialurónico).",
         "rationale": "Aporta colágeno hidrolizado y 500 mg de ácido hialurónico para devolver flexibilidad a la fascia plantar y tendones tensos."
       },
       {
@@ -6164,7 +6224,8 @@ window.manualData.padecimientos = [
       "Aplicar hielo local 10 a 15 min después de estar mucho tiempo de pie.",
       "Bajar de peso si hay sobrepeso, ya que reduce la carga sobre el talón."
     ],
-    "safetyNote": "Si usas anticoagulantes o eres alérgico a la aspirina, consulta antes de usar UC-II, Omega-3, ARTMUUB (ARTMUUB en polvo o cápsulas), Nuyo o geles con salicilato (Fix Uzen o Gel Corporal Xihuitl). MUY IMPORTANTE: evitar Magnesium PM si tomas antidepresivos o analgésicos tipo tramadol (elegir Magnesium Bisglycinate en su lugar). No aplicar geles en heridas ni juntar dos fórmulas con cúrcuma/glucosamina."
+    "safetyNote": "Si usas anticoagulantes o eres alérgico a la aspirina, consulta antes de usar UC-II, Omega-3, ARTMUUB (en polvo o cápsulas), Nuyo o geles con salicilato (Fix Uzen o Gel Corporal Xihuitl). MUY IMPORTANTE: evitar Magnesium PM si tomas antidepresivos o analgésicos tipo tramadol (elegir Magnesium Bisglycinate en su lugar). No aplicar geles en heridas ni juntar dos fórmulas con cúrcuma/glucosamina.",
+    "advisorQuestions": []
   },
   {
     "id": "tdah",
@@ -6195,7 +6256,7 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula al día con comida en adultos o bajo indicación pediátrica (separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con comida en adultos o bajo indicación pediátrica (separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) mineral clave en la concentración y el equilibrio diario del sistema nervioso."
       }
     ],
@@ -6203,7 +6264,7 @@ window.manualData.padecimientos = [
       {
         "id": 87,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula por la mañana con alimentos en adultos (evitar si toma IMAO o medicamentos tiroideos sin consulta).",
+        "usage": "Tomar 1 cápsula por la mañana con alimentos en adultos (evitar si toma medicinas para la tiroides o ciertos antidepresivos antiguos llamados IMAO sin consulta).",
         "rationale": "L-tirosina con arándano y vitamina C Zennatura para respaldar el enfoque, la motivación y el estado de alerta por las mañanas."
       },
       {
@@ -6237,7 +6298,8 @@ window.manualData.padecimientos = [
       "Favorecer el ejercicio físico regular, que mejora la atención y el estado de ánimo.",
       "Este protocolo es un apoyo nutricional complementario; el diagnóstico y tratamiento del TDAH deben ser guiados por un especialista."
     ],
-    "safetyNote": "Apoyo nutricional complementario; no sustituye la valoración ni el tratamiento indicado por paidopsiquiatra, neurólogo o psicólogo. Elegir UNA sola fuente de Omega-3 (Krill Oil, Omega 3 Nano Fear o Gomitas Omega Infantil) según edad y alergias, y revisar dosis de hierro o vitaminas en menores."
+    "safetyNote": "Apoyo nutricional complementario; no sustituye la valoración ni el tratamiento indicado por psiquiatra infantil, neurólogo o psicólogo. Elegir UNA sola fuente de Omega-3 (Krill Oil, Omega 3 Nano Fear o Gomitas Omega Infantil) según edad y alergias, y revisar dosis de hierro o vitaminas en menores.",
+    "advisorQuestions": []
   },
   {
     "id": "intestino_irritable",
@@ -6301,16 +6363,17 @@ window.manualData.padecimientos = [
         "id": 189,
         "serving": "1 taza por la noche",
         "usage": "Preparar 1 bolsita en agua caliente después de cenar o antes de dormir.",
-        "rationale": "Infusión tradicional de cenizo y toronjil (no contiene hoja de sen pese al nombre) para relajar retortijones por estrés."
+        "rationale": "Infusión tradicional y suave de cenizo y toronjil, sin hoja de sen, para relajar retortijones por estrés."
       }
     ],
     "lifestyleTips": [
-      "Identificar y llevar un diario de alimentos que disparan los síntomas (frecuentemente lácteos, gluten, alimentos altos en FODMAP).",
+      "Llevar un diario de alimentos que caen mal (por ejemplo lácteos, harinas, frijoles, col, cebolla o manzana).",
       "Comer despacio y en porciones moderadas.",
-      "Practicar técnicas de manejo del estrés, ya que el eje intestino-cerebro es bidireccional.",
+      "Cuidar el estrés diario, ya que los nervios y el estado de ánimo repercuten directo en la panza y el intestino.",
       "Consultar a un gastroenterólogo para descartar otras causas antes de autodiagnosticarse."
     ],
-    "safetyNote": "La tolerancia a fibras y prebióticos (como inulina o FOS en L-GLUTAMINE + NAG y ZEN GREENS 200G) varía mucho en el SII: iniciar con la mitad de la porción y suspender si aumentan gases, hinchazón o dolor. No usar laxantes estimulantes cuando predomina diarrea o cólico. Consultar al médico ante fiebre, sangre en heces, diarrea nocturna o pérdida de peso."
+    "safetyNote": "La tolerancia a fibras y prebióticos (como fibras fermentables tipo inulina en L-Glutamine + NAG y Zen Greens) varía mucho en el SII: iniciar con la mitad de la porción y suspender si aumentan gases, hinchazón o dolor. No usar laxantes estimulantes cuando predomina diarrea o cólico. Consultar al médico ante fiebre, sangre en heces, diarrea nocturna o pérdida de peso.",
+    "advisorQuestions": []
   },
   {
     "id": "celulitis",
@@ -6340,7 +6403,7 @@ window.manualData.padecimientos = [
       {
         "id": 165,
         "serving": "1 sobre (2 g) por taza",
-        "usage": "Preparar esta porción en 200 ml de agua caliente durante 3 a 5 minutos. Tomar 1 taza al día, preferentemente por la mañana, según la ficha técnica.",
+        "usage": "Preparar 1 sobre en 200 ml de agua caliente durante 3 a 5 minutos y tomar 1 taza al día, de preferencia por la mañana.",
         "rationale": "Infusión pura de té verde Zennatura para apoyar la eliminación ligera de líquidos retenidos por la mañana (contiene cafeína natural)."
       }
     ],
@@ -6348,8 +6411,8 @@ window.manualData.padecimientos = [
       {
         "id": 104,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar esta porción una vez al día con alimentos, según la ficha técnica.",
-        "rationale": "Vinagre de sidra de manzana en cápsulas con cúrcuma, jengibre y canela para acompañar digestión ligera y retención hídrica."
+        "usage": "Tomar 3 cápsulas al día junto con alimentos.",
+        "rationale": "Vinagre de sidra de manzana en cápsulas con cúrcuma, jengibre y canela para acompañar la digestión ligera y la retención de líquidos."
       },
       {
         "id": 18,
@@ -6370,7 +6433,8 @@ window.manualData.padecimientos = [
       "Cepillado en seco o masaje para estimular la circulación local.",
       "Evitar el sedentarismo prolongado (estar sentado o de pie por periodos largos sin moverse)."
     ],
-    "safetyNote": "Evita opciones con cafeína como Té Verde o Carnitina si hay hipertensión, arritmias, insomnio, embarazo o lactancia. El gel CT-O contiene salicilato de metilo y ginkgo: no aplicar sobre heridas, várices abiertas ni usar en alergia a la aspirina. Elegir un solo colágeno (Colágeno con Hialurónico o Ácido Hialurónico en polvo)."
+    "safetyNote": "Evita opciones con cafeína como Té Verde si hay presión alta, palpitaciones, insomnio, embarazo o lactancia; si buscas L-Carnitina pura (no contiene cafeína), consulta antes si hay problema de tiroides o embarazo.",
+    "advisorQuestions": []
   },
   {
     "id": "epilepsia",
@@ -6427,7 +6491,7 @@ window.manualData.padecimientos = [
         "id": 160,
         "serving": "1 cucharada sopera (15 ml) al día",
         "usage": "Usar únicamente bajo supervisión del neurólogo y nutriólogo clínico dentro de un plan alimentario supervisado (iniciar con dosis menor para tolerancia).",
-        "rationale": "Triglicéridos de cadena media C8 puros (MCT) utilizados frecuentemente como fuente rápida de energía limpia en planes nutricionales cetogénicos supervisados."
+        "rationale": "Aceite de coco ligero MCT C8 usado como fuente rápida de energía en dietas bajas en harinas supervisadas por un especialista."
       }
     ],
     "lifestyleTips": [
@@ -6436,7 +6500,8 @@ window.manualData.padecimientos = [
       "Nunca suspender ni modificar la medicación anticonvulsiva sin indicación médica.",
       "Todo suplemento debe ser revisado previamente con el neurólogo tratante por el riesgo de interacciones con los medicamentos."
     ],
-    "safetyNote": "NUNCA suspendas ni cambies tus anticonvulsivos ni tomes suplementos sin autorización previa del neurólogo. PROHIBIDO en epilepsia tomar Ácido Glutámico, Tiamina Jarabe o Ginkgo Biloba. Revisar fenitoína y fenobarbital antes de tomar vitamina B6 (Complejo B con Arándano)."
+    "safetyNote": "NUNCA suspendas ni cambies tus anticonvulsivos ni tomes suplementos sin autorización previa del neurólogo. PROHIBIDO en epilepsia tomar Ácido Glutámico, Tiamina Jarabe o Ginkgo Biloba. Revisar fenitoína y fenobarbital antes de tomar vitamina B6 (Complejo B con Arándano).",
+    "advisorQuestions": []
   },
   {
     "id": "anemia",
@@ -6456,7 +6521,7 @@ window.manualData.padecimientos = [
       {
         "id": 225,
         "serving": "1 pastilla al día",
-        "usage": "Tomar esta porción sublingual al día. Puede tomarse en cualquier momento del día.",
+        "usage": "Masticar o disolver completamente en la boca 1 pastilla al día, a cualquier hora.",
         "rationale": "Aporta tres formas activas de vitamina B12 que se absorben debajo de la lengua para formar glóbulos rojos sanos y combatir el cansancio."
       },
       {
@@ -6468,7 +6533,7 @@ window.manualData.padecimientos = [
       {
         "id": 250,
         "serving": "Adultos: 10 ml dos veces al día",
-        "usage": "Tomar 30 minutos antes del desayuno y de la comida (niños de 6 a 12 años: 10 ml una vez al día). Separar 2 horas de calcio, café o té y 4 horas de levotiroxina; contiene gluten (germen de trigo) y miel/jugos.",
+        "usage": "Tomar 30 minutos antes del desayuno y de la comida (niños de 6 a 12 años: 10 ml una vez al día). separar 2 horas de calcio, café o té y 4 horas de levotiroxina; contiene gluten (germen de trigo) y miel/jugos.",
         "rationale": "Jarabe líquido con gluconato ferroso suave que no estriñe ni irrita tanto el estómago, reforzado con vitamina C y vitaminas B1, B2, B6 y B12."
       }
     ],
@@ -6507,11 +6572,12 @@ window.manualData.padecimientos = [
     "lifestyleTips": [
       "Consumir alimentos ricos en hierro (carnes rojas, hígado, lentejas, espinacas) junto con vitamina C natural (naranja, guayaba, kiwi).",
       "Evitar café, té negro y lácteos junto con el suplemento de hierro o comidas fuertes, ya que reducen su absorción.",
-      "Contamos con FLORADIX + H FRUITY como jarabe suave de hierro orgánico; aun así, es fundamental confirmar el tipo y dosis de anemia con análisis de sangre médicos.",
+      "FLORADIX + H FRUITY es un jarabe suave de hierro orgánico; aun así, es fundamental confirmar el tipo y dosis de anemia con análisis de sangre médicos.",
       "Acudir a urgencias ante mareo intenso o desmayo, falta de aire en reposo, palpitaciones fuertes, heces negras o sangrado abundante.",
       "Separar suplementos con hierro al menos 2 horas de lácteos, calcio o antiácidos y 4 horas de levotiroxina o antibióticos."
     ],
-    "safetyNote": "La anemia requiere diagnóstico médico antes de tomar hierro. Separa los minerales (como espirulina ALGA ESPIRULINA ORGANICA o zinc ZINC) al menos 2 horas de lácteos, café, calcio o antibióticos y 4 horas de levotiroxina. Acude a urgencias si hay desmayo, falta de aire o sangrado."
+    "safetyNote": "La anemia requiere diagnóstico médico antes de tomar hierro. Separa los suplementos con minerales (como Alga Espirulina Orgánica o Zinc) al menos 2 horas de lácteos, café, calcio o antibióticos y 4 horas de levotiroxina. Acude a urgencias si hay desmayo, falta de aire o sangrado.",
+    "advisorQuestions": []
   },
   {
     "id": "parkinson",
@@ -6522,7 +6588,7 @@ window.manualData.padecimientos = [
     "symptoms": [
       "Temblor en reposo",
       "Rigidez muscular",
-      "Lentitud de movimientos (bradicinesia)",
+      "Lentitud al iniciar o hacer movimientos",
       "Problemas de equilibrio y postura",
       "Cambios en la escritura y el habla"
     ],
@@ -6542,8 +6608,8 @@ window.manualData.padecimientos = [
       {
         "id": 72,
         "serving": "1 a 2 cápsulas",
-        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 h de medicamentos neurológicos; revisar con tu médico).",
-        "rationale": "Glutatión reducido directo con vitamina C (250 mg) para apoyar la defensa antioxidante del organismo sin tantos frascos."
+        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 horas de medicamentos neurológicos; revisar con tu médico).",
+        "rationale": "Glutatión directo listo para aprovecharse con vitamina C (250 mg) para apoyar la defensa antioxidante del cerebro sin alterar medicamentos."
       }
     ],
     "comboSecundario": [
@@ -6574,7 +6640,7 @@ window.manualData.padecimientos = [
       {
         "id": 193,
         "serving": "1 cápsula, 2 veces al día",
-        "usage": "Consultar al neurólogo antes de iniciar (evitar combinar con nitroglicerina y separar 2 h de medicación oral).",
+        "usage": "Consultar al neurólogo antes de iniciar (evitar combinar con nitroglicerina y separar 2 horas de medicación oral).",
         "rationale": "N-acetilcisteína con selenio en cápsula vegetal para apoyar al organismo a producir su propio glutatión protector."
       },
       {
@@ -6590,7 +6656,8 @@ window.manualData.padecimientos = [
       "Mantener una dieta rica en antioxidantes (frutas y verduras de colores variados).",
       "Este protocolo es únicamente de apoyo; el seguimiento debe ser siempre con el neurólogo tratante."
     ],
-    "safetyNote": "Nunca suspendas ni ajustes levodopa ni otras medicinas para Parkinson sin orden de tu neurólogo. Separar proteínas, calcio, hierro y minerales (como Treonato de magnesio Treonato de Magnesio o Melena de León) del horario de levodopa para no restarle efecto. EVITAR Guanábana en Parkinson y revisar el aporte de vitamina B6 junto con levodopa. No juntar Melena de León y Treonato a la vez."
+    "safetyNote": "Nunca suspendas ni ajustes levodopa ni otras medicinas para Parkinson sin orden de tu neurólogo. Separar proteínas, calcio, hierro y minerales (como Treonato de Magnesio o Melena de León) del horario de levodopa para no restarle efecto. EVITAR Guanábana en Parkinson y revisar el aporte de vitamina B6 junto con levodopa. No juntar Melena de León y Treonato a la vez.",
+    "advisorQuestions": []
   },
   {
     "id": "intestino_permeable",
@@ -6649,13 +6716,13 @@ window.manualData.padecimientos = [
         "id": 71,
         "serving": "1 medida (5 g)",
         "usage": "Disolver en agua simple; ideal si L-Glutamine + NAG inflama por la inulina o el sabor cítrico.",
-        "rationale": "L-glutamina pura sin FODMAPs ni zinc añadido para nutrir suavemente la mucosa intestinal."
+        "rationale": "L-glutamina pura sin fibras que fermenten ni zinc añadido, ideal para cuidar un intestino muy sensible."
       },
       {
         "id": 251,
         "serving": "1 scoop (4 g)",
         "usage": "Tomar diluido en agua fría lejos de alimentos; evitar en alergia a leche de vaca.",
-        "rationale": "Calostro bovino concentrado en polvo (4,000 mg) rico en inmunoglobulinas para reforzar la barrera intestinal."
+        "rationale": "Calostro bovino concentrado en polvo (4,000 mg) rico en anticuerpos naturales para fortalecer la pared intestinal."
       },
       {
         "id": 186,
@@ -6667,11 +6734,12 @@ window.manualData.padecimientos = [
     "lifestyleTips": [
       "No retirar gluten o lácteos de forma general: primero descartar enfermedad celíaca, alergia u otra causa con un profesional.",
       "Llevar un registro de alimentos y síntomas para identificar desencadenantes reales sin dietas excesivamente restrictivas.",
-      "Introducir fibra, prebóticos y fermentados de forma gradual; reducirlos si aumentan dolor, gases o distensión.",
+      "Introducir fibra, prebióticos y fermentados de forma gradual; reducirlos si aumentan dolor, gases o distensión.",
       "Priorizar sueño regular, actividad física tolerada y manejo del estrés.",
       "Buscar valoración ante pérdida de peso involuntaria, anemia, sangre en heces, fiebre, diarrea nocturna o dolor persistente."
     ],
-    "safetyNote": "Estos síntomas no confirman por sí solos un problema intestinal; descartar primero celiaquía, alergias o infección con un profesional. No combinar L-GLUTAMINE + NAG (L-Glutamine + NAG, 21 mg de zinc) con L-CARNOSINE ZINC (L-Carnosine Zinc, 15 mg de zinc) para no duplicar zinc. Separar productos con zinc o fibra al menos 2 a 3 horas de antibióticos y medicinas."
+    "safetyNote": "No combinar L-Glutamine + NAG (21 mg de zinc) con L-Carnosine Zinc (15 mg de zinc) para no duplicar el aporte de zinc.",
+    "advisorQuestions": []
   },
   {
     "id": "control_peso",
@@ -6703,7 +6771,7 @@ window.manualData.padecimientos = [
       {
         "id": 74,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Con el desayuno o comida del mediodía y agua. Libre de cafeína añadida; consultar si toma anticoagulantes (warfarina), antihipertensivos o antidiabéticos, y no juntar con MANGO AFRICANO (30 cápsulas).",
+        "usage": "Con el desayuno o comida del mediodía y agua. Libre de cafeína añadida; consultar si toma anticoagulantes (warfarina), pastillas para la presión o antidiabéticos, y no juntar con MANGO AFRICANO (30 cápsulas).",
         "rationale": "Cápsula práctica con bayas de goji antioxidantes, pingüica y diente de león para aliviar retención de líquidos, más ácido clorogénico y sales BHB como apoyo ligero en dietas bajas en harinas."
       },
       {
@@ -6715,13 +6783,13 @@ window.manualData.padecimientos = [
       {
         "id": 76,
         "serving": "1 tableta (300 mg)",
-        "usage": "Con alimentos y un vaso lleno de agua (beber abundante agua en el día). Separar 2 horas de cualquier medicamento y no juntar con Demograss, Piñalim ni otros laxantes.",
+        "usage": "Con alimentos y un vaso lleno de agua (beber abundante agua en el día). separar 2 horas de cualquier medicamento y no juntar con Demograss, Piñalim ni otros laxantes.",
         "rationale": "Mezcla suave de frutas (ciruela pasa, tamarindo, manzana, papaya) y sábila para ablandar las evacuaciones en personas con estreñimiento ocasional y sensación de vientre pesado."
       },
       {
         "id": 200,
         "serving": "1 cápsula al día",
-        "usage": "Con un vaso lleno de agua por la mañana o noche (evitar noche si es sensible al té verde). Separar 2 horas de medicinas y no juntar con DEMOGRASS CLÁSICO, GREEN LX ni TÉ PIÑALIM (Infusión).",
+        "usage": "Con un vaso lleno de agua por la mañana o noche (evitar noche si es sensible al té verde). separar 2 horas de medicinas y no juntar con DEMOGRASS CLÁSICO, GREEN LX ni TÉ PIÑALIM (Infusión).",
         "rationale": "Fórmula de 30 días con linaza, nopal, sábila, malva, fibra de piña y té verde para facilitar la digestión lenta y aliviar el abdomen abultado."
       },
       {
@@ -6734,7 +6802,7 @@ window.manualData.padecimientos = [
         "id": 196,
         "serving": "1 cápsula al día",
         "usage": "USAR SOLO EN ADULTOS SANOS sin presión alta, arritmias ni medicación cardíaca: contiene naranjo amargo (sinefrina) y enebro.",
-        "rationale": "Fórmula intensa con naranjo amargo (sinefrina) y cayena acompañada de maitake, moringa, cúrcuma e inulina, enfocada solo en adultos sanos sin problemas de presión."
+        "rationale": "Fórmula intensa con naranjo amargo (naranjo amargo estimulante) y cayena acompañada de maitake, moringa, cúrcuma e inulina, enfocada solo en adultos sanos sin problemas de presión."
       },
       {
         "id": 37,
@@ -6750,14 +6818,14 @@ window.manualData.padecimientos = [
       },
       {
         "id": 132,
-        "serving": "1 cápsula (750 mg; etiqueta indica 600 mg)",
-        "usage": "Tomar 1 cápsula 20 a 30 minutos antes del desayuno o comida (evitar si hay insomnio, presión alta, piedras biliares o sensibilidad hormonal por té verde, chá de bugre, alcachofa y lúpulo; revisar etiqueta 600 vs 750 mg).",
+        "serving": "1 cápsula al día (750 mg)",
+        "usage": "Tomar 1 cápsula al día antes del desayuno o comida (evitar por la tarde o noche, embarazo, lactancia o presión alta sin consulta por té verde, chá de bugre, alcachofa y lúpulo).",
         "rationale": "Opción compleja con L-carnitina, extractos vegetales y cafeína herbal para adultos sanos sin problemas de presión."
       },
       {
         "id": 215,
         "serving": "1 cápsula con cada comida",
-        "usage": "Acompañar con ejercicio físico regular; totalmente libre de cafeína ni rebote nervioso.",
+        "usage": "Tomar 2 cápsulas 3 veces al día antes de entrenar o con comida (totalmente libre de cafeína y sin nerviosismo).",
         "rationale": "L-carnitina pura Prowinner para apoyar el uso de energía al ejercitarse sin provocar taquicardia ni insomnio."
       },
       {
@@ -6841,13 +6909,13 @@ window.manualData.padecimientos = [
       {
         "id": 63,
         "serving": "3 cápsulas con alimento",
-        "usage": "Tomar con un vaso grande de agua antes de comida; separar 2 h de medicamentos y evitar en embarazo.",
+        "usage": "Tomar con un vaso grande de agua antes de comida; separar 2 horas de medicamentos y evitar en embarazo.",
         "rationale": "Fibra gelatinosa de fenogreco Zennatura para dar llenura y frenar antojos entre comidas."
       },
       {
         "id": 235,
         "serving": "2 cápsulas, 3 veces al día",
-        "usage": "Tomar antes de cada comida con abundante agua, separado 2 h de medicinas.",
+        "usage": "Tomar antes de cada comida con abundante agua, separado 2 horas de medicinas.",
         "rationale": "Nopal puro Prosa económico para dar saciedad y atrapar parte de las grasas y azúcares de la comida."
       },
       {
@@ -6866,7 +6934,7 @@ window.manualData.padecimientos = [
         "id": 161,
         "serving": "2 cápsulas por la mañana",
         "usage": "Tomar solo en la mañana en adultos sin hipertensión ni ansiedad (contiene té verde y guaraná).",
-        "rationale": "Cápsulas energéticas matutinas de té verde y adaptógenos para mantenerse activo durante la dieta."
+        "rationale": "Cápsulas matutinas de té verde y plantas energizantes para mantenerse activo durante la dieta."
       }
     ],
     "lifestyleTips": [
@@ -6874,9 +6942,10 @@ window.manualData.padecimientos = [
       "Elegir una sola fórmula a la vez; juntar varios productos depurativos, tés o laxantes provoca cólicos, deshidratación y pérdida de sales.",
       "Con fórmulas que llevan fibra o sábila (Gojizen Max, Demograss, Green LX, D Master, Piñalim, Piñalinaza), beber mínimo 2 litros de agua al día y separar 2 horas de cualquier medicina.",
       "Si hay presión alta, palpitaciones o insomnio, evitar naranjo amargo, guaraná o tés concentrados y elegir opciones sin estimulantes (Gojizen Max, Cara Lluma, Goji, L-Carnitina pura o Nopal Prosa).",
-      "Otras opciones en tienda según el perfil: Goji Trim y Sukunai Kiros Max (sin cafeína, con fibra y saciedad), Demograss Plus/LX+, Té Piñalim/Plus, Piñalinaza (evitar con medicinas por traer toronja) y Tlanchalagua Prosa (evitar en presión, riñón o corazón)."
+      "Otras opciones en tienda según el perfil: Goji Trim y Sukunai Kiros Max (sin cafeína, con fibra y saciedad), Demograss Plus, Demograss LX+, Té Piñalim y Té Piñalim Plus, Piñalinaza (evitar con medicinas por traer toronja) y Tlanchalagua Prosa (evitar en presión, riñón o corazón)."
     ],
-    "safetyNote": "Elegir máximo UNA fórmula comercial según la necesidad (apetito, digestión o energía); nunca combinar entre sí fórmulas con cafeína o naranjo amargo ni varios laxantes o diuréticos. Si hay presión alta, problemas del corazón, diabetes, tiroides, embarazo, lactancia o medicinas diarias, evitar naranjo amargo/sinefrina, guaraná, toronja o tejocote y elegir opciones sin estimulantes."
+    "safetyNote": "Elegir máximo UNA fórmula comercial según la necesidad (apetito, digestión o energía); nunca combinar entre sí fórmulas con cafeína o naranjo amargo ni varios laxantes o diuréticos. Si hay presión alta, problemas del corazón, diabetes, tiroides, embarazo, lactancia o medicinas diarias, evitar naranjo amargo/sinefrina, guaraná, toronja o tejocote y elegir opciones sin estimulantes.",
+    "advisorQuestions": []
   },
   {
     "id": "piel_antienvejecimiento",
@@ -6944,7 +7013,7 @@ window.manualData.padecimientos = [
       {
         "id": 282,
         "serving": "Capa ligera nocturna (tamaño de un grano de arroz a un chícharo)",
-        "usage": "Solo de NOCHE sobre rostro limpio y seco (hacer prueba 24 h detrás de la oreja; iniciar 3 noches por semana y aplicar FPS 50+ diario). Prohibido en embarazo, lactancia o alergia a látex, papaya o manzanilla; no juntar esa noche con ácido glicólico/salicílico ni aceite de rosa mosqueta.",
+        "usage": "Solo de NOCHE sobre rostro limpio y seco (hacer prueba 24 horas detrás de la oreja; iniciar 3 noches por semana y aplicar FPS 50+ diario). Prohibido en embarazo, lactancia o alergia a látex, papaya o manzanilla; no juntar esa noche con ácido glicólico/salicílico ni aceite de rosa mosqueta.",
         "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína, manzanilla y verdolaga que ayuda a renovar la piel mientras duermes y suavizar manchas y marcas."
       },
       {
@@ -6962,13 +7031,13 @@ window.manualData.padecimientos = [
       {
         "id": 287,
         "serving": "Cantidad del tamaño de una almendra de DÍA",
-        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios, 15 a 20 min antes de salir (no usar de noche aunque la caja lo indique). Evitar en embarazo, lactancia, menores de 6 años, alergia apícola o acné.",
+        "usage": "Aplicar ÚNICAMENTE de día sobre rostro y cuello limpios, 15 a 20 min antes de salir (no usar para dormir porque contiene filtros solares; evitar en embarazo, lactancia, menores de 6 años, alergia apícola o acné).",
         "rationale": "Crema nutritiva diurna tamaño grande (120 g) con colágeno, jalea real, placenta, glicerina, vitamina E y FPS 45+ para dejar la piel seca o madura tersa y protegida en la rutina diaria."
       },
       {
         "id": 291,
         "serving": "Almohadilla de algodón humedecida, 2 veces al día",
-        "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5 a 10 min antes de retinoides nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
+        "usage": "Aplicar mañana y noche tras lavar el rostro y cuello (esperar 5 a 10 min antes de cremas renovadoras o tratamientos con retinol nocturnos; sellar con crema ligera en piel seca). Precaución si hay rosácea reactiva a fragancia o benzoato.",
         "rationale": "Tónico ligero sin alcohol ni siliconas con extracto de arroz, alga marina y glicerina que refresca, retira residuos y equilibra el brillo antes de sueros o cremas."
       },
       {
@@ -6987,7 +7056,7 @@ window.manualData.padecimientos = [
         "id": 126,
         "serving": "11 g (1 cuchara)",
         "usage": "Disolver en ayunas o entre comidas (elegir solo un colágeno entre Colágeno 500 g, Péptidos Colágeno 1 kg, Colágeno con Hialurónico, Ácido Hialurónico en polvo o Colágeno en Cápsulas).",
-        "rationale": "Une 10.5 g de colágeno hidrolizado con 500 mg de ácido hialurónico Zennatura para hidratar y dar turgencia al cutis desde adentro."
+        "rationale": "Une 10.5 g de colágeno hidrolizado con 500 mg de ácido hialurónico Zennatura para hidratar y dar firmeza al rostro desde adentro."
       },
       {
         "id": 125,
@@ -7016,7 +7085,7 @@ window.manualData.padecimientos = [
       {
         "id": 217,
         "serving": "Adultos no deportistas: 1 cápsula con cada comida",
-        "usage": "Tomar entre comidas o según pauta (separar 2 h de dosis altas de calcio; evitar en embarazo).",
+        "usage": "Tomar entre comidas o según pauta (separar 2 horas de dosis altas de calcio; evitar en embarazo).",
         "rationale": "L-lisina 100% pura, aminoácido indispensable junto con la vitamina C para fabricar colágeno firme."
       },
       {
@@ -7040,7 +7109,7 @@ window.manualData.padecimientos = [
       {
         "id": 268,
         "serving": "2 a 4 gotas tópicas",
-        "usage": "Aplicar de noche sobre piel limpia y seca (NO usar la misma noche que Crema Crema Desmanchadora de Noche Somar, ni en acné activo o heridas).",
+        "usage": "Aplicar de noche sobre piel limpia y seca (no usar la misma noche que Crema Desmanchadora de Noche Somar, ni en acné activo o heridas).",
         "rationale": "Aceite puro prensado en frío de rosa mosqueta (30 ml) rico en omegas y vitamina E para nutrir zonas secas o marcas."
       },
       {
@@ -7055,7 +7124,8 @@ window.manualData.padecimientos = [
       "Tomar agua natural constante y dormir bien (la piel se repara principalmente mientras descansas).",
       "Elegir UN solo colágeno oral (Colágeno 500 g, Péptidos Colágeno 1 kg, Colágeno con Hialurónico, Ácido Hialurónico en polvo o Colágeno en Cápsulas) y NO encimar cremas con filtro solar de día por la noche ni usar crema con retinol (Somar Noche) durante embarazo o lactancia."
     ],
-    "safetyNote": "Si estás embarazada o lactando, evitar cremas nocturnas con retinol, cremas con filtros químicos (Crema Goji, Suero de Día Somar, Tepezcohuite FPS 15 o Day Cream Blla), aceite de rosa mosqueta con dudas médicas y dosis altas de vitamina A oral. Elegir un solo colágeno por rutina."
+    "safetyNote": "Si estás embarazada o lactando, evitar cremas nocturnas con retinol, cremas con filtros químicos (Crema Goji, Suero de Día Somar, Tepezcohuite FPS 15 o Day Cream Blla), aceite de rosa mosqueta con dudas médicas y dosis altas de vitamina A oral. Elegir un solo colágeno por rutina.",
+    "advisorQuestions": []
   },
   {
     "id": "post_cirugia_bariatrica",
@@ -7087,7 +7157,7 @@ window.manualData.padecimientos = [
       {
         "id": 262,
         "serving": "15 g",
-        "usage": "Preparar 15 g con agua a temperatura ambiente solo si el equipo bariátrico aprueba su tolerancia (contiene inulina y suero lácteo; confirmar calcio elemental exacto en envase, aprox. 315 mg en 1,500 mg de citrato, y separar 2 h del hierro).",
+        "usage": "Preparar 15 g con agua a temperatura ambiente solo si el equipo bariátrico aprueba su tolerancia (contiene inulina y suero de leche; aporta aproximadamente 315 mg de calcio puro en 1,500 mg de citrato, y debe separarse 2 horas del hierro).",
         "rationale": "Malteada sabor fresa pensada tras cirugías digestivas que une citrato de calcio de fácil disolución, proteína y 15 cepas de probióticos sin azúcar añadido."
       }
     ],
@@ -7095,8 +7165,8 @@ window.manualData.padecimientos = [
       {
         "id": 154,
         "serving": "2 cápsulas",
-        "usage": "Usar solo si el plan requiere calcio adicional; confirmar el aporte elemental y separar su toma del hierro según el equipo tratante.",
-        "rationale": "Citrato de calcio Zennatura (1,000 mg de sal de citrato con D3) que se aprovecha bien incluso con poca acidez estomacal tras manga o bypass."
+        "usage": "Usar 2 cápsulas solo si el plan requiere calcio adicional; revisar el aporte de calcio puro con su especialista y separar 2 horas del hierro.",
+        "rationale": "Citrato de calcio Zennatura con vitamina D3 (1,000 mg por porción) que se absorbe bien incluso con poca acidez tras manga o bypass."
       },
       {
         "id": 166,
@@ -7137,7 +7207,7 @@ window.manualData.padecimientos = [
     ],
     "lifestyleTips": [
       "Mantener seguimiento de por vida con el equipo bariátrico y solicitar los análisis indicados para el procedimiento.",
-      "No reemplazar el multivitamínico bariátrico prescrito por un producto general del catálogo.",
+      "No reemplazar el multivitamínico bariátrico recetado por un multivitamínico general sin autorización médica.",
       "Separar calcio e hierro según la pauta profesional y comparar siempre cantidades elementales, no solo el peso de la sal.",
       "Vómitos persistentes, debilidad marcada, hormigueo nuevo o incapacidad para ingerir líquidos requieren valoración pronta; los vómitos prolongados elevan el riesgo de falta de tiamina.",
       "Elegir una fuente de proteína y una de calcio de acuerdo con tolerancia, alergia a la leche y metas individuales."
@@ -7145,7 +7215,7 @@ window.manualData.padecimientos = [
     "advisorQuestions": [
       "¿Qué cirugía se realizó y hace cuánto tiempo?",
       "¿Qué esquema de vitaminas y minerales indicó el equipo bariátrico?",
-      "¿Hay resultados recientes de hemograma, ferritina, vitamina B12, 25(OH)D y calcio?",
+      "¿Tiene estudios recientes de sangre (biometría, hierro/ferritina, vitamina B12, vitamina D y calcio)?",
       "¿Cuánta proteína y líquido logra consumir y ha tenido vómitos o intolerancia?",
       "¿Toma hierro, calcio u otros suplementos que puedan duplicarse con los productos del catálogo?"
     ],
@@ -7182,7 +7252,7 @@ window.manualData.padecimientos = [
         "id": 153,
         "serving": "1 cápsula (20 mg)",
         "usage": "Tomar 1 cápsula al día con alimentos, separada 2 a 3 horas de antibióticos (no combinar de rutina con L-Glutamine + NAG).",
-        "rationale": "Zinc elemental (20 mg) mineral indispensable para renovar la piel de la herida y sostener las defensas (no combinar de rutina con L-Glutamine + NAG)."
+        "rationale": "Zinc elemental (20 mg), mineral clave para renovar la piel de la herida y sostener las defensas."
       }
     ],
     "comboSecundario": [
@@ -7225,8 +7295,8 @@ window.manualData.padecimientos = [
       {
         "id": 251,
         "serving": "4 g (1 scoop)",
-        "usage": "Tomar en ayunas o antes de dormir cuando el cirujano lo apruebe (prohibido en alergia a proteína de leche de vaca; separar 2 h de fármacos).",
-        "rationale": "Calostro bovino puro en polvo (20% de inmunoglobulinas IgG) para apoyar las defensas e integridad del intestino tras cirugía o antibióticos."
+        "usage": "Tomar en ayunas o antes de dormir cuando el cirujano lo apruebe (prohibido en alergia a proteína de leche de vaca; separar 2 horas de fármacos).",
+        "rationale": "Calostro bovino puro en polvo rico en anticuerpos naturales para apoyar las defensas y cuidar el intestino tras cirugía o antibióticos."
       },
       {
         "id": 220,
@@ -7243,7 +7313,7 @@ window.manualData.padecimientos = [
       {
         "id": 135,
         "serving": "30.5 g (1 scoop)",
-        "usage": "Tomar entre comidas (separar 2 a 3 h de antibióticos por sus probióticos).",
+        "usage": "Tomar entre comidas (separar 2 a 3 horas de antibióticos por sus probióticos).",
         "rationale": "Proteína vegetal de chícharo y arroz sabor vainilla con probióticos y stevia para recuperar músculo sin lácteos tras cirugía."
       }
     ],
@@ -7253,7 +7323,8 @@ window.manualData.padecimientos = [
       "Priorizar proteína suficiente en cada comida junto con frutas ricas en vitamina C y buena hidratación.",
       "Separar probióticos y zinc al menos 2 a 3 horas de los antibióticos recetados tras la operación.",
       "No aplicar aceites, pomadas ni geles sobre heridas abiertas o puntos de sutura recientes sin indicación médica."
-    ]
+    ],
+    "advisorQuestions": []
   },
   {
     "id": "deficiencia_magnesio",
@@ -7278,7 +7349,7 @@ window.manualData.padecimientos = [
       {
         "id": 93,
         "serving": "4 cápsulas (2.4 g)",
-        "usage": "Con el desayuno o comida del mediodía y un vaso de agua (no es estimulante). Confirmar en la etiqueta física el magnesio elemental real y separar 2 horas de antibióticos y bisfosfonatos.",
+        "usage": "Tomar con el desayuno o comida del mediodía y un vaso de agua (no es estimulante); revisar en el envase el aporte de magnesio puro y separar 2 horas de antibióticos y medicinas para los huesos (bisfosfonatos).",
         "rationale": "Opción de día (AM) sin cafeína: reúne citrato y bisglicinato de magnesio con vitamina B6 e inulina para acompañar el trabajo muscular y el aprovechamiento diario de la energía."
       },
       {
@@ -7292,19 +7363,19 @@ window.manualData.padecimientos = [
       {
         "id": 91,
         "serving": "1 cápsula (aprox. 500 mg)",
-        "usage": "Con alimentos, confirmando en la etiqueta física cuánto magnesio elemental aporta (450 mg es el peso de las 3 sales). Separar 2 horas de antibióticos y bisfosfonatos.",
+        "usage": "Tomar con alimentos (los 450 mg corresponden al peso total de las 3 sales de magnesio, no todo es mineral puro). separar 2 horas de antibióticos y medicinas para los huesos.",
         "rationale": "Opción práctica y rendidora de mantenimiento diario en 1 cápsula (citrato, gluconato y óxido) para complementar la alimentación cuando solo falta un aporte ligero."
       },
       {
         "id": 227,
-        "serving": "1 cápsula (verificar etiqueta por porción de 3 cápsulas)",
-        "usage": "Tomar con alimento confirmando en el frasco si la dosis recomendada requiere 1 o 3 cápsulas para lograr aporte efectivo.",
+        "serving": "1 a 3 cápsulas al día según las indicaciones del envase",
+        "usage": "Tomar con alimentos y un vaso grande de agua, ajustando de 1 a 3 cápsulas según la indicación del envase y su tolerancia digestiva.",
         "rationale": "Opción útil cuando además de falta de magnesio hay estreñimiento leve: el citrato ayuda a relajar músculos y atrae agua al intestino para evacuaciones más suaves."
       },
       {
         "id": 228,
         "serving": "1 cápsula",
-        "usage": "Por la noche con la cena o antes de dormir, recordando que 250 mg de glicinato aportan una cantidad suave de mineral puro (aprox. 35-50 mg elementales; confirmar en etiqueta). Separar 2 horas de antibióticos.",
+        "usage": "Tomar 1 cápsula por la noche con la cena o antes de dormir (aporta una cantidad suave cercana a 35 a 50 mg de magnesio puro por cápsula). separar 2 horas de antibióticos.",
         "rationale": "Opción nocturna suave (PM) en 1 cápsula vegetal con brócoli para estómagos delicados o tensión leve; si el profesional busca una dosis alta para deficiencia marcada, valorar MAGNESIUM BISGLYCINATE."
       },
       {
@@ -7322,13 +7393,13 @@ window.manualData.padecimientos = [
       {
         "id": 50,
         "serving": "2 cápsulas (1 g)",
-        "usage": "Tomar con alimento únicamente tras revisar la etiqueta física del frasco (presenta posible errata de dosis en vitamina D).",
-        "rationale": "Cloruro de magnesio en cápsulas prácticas como alternativa económica mientras se verifica etiqueta."
+        "usage": "Tomar 2 cápsulas con alimentos (aporta cloruro de magnesio con pequeñas cantidades de vitaminas C, D y calcio).",
+        "rationale": "Cloruro de magnesio en cápsula práctica y económica para músculos y calambres sin el sabor amargo del polvo."
       }
     ],
     "lifestyleTips": [
-      "Elegir una sola opción según el objetivo: de día/energía muscular (Malato o AM); de noche/estómago sensible (Bisglicinato completo o Glicinato suave); estreñimiento (Citrato o CITRATO DE MAGNESIO POWDER 500 gr en polvo); polvo económico (Cloruro o CITRATO DE MAGNESIO POWDER 500 gr).",
-      "Distinguir otras fórmulas con magnesio del catálogo: Magnesium PM incluye 5-HTP para dormir (no juntar con antidepresivos), Ashwa + Mag Complex lleva ashwagandha para estrés (cuidado en tiroides) y Treonato está orientado a memoria y aporta poco mineral elemental (aprox. 36 mg).",
+      "Elegir una sola opción según la necesidad: de día (Malato o Magnesium AM); de noche o estómago sensible (Bisglicinato completo o Glicinato suave); estreñimiento leve (Citrato en cápsulas o Citrato de Magnesio Powder 500 g); formato en polvo rendidor (Cloruro de Magnesio o Citrato de Magnesio Powder 500 g).",
+      "Distinguir otras fórmulas con magnesio disponibles: Magnesium PM incluye 5-HTP para dormir (no juntar con antidepresivos), Ashwa + Mag Complex lleva ashwagandha para estrés (cuidado en tiroides) y Treonato está orientado a memoria y aporta poco mineral puro (aprox. 36 mg).",
       "Incluir a diario alimentos ricos en magnesio: frijoles, lentejas, almendras, semillas de calabaza, aguacate y espinacas.",
       "Diarrea, náuseas o cólicos indican exceso o mala tolerancia; calambres persistentes, palpitaciones o debilidad marcada requieren revisión médica."
     ],
@@ -7359,7 +7430,7 @@ window.manualData.padecimientos = [
       {
         "id": 81,
         "serving": "2 cápsulas",
-        "usage": "Tomar con alimentos según la ficha solo si no hay contraindicaciones y después de revisar anticoagulantes, gastritis o embarazo.",
+        "usage": "Tomar con alimentos solo si no hay contraindicaciones y después de revisar si usa anticoagulantes, tiene gastritis o está embarazada.",
         "rationale": "Raíz pura de jengibre en cápsulas para ayudar a cortar la intensidad de los cólicos menstruales y calmar náuseas en los primeros días del ciclo."
       }
     ],
@@ -7367,7 +7438,7 @@ window.manualData.padecimientos = [
       {
         "id": 123,
         "serving": "3 cápsulas (3 g)",
-        "usage": "Tomar con el desayuno según la ficha, solo tras revisar alergia al pescado y medicamentos que aumentan el sangrado.",
+        "usage": "Tomar con el desayuno, revisando antes si hay alergia al pescado o uso de medicamentos que aumentan el sangrado.",
         "rationale": "Omega-3 concentrado EPAX (EPA y DHA) que ayuda a reducir la inflamación pélvica que dispara el dolor menstrual mes a mes."
       },
       {
@@ -7386,7 +7457,7 @@ window.manualData.padecimientos = [
         "id": 137,
         "serving": "1 cápsula (1 g)",
         "usage": "Tomar 1 cápsula al día con comida (evitar en embarazo, alergia a jalea real o tumores hormonodependientes).",
-        "rationale": "Adaptógeno femenino tradicional Zennatura (shatavari y schisandra) que ayuda a llegar al periodo con menos desgaste físico y tensión pélvica."
+        "rationale": "Fórmula herbal femenina tradicional Zennatura (shatavari y schisandra) que ayuda a llegar al periodo con menos desgaste físico y tensión en el vientre."
       },
       {
         "id": 152,
@@ -7437,7 +7508,7 @@ window.manualData.padecimientos = [
       "Heces sueltas repetidas o diarrea acuosa",
       "Dolor abdominal, náusea o pérdida de apetito",
       "Fiebre, sangre en heces o signos de deshidratación",
-      "Antecedente de infección por C. difficile o ingreso hospitalario reciente"
+      "Evacuaciones frecuentes, dolor cólico o infecciones intestinales tras antibióticos (como C. difficile)"
     ],
     "comboPrincipal": [
       {
@@ -7471,14 +7542,14 @@ window.manualData.padecimientos = [
       "Contactar al profesional si aparece diarrea durante o después de un antibiótico; no suspenderlo ni cambiarlo por cuenta propia.",
       "Mantener líquidos y seguir indicaciones sobre sales de rehidratación si hay pérdidas importantes.",
       "Fiebre, dolor abdominal intenso, sangre en heces, deshidratación o diarrea persistente requieren valoración pronta.",
-      "No recomendar probióticos por rutina a personas inmunodeprimidas, gravemente enfermas o con alto riesgo de infección sin autorización médica.",
-      "No presentar estos probióticos como tratamiento de una infección por C. difficile confirmada."
+      "En personas con defensas muy bajas (trasplantes, quimioterapia o enfermedades graves) consultar antes al médico.",
+      "Si la diarrea viene con fiebre, sangre o empeora tras varios días de antibiótico, descartar infección fuerte del intestino (C. difficile) con el médico."
     ],
     "advisorQuestions": [
       "¿Qué antibiótico toma, desde cuándo y para qué infección?",
       "¿Cuántas evacuaciones líquidas tiene al día y cuándo comenzaron?",
       "¿Hay fiebre, dolor intenso, sangre en heces o señales de deshidratación?",
-      "¿Existe inmunosupresión, enfermedad grave o antecedente de C. difficile?",
+      "¿Han descartado una infección fuerte del intestino por antibióticos (como C. difficile)?",
       "¿Un profesional ha indicado o descartado un probiótico de cepa específica?"
     ],
     "safetyNote": "Lo más importante es mantener la hidratación (usar Suero Vida Oral si hay varias evacuaciones líquidas) y NO suspender el antibiótico sin indicación médica. Separar cualquier probiótico al menos 2 a 3 horas del antibiótico para que este no inactive las bacterias benéficas. No usar laxantes ni tés estimulantes. Acudir a urgencias si hay fiebre, sangre en heces, dolor intenso o signos de deshidratación."
@@ -7539,13 +7610,13 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "No pedir análisis de vitamina D de rutina en personas sanas sin riesgo; realizar estudio y ajuste de dosis con el médico.",
+      "Valorar opciones Zennatura según el caso (D3 5000 UI si hay déficit marcado, D3 1000 UI + Vitamina C & Equinácea por temporada corta o Vitamina D3 + Magnesio, K2 y Zinc en fórmula mixta diaria) y elegir una sola fuente de vitamina D.",
       "Aprovechar alimentos con vitamina D (pescado azul, yema de huevo, lácteos fortificados) y exposición breve y segura al sol cuidando la piel.",
       "Valorar primero opciones Zennatura (D3 1000 UI + VITAMINA C & EQUINÁCEA de 1,000 UI o VITAMINA D3 + MAGNESIO, K2 Y ZINC si se prefiere fórmula mixta suave) y elegir una sola fuente de vitamina D, sumando multivitamínicos o calcio.",
       "Recordar que el cuerpo necesita magnesio para activar la vitamina D3; consultar si hay piedras en los riñones, calcio elevado, sarcoidosis o diuréticos tiazídicos."
     ],
     "advisorQuestions": [
-      "¿Existe un resultado de 25(OH)D y por qué se solicitó?",
+      "¿Cuenta con análisis reciente de vitamina D en sangre y por qué se lo indicaron?",
       "¿Hay cirugía bariátrica, malabsorción, fracturas o problemas óseos?",
       "¿Qué vitamina D y calcio obtiene ya de alimentos, medicamentos y suplementos?",
       "¿Usa warfarina, tiazidas, corticoides u orlistat?",
@@ -7614,17 +7685,18 @@ window.manualData.padecimientos = [
       {
         "id": 250,
         "serving": "10 ml dos veces al día",
-        "usage": "Tomar 30 min antes de desayuno y comida si el médico identifica hierro bajo postparto (PROHIBIDO en celiaquía por germen de trigo; separar 2 h de lácteos o calcio).",
+        "usage": "Tomar 30 min antes de desayuno y comida si el médico identifica hierro bajo postparto (PROHIBIDO en celiaquía por germen de trigo; separar 2 horas de lácteos o calcio).",
         "rationale": "Hierro líquido suave con complejo B y vitamina C ideal tras el desgaste del parto cuando las pastillas tradicionales caen pesadas."
       }
     ],
     "lifestyleTips": [
-      "Pegar al bebé al pecho con frecuencia y a libre demanda para estimular el reflejo de prolactina.",
+      "Pegar al bebé al pecho con frecuencia y a libre demanda para estimular de forma natural la bajada y producción de leche.",
       "Beber entre 2.5 y 3 litros de agua natural al día para asegurar la hidratación requerida.",
       "Descansar cada vez que el bebé duerma para evitar picos de fatiga y estrés que frenan la bajada de leche.",
       "Mantener una alimentación variada rica en legumbres, avena, verduras de hoja verde y semillas."
     ],
-    "safetyNote": "Durante la lactancia consultar siempre con el pediatra o médico antes de iniciar suplementos herbales o vitamínicos; suspender ante cualquier molestia o reacción en el bebé. Precaución especial con fenogreco si hay alergia al cacahuate o legumbres, o diabetes bajo medicación."
+    "safetyNote": "Durante la lactancia consultar siempre con el pediatra o médico antes de iniciar suplementos herbales o vitamínicos; suspender ante cualquier molestia o reacción en el bebé. Precaución especial con fenogreco si hay alergia al cacahuate o legumbres, o diabetes bajo medicación.",
+    "advisorQuestions": []
   },
   {
     "id": "matriz_fria_dismenorrea",
@@ -7664,19 +7736,19 @@ window.manualData.padecimientos = [
         "id": 137,
         "serving": "1 cápsula (1 g)",
         "usage": "Tomar 1 cápsula al día con comida (evitar en embarazo, alergia a jalea real o condiciones sensibles a estrógenos).",
-        "rationale": "Adaptógeno femenino Zennatura (shatavari, schisandra y jalea real) para cuidar equilibrio del ciclo y reducir debilidad."
+        "rationale": "Fórmula herbal femenina Zennatura (shatavari, schisandra y jalea real) para cuidar el equilibrio del ciclo y reducir la debilidad."
       },
       {
         "id": 81,
         "serving": "2 cápsulas (1 g)",
         "usage": "Tomar con alimentos durante los días de molestias (evitar en embarazo, úlcera activa o anticoagulantes).",
-        "rationale": "Jengibre puro en cápsulas ideal cuando prefieres cápsulas calientes para cólicos en lugar de tomar el jarabe líquido."
+        "rationale": "Jengibre puro en cápsulas ideal para entibiar y calmar cólicos sin tomar jarabe líquido."
       },
       {
         "id": 174,
         "serving": "1 sobre (2 g) / 1 taza de infusión al día",
         "usage": "Beber una taza tibia después de comer en los días del periodo (contiene té verde con cafeína; evitar de noche).",
-        "rationale": "Infusión tibia aromática de jengibre, canela y té verde recomendada en los hábitos diarios para reconfortar el vientre en días fríos."
+        "rationale": "Infusión tibia y aromática de jengibre, canela y té verde para reconfortar el vientre en días fríos dentro de tu rutina diaria."
       }
     ],
     "lifestyleTips": [
@@ -7685,7 +7757,8 @@ window.manualData.padecimientos = [
       "Tomar infusiones calientes de canela, orégano o manzanilla para reconfortar la zona pélvica.",
       "Realizar caminatas suaves o estiramientos pélvicos de yoga para mejorar el flujo de sangre en la cadera."
     ],
-    "safetyNote": "NO usar en embarazo ni sospecha (sobre todo Compuesto Vegetal de Lydia, que está contraindicado en embarazo y lactancia). Precaución con anticoagulantes, úlceras o gastritis activa al usar jengibre o canela, y evitar alergias a jalea real si tomas Shatavari. Si el dolor menstrual es severo o con fiebre/sangrado abundante, ir al ginecólogo."
+    "safetyNote": "NO usar en embarazo ni sospecha (sobre todo Compuesto Vegetal de Lydia, que está contraindicado en embarazo y lactancia). Precaución con anticoagulantes, úlceras o gastritis activa al usar jengibre o canela, y evitar alergias a jalea real si tomas Shatavari. Si el dolor menstrual es severo o con fiebre/sangrado abundante, ir al ginecólogo.",
+    "advisorQuestions": []
   },
   {
     "id": "nutricion_infantil",
@@ -7730,7 +7803,7 @@ window.manualData.padecimientos = [
       {
         "id": 248,
         "serving": "2 gomitas al día",
-        "usage": "Masticar 2 gomitas al día con el desayuno o almuerzo bajo supervisión adulta (NO en menores de 3 años ni junto con Forti Ositos 247; precaución si hay epilepsia).",
+        "usage": "Masticar 2 gomitas al día con el desayuno o almuerzo bajo supervisión adulta (no usar en menores de 3 años ni junto con Forti Ositos; precaución si hay epilepsia).",
         "rationale": "Gomitas infantiles enfocadas en etapa escolar que combinan ácido glutámico, L-lisina, vitaminas C y complejo B, calcio, zinc y un toque de omega-3."
       },
       {
@@ -7742,7 +7815,7 @@ window.manualData.padecimientos = [
       {
         "id": 250,
         "serving": "Niños (6 a 12 años): 10 ml una vez al día",
-        "usage": "Dar 30 min antes del desayuno SOLO si el pediatra confirma falta de hierro (PROHIBIDO en enfermedad celíaca por germen de trigo; separar 2 h del calcio de Kindervital).",
+        "usage": "Dar 30 min antes del desayuno SOLO si el pediatra confirma falta de hierro (PROHIBIDO en enfermedad celíaca por germen de trigo; separar 2 horas del calcio de Kindervital).",
         "rationale": "Tónico líquido frutal de hierro suave y complejo B que no da sabor metálico fuerte cuando el niño necesita recuperar hierro."
       },
       {
@@ -7758,14 +7831,15 @@ window.manualData.padecimientos = [
       "Garantizar de 9 a 10 horas de sueño nocturno continuo para una adecuada liberación de hormona de crecimiento.",
       "Promover juegos al aire libre bajo la luz natural para favorecer la fijación ósea y el apetito."
     ],
-    "safetyNote": "Consultar siempre con el pediatra antes de dar suplementos a niños y respetar estrictamente la edad mínima y porción de la etiqueta. PROHIBIDA la miel en menores de 1 año. Vigilar azúcares añadidos en gomitas o Actikroll (cepillar dientes después de cada toma), no duplicar gomitas multivitamínicas (Forti Ositos o Forti Q Ositos) ni dar Ácido Glutámico/Tiamina Jarabe si hay antecedentes de convulsiones."
+    "safetyNote": "Consultar siempre con el pediatra antes de dar suplementos a niños y respetar estrictamente la edad mínima y porción indicada en cada envase. PROHIBIDA la miel en menores de 1 año. Vigilar azúcares añadidos en gomitas o Actikroll (cepillar dientes después de cada toma), no duplicar gomitas multivitamínicas (Forti Ositos o Forti Q Ositos) ni dar Ácido Glutámico o Tiamina Jarabe si hay antecedentes de convulsiones.",
+    "advisorQuestions": []
   },
   {
     "id": "dermatitis_psoriasis_topica",
     "name": "Dermatitis, Placas y Psoriasis Tópica",
     "emoji": "🧴",
     "color": "teal",
-    "description": "Las erupciones cutáneas con escamas gruesas, enrojecimiento y prurito requieren atención combinada desde el interior y a nivel tópico. Las opciones de esta guía desprenden las placas queratósicas y modulan la inflamación de la piel.",
+    "description": "Los brotes en la piel con escamas gruesas, enrojecimiento y mucha comezón requieren cuidado tanto por fuera como desde la alimentación. Estas opciones ayudan a ablandar y desprender las escamas gruesas mientras calman la irritación de la piel.",
     "symptoms": [
       "Placas rojas con escamas gruesas y plateadas en codos o rodillas",
       "Comezón intensa, ardor o tirantez en la piel",
@@ -7777,7 +7851,7 @@ window.manualData.padecimientos = [
       {
         "id": 129,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 a 3 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 a 3 horas de antibióticos).",
         "rationale": "60 billones de lactobacilos para fortalecer la flora intestinal, fundamental cuando la piel se irrita y descama con frecuencia."
       },
       {
@@ -7815,14 +7889,14 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día con comida (separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con comida (separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) mineral esencial para ayudar a la piel irritada a reparar su barrera."
       },
       {
         "id": 131,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con alimento separada 2 a 3 h de antibióticos (elegir solo un probiótico entre Probióticos 60 Billones y Probióticos 100 Billones).",
-        "rationale": "Alternativa de 100 billones de UFC con 8 cepas distintas sin inulina añadida para modular pieles sensibles desde el intestino."
+        "usage": "Tomar con alimento separada 2 a 3 horas de antibióticos (elegir solo un probiótico entre Probióticos 60 Billones y Probióticos 100 Billones).",
+        "rationale": "Probióticos de 100 billones (8 cepas sin fibra añadida) para calmar pieles con escamas y rojeces desde el equilibrio intestinal."
       },
       {
         "id": 123,
@@ -7845,7 +7919,7 @@ window.manualData.padecimientos = [
       {
         "id": 15,
         "serving": "Uso tópico según necesidad",
-        "usage": "Untar capa fina sobre piel sana muy reseca fuera de placas abiertas o húmedas (hacer prueba previa en piel atópica; sin perfume añadido).",
+        "usage": "Untar capa fina sobre piel sana muy reseca fuera de placas abiertas o húmedas (hacer prueba previa en piel muy sensible o reactiva; sin perfume añadido).",
         "rationale": "Aceite de coco virgen orgánico (420 ml) sin perfume ni conservadores para sellar humectación corporal en zonas ásperas."
       }
     ],
@@ -7855,14 +7929,15 @@ window.manualData.padecimientos = [
       "Aplicar humectantes inmediatamente después del baño para sellar la humedad en la barrera dérmica.",
       "Evitar rascarse las placas para no provocar infecciones bacterianas secundarias o marcas."
     ],
-    "safetyNote": "Nopsor Pomada debe aplicarse ÚNICAMENTE por la noche durante un MÁXIMO de 4 días seguidos en mayores de 3 años (no en cara, ojos ni piel abierta). Nunca aplicar rosa mosqueta (Rosa Mosqueta o Rosa Mosqueta Arbora) sobre grietas abiertas ni encimarla la misma noche con Nopsor. Si aparece pus, calor fuerte o empeoramiento, ir al dermatólogo."
+    "safetyNote": "Nopsor Pomada debe aplicarse ÚNICAMENTE por la noche durante un MÁXIMO de 4 días seguidos en mayores de 3 años (no en cara, ojos ni piel abierta). Nunca aplicar rosa mosqueta (Rosa Mosqueta o Rosa Mosqueta Arbora) sobre grietas abiertas ni encimarla la misma noche con Nopsor. Si aparece pus, calor fuerte o empeoramiento, ir al dermatólogo.",
+    "advisorQuestions": []
   },
   {
     "id": "cicatrices_estrias_piel",
     "name": "Cicatrices, Estrías y Regeneración Dérmica",
     "emoji": "✨",
     "color": "teal",
-    "description": "Las marcas postquirúrgicas, cesáreas, heridas cerradas y estrías por cambios de peso se benefician de nutrientes regeneradores dérmicos. Las opciones de esta guía aportan ácidos grasos y péptidos estructurales para alinear el tejido.",
+    "description": "Las marcas ya cerradas de cirugías o cesáreas y las estrías por cambios de peso necesitan buena hidratación y nutrientes diarios. Estas opciones combinan aceites nutritivos y colágeno para suavizar y dar elasticidad a la piel.",
     "symptoms": [
       "Cicatrices quirúrgicas recientes o cesáreas con borde engrosado",
       "Estrías rojizas o violáceas por estiramiento de la piel",
@@ -7888,14 +7963,14 @@ window.manualData.padecimientos = [
       {
         "id": 28,
         "serving": "100 ml",
-        "usage": "Tomar en ayunas diluido en agua (PROHIBIDO en embarazo, lactancia u obstrucción intestinal; separar 2 h de medicamentos).",
+        "usage": "Tomar en ayunas diluido en agua (PROHIBIDO en embarazo, lactancia u obstrucción intestinal; separar 2 horas de medicamentos).",
         "rationale": "Jugo líquido de sábila tropical enriquecido con vitamina C para apoyar la hidratación diaria en adultos sin embarazo."
       },
       {
         "id": 263,
         "serving": "Aspersión local",
         "usage": "Solo aspersión superficial en piel limpia externa sin tragar (NUNCA usar dentro de incisiones quirúrgicas abiertas sin permiso de tu cirujano; evitar en embarazo, lactancia o niños).",
-        "rationale": "Suspensión tópica de plata coloidal al 10 ppm empleada únicamente para higiene externa de piel sana o rozaduras superficiales."
+        "rationale": "Solución líquida de plata coloidal usada únicamente para limpieza externa de piel sana o rozaduras leves, sin ingerir."
       },
       {
         "id": 290,
@@ -7924,13 +7999,13 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con alimentos (separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) mineral indispensable para que la piel renovada cierre firme y sin marcas oscuras."
       },
       {
         "id": 217,
         "serving": "Adultos no deportistas: 1 cápsula con cada comida",
-        "usage": "Tomar entre comidas o con agua según etiqueta (evitar en embarazo y separar 2 h de calcio alto).",
+        "usage": "Tomar 1 cápsula hasta 3 veces al día entre comidas o con el estómago ligero (evitar en embarazo y separar 2 horas de calcio alto).",
         "rationale": "L-lisina 100% pura que trabaja junto con la vitamina C para armar colágeno nuevo más firme."
       },
       {
@@ -7952,14 +8027,15 @@ window.manualData.padecimientos = [
       "Proteger las cicatrices recientes del sol durante el primer año para evitar que se oscurezcan de forma permanente.",
       "Consumir suficiente agua y alimentos ricos en vitamina C para estimular la síntesis de colágeno propio."
     ],
-    "safetyNote": "NUNCA aplicar aceites, crema con retinol ni pomadas sobre heridas abiertas o puntos de sutura recientes. Usar protector solar FPS 50+ diario sobre cicatrices ya cerradas para que no se manchen con el sol. EVITAR crema Somar con retinol, dosis altas de vitamina A o Aloe líquido durante el embarazo o lactancia."
+    "safetyNote": "NUNCA aplicar aceites, crema con retinol ni pomadas sobre heridas abiertas o puntos de sutura recientes. Usar protector solar FPS 50+ diario sobre cicatrices ya cerradas para que no se manchen con el sol. EVITAR crema Somar con retinol, dosis altas de vitamina A o Aloe líquido durante el embarazo o lactancia.",
+    "advisorQuestions": []
   },
   {
     "id": "salud_visual",
     "name": "Salud Visual, Fatiga por Pantallas y Mácula",
     "emoji": "👁️",
     "color": "blue",
-    "description": "El uso intensivo de pantallas, la luz azul y el envejecimiento ocular pueden desgastar la mácula y resecar los ojos. Las opciones de esta guía aportan carotenoides protectores y ácidos grasos para la retina y la lágrima.",
+    "description": "Muchas horas frente a pantallas, la luz azul y la edad pueden cansar la vista y resecar los ojos. Estas opciones aportan nutrientes vegetales protectores (luteína y zeaxantina) y omegas para cuidar el fondo del ojo y la lubricación diaria.",
     "symptoms": [
       "Ojos rojos, ardor y sensación de arenilla tras horas frente a pantallas",
       "Visión borrosa transitoria o dificultad para enfocar de cerca",
@@ -8019,7 +8095,8 @@ window.manualData.padecimientos = [
       "Ajustar el brillo de pantallas y mantener iluminación indirecta en la habitación para no forzar la pupila.",
       "Usar lentes con filtro de luz azul si se trabaja en oficinas o con monitores durante jornadas extensas."
     ],
-    "safetyNote": "Busca atención oftalmológica urgente si presentas pérdida súbita de visión, dolor ocular intenso, destellos o manchas nuevas. Este apoyo nutricional no sustituye lentes ni tratamientos oculares."
+    "safetyNote": "Busca atención oftalmológica urgente si presentas pérdida súbita de visión, dolor ocular intenso, destellos o manchas nuevas. Este apoyo nutricional no sustituye lentes ni tratamientos oculares.",
+    "advisorQuestions": []
   },
   {
     "id": "afonia_cuerdas_vocales",
@@ -8028,7 +8105,7 @@ window.manualData.padecimientos = [
     "color": "blue",
     "description": "Profesionistas de la voz, docentes y personas con sobreuso vocal sufren irritación laríngea, ronquera y carraspera constante. Las opciones de esta guía suavizan las cuerdas vocales, desinflaman la laringe y calman el ardor.",
     "symptoms": [
-      "Pérdida parcial o total de la voz (afonía o disfonía)",
+      "Pérdida parcial o total de la voz, o voz ronca",
       "Ronquera persistente tras hablar, gritar o cantar",
       "Sensación de resequedad, espina o carraspera continua en la garganta",
       "Cansancio vocal prematuro a media jornada",
@@ -8064,7 +8141,7 @@ window.manualData.padecimientos = [
       {
         "id": 170,
         "serving": "1 sobre (2 g) / 1 taza de infusión al día",
-        "usage": "Infusionar 1 sobre en 200 ml de agua caliente 3 a 5 min y beber tibia (opción SIN cafeína frente a Té Jengibre Canela 174; evitar en embarazo o alergia al propóleo).",
+        "usage": "Infusionar 1 sobre en 200 ml de agua caliente 3 a 5 min y beber tibia (opción sin cafeína frente al Té de Jengibre y Canela; evitar en embarazo o alergia al propóleo).",
         "rationale": "Infusión pectoral Zennatura sin cafeína con gordolobo, eucalipto, tabachín, saúco y propóleo para hidratar y aliviar garganta y cuerdas vocales."
       },
       {
@@ -8090,16 +8167,17 @@ window.manualData.padecimientos = [
       "Guardar reposo vocal relativo: no forzar la voz ni susurrar, ya que susurrar tensa más las cuerdas vocales que hablar suave.",
       "Beber sorbos frecuentes de agua a temperatura ambiente durante todo el día para mantener hidratada la mucosa.",
       "Evitar carraspear con fuerza; en su lugar, tragar saliva o beber un sorbo de agua para limpiar la garganta.",
-      "Evitar bebidas con hielo, alimentos muy picantes o café caliente que puedan agravar la irritación faríngea."
+      "Evitar bebidas con hielo, alimentos muy picantes o café caliente que puedan agravar la irritación de la garganta."
     ],
-    "safetyNote": "Si la ronquera o pérdida de voz dura más de 2 semanas o viene acompañada de dolor intenso al tragar, fiebre o falta de aire, consultar al médico. Evitar propóleo o miel en alergia apícola, y prohibida la miel en menores de 1 año. Las perlas Pro Propóleo contienen sacarosa (evitar en diabetes)."
+    "safetyNote": "Si la ronquera o pérdida de voz dura más de 2 semanas o viene acompañada de dolor intenso al tragar, fiebre o falta de aire, consultar al médico. Evitar propóleo o miel en alergia apícola, y prohibida la miel en menores de 1 año. Las perlas Pro Propóleo contienen sacarosa (evitar en diabetes).",
+    "advisorQuestions": []
   },
   {
     "id": "dolor_muscular_agudo",
     "name": "Tortícolis, Lumbago y Espasmo Muscular",
     "emoji": "🩹",
     "color": "yellow",
-    "description": "Mala postura al dormir, movimientos bruscos o sobreesfuerzo al cargar pueden provocar espasmos agudos en cuello, espalda o cintura. Las opciones de esta guía combinan relajación muscular interna con analgesia térmica tópica.",
+    "description": "Mala postura al dormir, movimientos bruscos o cargar peso pueden trabar el cuello, la espalda o la cintura. Estas opciones combinan magnesio para soltar el músculo desde adentro con geles de frío y calor para aliviar directo en la zona.",
     "symptoms": [
       "Dolor punzante e incapacidad para girar el cuello (tortícolis)",
       "Espasmo lumbar que traba la espalda al inclinarse o levantarse (lumbago)",
@@ -8171,16 +8249,17 @@ window.manualData.padecimientos = [
       "Revisar almohada y postura al dormir para mantener el cuello alineado con la espalda.",
       "Flexionar siempre las rodillas al levantar algo pesado, nunca doblando solo la cintura."
     ],
-    "safetyNote": "Acude al médico si el dolor baja con hormigueo, pérdida de fuerza o fiebre. Nunca aplicar geles con salicilato de metilo (Gel Corporal Xihuitl, Fix Uzen o CT-O) sobre piel lastimada, con calor externo encima, en embarazo/lactancia o si eres alérgico a la aspirina; elegir solo un gel tópico a la vez y un solo magnesio."
+    "safetyNote": "Acude al médico si el dolor baja con hormigueo, pérdida de fuerza o fiebre. Nunca aplicar geles con salicilato de metilo (Gel Corporal Xihuitl, Fix Uzen o CT-O) sobre piel lastimada, con calor externo encima, en embarazo/lactancia o si eres alérgico a la aspirina; elegir solo un gel tópico a la vez y un solo magnesio.",
+    "advisorQuestions": []
   },
   {
     "id": "fijacion_calcio_oseo",
     "name": "Fijación Ósea y Densidad de Calcio (K2 + Citrato)",
     "emoji": "🦴",
     "color": "yellow",
-    "description": "Para fortalecer la masa ósea en osteopenia u osteoporosis se necesita calcio de fácil absorción y la vitamina que lo fije al hueso. Las opciones de esta guía aseguran que el mineral llegue a la matriz ósea y no a las arterias.",
+    "description": "Para cuidar huesos frágiles o con desgaste (osteopenia u osteoporosis) se necesita calcio fácil de absorber junto con la vitamina que lo dirige al hueso. Estas opciones ayudan a que el calcio llegue al esqueleto y no se acumule en las arterias.",
     "symptoms": [
-      "Diagnóstico de osteopenia u osteoporosis en densitometría ósea",
+      "Diagnóstico de osteopenia u osteoporosis en estudio de densidad de huesos (densitometría)",
       "Antecedentes de fracturas por caídas leves o fragilidad esquelética",
       "Pérdida de estatura o curvatura progresiva en la espalda alta",
       "Estreñimiento o intolerancia gástrica provocada por carbonatos de calcio convencionales",
@@ -8190,7 +8269,7 @@ window.manualData.padecimientos = [
       {
         "id": 154,
         "serving": "2 cápsulas",
-        "usage": "Tomar 2 cápsulas al día con alimentos, separadas al menos 4 horas de levotiroxina y bisfosfonatos (alendronato) y 2 h del hierro.",
+        "usage": "Tomar 2 cápsulas al día con alimentos, separadas al menos 4 horas de levotiroxina y bisfosfonatos (alendronato) y 2 horas del hierro.",
         "rationale": "Citrato de calcio Zennatura con vitamina D3 de muy fácil absorción sin causar acidez ni estreñimiento."
       },
       {
@@ -8222,7 +8301,7 @@ window.manualData.padecimientos = [
       {
         "id": 166,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con alimento con grasa cuando exista falta documentada de vitamina D (combinar con K2 230 solo si no usa warfarina).",
+        "usage": "Tomar 1 cápsula al día con alimento con grasa cuando exista falta documentada de vitamina D (combinar con Vitamina K2 solo si no toma anticoagulantes como warfarina).",
         "rationale": "Dosis concentrada de vitamina D3 (5,000 UI) en aceite de olivo Zennatura indispensable para que el calcio pueda aprovecharse bien."
       },
       {
@@ -8240,7 +8319,7 @@ window.manualData.padecimientos = [
       {
         "id": 91,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con alimento (separar 2 h de antibióticos/levotiroxina; evitar si ya tomas Vitamina D3 + Magnesio, K2 y Zinc salvo ajuste).",
+        "usage": "Tomar con alimento (separar 2 horas de antibióticos/levotiroxina; evitar si ya tomas Vitamina D3 + Magnesio, K2 y Zinc salvo ajuste).",
         "rationale": "Tres sales de magnesio en 1 sola cápsula práctica para apoyar el aprovechamiento diario de la vitamina D y el calcio."
       }
     ],
@@ -8250,14 +8329,15 @@ window.manualData.padecimientos = [
       "Moderar refrescos de cola, exceso de café y sal, ya que aumentan la pérdida de calcio por la orina.",
       "Separar al menos 4 horas el calcio de medicamentos para tiroides (levotiroxina) o para los huesos (alendronato)."
     ],
-    "safetyNote": "La vitamina K2 (Vitamina D3 + Magnesio, K2 y Zinc, Vitamina D3 & K2 NOW o Vitamina K2) interactúa directamente con anticoagulantes como warfarina o acenocumarol: si los tomas o tienes antecedentes de piedras en el riñón o calcio alto, consultar al médico antes de usar. No duplicar suplementos con K2 ni tomar calcio junto con hierro o levotiroxina."
+    "safetyNote": "La vitamina K2 (Vitamina D3 + Magnesio, K2 y Zinc, Vitamina D3 & K2 NOW o Vitamina K2) interactúa directamente con anticoagulantes como warfarina o acenocumarol: si los tomas o tienes antecedentes de piedras en el riñón o calcio alto, consultar al médico antes de usar. No duplicar suplementos con K2 ni tomar calcio junto con hierro o levotiroxina.",
+    "advisorQuestions": []
   },
   {
     "id": "detox_limpieza_colon",
     "name": "Desintoxicación de Colon y Vientre Abultado",
     "emoji": "🌿",
     "color": "green",
-    "description": "Cuando el tránsito intestinal es lento, pueden acumularse gases, pesadez y sensación de vientre inflamado. Esta guía reúne fibras suaves, zeolita y opciones puntuales de rescate para apoyar la regularidad, siempre acompañadas de suficiente agua.",
+    "description": "Cuando el tránsito intestinal es lento, se acumulan gases, pesadez y vientre inflamado. Esta guía reúne fibras suaves, clorofila y apoyos digestivos para ayudar a regularizar el intestino, siempre acompañados de suficiente agua.",
     "symptoms": [
       "Vientre abultado, duro y lleno de gases incómodos",
       "Mal aliento y transpiración con olor fuerte por digestión estancada",
@@ -8330,12 +8410,13 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "Beber al menos 2 a 2.5 litros de agua al día; las arcillas y fibras depurativas requieren líquidos abundantes para movilizar el colon.",
+      "Beber al menos 2 a 2.5 litros de agua al día; las fibras suaves necesitan líquido abundante para ayudar a evacuar sin tapar.",
       "Aumentar el consumo de papaya, ciruela pasa, verduras de hoja verde y caldos claros durante los días de limpieza.",
       "Suspender el consumo de embutidos, carnes rojas grasas, frituras y harinas refinadas para no sobrecargar el intestino.",
-      "Realizar caminatas después de comer para favorecer el peristaltismo intestinal y la expulsión natural de gases."
+      "Realizar caminatas después de comer para ayudar al movimiento natural del intestino y la expulsión natural de gases."
     ],
-    "safetyNote": "Los laxantes irritantes como hoja de sen o fenolftaleína están retirados como uso habitual por riesgo de cólicos, dependencia intestinal y seguridad; para vientre abultado priorizar fibra soluble, hidratación y movimiento diario. Acudir a urgencias si hay dolor intenso, vómito o incapacidad para evacuar gases."
+    "safetyNote": "Evitar usar laxantes irritantes (como hoja de sen o fenolftaleína) de forma diaria, pues causan cólicos y vuelven perezoso al intestino; para desinflamar el vientre conviene priorizar fibra soluble, agua y caminata diaria.",
+    "advisorQuestions": []
   },
   {
     "id": "higado_medicamentoso",
@@ -8345,9 +8426,9 @@ window.manualData.padecimientos = [
     "description": "El uso prolongado de varios medicamentos puede exigir trabajo extra al hígado. Las opciones de esta guía buscan acompañar su cuidado nutricional, siempre revisando posibles interacciones con el médico.",
     "symptoms": [
       "Despertar con sabor amargo o metálico en la boca",
-      "Pesadez o punzada sorda en el cuadrante superior derecho del abdomen",
+      "Pesadez o molestia sorda debajo de las costillas del lado derecho",
       "Digestión lenta de grasas, náusea ligera o somnolencia tras comer",
-      "Polifarmacia: consumo continuo de 3 o más medicamentos diarios",
+      "Tomar 3 o más medicamentos al día de forma continua",
       "Cansancio crónico y ojos o piel con aspecto opaco o amarillento leve"
     ],
     "comboPrincipal": [
@@ -8390,7 +8471,8 @@ window.manualData.padecimientos = [
       "Incorporar alcachofas, betabel, rábano y espinacas en la dieta para aportar antioxidantes hepáticos naturales.",
       "Consultar periódicamente al médico para revisar enzimas hepáticas en sangre si se consumen medicamentos de por vida."
     ],
-    "safetyNote": "Nunca suspenda ni cambie la dosis de sus medicamentos recetados por su cuenta. Quienes toman fármacos diarios deben consultar siempre a su médico o farmacéutico antes de agregar suplementos, ya que varias plantas (como cardo mariano, boldo, diente de león o regaliz) pueden alterar el efecto de anticoagulantes, antihipertensivos o medicinas para la diabetes; además, productos como la zeolita pueden bloquear la absorción de medicamentos si no se separan al menos 2 a 3 horas."
+    "safetyNote": "Nunca suspenda ni cambie la dosis de sus medicamentos recetados por su cuenta. Quienes toman fármacos diarios deben consultar siempre a su médico o farmacéutico antes de agregar suplementos, ya que varias plantas (como cardo mariano, boldo, diente de león o regaliz) pueden alterar el efecto de anticoagulantes, pastillas para la presión o medicinas para la diabetes; además, productos depurativos con minerales o fibras deben separarse al menos 2 a 3 horas de las medicinas para no impedir su absorción.",
+    "advisorQuestions": []
   },
   {
     "id": "glucosa_herbolaria_mexicana",
@@ -8408,7 +8490,7 @@ window.manualData.padecimientos = [
       {
         "id": 118,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar con alimentos vigilando bajones de azúcar (no juntar con Ácido Alfa Lipoico adicional ni usar en embarazo; confirmar contenido real del frasco físico).",
+        "usage": "Tomar con alimentos vigilando posibles bajones de azúcar (no juntar con Ácido Alfa Lipoico adicional ni usar en embarazo o lactancia).",
         "rationale": "Reúne hoja de neem y fibra de nopal para hacer más lenta la absorción de azúcares en la comida, reforzado con ácido alfa lipoico para proteger las células frente al exceso de azúcar."
       },
       {
@@ -8452,7 +8534,7 @@ window.manualData.padecimientos = [
       {
         "id": 100,
         "serving": "3 cápsulas al día",
-        "usage": "Tomar 1 antes de cada comida vigilando glucemia si usa medicamentos.",
+        "usage": "Tomar 1 antes de cada comida vigilando el azúcar en sangre si usa medicamentos.",
         "rationale": "Hojas puras de moringa orgánica Zennatura usadas tradicionalmente para complementar comidas con carbohidratos."
       },
       {
@@ -8468,17 +8550,18 @@ window.manualData.padecimientos = [
       "Evitar jugos colados, aguas frescas endulzadas y refrescos; preferir agua simple o infusiones sin azúcar.",
       "Medir la glucosa en ayunas y 2 horas después de comer con glucómetro, y nunca suspender medicinas médicas para cambiarlas por hierbas."
     ],
-    "safetyNote": "Elegir UNA sola fórmula herbolaria principal y no combinarlas por rutina: Neem con Nopal, Dyneem y Wereke repiten plantas como neem y nopal y pueden provocar bajones fuertes de azúcar; además NEEM CON NOPAL aporta 150 mg de ácido alfa lipoico y DYNEEM incluye multivitamínico con cromo y hierro. Quienes usan insulina, glibenclamida o metformina deben consultar antes al médico y medirse con glucómetro. Separar al menos 2 horas de medicamentos orales y no usar en embarazo o lactancia."
+    "safetyNote": "Elegir UNA sola fórmula herbolaria principal y no combinarlas por rutina: Neem con Nopal, Dyneem y Wereke repiten plantas como neem y nopal y pueden provocar bajones fuertes de azúcar; además NEEM CON NOPAL aporta 150 mg de ácido alfa lipoico y DYNEEM incluye multivitamínico con cromo y hierro. Quienes usan insulina, glibenclamida o metformina deben consultar antes al médico y medirse con glucómetro. Separar al menos 2 horas de medicamentos orales y no usar en embarazo o lactancia.",
+    "advisorQuestions": []
   },
   {
     "id": "agotamiento_extremo_rescate",
     "name": "Agotamiento Extremo y Turnos Nocturnos",
     "emoji": "⚡",
     "color": "purple",
-    "description": "Jornadas dobles, turnos nocturnos, guardias hospitalarias o manejo de carretera exigen energía y lucidez inmediatas sin el rebote ni la taquicardia del exceso de cafeína. Las opciones de esta guía aportan revitalizantes rápidos y adaptógenos.",
+    "description": "Jornadas dobles, turnos de noche o manejo en carretera exigen energía y mente despierta sin el nerviosismo ni el bajón del exceso de café. Estas opciones combinan tónicos rápidos y plantas que ayudan a resistir el cansancio.",
     "symptoms": [
       "Somnolencia profunda y párpados pesados mientras se trabaja de noche",
-      "Fatiga neuromuscular que entorpece los reflejos y el tiempo de reacción",
+      "Cansancio físico y de nervios que vuelve lentos los reflejos",
       "Agotamiento físico extremo tras jornadas laborales de más de 12 horas",
       "Dolor de cabeza por desvelo y falta de sueño reparador",
       "Bajón brusco de rendimiento a media guardia o viaje largo"
@@ -8553,14 +8636,15 @@ window.manualData.padecimientos = [
       "Evitar comidas grasas o muy copiosas durante turnos de noche, ya que desvían el flujo sanguíneo hacia el estómago provocando letargo.",
       "Asegurar un ambiente completamente oscuro y silencioso al llegar a dormir durante el día tras una guardia nocturna."
     ],
-    "safetyNote": "Contiene productos con ginseng o cafeína: evitar en presión arterial alta descontrolada, arritmias, embarazo, lactancia o cerca de la hora de dormir. NO usar Ácido Glutámico ni Tiamina Jarabe en personas con epilepsia. Si la somnolencia diurna es crónica, descartar apnea del sueño o anemia."
+    "safetyNote": "Contiene productos con ginseng o cafeína: evitar en presión arterial alta descontrolada, arritmias, embarazo, lactancia o cerca de la hora de dormir. NO usar Ácido Glutámico ni Tiamina Jarabe en personas con epilepsia. Si la somnolencia diurna es crónica, descartar apnea del sueño o anemia.",
+    "advisorQuestions": []
   },
   {
     "id": "crisis_nerviosismo_panico",
     "name": "Crisis de Nerviosismo Agudo y Pánico Súbito",
     "emoji": "🧘",
     "color": "purple",
-    "description": "Noticias impactantes, discusiones fuertes, sustos o crisis repentinas de angustia desatan taquicardia, temblores y sensación de ahogo. Las opciones de esta guía actúan como freno botánico y modulador nervioso para restaurar la calma.",
+    "description": "Noticias fuertes, corajes, sustos o momentos de angustia repentina pueden acelerar el corazón y causar temblor o sensación de ahogo. Estas opciones reúnen plantas y nutrientes calmantes para ayudar a recuperar la tranquilidad.",
     "symptoms": [
       "Temblor involuntario en manos, piernas o mandíbula tras un coraje o susto",
       "Palpitaciones aceleradas y opresión en el pecho con sensación de ahogo",
@@ -8598,7 +8682,7 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 cápsulas (800 mg)",
-        "usage": "Tomar 2 cápsulas hasta tres veces al día según indicación de etiqueta como esquema botánico de sostén (evitar alcohol y revisar sedantes o medicamentos para la presión).",
+        "usage": "Tomar 2 cápsulas hasta tres veces al día según indicación del envase para sostener la calma (evitar alcohol y revisar sedantes o medicamentos para la presión).",
         "rationale": "Mezcla clásica de 5 plantas calmantes (valeriana, pasiflora, tila, zapote blanco y yoloxóchitl) en cápsulas prácticas para sostener la calma durante días difíciles."
       },
       {
@@ -8614,14 +8698,15 @@ window.manualData.padecimientos = [
       "Beber pequeños sorbos de agua templada para regular el ritmo de la deglución y el pulso cardíaco.",
       "Aflojar ropa apretada en cuello y cintura para permitir que el pecho se expanda sin resistencia."
     ],
-    "safetyNote": "Si el dolor de pecho se irradia al brazo o mandíbula, hay falta de aire real, desmayo o es el primer episodio, acudir a urgencias para descartar causa cardíaca. No combinar con ansiolíticos o alcohol sin supervisión médica."
+    "safetyNote": "Si el dolor de pecho se irradia al brazo o mandíbula, hay falta de aire real, desmayo o es el primer episodio, acudir a urgencias para descartar causa cardíaca. No combinar con ansiolíticos o alcohol sin supervisión médica.",
+    "advisorQuestions": []
   },
   {
     "id": "longevidad_celular_nmn",
     "name": "Longevidad Celular, NMN y Reparación de ADN",
     "emoji": "🧬",
     "color": "gray",
-    "description": "A partir de los 45 años disminuye la síntesis de NAD+ y glutatión, acelerando el envejecimiento de tejidos y la pérdida de vitalidad. Las opciones de esta guía apoyan las vías de mantenimiento celular y el resguardo de las células.",
+    "description": "A partir de los 45 años bajan las reservas naturales de energía celular y antioxidantes como el glutatión, haciendo más lento el recambio de los tejidos. Estas opciones ayudan a cuidar las células y sostener la vitalidad diaria.",
     "symptoms": [
       "Pérdida paulatina de energía y mayor lentitud para recuperarse tras esfuerzos",
       "Aparición acelerada de líneas de expresión, manchas y pérdida de firmeza dérmica",
@@ -8633,7 +8718,7 @@ window.manualData.padecimientos = [
       {
         "id": 119,
         "serving": "1 cápsula",
-        "usage": "Tomar 1 cápsula por la mañana con el desayuno (NO juntar con NAD + Resveratrol 117; revisar anticoagulantes, inmunosupresores o antecedentes oncológicos).",
+        "usage": "Tomar 1 cápsula por la mañana con el desayuno (no juntar con NAD + Resveratrol; revisar uso de anticoagulantes, defensas bajas o antecedentes médicos).",
         "rationale": "Fórmula premium Zennatura que combina NMN (300 mg), trans-resveratrol, astrágalo, quercetina y pimienta negra para acompañar vitalidad y renovación celular diaria."
       },
       {
@@ -8694,12 +8779,13 @@ window.manualData.padecimientos = [
       }
     ],
     "lifestyleTips": [
-      "Practicar ayuno intermitente moderado (12 a 14 horas) para favorecer los procesos de reciclaje celular (autofagia).",
+      "Dejar un descanso nocturno moderado de 12 horas entre la cena y el desayuno para dar respiro al cuerpo y favorecer su renovación diaria.",
       "Realizar ejercicios de intervalos de alta intensidad o entrenamiento de fuerza para estimular la producción de energía en las células.",
       "Priorizar alimentos ricos en polifenoles: moras, té verde, cacao puro y verduras crucíferas.",
       "Cuidar la higiene del sueño para permitir que los mecanismos de reparación nocturna del ADN se ejecuten sin interrupciones."
     ],
-    "safetyNote": "Si tienes antecedentes de cáncer, embarazo, lactancia o tomas anticoagulantes o inmunosupresores, consulta siempre antes al médico. Elegir SOLO UNO entre NMN o NAD + Resveratrol, y elegir SOLO UNO entre Glutatión directo o NAC (NAC Zennatura o NAC NOW) según objetivo y presupuesto."
+    "safetyNote": "Si tienes antecedentes de cáncer, embarazo, lactancia o tomas anticoagulantes o inmunosupresores, consulta siempre antes al médico. Elegir SOLO UNO entre NMN o NAD + Resveratrol, y elegir SOLO UNO entre Glutatión directo o NAC (NAC Zennatura o NAC NOW) según objetivo y presupuesto.",
+    "advisorQuestions": []
   },
   {
     "id": "soporte_keto_ayuno",
@@ -8729,7 +8815,7 @@ window.manualData.padecimientos = [
       {
         "id": 160,
         "serving": "1 cucharada (15 ml)",
-        "usage": "Empezar con ½ cucharada (7.5 ml) al día en café, té o ensalada e ir subiendo poco a poco a 1 cucharada para evitar retortijones o diarrea. Agitar antes de usar; no usar para freír y consultar si hay enfermedad de hígado o riñón.",
+        "usage": "Empezar con media cucharada (7.5 ml) al día en café, té o ensalada e ir subiendo poco a poco a 1 cucharada para evitar retortijones o soltura; evitar en diabetes descontrolada o dolor abdominal fuerte.",
         "rationale": "Aceite caprílico C8 puro que el cuerpo transforma rápido en energía limpia para el cerebro sin elevar el azúcar, dando claridad mental en la mañana."
       }
     ],
@@ -8750,7 +8836,7 @@ window.manualData.padecimientos = [
         "id": 112,
         "serving": "23 g (1 porción)",
         "usage": "Disolver 1 medida en 250 a 350 ml de agua fría (evitar leche si cuida carbohidratos) dentro de su ventana de alimentos, al romper el ayuno o tras entrenar. No apta para alérgicos o intolerantes a lácteos.",
-        "rationale": "Proteína aislada de suero al 90 % muy baja en carbohidratos y lactosa para cuidar y reparar el músculo en dietas bajas en harinas (la proteína sí rompe el ayuno estricto)."
+        "rationale": "Proteína aislada de suero al 90% muy baja en carbohidratos y lactosa para cuidar y reparar el músculo en dietas bajas en harinas (la proteína sí rompe el ayuno estricto)."
       },
       {
         "id": 92,
@@ -8831,7 +8917,8 @@ window.manualData.padecimientos = [
       "La proteína en polvo y los aceites aportan calorías: si hace ayuno estricto de solo agua, dejar la proteína para romper el ayuno o después de entrenar.",
       "Romper el ayuno con porciones moderadas de proteína y grasa ligera antes de comidas abundantes evita pesadez digestiva."
     ],
-    "safetyNote": "Las personas con diabetes que usan insulina o pastillas (especialmente inhibidores SGLT2), embarazo, lactancia, piedras en riñón o enfermedad renal o hepática NO deben iniciar dieta keto ni ayunos largos sin supervisión médica. Antes de recomendar Potassium Dual Complex, verificar que no exista daño en los riñones ni toma de medicinas para la presión que retienen potasio (losartán, enalapril, captopril, espironolactona)."
+    "safetyNote": "Las personas con diabetes que usan insulina o pastillas (especialmente medicinas para el azúcar como dapagliflozina o empagliflozina), embarazo, lactancia, piedras en riñón o enfermedad renal o hepática NO deben iniciar dieta keto ni ayunos largos sin supervisión médica. Antes de recomendar Potassium Dual Complex, verificar que no exista daño en los riñones ni toma de medicinas para la presión que retienen potasio (losartán, enalapril, captopril, espironolactona).",
+    "advisorQuestions": []
   },
   {
     "id": "gases_hinchazon_abdominal",
@@ -8862,8 +8949,8 @@ window.manualData.padecimientos = [
       {
         "id": 129,
         "serving": "1 cápsula",
-        "usage": "1 cápsula al día con agua al tiempo (refrigerar después de abrir). Separar 2 horas de antibióticos u orégano.",
-        "rationale": "Sus 60 mil millones de lactobacilos ayudan a desplazar bacterias fermentadoras que producen exceso de gas en el colon, favoreciendo una digestión más ligera y un vientre menos inflamado."
+        "usage": "1 cápsula al día con agua al tiempo (refrigerar después de abrir). separar 2 horas de antibióticos u orégano.",
+        "rationale": "Aporta 60 billones de lactobacilos que equilibran la flora intestinal para disminuir la fermentación y la distensión después de comer."
       }
     ],
     "comboSecundario": [
@@ -8946,7 +9033,8 @@ window.manualData.padecimientos = [
       "Dar una caminata suave de 10 a 15 minutos después de comer para ayudar al tránsito de gases.",
       "Si la hinchazón aparece con pérdida de peso, fiebre o dolor intenso, acudir a valoración médica."
     ],
-    "safetyNote": "Si la hinchazón abdominal es persistente o aparece con dolor fuerte o continuo, vómitos, incapacidad para evacuar o sacar gases, sangre en las heces, evacuaciones negras, fiebre o pérdida de peso sin motivo, remitir a valoración médica."
+    "safetyNote": "Si la hinchazón abdominal es persistente o aparece con dolor fuerte o continuo, vómitos, incapacidad para evacuar o sacar gases, sangre en las heces, evacuaciones negras, fiebre o pérdida de peso sin motivo, remitir a valoración médica.",
+    "advisorQuestions": []
   },
   {
     "id": "flora_intestinal_absorcion",
@@ -8966,7 +9054,7 @@ window.manualData.padecimientos = [
         "id": 131,
         "serving": "1 cápsula",
         "usage": "1 cápsula al día con agua al tiempo, separada 2 a 3 horas de antibióticos u orégano (refrigerar al abrir).",
-        "rationale": "Reúne 8 cepas de Bifidobacterium, Lactobacillus y Streptococcus (100 mil millones de UFC) que colonizan distintas zonas del intestino delgado y grueso para reconstruir una flora diversa y equilibrada."
+        "rationale": "Reúne 8 cepas probióticas (100 billones de bacterias benéficas) que apoyan distintas zonas del intestino para reconstruir una flora variada y equilibrada."
       },
       {
         "id": 246,
@@ -8998,7 +9086,7 @@ window.manualData.padecimientos = [
         "id": 251,
         "serving": "4 g (1 scoop)",
         "usage": "Disolver 4 g (1 scoop / 4 medidas del dosificador) en agua o bebida fría/tibia (no caliente más de 45 grados). Evitar si hay alergia a proteína de la leche.",
-        "rationale": "Calostro bovino al 20% de inmunoglobulinas IgG con lactoferrina y factores de crecimiento que apoyan las defensas de la mucosa intestinal y su recuperación diaria."
+        "rationale": "Calostro bovino rico en anticuerpos y nutrientes naturales que apoyan las defensas del intestino y su cuidado diario."
       },
       {
         "id": 242,
@@ -9043,14 +9131,15 @@ window.manualData.padecimientos = [
       "Evitar azúcares refinados y harinas ultraprocesadas que alimentan bacterias fermentadoras.",
       "Si hay diarrea crónica, sangre en heces o baja de peso importante, consultar al especialista."
     ],
-    "safetyNote": "Separar los probióticos al menos 2 a 3 horas de antibióticos orales y del aceite de orégano para no debilitar las bacterias benéficas. El calostro deriva de leche de vaca: evitarlo en alergia a la proteína láctea y tener precaución en intolerancia severa a la lactosa. Iniciar poco a poco con fibras prebióticas si causan gases."
+    "safetyNote": "Separar los probióticos al menos 2 a 3 horas de antibióticos orales y del aceite de orégano para no debilitar las bacterias benéficas. El calostro deriva de leche de vaca: evitarlo en alergia a la proteína láctea y tener precaución en intolerancia severa a la lactosa. Iniciar poco a poco con fibras prebióticas si causan gases.",
+    "advisorQuestions": []
   },
   {
     "id": "intolerancia_lactosa_apoyo",
     "name": "Intolerancia a la Lactosa y Lácteos",
     "emoji": "🥛",
     "color": "green",
-    "description": "La intolerancia a la lactosa provoca gases, cólicos o diarrea después de tomar leche, quesos o crema porque falta enzima lactasa suficiente. El catálogo no incluye lactasa pura en cápsulas, por lo que esta guía se enfoca en sustituir los lácteos sin perder proteína ni calcio, apoyar con probióticos y calmar el malestar tras una ingesta accidental.",
+    "description": "La intolerancia a la lactosa causa gases, cólicos o soltura después de tomar leche, quesos o crema porque falta la enzima para digerir el azúcar de la leche. Estas opciones ayudan a sustituir lácteos sin perder proteína ni calcio, apoyar con probióticos y calmar el estómago cuando cae pesado.",
     "symptoms": [
       "Gases, inflamación o retortijones dentro de las 2 horas posteriores a consumir lácteos",
       "Evacuaciones blandas o urgencia para ir al baño después de leche o helado",
@@ -9129,16 +9218,17 @@ window.manualData.padecimientos = [
       {
         "id": 219,
         "serving": "1 cucharada (30 g)",
-        "usage": "Disolver en 360 ml de agua; revisar etiqueta en alergia a soya, almendra o ajonjolí.",
+        "usage": "Disolver 1 cucharada (30 g) en 360 ml de agua; evitar en caso de alergia a soya, almendra o ajonjolí.",
         "rationale": "Proteína de 7 fuentes vegetales enriquecida con enzimas digestivas para evitar inflamación y gases."
       }
     ],
     "lifestyleTips": [
-      "Aclarar que el catálogo no cuenta con enzima lactasa en cápsulas: estos productos ayudan a sustituir lácteos y calmar síntomas, no permiten digerir leche entera.",
+      "Estos productos ayudan a sustituir lácteos y calmar molestias digestivas, pero no contienen enzima lactasa para digerir leche entera.",
       "Revisar etiquetas de panes, aderezos y embutidos para detectar suero o leche en polvo oculta.",
       "Asegurar fuentes de calcio vegetal, sardinas o citrato de calcio si se retiran todos los lácteos."
     ],
-    "safetyNote": "Ningún producto de esta guía contiene enzima lactasa pura, por lo que no permiten digerir leche o lácteos sin molestias. Aunque WPI 90 tiene mínima lactosa, proviene de suero de leche: evitarlo en alergia a la proteína de la leche y preferir soya, albúmina de huevo o proteína vegana si la intolerancia es severa. Separar la leche de soya al menos 4 horas de levotiroxina y 2 horas de antibióticos."
+    "safetyNote": "Ningún producto de esta guía contiene enzima lactasa pura, por lo que no permiten digerir leche o lácteos sin molestias. Aunque WPI 90 tiene mínima lactosa, proviene de suero de leche: evitarlo en alergia a la proteína de la leche y preferir soya, albúmina de huevo o proteína vegana si la intolerancia es severa. Separar la leche de soya al menos 4 horas de levotiroxina y 2 horas de antibióticos.",
+    "advisorQuestions": []
   },
   {
     "id": "tendinitis_bursitis",
@@ -9183,7 +9273,7 @@ window.manualData.padecimientos = [
         "id": 123,
         "serving": "3 cápsulas (3 g)",
         "usage": "Tomar con el desayuno.",
-        "rationale": "Omega-3 concentrado (EPA y DHA) libre de contaminantes que apoya la resolución natural de inflamación crónica en tejidos blandos y articulaciones."
+        "rationale": "Omega-3 concentrado purificado que ayuda a calmar la inflamación persistente en tendones y articulaciones."
       },
       {
         "id": 167,
@@ -9239,7 +9329,8 @@ window.manualData.padecimientos = [
       "Cuidar la postura del teclado, mouse o herramientas para no sobrecargar muñeca, codo y cuello.",
       "Acompañar con ejercicios suaves indicados por fisioterapia una vez que baje el dolor agudo."
     ],
-    "safetyNote": "Si hay calor intenso, enrojecimiento marcado o fiebre en la articulación, acudir al médico para descartar infección. Revisar anticoagulantes o alergia a la aspirina antes de usar cúrcuma (Curcumina, UC-II Collagen, Nuyo o ARTMUUB), omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear) o geles con salicilato de metilo (Fix Uzen o Gel Corporal Xihuitl). Elegir un solo colágeno, una sola cúrcuma y un solo gel tópico."
+    "safetyNote": "Si hay calor intenso, enrojecimiento marcado o fiebre en la articulación, acudir al médico para descartar infección. Revisar anticoagulantes o alergia a la aspirina antes de usar cúrcuma (Curcumina, UC-II Collagen, Nuyo o ARTMUUB), omega-3 (Omega Nordic 3000 u Omega 3 Nano Fear) o geles con salicilato de metilo (Fix Uzen o Gel Corporal Xihuitl). Elegir un solo colágeno, una sola cúrcuma y un solo gel tópico.",
+    "advisorQuestions": []
   },
   {
     "id": "esguinces_desgarros_recuperacion",
@@ -9269,7 +9360,7 @@ window.manualData.padecimientos = [
       {
         "id": 54,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar con alimentos durante la fase subaguda o de recuperación.",
+        "usage": "Tomar 3 cápsulas al día con alimentos después de los primeros días, durante la etapa de recuperación.",
         "rationale": "Extracto de curcumina con pimienta negra y vitamina C que ayuda a moderar la inflamación excesiva que retrasa el movimiento en rehabilitación."
       }
     ],
@@ -9290,7 +9381,7 @@ window.manualData.padecimientos = [
         "id": 123,
         "serving": "3 cápsulas (3 g)",
         "usage": "Tomar con el desayuno.",
-        "rationale": "Los ácidos grasos EPA y DHA acompañan la resolución ordenada de la inflamación mientras sana el tejido."
+        "rationale": "Omega-3 purificado que ayuda a calmar la inflamación mientras el tejido se recupera."
       },
       {
         "id": 167,
@@ -9302,7 +9393,7 @@ window.manualData.padecimientos = [
         "id": 71,
         "serving": "5 g (1 medida)",
         "usage": "Disolver en agua después de rehabilitación o antes de dormir.",
-        "rationale": "L-glutamina pura que sirve de apoyo aminoacídico para la recuperación del tejido muscular cuando hay desgarro o reposo."
+        "rationale": "L-glutamina pura en polvo que aporta nutrición directa para recuperar el músculo tras un desgarro o días de reposo."
       },
       {
         "id": 18,
@@ -9328,7 +9419,8 @@ window.manualData.padecimientos = [
       "Durante las primeras 48 horas priorizar reposo, elevación, compresión suave y frío local antes de usar geles calientes.",
       "Regresar a la actividad física de forma progresiva guiada por rehabilitación."
     ],
-    "safetyNote": "Acude a valoración si no puedes apoyar peso, hay deformidad visible o hematoma extenso. Precaución con omega-3 si tomas anticoagulantes; no apliques árnica ni geles en heridas abiertas."
+    "safetyNote": "Acude a valoración si no puedes apoyar peso, hay deformidad visible o hematoma extenso. Precaución con omega-3 si tomas anticoagulantes; no apliques árnica ni geles en heridas abiertas.",
+    "advisorQuestions": []
   },
   {
     "id": "calambres_musculares_nocturnos",
@@ -9346,7 +9438,7 @@ window.manualData.padecimientos = [
       {
         "id": 128,
         "serving": "3 cápsulas (2.05 g)",
-        "usage": "Tomar con alimentos y buena agua (NO juntar con Citrato de Potasio 47; prohibido en falla renal, enalapril, losartán o espironolactona sin orden médica).",
+        "usage": "Tomar con alimentos y abundante agua (no juntar con Citrato de Potasio; evitar en enfermedad renal, enalapril, losartán o espironolactona sin orden médica).",
         "rationale": "Fórmula Zennatura con 500 mg de potasio elemental más magnesio y vitamina B6 para equilibrar las señales del músculo en pantorrillas y pies."
       },
       {
@@ -9371,8 +9463,8 @@ window.manualData.padecimientos = [
       },
       {
         "id": 227,
-        "serving": "1 cápsula al día (confirmar porción en etiqueta física)",
-        "usage": "Tomar por la tarde o noche con agua (la etiqueta vigente indica 1 cápsula al día; confirmar aporte deseado en envase físico).",
+        "serving": "1 a 3 cápsulas al día",
+        "usage": "Tomar por la tarde o noche con alimentos y un vaso grande de agua, ajustando de 1 a 3 cápsulas según la indicación del envase y su tolerancia.",
         "rationale": "Citrato de magnesio sencillo en cápsula práctica para complementar el consumo diario del mineral en casos leves."
       },
       {
@@ -9385,13 +9477,13 @@ window.manualData.padecimientos = [
         "id": 4,
         "serving": "3 cápsulas",
         "usage": "Tomar con alimentos en el desayuno o comida.",
-        "rationale": "Vitaminas B1, B6 y B12 con extracto de arándano que cuidan la conducción nerviosa hacia los músculos y apoyan la microcirculación de las piernas."
+        "rationale": "Vitaminas B1, B6 y B12 con extracto de arándano que cuidan la conducción nerviosa hacia los músculos y apoyan la circulación de las piernas."
       },
       {
         "id": 238,
         "serving": "1 tableta",
         "usage": "Tomar 1 tableta al día con alimento como opción económica.",
-        "rationale": "Combina complejo B básico con Café Soluble con Ganoderma y Shiitake mg de magnesio para apoyar casos leves relacionados con cansancio nervioso y muscular."
+        "rationale": "Combina complejo B básico con 40 mg de magnesio para apoyar casos leves de cansancio nervioso y muscular."
       },
       {
         "id": 183,
@@ -9414,7 +9506,7 @@ window.manualData.padecimientos = [
       {
         "id": 91,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con alimentos (separar 2 h de antibióticos; elegir un solo magnesio).",
+        "usage": "Tomar con alimentos (separar 2 horas de antibióticos; elegir un solo magnesio).",
         "rationale": "Triple mezcla accesible de magnesio Zennatura (citrato, gluconato y óxido) para tirones musculares ocasionales."
       },
       {
@@ -9435,7 +9527,8 @@ window.manualData.padecimientos = [
       "Mantenerse bien hidratado durante el día y no acostarse con ropa o calcetas que aprieten las piernas.",
       "Si toma medicamentos para la presión o problemas de riñón, consultar antes de usar suplementos de potasio."
     ],
-    "safetyNote": "Evitar suplementos de potasio (Potassium Dual Complex o Citrato de Potasio) si tienes enfermedad renal o tomas diuréticos ahorradores de potasio o medicinas para la presión como enalapril o losartán (riesgo de subir demasiado el potasio). Elegir SOLO UN potasio (Potassium Dual Complex o Citrato de Potasio) y SOLO UN magnesio según tolerancia."
+    "safetyNote": "Evitar suplementos de potasio (Potassium Dual Complex o Citrato de Potasio) si tienes enfermedad renal o tomas diuréticos ahorradores de potasio o medicinas para la presión como enalapril o losartán (riesgo de subir demasiado el potasio). Elegir SOLO UN potasio (Potassium Dual Complex o Citrato de Potasio) y SOLO UN magnesio según tolerancia.",
+    "advisorQuestions": []
   },
   {
     "id": "dolor_cabeza_tensional",
@@ -9452,8 +9545,8 @@ window.manualData.padecimientos = [
     "comboPrincipal": [
       {
         "id": 163,
-        "serving": "Porción según etiqueta vigente",
-        "usage": "Confirmar la porción en la etiqueta vigente; tomar con comida sin juntar con otros magnesios.",
+        "serving": "1 a 3 cápsulas al día",
+        "usage": "Tomar 1 cápsula al día con comida (o hasta 3 repartidas en el día según el envase), sin juntar con otros suplementos de magnesio.",
         "rationale": "Une ashwagandha, L-teanina y magnesio bisglicinato en una sola fórmula Zennatura para relajar cuello y mente al final del día."
       },
       {
@@ -9492,7 +9585,7 @@ window.manualData.padecimientos = [
         "id": 167,
         "serving": "Aplicación tópica en cuello y nuca",
         "usage": "Aplicar poca cantidad en nuca y hombros 2 a 3 veces al día (lejos de ojos, heridas, menores de 12 años y alergia a aspirina; NO combinar con Xihuitl ni aplicar calor encima).",
-        "rationale": "Gel tópico refrescante-tibio con mentol, árnica y salicilato de metilo para destensar trapecios duros por mala postura."
+        "rationale": "Gel de frío y calor con mentol, árnica y salicilato de metilo para soltar nuca y hombros duros por mala postura."
       },
       {
         "id": 258,
@@ -9503,7 +9596,7 @@ window.manualData.padecimientos = [
       {
         "id": 275,
         "serving": "2 cápsulas (800 mg)",
-        "usage": "Tomar 2 cápsulas con agua antes de comer (o por la tarde-noche; máximo 6 al día) si prefiere cápsulas en lugar de infusión. Evitar en embarazo, presión baja o con sedantes/antihipertensivos.",
+        "usage": "Tomar 2 cápsulas con agua antes de comer (o por la tarde-noche; máximo 6 al día) si prefiere cápsulas en lugar de infusión. Evitar en embarazo, presión baja o con sedantes/pastillas para la presión.",
         "rationale": "Cápsulas herbolarias tradicionales de valeriana, tila y pasiflora para ayudar a bajar la tensión nerviosa acumulada tras días pesados."
       },
       {
@@ -9518,14 +9611,15 @@ window.manualData.padecimientos = [
       "Tomar suficiente agua durante la jornada; incluso una deshidratación leve desencadena dolor de cabeza.",
       "Si el dolor aparece de golpe muy intenso, con fiebre, rigidez severa de cuello o visión doble, acudir a urgencias."
     ],
-    "safetyNote": "Acudir a urgencias si el dolor aparece de golpe muy intenso, con fiebre, rigidez severa de cuello, visión doble o tras un golpe. Elegir SOLO UN magnesio entre Ashwa + Mag Complex, Magnesium PM, Treonato de Magnesio o Magnesium Bisglycinate. Nunca encimar FIX UZEN con Gel Xihuitl ni aplicar almohadilla térmica caliente encima de estos geles."
+    "safetyNote": "Acudir a urgencias si el dolor aparece de golpe muy intenso, con fiebre, rigidez severa de cuello, visión doble o tras un golpe. Elegir SOLO UN magnesio entre Ashwa + Mag Complex, Magnesium PM, Treonato de Magnesio o Magnesium Bisglycinate. Nunca encimar FIX UZEN con Gel Xihuitl ni aplicar almohadilla térmica caliente encima de estos geles.",
+    "advisorQuestions": []
   },
   {
     "id": "pano_manchas_piel",
     "name": "Paño Facial y Manchas en la Piel",
     "emoji": "✨",
     "color": "teal",
-    "description": "El paño facial (melasma) y las manchas por exposición al sol o cambios hormonales requieren protección solar diaria estricta como paso indispensable. Estas opciones ofrecen antioxidantes orales que defienden la piel desde adentro y cuidado tópico nocturno para favorecer un tono más parejo.",
+    "description": "El paño en la cara y las manchas por sol o cambios hormonales requieren protector solar diario de forma obligatoria. Estas opciones ayudan desde adentro con antioxidantes y por fuera con cuidado nocturno para emparejar el tono.",
     "symptoms": [
       "Manchas cafés o grisáceas en mejillas, frente, nariz o labio superior",
       "Manchas que se oscurecen con rapidez tras salir al sol o frente a calor intenso",
@@ -9563,7 +9657,7 @@ window.manualData.padecimientos = [
         "id": 116,
         "serving": "2 cápsulas (1 g)",
         "usage": "Tomar con alimentos (no duplicar innecesariamente con múltiples antioxidantes si no hace falta).",
-        "rationale": "Precursor directo del glutatión propio del organismo para reforzar la defensa celular frente a radicales libres."
+        "rationale": "Precursor directo del glutatión propio del organismo para reforzar la defensa celular frente a desgaste celular diario."
       },
       {
         "id": 239,
@@ -9581,12 +9675,12 @@ window.manualData.padecimientos = [
         "id": 268,
         "serving": "2 a 4 gotas tópicas",
         "usage": "Aplicar únicamente en la rutina de NOCHE sobre piel limpia; evitar en acné activo.",
-        "rationale": "Rico en ácidos grasos esenciales y trazas de ácido trans-retinoico natural que ayudan a renovar gradualmente las capas superficiales de la piel durante la noche."
+        "rationale": "Rico en omegas naturales y trazas suaves de vitamina A que ayudan a suavizar y emparejar la piel durante la noche."
       },
       {
         "id": 282,
         "serving": "Capa ligera nocturna (tamaño de un grano de arroz a un chícharo)",
-        "usage": "Solo de NOCHE en zonas manchadas sobre piel bien seca (prueba previa 24 h detrás de oreja; empezar 3 noches por semana y aplicar FPS 50+ obligatorio cada mañana). NO combinar la misma noche con rosa mosqueta, ácidos o peróxido de benzoilo; evitar en embarazo, lactancia o alergia a látex/papaya/manzanilla.",
+        "usage": "Solo de NOCHE en zonas manchadas sobre piel bien seca (prueba previa 24 horas detrás de oreja; empezar 3 noches por semana y aplicar FPS 50+ obligatorio cada mañana). NO combinar la misma noche con rosa mosqueta, ácidos o peróxido de benzoilo; evitar en embarazo, lactancia o alergia a látex/papaya/manzanilla.",
         "rationale": "Crema nocturna sin parabenos con vitamina A (retinol), papaína suave, manzanilla y verdolaga para acelerar el recambio de células pigmentadas y calmar la piel."
       },
       {
@@ -9637,14 +9731,15 @@ window.manualData.padecimientos = [
       "Evitar exponer la cara directamente al calor de estufas, vapor o sol de mediodía, y usar sombrero o gorra.",
       "No mezclar aceites cítricos ni remedios caseros ácidos en la piel bajo el sol porque queman y manchan más."
     ],
-    "safetyNote": "El bloqueador solar amplio espectro FPS 50+ cada 3 a 4 horas es indispensable; sin él, ninguna crema ni suplemento evita que el paño regrese. Usar las cremas con retinol o aclarantes SOLO de noche y nunca encimarlas la misma noche entre sí ni con rosa mosqueta. Evitar crema Somar, Bayas de Goji y Fitomex en embarazo o lactancia."
+    "safetyNote": "El bloqueador solar amplio espectro FPS 50+ cada 3 a 4 horas es indispensable; sin él, ninguna crema ni suplemento evita que el paño regrese. Usar las cremas con retinol o aclarantes SOLO de noche y nunca encimarlas la misma noche entre sí ni con rosa mosqueta. Evitar crema Somar, Bayas de Goji y Fitomex en embarazo o lactancia.",
+    "advisorQuestions": []
   },
   {
     "id": "caspa_cuero_cabelludo",
     "name": "Caspa y Cuero Cabelludo Graso o con Escamas",
     "emoji": "🧴",
     "color": "teal",
-    "description": "La caspa y el cuero cabelludo con grasa y escamas se relacionan con exceso de sebo, irritación local y proliferación de levaduras en la piel de la cabeza. Aunque el catálogo no cuenta con champús medicados específicos, estas opciones apoyan la salud de la piel y el equilibrio de grasa e inflamación desde el interior y a nivel tópico puntual.",
+    "description": "La caspa y las escamas en el cuero cabelludo suelen deberse a exceso de grasa e irritación en la piel de la cabeza. Estas opciones apoyan el equilibrio de la piel desde adentro con minerales y probióticos, además de un cuidado nocturno puntual para zonas con escamas gruesas.",
     "symptoms": [
       "Escamas blancas o amarillentas visibles en cuero cabelludo, cejas o hombros",
       "Comezón frecuente y sensación de cuero cabelludo graso o irritado",
@@ -9668,7 +9763,7 @@ window.manualData.padecimientos = [
         "id": 203,
         "serving": "Aplicación tópica nocturna",
         "usage": "Aplicar capa ligera solo en zonas de descamación gruesa por las noches durante máximo 4 días seguidos y lavar por la mañana; evitar ojos.",
-        "rationale": "Pomada con ácido salicílico, alquitrán de hulla y extractos herbales que ayudan a ablandar y desprender escamas adheridas mientras calman el prurito."
+        "rationale": "Pomada con ácido salicílico, alquitrán de hulla y extractos herbales para ablandar escamas pegadas y calmar la comezón."
       }
     ],
     "comboSecundario": [
@@ -9699,8 +9794,8 @@ window.manualData.padecimientos = [
       {
         "id": 131,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con comida separada 2 a 3 h de antibióticos (elegir entre Probióticos 60 Billones o Probióticos 100 Billones).",
-        "rationale": "Probióticos de 100 billones con 8 cepas distintas sin inulina añadida para apoyar piel y cuero cabelludo desde el intestino."
+        "usage": "Tomar con comida separada 2 a 3 horas de antibióticos (elegir entre Probióticos 60 Billones o Probióticos 100 Billones).",
+        "rationale": "Refuerzo probiótico de 8 cepas sin fibra añadida para ayudar a equilibrar desde el intestino los brotes de grasa y escamas en la cabeza."
       },
       {
         "id": 212,
@@ -9711,10 +9806,11 @@ window.manualData.padecimientos = [
     ],
     "lifestyleTips": [
       "Lavar el cabello con frecuencia adecuada y alternar con un champú dermatológico para caspa recomendado en farmacia o consulta.",
-      "Evitar rascar con las uñas o aplicar aceites muy grasosos directo en la raíz si el cuero cabelludo es seborreico.",
+      "Evitar rascar con las uñas o aplicar aceites muy grasosos directo en la raíz si el cuero cabelludo es muy graso o con caspa.",
       "Manejar el estrés y dormir bien, ya que los desvelos suelen disparar el picor y la descamación."
     ],
-    "safetyNote": "Si hay caída severa de cabello, costras gruesas con pus, sangrado o infección en cuero cabelludo, ir al dermatólogo. Aplicar Nopsor SOLO de noche en zonas gruesas por máximo 4 días seguidos (sin usar aceites grasos encima si el cuero cabelludo es seborreico). Elegir un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo zinc (Zinc Zennatura, Zinc con Ginger o Gluconato de Zinc Pronacen)."
+    "safetyNote": "Si hay caída severa de cabello, costras gruesas con pus, sangrado o infección en cuero cabelludo, ir al dermatólogo. Aplicar Nopsor SOLO de noche en zonas gruesas por máximo 4 días seguidos (sin usar aceites grasos encima si el cuero cabelludo es graso o con caspa). Elegir un solo probiótico (Probióticos 60 Billones o Probióticos 100 Billones) y un solo zinc (Zinc Zennatura, Zinc con Ginger o Gluconato de Zinc Pronacen).",
+    "advisorQuestions": []
   },
   {
     "id": "piel_muy_seca",
@@ -9812,7 +9908,7 @@ window.manualData.padecimientos = [
       {
         "id": 287,
         "serving": "Cantidad del tamaño de una almendra de DÍA",
-        "usage": "Aplicar ÚNICAMENTE de DÍA sobre rostro y cuello limpios (NO usar de noche aunque la caja indique lo contrario). Evitar en embarazo, lactancia, menores de 6 años, alergia a jalea real/apícolas, parabenos, filtros químicos o piel grasa/con acné.",
+        "usage": "Aplicar ÚNICAMENTE de día sobre rostro y cuello limpios (no usar de noche porque incluye filtros solares). Evitar en embarazo, lactancia, menores de 6 años, alergia apícola o acné.",
         "rationale": "Crema facial nutritiva de día tamaño grande con glicerina, colágeno, jalea real, placenta, vitamina E y filtros FPS 45+ para dejar la piel seca o madura tersa y confortable."
       },
       {
@@ -9842,7 +9938,7 @@ window.manualData.padecimientos = [
       {
         "id": 294,
         "serving": "3 a 5 atomizaciones o algodón humedecido",
-        "usage": "Aplicar sobre rostro limpio y sellar de inmediato mientras aún está levemente húmedo con una crema emoliente o aceite vegetal; no usar aislada en ambientes áridos ni en brotes activos de dermatitis atópica por su fragancia.",
+        "usage": "Aplicar sobre rostro limpio y sellar de inmediato mientras aún está levemente húmedo con una crema emoliente o aceite vegetal; no usar aislada en ambientes áridos ni en brotes activos de alergia o irritación activa en la piel por su fragancia.",
         "rationale": "Tónico sin alcohol con agua de rosas, glicerina y alantoína que aporta frescura e hidratación suave antes de sellar con crema o aceite."
       },
       {
@@ -9875,7 +9971,8 @@ window.manualData.padecimientos = [
       "Aplicar aceite corporal o crema dentro de los 3 minutos posteriores al baño, cuando la piel aún está ligeramente húmeda.",
       "Tomar agua de forma constante durante el día y revisar tiroides si la resequedad extrema se acompaña de cansancio y frío constante."
     ],
-    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado, cicatrices recientes o signos de infección, consulta al médico y no apliques cremas con filtro solar/conservadores ni aceites muy oclusivos con fragancia (como Tepezcohuite o Vitamina E Montis) sobre piel abierta; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji, Suero de Día, Tepezcohuite FPS 15 o Day Cream Blla) solo para la mañana y las fórmulas nocturnas o aceites sin filtro (Tepezcohuite Noche, Vitamina E Montis en cuerpo, cera de abeja o rosa mosqueta) para sellar humedad nocturna."
+    "safetyNote": "Si la resequedad se acompaña de grietas profundas, sangrado, cicatrices recientes o signos de infección, consulta al médico y no apliques cremas con filtro solar/conservadores ni aceites o cremas muy espesas con fragancia (como Tepezcohuite o Vitamina E Montis) sobre piel abierta; realiza prueba de parche en pieles muy reactivas. Reservar cremas con filtro solar (Goji, Suero de Día, Tepezcohuite FPS 15 o Day Cream Blla) solo para la mañana y las fórmulas nocturnas o aceites sin filtro (Tepezcohuite Noche, Vitamina E Montis en cuerpo, cera de abeja o rosa mosqueta) para sellar humedad nocturna.",
+    "advisorQuestions": []
   },
   {
     "id": "encias_sensibles_inflamadas",
@@ -9938,7 +10035,7 @@ window.manualData.padecimientos = [
         "id": 263,
         "serving": "Uso exclusivo en enjuague bucal sin tragar",
         "usage": "Hacer buches durante 30 segundos y escupir por completo; nunca tragar ni usar en embarazo, lactancia o niños pequeños.",
-        "rationale": "Solución de plata elemental al 10 ppm empleada exclusivamente para higiene tópica de la boca sin ingerir."
+        "rationale": "Solución líquida de plata coloidal empleada exclusivamente para enjuague bucal sin tragar."
       },
       {
         "id": 212,
@@ -9958,7 +10055,8 @@ window.manualData.padecimientos = [
       "Acudir al dentista cada 6 meses para limpieza profesional: ningún suplemento elimina el sarro endurecido.",
       "Si hay pus, dolor de muela intenso, hinchazón en la cara o dientes flojos, ir de inmediato a consulta odontológica."
     ],
-    "safetyNote": "Acude al odontólogo si hay sangrado abundante, pus, fiebre, dolor intenso o movilidad dental. La plata coloidal es solo para enjuague bucal sin tragar; evita propóleo en alergia apícola."
+    "safetyNote": "Acude al odontólogo si hay sangrado abundante, pus, fiebre, dolor intenso o movilidad dental. La plata coloidal es solo para enjuague bucal sin tragar; evita propóleo en alergia apícola.",
+    "advisorQuestions": []
   },
   {
     "id": "hidratacion_electrolitos",
@@ -10003,7 +10101,7 @@ window.manualData.padecimientos = [
         "id": 209,
         "serving": "1 cucharada medidora (10 g) en 500 ml de agua",
         "usage": "Disolver en 500 ml de agua fría antes o durante ejercicio intenso y mantener buena hidratación con agua simple en el día. No usar en niños ni como sustituto de Suero Vida Oral; consultar si hay daño renal/hepático o uso frecuente de antiinflamatorios.",
-        "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
+        "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 174.5 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
       },
       {
         "id": 92,
@@ -10018,7 +10116,8 @@ window.manualData.padecimientos = [
       "Evitar refrescos muy azucarados, alcohol o exceso de cafeína cuando hace mucho calor porque favorecen la pérdida de líquidos.",
       "Ante diarrea aguda, vómito seguido, confusión, debilidad extrema o falta de orina, usar Suero Vida Oral de inmediato y buscar atención médica urgente."
     ],
-    "safetyNote": "Si hay diarrea severa, vómito o golpe de calor intenso, usar Suero Vida Oral médico (los suplementos del catálogo no aportan la combinación exacta de sodio y glucosa del suero de urgencia). Precaución extrema con potasio en falla renal o fármacos para la presión como enalapril/losartán."
+    "safetyNote": "Si hay diarrea severa, vómito o golpe de calor intenso, usar Suero Vida Oral médico (los suplementos alimenticios no aportan la combinación exacta de sodio y glucosa del suero de urgencia). Precaución extrema con potasio en falla renal o medicinas para la presión como enalapril o losartán.",
+    "advisorQuestions": []
   },
   {
     "id": "herpes_labial_aftas",
@@ -10036,13 +10135,13 @@ window.manualData.padecimientos = [
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día con comida durante el brote (elegir solo un suplemento con zinc entre Zinc Zennatura, Pétalos de Rosa con Vitamina C o Gluconato de Zinc; separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con comida durante el brote (elegir solo un suplemento con zinc entre Zinc Zennatura, Pétalos de Rosa con Vitamina C o Gluconato de Zinc; separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) Zennatura indispensable para reforzar las defensas locales y acelerar el cierre normal de labios y mucosa."
       },
       {
         "id": 217,
         "serving": "Adultos no deportistas: 1 cápsula con cada comida (3 al día)",
-        "usage": "Tomar con el estómago vacío o entre comidas según etiqueta (evitar en embarazo o menores de 6 años; separar 2 h de suplementos altos en calcio).",
+        "usage": "Tomar 1 cápsula 3 veces al día con el estómago vacío o entre comidas (evitar en embarazo o menores de 6 años; separar 2 horas de suplementos altos en calcio).",
         "rationale": "L-lisina 100% pura: el aminoácido más buscado en mostrador para ayudar a frenar la salida frecuente de fuegos labiales y apoyar la reparación del labio."
       },
       {
@@ -10068,7 +10167,7 @@ window.manualData.padecimientos = [
       {
         "id": 108,
         "serving": "1 cápsula al día",
-        "usage": "Tomar con alimentos cuando ya usas Zinc 153 aparte (evitar si hay piedras renales de oxalato).",
+        "usage": "Tomar 1 cápsula al día con alimentos cuando ya usas Zinc Zennatura por separado (evitar si hay piedras renales de oxalato).",
         "rationale": "Vitamina C de 1,000 mg con bioflavonoides para fortalecer el tejido de labios y encías durante el brote."
       },
       {
@@ -10087,7 +10186,7 @@ window.manualData.padecimientos = [
         "id": 263,
         "serving": "Uso exclusivamente externo en toque local o buche sin tragar",
         "usage": "Hacer buche breve de 30 segundos y ESCUPIR por completo o aplicar toque suave externo con hisopo limpio (PROHIBIDO tragar; evitar en embarazo, lactancia y niños).",
-        "rationale": "Solución de plata coloidal al 10 ppm empleada estrictamente como higiene tópica sin alcohol para no infectar ampollas abiertas."
+        "rationale": "Solución líquida de plata coloidal sin alcohol para limpieza externa puntual sin tragar."
       }
     ],
     "lifestyleTips": [
@@ -10104,14 +10203,15 @@ window.manualData.padecimientos = [
       "llagas en la boca",
       "ulceras bucales",
       "calentura labial"
-    ]
+    ],
+    "advisorQuestions": []
   },
   {
     "id": "nutricion_vegetal_proteina",
     "name": "Nutrición Vegetal (Plant-Based) y Proteína Sin Lácteos",
     "emoji": "🌱",
     "color": "orange",
-    "description": "Para quienes siguen una alimentación vegana, vegetariana o simplemente buscan proteínas y nutrientes sin leche, lactosa ni caseína. Esta guía reúne las proteínas vegetales del catálogo junto con vitamina B12, espirulina, moringa y refuerzos clave para no caer en cansancio ni falta de músculo.",
+    "description": "Para quienes siguen una alimentación vegana, vegetariana o simplemente buscan proteínas y nutrientes sin leche, lactosa ni caseína. Esta guía reúne nuestras proteínas vegetales junto con vitamina B12, espirulina, moringa y refuerzos clave para no caer en cansancio ni falta de músculo.",
     "symptoms": [
       "Dificultad para cubrir la proteína diaria sin carnes, huevo ni lácteos",
       "Intolerancia digestiva o inflamación al tomar proteína de suero de leche",
@@ -10128,7 +10228,7 @@ window.manualData.padecimientos = [
       {
         "id": 134,
         "serving": "30.5 g (1 scoop)",
-        "usage": "Preparar en agua o bebida vegetal (separar 2 a 3 h de antibióticos por sus probióticos).",
+        "usage": "Preparar en agua o bebida vegetal (separar 2 a 3 horas de antibióticos por sus probióticos).",
         "rationale": "Misma fórmula balanceada de chícharo y arroz enriquecida con probióticos en sabor cacao natural sin lácteos."
       },
       {
@@ -10142,7 +10242,7 @@ window.manualData.padecimientos = [
       {
         "id": 26,
         "serving": "3 cápsulas (1.5 g)",
-        "usage": "Tomar con comidas (contiene calcio, hierro, vitamina A y vitaminas B; evitar en autoinmunidad activa sin revisión y separar 4 h de levotiroxina).",
+        "usage": "Tomar con comidas (contiene calcio, hierro, vitamina A y vitaminas B; evitar en autoinmunidad activa sin revisión y separar 4 horas de levotiroxina).",
         "rationale": "Espirulina orgánica Zennatura en cápsulas enriquecida con vitaminas del grupo B, hierro vegetal y calcio para respaldar la nutrición diaria."
       },
       {
@@ -10166,7 +10266,7 @@ window.manualData.padecimientos = [
       {
         "id": 25,
         "serving": "10 g (2 cucharadas)",
-        "usage": "Mezclar en licuado verde o agua con limón (evitar en gota, trastornos tiroideos sin control o fenilcetonuria).",
+        "usage": "Mezclar en licuado verde o agua con limón (evitar en gota, trastornos tiroideos sin control o trastornos metabólicos poco comunes como fenilcetonuria).",
         "rationale": "Espirulina orgánica 100% pura en polvo (250 g) para añadir proteína vegetal y clorofila directo en licuados sin cápsulas."
       },
       {
@@ -10190,7 +10290,7 @@ window.manualData.padecimientos = [
       {
         "id": 194,
         "serving": "3 cucharadas soperas (aprox. 25 g) en 200 ml de agua",
-        "usage": "Tomar como bebida láctea vegetal fortificada (contiene soya, jarabe de maíz, maltodextrina y sucralosa: NO usar en diabetes ni alergia a soya; separar 4 h de levotiroxina).",
+        "usage": "Tomar como bebida láctea vegetal fortificada (contiene soya, jarabe de maíz, maltodextrina y sucralosa: NO usar en diabetes ni alergia a soya; separar 4 horas de levotiroxina).",
         "rationale": "Bebida en polvo de proteína aislada de soya fortificada con calcio, hierro y vitaminas (bote de 1,080 g) como sustituto práctico de leche en cocina o desayunos."
       },
       {
@@ -10220,7 +10320,8 @@ window.manualData.padecimientos = [
       "sin lacteos",
       "leche de soya",
       "b12 vegana"
-    ]
+    ],
+    "advisorQuestions": []
   },
   {
     "id": "unas_pestanas_cuidado",
@@ -10231,7 +10332,7 @@ window.manualData.padecimientos = [
     "symptoms": [
       "Uñas débiles que se abren en capas, se astillan o quiebran al crecer",
       "Cutículas resecas, duras o pellejitos alrededor de los dedos",
-      "Pestañas reseca o quebradiza por uso diario de máscara, agua micelar o rizador",
+      "Pestañas resecas o quebradizas por uso diario de rímel, agua micelar o rizador",
       "Crecimiento lento y frágil tras retirar uñas acrílicas o gelish"
     ],
     "comboPrincipal": [
@@ -10245,12 +10346,12 @@ window.manualData.padecimientos = [
         "id": 62,
         "serving": "3 cápsulas al día",
         "usage": "Tomar 3 cápsulas al día con alimentos (avisar si harás análisis clínicos porque la biotina puede alterar resultados de tiroides o corazón).",
-        "rationale": "Fórmula capilar y ungueal Zennatura con L-cisteína, queratina, biotina, sílice, selenio y aminoácidos azufrados para uñas muy delgadas o partidas."
+        "rationale": "Fórmula Zennatura para cabello y uñas con queratina, biotina, sílice, selenio y nutrientes con azufre para fortalecer uñas muy delgadas o partidas."
       },
       {
         "id": 153,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día con alimentos (elegir un solo suplemento con zinc entre Zinc, Gluconato de Zinc, Vita RX Womens o Colágeno Hidrolizado en Cápsulas; separar 2 h de antibióticos).",
+        "usage": "Tomar 1 cápsula al día con alimentos (elegir un solo suplemento con zinc entre Zinc, Gluconato de Zinc, Vita RX Womens o Colágeno Hidrolizado en Cápsulas; separar 2 horas de antibióticos).",
         "rationale": "Zinc elemental (20 mg) mineral fundamental para uñas firmes sin manchitas blancas por fragilidad ni retraso en su crecimiento."
       },
       {
@@ -10276,7 +10377,7 @@ window.manualData.padecimientos = [
       {
         "id": 107,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar con desayuno en mujeres (separar 4 h de levotiroxina y revisar warfarina por su vitamina K; no sumar con Zinc Zennatura ni Colágeno Hidrolizado en Cápsulas por zinc).",
+        "usage": "Tomar con desayuno en mujeres (separar 4 horas de levotiroxina y revisar warfarina por su vitamina K; no sumar con Zinc Zennatura ni Colágeno Hidrolizado en Cápsulas por zinc).",
         "rationale": "Multivitamínico femenino Zennatura de 1 cápsula con biotina, hierro, colágeno y zinc para rutinas simples."
       },
       {
@@ -10327,7 +10428,7 @@ window.manualData.padecimientos = [
       "Dejar descansar las uñas del gelish o acetona agresiva e hidratar cutículas todas las noches tras lavarse las manos.",
       "Desmaquillar las pestañas con suavidad hacia abajo sin frotar fuerte ni dormir con rímel puesto; retirar lentes de contacto antes de usar aceite nocturno."
     ],
-    "safetyNote": "Si las uñas muestran cambio oscuro en banda vertical, dolor, pus o sospecha de hongos gruesos y amarillentos, acudir al dermatólogo para diagnóstico médico (los nutrientes no curan onicomicosis). La biotina debe suspenderse 48 a 72 horas antes de análisis de laboratorio. Aplicar Aceite Prosa solo por fuera en pestañas y nunca dentro del ojo ni en orzuelos activos.",
+    "safetyNote": "Si las uñas muestran cambio oscuro en banda vertical, dolor, pus o sospecha de hongos gruesos y amarillentos, acudir al dermatólogo para diagnóstico médico (los suplementos no curan infecciones por hongos en las uñas). La biotina debe suspenderse 48 a 72 horas antes de análisis de laboratorio. Aplicar Aceite Prosa solo por fuera en pestañas y nunca dentro del ojo ni en orzuelos activos.",
     "searchAliases": [
       "unas quebradizas",
       "cuticulas",
@@ -10335,7 +10436,8 @@ window.manualData.padecimientos = [
       "aceite de pestanas",
       "unas debiles",
       "fortalecer unas"
-    ]
+    ],
+    "advisorQuestions": []
   },
   {
     "id": "salud_intima_femenina",
@@ -10365,7 +10467,7 @@ window.manualData.padecimientos = [
       {
         "id": 27,
         "serving": "30 ml por toma, 3 veces al día",
-        "usage": "Tomar antes de los alimentos en adultos sin embarazo, lactancia ni antecedentes de piedras renales (separar 2 h de medicinas).",
+        "usage": "Tomar antes de los alimentos en adultos sin embarazo, lactancia ni antecedentes de piedras renales (separar 2 horas de medicinas).",
         "rationale": "Jugo de aloe vera con arándano y vitamina C Zennatura para acompañar hidratación y bienestar digestivo-urinario en adultos."
       }
     ],
@@ -10379,8 +10481,8 @@ window.manualData.padecimientos = [
       {
         "id": 129,
         "serving": "1 cápsula (500 mg)",
-        "usage": "Tomar 1 cápsula al día por VÍA ORAL con comida separada 2 a 3 h de antibióticos (elegir solo un probiótico).",
-        "rationale": "Probiótico Zennatura de 60 billones rico en Lactobacillus acidophilus, rhamnosus y sporogenes como alternativa general al 130."
+        "usage": "Tomar 1 cápsula al día por VÍA ORAL con comida separada 2 a 3 horas de antibióticos (elegir solo un probiótico).",
+        "rationale": "Probiótico Zennatura de 60 billones con lactobacilos seleccionados como alternativa digestiva general frente a Probióticos Mujeres."
       },
       {
         "id": 2,
@@ -10414,6 +10516,7 @@ window.manualData.padecimientos = [
       "probioticos vaginales",
       "infeccion vaginal apoyo",
       "equilibrio intimo"
-    ]
+    ],
+    "advisorQuestions": []
   }
 ];

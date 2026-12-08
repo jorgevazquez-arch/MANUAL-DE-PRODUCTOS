@@ -181,7 +181,7 @@
       "guideId": "ansiedad",
       "group": "comboSecundario",
       "productId": 176,
-      "rationale": "Infusión clásica de manzanilla orgánica Zennatura recomendada en los hábitos diarios para soltar nervios suaves y asentar el estómago antes de dormir."
+      "rationale": "Infusión clásica de manzanilla orgánica Zennatura sin cafeína, ideal como ritual diario para calmar nervios leves y asentar el estómago antes de dormir."
     },
     {
       "guideId": "ansiedad",
@@ -373,7 +373,7 @@
       "guideId": "insomnio",
       "group": "comboSecundario",
       "productId": 169,
-      "rationale": "Infusión tradicional Zennatura de 7 azahares, pasiflora y tila recomendada en la guía para crear un ritual nocturno relajante."
+      "rationale": "Infusión tradicional Zennatura de flores de azahar, pasiflora y tila ideal para crear un ritual nocturno relajante antes de acostarse."
     },
     {
       "guideId": "insomnio",
@@ -565,7 +565,7 @@
       "guideId": "fibromialgia",
       "group": "comboSecundario",
       "productId": 167,
-      "rationale": "Gel tópico citado en los hábitos de la guía con mentol, árnica y salicilato para aliviar al instante nudos y zonas sensibles de espalda, cuello u hombros."
+      "rationale": "Gel tópico refrescante con mentol, árnica y salicilato para aliviar al instante nudos y zonas sensibles de espalda, cuello u hombros."
     },
     {
       "guideId": "ciatica",
@@ -1081,7 +1081,7 @@
       "guideId": "higado_graso",
       "group": "comboSecundario",
       "productId": 72,
-      "rationale": "Glutatión directo con vitamina C Zennatura para proteger al hígado del desgaste diario sin estimular enzimas de fármacos."
+      "rationale": "Glutatión directo con vitamina C Zennatura para proteger al hígado del desgaste diario sin alterar cómo el cuerpo procesa sus medicamentos."
     },
     {
       "guideId": "higado_graso",
@@ -1123,7 +1123,7 @@
       "guideId": "cirrosis",
       "group": "comboPrincipal",
       "productId": 116,
-      "rationale": "Ayuda a producir glutatión para proteger las células sanas del hígado frente al desgaste oxidativo."
+      "rationale": "Ayuda a producir glutatión para proteger las células sanas del hígado frente al desgaste diario."
     },
     {
       "guideId": "cirrosis",
@@ -1255,7 +1255,7 @@
       "guideId": "estrenimiento_cronico",
       "group": "comboPrincipal",
       "productId": 63,
-      "rationale": "Semillas de fenogreco Zennatura ricas en fibra mucilaginosa que lubrica el tránsito lento de forma suave."
+      "rationale": "Semillas de fenogreco Zennatura ricas en fibra suave gelatinosa que lubrica el tránsito lento sin irritar."
     },
     {
       "guideId": "estrenimiento_cronico",
@@ -1417,7 +1417,7 @@
       "guideId": "hipertension",
       "group": "comboSecundario",
       "productId": 240,
-      "rationale": "Perla de aceite de oliva puro (omega-9) como apoyo cotidiano al perfil vascular."
+      "rationale": "Perla de aceite de oliva puro (omega 9) como apoyo cotidiano para cuidar arterias y circulación."
     },
     {
       "guideId": "hipertension",
@@ -1477,7 +1477,7 @@
       "guideId": "varices_circulacion",
       "group": "comboSecundario",
       "productId": 183,
-      "rationale": "Gel refrescante con castaño de Indias, hamamelis y ginkgo que alivia la pesadez y da ligereza a las piernas."
+      "rationale": "Gel de efecto térmico reconfortante con castaño de Indias, hamamelis, ginkgo y salicilato para masajear pantorrillas con pesadez o calambres."
     },
     {
       "guideId": "varices_circulacion",
@@ -1567,7 +1567,7 @@
       "guideId": "enfermedad_renal",
       "group": "comboSecundario",
       "productId": 199,
-      "rationale": "Opción de ciclo corto para adulto sano sin medicación que busca apoyo de diuresis suave."
+      "rationale": "Opción de ciclo corto para adulto sano sin medicación que busca apoyo suave para eliminar líquidos retenidos."
     },
     {
       "guideId": "enfermedad_renal_diagnosticada",
@@ -1579,7 +1579,7 @@
       "guideId": "enfermedad_renal_diagnosticada",
       "group": "comboPrincipal",
       "productId": 101,
-      "rationale": "Forma activa de CoQ10 que apoya la energía de las células del corazón y protege los tejidos del desgaste oxidativo."
+      "rationale": "Forma activa de CoQ10 que apoya la energía de las células del corazón y protege los tejidos del desgaste celular diario."
     },
     {
       "guideId": "enfermedad_renal_diagnosticada",
@@ -1891,7 +1891,7 @@
       "guideId": "resistencia_insulina",
       "group": "comboSecundario",
       "productId": 180,
-      "rationale": "Inositol 100 % puro en polvo sin sabor para quienes prefieren tomarlo en bebida en lugar de cápsulas y apoyar la respuesta a la insulina y los antojos."
+      "rationale": "Inositol 100% puro en polvo sin sabor para quienes prefieren tomarlo en bebida en lugar de cápsulas y apoyar la respuesta a la insulina y los antojos."
     },
     {
       "guideId": "resistencia_insulina",
@@ -2041,7 +2041,7 @@
       "guideId": "diabetes_tipo2",
       "group": "comboSecundario",
       "productId": 180,
-      "rationale": "Inositol 100 % puro sin sabor para quienes prefieren bebida soluble para apoyar la respuesta a la insulina y moderar antojos dulces."
+      "rationale": "Inositol 100% puro sin sabor para quienes prefieren bebida soluble para apoyar la respuesta a la insulina y moderar antojos dulces."
     },
     {
       "guideId": "diabetes_tipo2",
@@ -2149,7 +2149,7 @@
       "guideId": "sobrepeso_metabolico",
       "group": "comboSecundario",
       "productId": 95,
-      "rationale": "Combina mango africano para ayudar a moderar las porciones con diente de león y pingüica para aliviar la hinchazón y líquidos retenidos, más BHB como apoyo ligero."
+      "rationale": "Combina mango africano para ayudar a moderar las porciones con diente de león y pingüica para aliviar la hinchazón y líquidos retenidos, más sales cetónicas BHB como apoyo ligero."
     },
     {
       "guideId": "sobrepeso_metabolico",
@@ -2251,7 +2251,7 @@
       "guideId": "sobrepeso_metabolico",
       "group": "comboSecundario",
       "productId": 123,
-      "rationale": "Omega-3 concentrado Zennatura para acompañar control de triglicéridos e inflamación metabólica."
+      "rationale": "Omega-3 concentrado Zennatura para acompañar el control de triglicéridos y la inflamación asociada al sobrepeso."
     },
     {
       "guideId": "sobrepeso_metabolico",
@@ -2323,7 +2323,7 @@
       "guideId": "colesterol_trigliceridos",
       "group": "comboSecundario",
       "productId": 120,
-      "rationale": "La opción más concentrada en Omega-3 del catálogo (1,800 mg de EPA y DHA más vitamina E), pensada cuando los análisis muestran triglicéridos muy altos."
+      "rationale": "Fórmula muy concentrada en Omega-3 (1,800 mg de EPA y DHA más vitamina E), pensada cuando los análisis muestran triglicéridos muy altos."
     },
     {
       "guideId": "colesterol_trigliceridos",
@@ -2395,7 +2395,7 @@
       "guideId": "colesterol_trigliceridos",
       "group": "comboSecundario",
       "productId": 25,
-      "rationale": "Espirulina pura en polvo para licuados diarios de apoyo lipídico."
+      "rationale": "Espirulina pura en polvo para licuados diarios que acompañan el cuidado del colesterol y triglicéridos."
     },
     {
       "guideId": "fatiga_cronica",
@@ -2605,7 +2605,7 @@
       "guideId": "caida_cabello_masc",
       "group": "comboSecundario",
       "productId": 168,
-      "rationale": "Fórmula masculina con pygeum, licopeno y Aguaje Complex mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
+      "rationale": "Fórmula masculina con pygeum, licopeno y 20 mg de zinc para cuidar cuero cabelludo y próstata sin repetir zinc aparte."
     },
     {
       "guideId": "caida_cabello_masc",
@@ -2707,7 +2707,7 @@
       "guideId": "prostata",
       "group": "comboPrincipal",
       "productId": 168,
-      "rationale": "Combina pygeum, licopeno, omega-3, vitamina E, polen, pelos de elote y Aguaje Complex mg de zinc para ayudar al chorro urinario nocturno."
+      "rationale": "Combina pygeum, licopeno, omega 3, vitamina E, polen, pelos de elote y 20 mg de zinc para ayudar al chorro urinario nocturno."
     },
     {
       "guideId": "prostata",
@@ -2779,7 +2779,7 @@
       "guideId": "menopausia",
       "group": "comboSecundario",
       "productId": 137,
-      "rationale": "Adaptógeno femenino Zennatura (shatavari y schisandra con jalea real) para acompañar el equilibrio diario y la falta de energía (evitar en alergia a jalea real)."
+      "rationale": "Fórmula herbal femenina Zennatura (shatavari, schisandra y jalea real) para acompañar el equilibrio diario y la falta de energía sin soya."
     },
     {
       "guideId": "menopausia",
@@ -2965,7 +2965,7 @@
       "guideId": "hipotiroidismo",
       "group": "comboSecundario",
       "productId": 193,
-      "rationale": "Combina N-acetilcisteína con L-selenometionina en cápsula vegetal para apoyar al organismo contra el estrés oxidativo."
+      "rationale": "Combina N-acetilcisteína con selenio en cápsula vegetal para ayudar al organismo frente al desgaste celular diario."
     },
     {
       "guideId": "hipertiroidismo",
@@ -3079,7 +3079,7 @@
       "guideId": "defensas_bajas",
       "group": "comboPrincipal",
       "productId": 184,
-      "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y Aguaje Complex mg de zinc para proteger el cuerpo en épocas de contagios."
+      "rationale": "Fórmula todo en uno Zennatura con saúco, equinácea, ajo negro, vitamina C, D3 y 20 mg de zinc para proteger el cuerpo en épocas de contagios."
     },
     {
       "guideId": "defensas_bajas",
@@ -3091,7 +3091,7 @@
       "guideId": "defensas_bajas",
       "group": "comboPrincipal",
       "productId": 186,
-      "rationale": "Calostro bovino liofilizado (200 mg) rico en inmunoglobulinas para fortalecer defensas desde el intestino (evitar en alergia a leche)."
+      "rationale": "Calostro bovino concentrado en cápsula (200 mg) rico en anticuerpos naturales para fortalecer defensas desde el intestino."
     },
     {
       "guideId": "defensas_bajas",
@@ -3133,7 +3133,7 @@
       "guideId": "defensas_bajas",
       "group": "comboSecundario",
       "productId": 100,
-      "rationale": "Moringa orgánica pura Zennatura citada en los hábitos diarios como apoyo nutricional accesible de uso continuo."
+      "rationale": "Moringa orgánica pura Zennatura como apoyo nutricional diario accesible de hojas verdes en cápsulas."
     },
     {
       "guideId": "defensas_bajas",
@@ -3151,7 +3151,7 @@
       "guideId": "defensas_bajas",
       "group": "comboSecundario",
       "productId": 67,
-      "rationale": "Mezcla Zennatura de 7 hongos adaptógenos (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Turkey Tail y Melena de León) para sostener defensas y vigor."
+      "rationale": "Mezcla Zennatura de 7 hongos medicinales tradicionales (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Cola de Pavo y Melena de León) para sostener defensas y vitalidad."
     },
     {
       "guideId": "defensas_bajas",
@@ -3355,7 +3355,7 @@
       "guideId": "tos_irritacion_garganta",
       "group": "comboSecundario",
       "productId": 99,
-      "rationale": "Miel multiflora 100% natural en frasco de 560 g, emoliente clásico de despensa que suaviza la garganta seca al instante."
+      "rationale": "Miel multiflora 100% natural en frasco de 560 g, suavizante clásico de despensa que calma la garganta seca al instante."
     },
     {
       "guideId": "tos_irritacion_garganta",
@@ -4129,7 +4129,7 @@
       "guideId": "resistencia_deportiva",
       "group": "comboSecundario",
       "productId": 209,
-      "rationale": "Variante sabor fresa-limón citada en los hábitos: hidrata con sodio, potasio y magnesio mientras cuida el esfuerzo con 5 g de creatina."
+      "rationale": "Alternativa sabor fresa-limón sin azúcar que hidrata con sodio, potasio y magnesio mientras acompaña el esfuerzo con 5 g de creatina."
     },
     {
       "guideId": "resistencia_deportiva",
@@ -4315,7 +4315,7 @@
       "guideId": "cancer_apoyo",
       "group": "comboPrincipal",
       "productId": 54,
-      "rationale": "Curcumina al 95% con pimienta negra para acompañar el control de inflamación y desgaste oxidativo cuando el equipo oncológico autoriza antioxidantes."
+      "rationale": "Curcumina concentrada al 95% con pimienta negra para acompañar el control de la inflamación cuando el equipo de oncología autoriza antioxidantes."
     },
     {
       "guideId": "cancer_apoyo",
@@ -4357,7 +4357,7 @@
       "guideId": "cancer_apoyo",
       "group": "comboSecundario",
       "productId": 186,
-      "rationale": "Calostro bovino puro (200 mg) rico en inmunoglobulinas para cuidar el intestino delicado y acompañar defensas."
+      "rationale": "Calostro bovino puro (200 mg) rico en anticuerpos naturales para cuidar el intestino delicado y acompañar las defensas."
     },
     {
       "guideId": "cancer_apoyo",
@@ -4423,7 +4423,7 @@
       "guideId": "psoriasis_vitiligo",
       "group": "comboSecundario",
       "productId": 131,
-      "rationale": "Probióticos de 100 billones con 8 cepas distintas sin inulina añadida para apoyar desde el intestino las defensas de pieles sensibles."
+      "rationale": "Probióticos de 100 billones con 8 cepas y sin fibra agregada para apoyar la tranquilidad de pieles con placas desde el intestino."
     },
     {
       "guideId": "psoriasis_vitiligo",
@@ -4477,7 +4477,7 @@
       "guideId": "acne_espinillas",
       "group": "comboSecundario",
       "productId": 264,
-      "rationale": "Vitamina B5 concentrada (500 mg por cápsula matutina) para apoyar el metabolismo normal de la grasa en pieles con tendencia seborreica."
+      "rationale": "Vitamina B5 concentrada (500 mg por la mañana) para apoyar el equilibrio de grasa en pieles con brillo y brotes."
     },
     {
       "guideId": "acne_espinillas",
@@ -4495,7 +4495,7 @@
       "guideId": "acne_espinillas",
       "group": "comboSecundario",
       "productId": 131,
-      "rationale": "Probióticos de 100 billones de UFC con 8 cepas sin inulina añadida para proteger el intestino durante o después de tratamientos médicos."
+      "rationale": "Probióticos de 100 billones (8 cepas, sin fibra agregada) para cuidar el intestino durante o después de antibióticos para brotes en la piel."
     },
     {
       "guideId": "acne_espinillas",
@@ -4531,7 +4531,7 @@
       "guideId": "somp",
       "group": "comboPrincipal",
       "productId": 36,
-      "rationale": "Berberina HCL 1,000 mg con glicinato de zinc para apoyar el manejo de azúcar, grasas en sangre e insulina cuando lo autoriza tu médico (iniciar con 1 cápsula para medir tolerancia)."
+      "rationale": "Berberina concentrada (1,000 mg) con zinc altamente absorbible para ayudar a equilibrar azúcar, insulina y peso cuando el cuerpo no responde bien solo a dieta."
     },
     {
       "guideId": "somp",
@@ -4663,7 +4663,7 @@
       "guideId": "urticaria",
       "group": "comboSecundario",
       "productId": 131,
-      "rationale": "Probióticos de 100 billones con 8 cepas sin inulina de agave añadida, opción limpia para equilibrar defensas intestinales."
+      "rationale": "Mezcla de 8 cepas probióticas (100 billones) sin fibra añadida, recomendada cuando se buscan defensas intestinales limpias ante piel reactiva."
     },
     {
       "guideId": "urticaria",
@@ -4849,7 +4849,7 @@
       "guideId": "intestino_irritable",
       "group": "comboSecundario",
       "productId": 189,
-      "rationale": "Infusión tradicional de cenizo y toronjil (no contiene hoja de sen pese al nombre) para relajar retortijones por estrés."
+      "rationale": "Infusión tradicional y suave de cenizo y toronjil, sin hoja de sen, para relajar retortijones por estrés."
     },
     {
       "guideId": "celulitis",
@@ -4873,7 +4873,7 @@
       "guideId": "celulitis",
       "group": "comboSecundario",
       "productId": 104,
-      "rationale": "Vinagre de sidra de manzana en cápsulas con cúrcuma, jengibre y canela para acompañar digestión ligera y retención hídrica."
+      "rationale": "Vinagre de sidra de manzana en cápsulas con cúrcuma, jengibre y canela para acompañar la digestión ligera y la retención de líquidos."
     },
     {
       "guideId": "celulitis",
@@ -4927,7 +4927,7 @@
       "guideId": "epilepsia",
       "group": "comboSecundario",
       "productId": 160,
-      "rationale": "Triglicéridos de cadena media C8 puros (MCT) utilizados frecuentemente como fuente rápida de energía limpia en planes nutricionales cetogénicos supervisados."
+      "rationale": "Aceite de coco ligero MCT C8 usado como fuente rápida de energía en dietas bajas en harinas supervisadas por un especialista."
     },
     {
       "guideId": "anemia",
@@ -4993,7 +4993,7 @@
       "guideId": "parkinson",
       "group": "comboPrincipal",
       "productId": 72,
-      "rationale": "Glutatión reducido directo con vitamina C (250 mg) para apoyar la defensa antioxidante del organismo sin tantos frascos."
+      "rationale": "Glutatión directo listo para aprovecharse con vitamina C (250 mg) para apoyar la defensa antioxidante del cerebro sin alterar medicamentos."
     },
     {
       "guideId": "parkinson",
@@ -5071,13 +5071,13 @@
       "guideId": "intestino_permeable",
       "group": "comboSecundario",
       "productId": 71,
-      "rationale": "L-glutamina pura sin FODMAPs ni zinc añadido para nutrir suavemente la mucosa intestinal."
+      "rationale": "L-glutamina pura sin fibras que fermenten ni zinc añadido, ideal para cuidar un intestino muy sensible."
     },
     {
       "guideId": "intestino_permeable",
       "group": "comboSecundario",
       "productId": 251,
-      "rationale": "Calostro bovino concentrado en polvo (4,000 mg) rico en inmunoglobulinas para reforzar la barrera intestinal."
+      "rationale": "Calostro bovino concentrado en polvo (4,000 mg) rico en anticuerpos naturales para fortalecer la pared intestinal."
     },
     {
       "guideId": "intestino_permeable",
@@ -5131,7 +5131,7 @@
       "guideId": "control_peso",
       "group": "comboSecundario",
       "productId": 196,
-      "rationale": "Fórmula intensa con naranjo amargo (sinefrina) y cayena acompañada de maitake, moringa, cúrcuma e inulina, enfocada solo en adultos sanos sin problemas de presión."
+      "rationale": "Fórmula intensa con naranjo amargo (naranjo amargo estimulante) y cayena acompañada de maitake, moringa, cúrcuma e inulina, enfocada solo en adultos sanos sin problemas de presión."
     },
     {
       "guideId": "control_peso",
@@ -5263,7 +5263,7 @@
       "guideId": "control_peso",
       "group": "comboSecundario",
       "productId": 161,
-      "rationale": "Cápsulas energéticas matutinas de té verde y adaptógenos para mantenerse activo durante la dieta."
+      "rationale": "Cápsulas matutinas de té verde y plantas energizantes para mantenerse activo durante la dieta."
     },
     {
       "guideId": "piel_antienvejecimiento",
@@ -5359,7 +5359,7 @@
       "guideId": "piel_antienvejecimiento",
       "group": "comboSecundario",
       "productId": 126,
-      "rationale": "Une 10.5 g de colágeno hidrolizado con 500 mg de ácido hialurónico Zennatura para hidratar y dar turgencia al cutis desde adentro."
+      "rationale": "Une 10.5 g de colágeno hidrolizado con 500 mg de ácido hialurónico Zennatura para hidratar y dar firmeza al rostro desde adentro."
     },
     {
       "guideId": "piel_antienvejecimiento",
@@ -5443,7 +5443,7 @@
       "guideId": "post_cirugia_bariatrica",
       "group": "comboSecundario",
       "productId": 154,
-      "rationale": "Citrato de calcio Zennatura (1,000 mg de sal de citrato con D3) que se aprovecha bien incluso con poca acidez estomacal tras manga o bypass."
+      "rationale": "Citrato de calcio Zennatura con vitamina D3 (1,000 mg por porción) que se absorbe bien incluso con poca acidez tras manga o bypass."
     },
     {
       "guideId": "post_cirugia_bariatrica",
@@ -5497,7 +5497,7 @@
       "guideId": "post_cirugia_general",
       "group": "comboPrincipal",
       "productId": 153,
-      "rationale": "Zinc elemental (20 mg) mineral indispensable para renovar la piel de la herida y sostener las defensas (no combinar de rutina con L-Glutamine + NAG)."
+      "rationale": "Zinc elemental (20 mg), mineral clave para renovar la piel de la herida y sostener las defensas."
     },
     {
       "guideId": "post_cirugia_general",
@@ -5539,7 +5539,7 @@
       "guideId": "post_cirugia_general",
       "group": "comboSecundario",
       "productId": 251,
-      "rationale": "Calostro bovino puro en polvo (20% de inmunoglobulinas IgG) para apoyar las defensas e integridad del intestino tras cirugía o antibióticos."
+      "rationale": "Calostro bovino puro en polvo rico en anticuerpos naturales para apoyar las defensas y cuidar el intestino tras cirugía o antibióticos."
     },
     {
       "guideId": "post_cirugia_general",
@@ -5611,7 +5611,7 @@
       "guideId": "deficiencia_magnesio",
       "group": "comboSecundario",
       "productId": 50,
-      "rationale": "Cloruro de magnesio en cápsulas prácticas como alternativa económica mientras se verifica etiqueta."
+      "rationale": "Cloruro de magnesio en cápsula práctica y económica para músculos y calambres sin el sabor amargo del polvo."
     },
     {
       "guideId": "dismenorrea",
@@ -5641,7 +5641,7 @@
       "guideId": "dismenorrea",
       "group": "comboSecundario",
       "productId": 137,
-      "rationale": "Adaptógeno femenino tradicional Zennatura (shatavari y schisandra) que ayuda a llegar al periodo con menos desgaste físico y tensión pélvica."
+      "rationale": "Fórmula herbal femenina tradicional Zennatura (shatavari y schisandra) que ayuda a llegar al periodo con menos desgaste físico y tensión en el vientre."
     },
     {
       "guideId": "dismenorrea",
@@ -5791,19 +5791,19 @@
       "guideId": "matriz_fria_dismenorrea",
       "group": "comboSecundario",
       "productId": 137,
-      "rationale": "Adaptógeno femenino Zennatura (shatavari, schisandra y jalea real) para cuidar equilibrio del ciclo y reducir debilidad."
+      "rationale": "Fórmula herbal femenina Zennatura (shatavari, schisandra y jalea real) para cuidar el equilibrio del ciclo y reducir la debilidad."
     },
     {
       "guideId": "matriz_fria_dismenorrea",
       "group": "comboSecundario",
       "productId": 81,
-      "rationale": "Jengibre puro en cápsulas ideal cuando prefieres cápsulas calientes para cólicos en lugar de tomar el jarabe líquido."
+      "rationale": "Jengibre puro en cápsulas ideal para entibiar y calmar cólicos sin tomar jarabe líquido."
     },
     {
       "guideId": "matriz_fria_dismenorrea",
       "group": "comboSecundario",
       "productId": 174,
-      "rationale": "Infusión tibia aromática de jengibre, canela y té verde recomendada en los hábitos diarios para reconfortar el vientre en días fríos."
+      "rationale": "Infusión tibia y aromática de jengibre, canela y té verde para reconfortar el vientre en días fríos dentro de tu rutina diaria."
     },
     {
       "guideId": "nutricion_infantil",
@@ -5899,7 +5899,7 @@
       "guideId": "dermatitis_psoriasis_topica",
       "group": "comboSecundario",
       "productId": 131,
-      "rationale": "Alternativa de 100 billones de UFC con 8 cepas distintas sin inulina añadida para modular pieles sensibles desde el intestino."
+      "rationale": "Probióticos de 100 billones (8 cepas sin fibra añadida) para calmar pieles con escamas y rojeces desde el equilibrio intestinal."
     },
     {
       "guideId": "dermatitis_psoriasis_topica",
@@ -5947,7 +5947,7 @@
       "guideId": "cicatrices_estrias_piel",
       "group": "comboSecundario",
       "productId": 263,
-      "rationale": "Suspensión tópica de plata coloidal al 10 ppm empleada únicamente para higiene externa de piel sana o rozaduras superficiales."
+      "rationale": "Solución líquida de plata coloidal usada únicamente para limpieza externa de piel sana o rozaduras leves, sin ingerir."
     },
     {
       "guideId": "cicatrices_estrias_piel",
@@ -6529,7 +6529,7 @@
       "guideId": "soporte_keto_ayuno",
       "group": "comboSecundario",
       "productId": 112,
-      "rationale": "Proteína aislada de suero al 90 % muy baja en carbohidratos y lactosa para cuidar y reparar el músculo en dietas bajas en harinas (la proteína sí rompe el ayuno estricto)."
+      "rationale": "Proteína aislada de suero al 90% muy baja en carbohidratos y lactosa para cuidar y reparar el músculo en dietas bajas en harinas (la proteína sí rompe el ayuno estricto)."
     },
     {
       "guideId": "soporte_keto_ayuno",
@@ -6619,7 +6619,7 @@
       "guideId": "gases_hinchazon_abdominal",
       "group": "comboPrincipal",
       "productId": 129,
-      "rationale": "Sus 60 mil millones de lactobacilos ayudan a desplazar bacterias fermentadoras que producen exceso de gas en el colon, favoreciendo una digestión más ligera y un vientre menos inflamado."
+      "rationale": "Aporta 60 billones de lactobacilos que equilibran la flora intestinal para disminuir la fermentación y la distensión después de comer."
     },
     {
       "guideId": "gases_hinchazon_abdominal",
@@ -6697,7 +6697,7 @@
       "guideId": "flora_intestinal_absorcion",
       "group": "comboPrincipal",
       "productId": 131,
-      "rationale": "Reúne 8 cepas de Bifidobacterium, Lactobacillus y Streptococcus (100 mil millones de UFC) que colonizan distintas zonas del intestino delgado y grueso para reconstruir una flora diversa y equilibrada."
+      "rationale": "Reúne 8 cepas probióticas (100 billones de bacterias benéficas) que apoyan distintas zonas del intestino para reconstruir una flora variada y equilibrada."
     },
     {
       "guideId": "flora_intestinal_absorcion",
@@ -6727,7 +6727,7 @@
       "guideId": "flora_intestinal_absorcion",
       "group": "comboSecundario",
       "productId": 251,
-      "rationale": "Calostro bovino al 20% de inmunoglobulinas IgG con lactoferrina y factores de crecimiento que apoyan las defensas de la mucosa intestinal y su recuperación diaria."
+      "rationale": "Calostro bovino rico en anticuerpos y nutrientes naturales que apoyan las defensas del intestino y su cuidado diario."
     },
     {
       "guideId": "flora_intestinal_absorcion",
@@ -6865,7 +6865,7 @@
       "guideId": "tendinitis_bursitis",
       "group": "comboSecundario",
       "productId": 123,
-      "rationale": "Omega-3 concentrado (EPA y DHA) libre de contaminantes que apoya la resolución natural de inflamación crónica en tejidos blandos y articulaciones."
+      "rationale": "Omega-3 concentrado purificado que ayuda a calmar la inflamación persistente en tendones y articulaciones."
     },
     {
       "guideId": "tendinitis_bursitis",
@@ -6949,7 +6949,7 @@
       "guideId": "esguinces_desgarros_recuperacion",
       "group": "comboSecundario",
       "productId": 123,
-      "rationale": "Los ácidos grasos EPA y DHA acompañan la resolución ordenada de la inflamación mientras sana el tejido."
+      "rationale": "Omega-3 purificado que ayuda a calmar la inflamación mientras el tejido se recupera."
     },
     {
       "guideId": "esguinces_desgarros_recuperacion",
@@ -6961,7 +6961,7 @@
       "guideId": "esguinces_desgarros_recuperacion",
       "group": "comboSecundario",
       "productId": 71,
-      "rationale": "L-glutamina pura que sirve de apoyo aminoacídico para la recuperación del tejido muscular cuando hay desgarro o reposo."
+      "rationale": "L-glutamina pura en polvo que aporta nutrición directa para recuperar el músculo tras un desgarro o días de reposo."
     },
     {
       "guideId": "esguinces_desgarros_recuperacion",
@@ -7021,13 +7021,13 @@
       "guideId": "calambres_musculares_nocturnos",
       "group": "comboSecundario",
       "productId": 4,
-      "rationale": "Vitaminas B1, B6 y B12 con extracto de arándano que cuidan la conducción nerviosa hacia los músculos y apoyan la microcirculación de las piernas."
+      "rationale": "Vitaminas B1, B6 y B12 con extracto de arándano que cuidan la conducción nerviosa hacia los músculos y apoyan la circulación de las piernas."
     },
     {
       "guideId": "calambres_musculares_nocturnos",
       "group": "comboSecundario",
       "productId": 238,
-      "rationale": "Combina complejo B básico con Café Soluble con Ganoderma y Shiitake mg de magnesio para apoyar casos leves relacionados con cansancio nervioso y muscular."
+      "rationale": "Combina complejo B básico con 40 mg de magnesio para apoyar casos leves de cansancio nervioso y muscular."
     },
     {
       "guideId": "calambres_musculares_nocturnos",
@@ -7105,7 +7105,7 @@
       "guideId": "dolor_cabeza_tensional",
       "group": "comboSecundario",
       "productId": 167,
-      "rationale": "Gel tópico refrescante-tibio con mentol, árnica y salicilato de metilo para destensar trapecios duros por mala postura."
+      "rationale": "Gel de frío y calor con mentol, árnica y salicilato de metilo para soltar nuca y hombros duros por mala postura."
     },
     {
       "guideId": "dolor_cabeza_tensional",
@@ -7153,7 +7153,7 @@
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 116,
-      "rationale": "Precursor directo del glutatión propio del organismo para reforzar la defensa celular frente a radicales libres."
+      "rationale": "Precursor directo del glutatión propio del organismo para reforzar la defensa celular frente a desgaste celular diario."
     },
     {
       "guideId": "pano_manchas_piel",
@@ -7171,7 +7171,7 @@
       "guideId": "pano_manchas_piel",
       "group": "comboSecundario",
       "productId": 268,
-      "rationale": "Rico en ácidos grasos esenciales y trazas de ácido trans-retinoico natural que ayudan a renovar gradualmente las capas superficiales de la piel durante la noche."
+      "rationale": "Rico en omegas naturales y trazas suaves de vitamina A que ayudan a suavizar y emparejar la piel durante la noche."
     },
     {
       "guideId": "pano_manchas_piel",
@@ -7237,7 +7237,7 @@
       "guideId": "caspa_cuero_cabelludo",
       "group": "comboPrincipal",
       "productId": 203,
-      "rationale": "Pomada con ácido salicílico, alquitrán de hulla y extractos herbales que ayudan a ablandar y desprender escamas adheridas mientras calman el prurito."
+      "rationale": "Pomada con ácido salicílico, alquitrán de hulla y extractos herbales para ablandar escamas pegadas y calmar la comezón."
     },
     {
       "guideId": "caspa_cuero_cabelludo",
@@ -7267,7 +7267,7 @@
       "guideId": "caspa_cuero_cabelludo",
       "group": "comboSecundario",
       "productId": 131,
-      "rationale": "Probióticos de 100 billones con 8 cepas distintas sin inulina añadida para apoyar piel y cuero cabelludo desde el intestino."
+      "rationale": "Refuerzo probiótico de 8 cepas sin fibra añadida para ayudar a equilibrar desde el intestino los brotes de grasa y escamas en la cabeza."
     },
     {
       "guideId": "caspa_cuero_cabelludo",
@@ -7459,7 +7459,7 @@
       "guideId": "encias_sensibles_inflamadas",
       "group": "comboSecundario",
       "productId": 263,
-      "rationale": "Solución de plata elemental al 10 ppm empleada exclusivamente para higiene tópica de la boca sin ingerir."
+      "rationale": "Solución líquida de plata coloidal empleada exclusivamente para enjuague bucal sin tragar."
     },
     {
       "guideId": "encias_sensibles_inflamadas",
@@ -7501,7 +7501,7 @@
       "guideId": "hidratacion_electrolitos",
       "group": "comboSecundario",
       "productId": 209,
-      "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 175 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
+      "rationale": "Misma fórmula hidratante deportiva sabor fresa-limón sin azúcar con sodio (aprox. 523 mg), potasio (aprox. 174.5 mg), magnesio (61 mg), minerales naturales y 5 g de creatina para deporte o sudoración fuerte."
     },
     {
       "guideId": "hidratacion_electrolitos",
@@ -7561,7 +7561,7 @@
       "guideId": "herpes_labial_aftas",
       "group": "comboSecundario",
       "productId": 263,
-      "rationale": "Solución de plata coloidal al 10 ppm empleada estrictamente como higiene tópica sin alcohol para no infectar ampollas abiertas."
+      "rationale": "Solución líquida de plata coloidal sin alcohol para limpieza externa puntual sin tragar."
     },
     {
       "guideId": "nutricion_vegetal_proteina",
@@ -7657,7 +7657,7 @@
       "guideId": "unas_pestanas_cuidado",
       "group": "comboPrincipal",
       "productId": 62,
-      "rationale": "Fórmula capilar y ungueal Zennatura con L-cisteína, queratina, biotina, sílice, selenio y aminoácidos azufrados para uñas muy delgadas o partidas."
+      "rationale": "Fórmula Zennatura para cabello y uñas con queratina, biotina, sílice, selenio y nutrientes con azufre para fortalecer uñas muy delgadas o partidas."
     },
     {
       "guideId": "unas_pestanas_cuidado",
@@ -7759,7 +7759,7 @@
       "guideId": "salud_intima_femenina",
       "group": "comboSecundario",
       "productId": 129,
-      "rationale": "Probiótico Zennatura de 60 billones rico en Lactobacillus acidophilus, rhamnosus y sporogenes como alternativa general al 130."
+      "rationale": "Probiótico Zennatura de 60 billones con lactobacilos seleccionados como alternativa digestiva general frente a Probióticos Mujeres."
     },
     {
       "guideId": "salud_intima_femenina",

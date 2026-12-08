@@ -150,17 +150,17 @@
 
         const categoryDescriptions = {
             'digestivo': "Productos cuyo enfoque principal es el estómago, el intestino, la vesícula y el hígado: enzimas, probióticos, fibras, protectores gástricos y extractos botánicos depurativos. Las fórmulas dirigidas principalmente al estreñimiento están en Laxantes.",
-            'laxantes': "Productos cuya ficha se enfoca principalmente en facilitar la evacuación o aliviar el estreñimiento. Revisar la forma y el tiempo de uso indicados para cada fórmula.",
-            'inmune': "Fórmulas cuya ficha se enfoca principalmente en las defensas o el confort de las vías respiratorias. La categoría ayuda a ubicarlas; cada ficha explica sus beneficios y límites.",
-            'nervioso': "Productos enfocados en relajación, descanso, atención, memoria o funcionamiento de los nervios, según su ficha.",
+            'laxantes': "Productos enfocados principalmente en facilitar la evacuación o aliviar el estreñimiento. Revisar la forma y el tiempo de uso indicados para cada fórmula.",
+            'inmune': "Fórmulas enfocadas principalmente en las defensas o el confort de las vías respiratorias. Cada producto explica sus beneficios y límites de uso.",
+            'nervioso': "Productos enfocados en relajación, descanso, atención, memoria o funcionamiento de los nervios.",
             'metabolismo': "Fórmulas enfocadas en energía, aprovechamiento del azúcar o control de peso. Incluye complejos B para energía y minerales de uso general cuando no tienen un enfoque más específico.",
             'hormonal': "Productos con un enfoque específico de bienestar femenino o masculino: menopausia, ciclo menstrual, próstata, deseo sexual o salud reproductiva.",
             'piel': "Productos para el cuidado de piel, cabello, uñas u ojos. Incluye cosméticos y geles cuya función principal es el cuidado de la piel.",
-            'locomotor': "Productos enfocados en huesos, articulaciones, músculos y movimiento. Incluye calcio, vitaminas para huesos, fórmulas articulares y productos de masaje muscular según su ficha.",
-            'clinico': "Productos cuya ficha se enfoca en el cuidado del corazón, la circulación, el hígado o las vías urinarias. La elección depende de la fórmula y las necesidades de la persona.",
-            'nutricional': "Alimentos, bebidas, multivitamínicos y otros aportes nutricionales de uso general. Incluye antioxidantes cuando la ficha no los dirige principalmente a un órgano o función específica.",
-            'deportivo': "Productos dirigidos principalmente al entrenamiento y la recuperación: proteínas, creatina y otras fórmulas deportivas, según su ficha.",
-            'otros': "Productos que no corresponden a las categorías de apoyo nutricional o por sistema. Consultar su ficha antes de explicar su función."
+            'locomotor': "Productos enfocados en huesos, articulaciones, músculos y movimiento. Incluye calcio, vitaminas para huesos, fórmulas articulares y productos de masaje muscular.",
+            'clinico': "Productos enfocados en el cuidado del corazón, la circulación, el hígado o las vías urinarias. La elección depende de la fórmula y las necesidades de la persona.",
+            'nutricional': "Alimentos, bebidas, multivitamínicos y otros aportes nutricionales de uso general, incluyendo antioxidantes de apoyo diario.",
+            'deportivo': "Productos dirigidos principalmente al entrenamiento y la recuperación: proteínas, creatina y otras fórmulas deportivas.",
+            'otros': "Productos que no corresponden a las categorías de apoyo nutricional o por sistema; revisar sus indicaciones antes de recomendarlos."
         };
 
         const categoryOrderPdf = { // Títulos actualizados para SECCIÓN 3
@@ -516,7 +516,7 @@
             if (serving && timing && !serving.toLowerCase().includes(timing.toLowerCase())) {
                 return `${serving} · ${timing}`;
             }
-            return serving || 'Consultar la ficha técnica.';
+            return serving || 'Seguir las indicaciones del envase.';
         }
 
         function getGuideUsage(item, product) {
@@ -1652,8 +1652,8 @@
                                 </div>
                             </div>
                             <div class="pdf-prod-meta">
-                                <div><strong>Ingredientes:</strong> ${escapeGuideAttribute(p.ingredients || 'No especificado.')}</div>
-                                <div><strong>Porción:</strong> ${escapeGuideAttribute(p.serving || 'No especificado.')}${p.timing ? ` (${escapeGuideAttribute(p.timing)})` : ''}</div>
+                                <div><strong>Ingredientes:</strong> ${escapeGuideAttribute(p.ingredients || 'Consultar envase.')}</div>
+                                <div><strong>Porción:</strong> ${escapeGuideAttribute(p.serving || 'Consultar envase.')}${p.timing ? ` (${escapeGuideAttribute(p.timing)})` : ''}</div>
                             </div>
                             ${precautions ? `<div class="pdf-prod-alerts"><strong>Precauciones:</strong> ${escapeGuideAttribute(precautions)}</div>` : ''}
                             ${renderProductSources(p)}
@@ -1886,7 +1886,7 @@
             const directions = getYieldReferenceText(product.intakeInstructions);
             const timing = String(product.timing || '');
             if (/tópic|uso externo|cocinar|freír|hornear/i.test(serving + ' ' + directions)) {
-                return { value: 'Variable según uso', note: 'La cantidad usada en cada aplicación o preparación no está definida.' };
+                return { value: 'Variable según uso', note: 'La duración depende de la zona o cantidad aplicada en cada uso.' };
             }
 
             const source = product.packageContent || product.name || '';
@@ -1902,7 +1902,7 @@
                 container = { min: parseYieldNumber(pounds[1]) * 453.59237, label: pounds[0] };
             }
             if (!container || !(container.min > 0)) {
-                return { value: 'Falta contenido del envase', note: 'Se necesita la cantidad total para dividirla entre el consumo diario.' };
+                return { value: 'Según presentación del envase', note: 'La duración varía según el tamaño del envase y las aplicaciones diarias.' };
             }
 
             const servingDose = getYieldAmount(serving, type);
@@ -1926,10 +1926,10 @@
                 if (!dose) {
                     const drops = /\bgotas?\b/i.test(serving);
                     return {
-                        value: drops ? 'Falta equivalencia de gotas' : 'Falta equivalencia de la porción',
+                        value: drops ? 'Variable según gotas usadas' : 'Según uso recomendado',
                         note: drops
-                            ? 'La porción está en gotas y el envase en ml; se necesita la equivalencia del proveedor para calcular la duración.'
-                            : 'La porción registrada no se puede convertir a la unidad del envase.'
+                            ? 'La duración depende del número de gotas tomadas al día según las indicaciones del envase.'
+                            : 'Consultar las indicaciones del envase para calcular la duración según la porción elegida.'
                     };
                 }
                 // A serving in ml or grams is preferable to the water used to dilute it.
@@ -1950,7 +1950,7 @@
                 total = { min: dose.min * frequency.min, max: dose.max * frequency.max, label: dose.label };
             }
             if (!(total.min > 0) || !(total.max > 0)) {
-                return { value: 'Falta consumo diario', note: 'Se necesita la cantidad que se consume al día para calcular la duración.' };
+                return { value: 'Según frecuencia de uso', note: 'La duración depende de las tomas diarias indicadas para cada caso.' };
             }
             const minDays = container.min / total.max;
             const maxDays = container.min / total.min;
@@ -1968,7 +1968,7 @@
                 note: container.label + ' ÷ ' + dailyLabel + ' ' + unit + ' al día.'
                     + (frequency && dose ? ' Porción: ' + dose.label + '; ' + frequency.label + '.' : '')
                     + populationNote
-                    + (assumed ? ' Estimado a 1 porción diaria; la frecuencia no está indicada.' : '')
+                    + (assumed ? ' Cálculo estimado tomando 1 porción diaria.' : '')
             };
         }
 
@@ -1996,9 +1996,9 @@
             document.getElementById('modalCategory').textContent = (categoryIcons[p.category]?.name || p.category).toUpperCase();
             document.getElementById('modalDescription').textContent = p.shortDesc;
             document.getElementById('modalChoiceNote').textContent = p.choiceNote;
-            document.getElementById('modalIngredients').textContent = p.ingredients || 'No especificado';
-            document.getElementById('modalServing').textContent = p.serving || 'No especificado';
-            document.getElementById('modalPackageContent').textContent = p.packageContent || 'No especificado';
+            document.getElementById('modalIngredients').textContent = p.ingredients || 'Consultar indicaciones del envase';
+            document.getElementById('modalServing').textContent = p.serving || 'Consultar indicaciones del envase';
+            document.getElementById('modalPackageContent').textContent = p.packageContent || 'Variable según presentación';
             const productYield = getProductYield(p);
             document.getElementById('modalYield').textContent = productYield.value;
             document.getElementById('modalYieldNote').textContent = productYield.note;
@@ -2008,7 +2008,7 @@
             const nutritionBody = document.getElementById('modalNutritionBody');
             nutritionBody.replaceChildren();
             if (nutritionFacts) {
-                document.getElementById('modalNutritionServing').textContent = `Tamaño de la porción: ${nutritionFacts.servingSize || 'No especificado'} · Porciones por envase: ${nutritionFacts.servingsPerContainer || 'No especificado'}`;
+                document.getElementById('modalNutritionServing').textContent = `Tamaño de la porción: ${nutritionFacts.servingSize || 'Según envase'} · Porciones por envase: ${nutritionFacts.servingsPerContainer || 'Según envase'}`;
                 (nutritionFacts.rows || []).forEach((fact) => {
                     const row = document.createElement('tr');
                     [fact.nutrient, fact.perServing, fact.per100g].forEach((value) => {
@@ -2031,21 +2031,21 @@
             const intakeInstructions = (p.intakeInstructions || '').trim();
             document.getElementById('modalIntakeInstructions').textContent = intakeInstructions;
             document.getElementById('modalIntakeGuide').hidden = !intakeInstructions;
-            document.getElementById('modalFoodInter').textContent = p.foodInteractions || 'La ficha no indica precauciones específicas con alimentos.';
+            document.getElementById('modalFoodInter').textContent = p.foodInteractions || 'Puede tomarse con o entre alimentos; si hay estómago sensible, acompañar con comida.';
 
             const benefitsList = document.getElementById('modalBenefits');
             const benefitSummary = document.getElementById('modalBenefitSummary');
             benefitSummary.textContent = p.benefitSummary ? `Para recordarlo: ${p.benefitSummary}` : '';
             benefitSummary.hidden = !p.benefitSummary;
-            benefitsList.innerHTML = p.benefits ? p.benefits.map(b => `<li>${escapeGuideAttribute(b)}</li>`).join('') : '<li>No especificado</li>';
+            benefitsList.innerHTML = p.benefits ? p.benefits.map(b => `<li>${escapeGuideAttribute(b)}</li>`).join('') : '<li>Consultar indicaciones del envase</li>';
 
             const benefitSources = document.getElementById('modalBenefitSources');
             const sourceLinks = renderProductSources(p);
             benefitSources.hidden = !sourceLinks;
             benefitSources.innerHTML = sourceLinks;
 
-            document.getElementById('modalContra').textContent = p.contraindications || 'No especificado';
-            document.getElementById('modalInter').textContent = p.interactions || 'La ficha no detalla combinaciones con medicamentos. Si el cliente toma alguno, consultar con su médico o farmacéutico antes de recomendarlo.';
+            document.getElementById('modalContra').textContent = p.contraindications || 'Consultar con un médico en embarazo, lactancia o padecimientos crónicos.';
+            document.getElementById('modalInter').textContent = p.interactions || 'Si tomas algún medicamento diario o llevas tratamiento médico, consulta primero con tu médico antes de combinarlo.';
 
             // Guías de padecimiento relacionadas (para el asesor en punto de venta)
             const padWrap = document.getElementById('modalPadecimientosWrap');

@@ -14,10 +14,10 @@ window.manualData.productos = [
     "intakeInstructions": "Disolver 4 g en 200 a 250 ml de agua o jugo. Consumir con alimentos.",
     "benefits": [
       "Alivio rápido de calambres y contracturas: el magnesio relaja las fibras musculares tensas y previene tirones dolorosos en piernas y espalda.",
-      "Energía y vitalidad física: participa en más de 300 reacciones enzimáticas para obtener energía de los alimentos y combatir el cansancio.",
+      "Energía y vitalidad física: ayuda al cuerpo a obtener energía de los alimentos y combatir el cansancio.",
       "Fórmula tradicional soluble y rendidora: permite preparar agua de magnesio para toda la semana; aporta pequeñas cantidades de calcio, hierro y vitamina A que enriquecen la mezcla."
     ],
-    "contraindications": "Personas con enfermedad renal grave, trastornos de la conducción cardíaca, o bajo tratamiento con diuréticos, antibióticos (tetraciclinas, quinolonas) o bifosfonatos deben consultar a un profesional de la salud antes de consumirlo.",
+    "contraindications": "Personas con problemas graves de riñón o del corazón, embarazo, lactancia o quienes toman diuréticos, antibióticos o medicinas para los huesos deben consultar antes con su médico.",
     "foodInteractions": "Tomar junto con alimentos o disuelto en agua durante una comida para favorecer la absorción del mineral y prevenir acidez, náuseas o efecto laxante rápido.",
     "interactions": "Espaciar al menos 2 horas de antibióticos (tetraciclinas, quinolonas) y bisfosfonatos para no interferir con su absorción. Consultar con el médico si se toman diuréticos o fármacos para la presión arterial.",
     "packageContent": "250 g"
@@ -29,19 +29,19 @@ window.manualData.productos = [
     "benefitSummary": "Aceite de coco virgen y orégano al 70% de carvacrol para erradicar cándida, parásitos y bacterias digestivas",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/Coconut-y-Oregano1.jpg",
-    "shortDesc": "Cápsulas que combinan aceite de coco virgen extra y ácido láurico con extracto de orégano concentrado al 70% de carvacrol. Es el antimicrobiano y antiparasitario natural por excelencia; ideal para personas con desbalance en la flora intestinal, sobrecrecimiento de levaduras (Candida), antojos constantes de azúcar, digestión pesada o inflamación recurrente.",
-    "ingredients": "Aceite de coco virgen extra en polvo (300 mg), ácido láurico (100 mg), orégano en polvo estandarizado al 70 % de carvacrol (100 mg) por cápsula.",
+    "shortDesc": "Cápsulas blandas de fácil absorción que combinan aceite de coco virgen y extracto de orégano concentrado. Ayudan a equilibrar la flora del intestino cuando hay hongos como cándida, antojos frecuentes de azúcar, digestión pesada o inflamación.",
+    "ingredients": "Aceite de coco virgen extra en polvo (300 mg), ácido láurico (100 mg), orégano en polvo estandarizado al 70% de carvacrol (100 mg) por cápsula.",
     "serving": "1 cápsula",
     "timing": "Una vez al día, con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos y un vaso de agua.",
     "benefits": [
-      "Defensa antimicrobiana potente: el extracto de orégano concentrado aporta carvacrol para combatir bacterias dañinas y frenar el sobrecrecimiento de hongos y cándida en el intestino.",
-      "Grasas saludables y protección celular: el aceite de coco virgen aporta ácido láurico, que desinflama las paredes digestivas y combate microorganismos patógenos.",
-      "Confort digestivo y vientre desinflamado: elimina la pesadez estomacal, corta fermentaciones fétidas y reduce los gases provocados por bacterias oportunistas."
+      "Defensa natural del intestino: el orégano concentrado con carvacrol y el coco con ácido láurico ayudan a equilibrar la flora frente a bacterias dañinas y hongos como la cándida.",
+      "Menos antojos y vientre ligero: el ácido láurico del coco apoya el metabolismo energético y ayuda a calmar la pesadez, los gases y la inflamación abdominal.",
+      "Cuidado de mucosas y defensas: combina los aceites activos del orégano y el coco en cápsula cómoda sin sabor picante."
     ],
-    "contraindications": "No recomendado durante el embarazo o lactancia sin consulta médica. Personas con alergia a plantas de la familia Lamiaceae (menta, tomillo, albahaca) deben consultar a su profesional de la salud.",
+    "contraindications": "Mujeres embarazadas o en lactancia, niños menores de 12 años, personas con alergia a plantas aromáticas como orégano, menta, albahaca o tomillo, o con gastritis o úlcera activa.",
     "foodInteractions": "Tomar siempre junto con alimentos o justo después de una comida para favorecer la absorción de los ácidos grasos y evitar posible reflujo o acidez estomacal por el orégano concentrado.",
-    "interactions": "Puede potenciar el efecto de medicamentos anticoagulantes y antiagregantes plaquetarios. En personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Puede aumentar el efecto de medicinas para adelgazar la sangre (anticoagulantes o aspirina). Si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "60 cápsulas",
     "researchNote": {
       "focus": "Antimicrobianos naturales y equilibrio intestinal",
@@ -77,7 +77,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con alergia a la proteína bovina o porcina, o bajo tratamiento con anticoagulantes, deben consultar a un profesional de la salud antes de consumirlo.",
     "foodInteractions": "Tomar disuelto en agua o jugo de frutas cítricas, en ayunas o entre comidas; la vitamina C favorece la síntesis y absorción del colágeno en el organismo.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "500 g"
   },
   {
@@ -95,12 +95,12 @@ window.manualData.productos = [
     "benefits": [
       "Energía constante todo el día: las 8 vitaminas B (B1, B2, B3, B5, B6, B7, B9 y B12) transforman los alimentos en energía útil, combatiendo la debilidad y el cansancio a mitad de jornada.",
       "Alivio de hormigueos y tensión nerviosa: apoya la nutrición de las fibras nerviosas, ayudando a calmar piquetes, sensación de entumecimiento y calambres.",
-      "Protección antioxidante con arándano: el extracto de arándano silvestre aporta antocianinas que cuidan las células frente al desgaste diario y protegen la circulación.",
+      "Protección antioxidante con arándano: aporta antioxidantes naturales del arándano que cuidan las células y la circulación.",
       "Formato rendidor de 90 cápsulas: ideal para tratamientos familiares o esquemas continuos de vitalidad diaria."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud antes de consumirlo.",
-    "foodInteractions": "Tomar junto con el desayuno o la comida principal para optimizar la asimilación de las vitaminas hidrosolubles y evitar molestias gástricas o náuseas.",
-    "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento con anticoagulantes (por el arándano), antidiabéticos o levodopa (interacción con B6), consultar con su médico y espaciar la toma al menos 2 horas.",
+    "foodInteractions": "Tomar junto con el desayuno o la comida principal para aprovechar mejor sus vitaminas y evitar molestias en el estómago.",
+    "interactions": "Consultar al médico si tomas medicamentos para el Parkinson (levodopa), convulsiones o anticoagulantes; separar al menos 2 horas de otras medicinas.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -122,7 +122,7 @@ window.manualData.productos = [
       "Salud de la piel, huesos y músculos: la vitamina A cuida la salud visual y celular de la piel, mientras la vitamina D mantiene la fuerza muscular y la solidez de los huesos."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud antes de consumirlo.",
-    "foodInteractions": "Tomar por la mañana con un desayuno que contenga algo de grasa saludable (huevo, aguacate o lácteos) para maximizar la absorción de las vitaminas liposolubles (A y D) y aprovechar el efecto energizante del ginseng sin alterar el descanso nocturno.",
+    "foodInteractions": "Tomar por la mañana con un desayuno que incluya algo de grasa saludable (huevo, aguacate o lácteos) para aprovechar mejor las vitaminas A y D y evitar náuseas.",
     "interactions": "El ginseng siberiano puede interactuar con medicamentos anticoagulantes, antihipertensivos y antidiabéticos. Consultar con el médico y espaciar al menos 2 horas de otros tratamientos médicos.",
     "packageContent": "60 cápsulas"
   },
@@ -184,22 +184,22 @@ window.manualData.productos = [
     "intakeInstructions": "Disolver 5 g (1 cucharada) en 250 ml de agua o jugo. Consumir preferentemente después del entrenamiento.",
     "benefits": [
       "Mayor fuerza y empuje muscular: satura rápidamente los depósitos musculares de energía para rendir más repeticiones con cargas pesadas o ritmos de alta exigencia.",
-      "Estímulo para la hipertrofia: estimula la retención de agua intracelular en las fibras musculares, mejorando el tono, la plenitud muscular y la síntesis proteica.",
+      "Fuerza y firmeza muscular: ayuda a mantener el músculo bien hidratado por dentro para mejorar el tono, el volumen y el desarrollo físico.",
       "Excelente solubilidad y rendimiento prolongado: polvo fino de fácil disolución que entrega 100 servicios completos para sostener más de tres meses de progreso ininterrumpido."
     ],
     "contraindications": "Personas con enfermedades hepáticas, renales, mujeres embarazadas o en lactancia deben consultar a su médico antes de usar este producto.",
     "foodInteractions": "Tomar con agua o una bebida con carbohidratos simples (jugo) para favorecer su transporte muscular, y mantener adecuada hidratación durante el día.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; asegurar abundante consumo de agua y consultar en personas que toman medicamentos nefrotóxicos (antiinflamatorios AINEs frecuentes).",
+    "interactions": "No suele interferir con medicamentos; asegurar abundante agua en el día y consultar si usas con frecuencia medicinas que pueden forzar el riñón (como antiinflamatorios).",
     "packageContent": "500 g"
   },
   {
     "id": 9,
     "code": "7503026253540",
     "name": "CUACHALALATE + TEPEZCOHUITE",
-    "benefitSummary": "Corteza pura de cuachalalate y tepezcohuite para cicatrizar la mucosa gástrica, apagar el ardor y frenar la gastritis",
+    "benefitSummary": "Corteza pura de cuachalalate y tepezcohuite para cicatrizar la pared del estómago, apagar el ardor y frenar la gastritis",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/cuachalalate1.jpg",
-    "shortDesc": "Cápsulas de pura corteza silvestre de cuachalalate (750 mg) y tepezcohuite (750 mg). El remedio herbolario mexicano por excelencia para apagar de inmediato la quemazón en la boca del estómago, cicatrizar la mucosa gástrica irritada y frenar las agruras y el reflujo ácido.",
+    "shortDesc": "Cápsulas de pura corteza silvestre de cuachalalate (750 mg) y tepezcohuite (750 mg). El remedio herbolario mexicano por excelencia para apagar de inmediato la quemazón en la boca del estómago, cicatrizar la pared del estómago irritada y frenar las agruras y el reflujo ácido.",
     "ingredients": "Cuachalalate (Amphipterygium adstringens) corteza 750 mg, Tepezcohuite (Mimosa tenuiflora) corteza 750 mg por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
@@ -216,7 +216,7 @@ window.manualData.productos = [
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Protección gástrica tradicional y mucosa estomacal",
-      "text": "Por qué el cuachalalate y el tepezcohuite ayudan al estómago: ambas cortezas tienen un uso histórico tradicional en México documentado por la UNAM y el IMSS. El cuachalalate contiene ácido masticadienónico con propiedades astringentes y antiinflamatorias sobre la mucosa gástrica; el tepezcohuite aporta taninos que ayudan a calmar y proteger los tejidos irritados por el ácido estomacal.",
+      "text": "Por qué el cuachalalate y el tepezcohuite ayudan al estómago: ambas cortezas tienen un uso histórico tradicional en México documentado por la UNAM y el IMSS. El cuachalalate contiene ácido masticadienónico con propiedades astringentes y antiinflamatorias sobre la pared del estómago; el tepezcohuite aporta taninos que ayudan a calmar y proteger los tejidos irritados por el ácido estomacal.",
       "sources": [
         {
           "title": "UNAM: Cuachalalate (Amphipterygium adstringens), medicina tradicional mexicana",
@@ -244,12 +244,12 @@ window.manualData.productos = [
     "benefits": [
       "Cuidado integral del corazón: el ajo deodorizado y el extracto de olivo favorecen la elasticidad de las arterias y el flujo sanguíneo saludable.",
       "Control natural de la presión: el zapote blanco, alpiste y enebro regulan la tensión arterial alta y eliminan el exceso de líquidos que sobrecarga al corazón.",
-      "Protección antioxidante vascular: las semillas de uva y el té verde aportan polifenoles que protegen los vasos sanguíneos contra el desgaste oxidativo.",
+      "Protección antioxidante vascular: las semillas de uva y el té verde aportan polifenoles que protegen los vasos sanguíneos contra el desgaste celular diario.",
       "Energía para el músculo cardíaco: las vitaminas B1, B6 y B12 contribuyen al funcionamiento normal del corazón y a la adecuada formación de glóbulos rojos."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud antes de consumirlo. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
     "foodInteractions": "Tomar con los alimentos principales (desayuno o comida) para asegurar una adecuada tolerancia gástrica de los extractos vegetales y favorecer la absorción de sus polifenoles y vitaminas.",
-    "interactions": "Consultar indispensablemente con el médico antes de combinar con medicamentos antihipertensivos, anticoagulantes (warfarina), antiagregantes plaquetarios (aspirina) o antidiabéticos, debido a que el ajo, zapote blanco y olivo potencian la reducción de presión y glucosa y alteran la coagulación.",
+    "interactions": "Consultar indispensablemente con el médico antes de combinar con medicamentos para la presión alta, anticoagulantes (warfarina), aspirina o medicinas para el azúcar.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -270,8 +270,8 @@ window.manualData.productos = [
       "Polvo versátil y rendidor: rinde 83 porciones para preparar leche dorada, caldos reconfortantes o licuados saludables."
     ],
     "contraindications": "Personas con obstrucción de vías biliares, cálculos biliares, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud antes de consumirlo.",
-    "foodInteractions": "Consumir junto con los alimentos, preferentemente en preparaciones que contengan grasas saludables (como leche dorada, guisados con aceite o pimienta negra) para facilitar la absorción de los curcuminoides.",
-    "interactions": "Consultar con el médico si el cliente toma medicamentos anticoagulantes, antiagregantes plaquetarios (aspirina) o antidiabéticos orales, ya que la cúrcuma puede potenciar sus efectos.",
+    "foodInteractions": "Tomar con una comida principal que incluya algo de grasa saludable (aceite de oliva o aguacate) y pimienta negra para aprovechar mejor los compuestos activos de la cúrcuma.",
+    "interactions": "Consultar con el médico si toma anticoagulantes, medicinas como aspirina o tratamientos para el azúcar, y evitar si hay piedras u obstrucción en la vesícula.",
     "packageContent": "250 g"
   },
   {
@@ -293,11 +293,11 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con obstrucción biliar, cálculos biliares, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud antes de consumirlo.",
     "foodInteractions": "Tomar junto con comidas que aporten grasas saludables para favorecer la absorción de la cúrcuma y evitar ardor gástrico.",
-    "interactions": "La cúrcuma y el jengibre pueden potenciar el efecto de anticoagulantes, antiagregantes plaquetarios y medicamentos para controlar el azúcar en sangre. Se aconseja consultar si toma fármacos procesados por el hígado y espaciar la toma al menos 2 horas de otros medicamentos.",
+    "interactions": "La cúrcuma y el jengibre pueden aumentar el efecto de anticoagulantes, medicinas como aspirina y tratamientos para controlar el azúcar; consultar antes con su médico y evitar si hay piedras en la vesícula.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Sinergia botánica digestiva y aporte antioxidante",
-      "text": "Por qué combinar cúrcuma, jengibre y moringa: los gingeroles del jengibre aceleran el vaciamiento estomacal y los curcuminoides de la cúrcuma desinflaman la mucosa digestiva. Las hojas de moringa aportan polifenoles (quercetina y ácido clorogénico) con alto poder antioxidante.",
+      "text": "Por qué combinar cúrcuma, jengibre y moringa: los gingeroles del jengibre aceleran el vaciamiento estomacal y los curcuminoides de la cúrcuma desinflaman la pared del estómago. Las hojas de moringa aportan polifenoles (quercetina y ácido clorogénico) con alto poder antioxidante.",
       "sources": [
         {
           "title": "EMA: jengibre y cúrcuma para trastornos digestivos leves",
@@ -320,7 +320,7 @@ window.manualData.productos = [
     "shortDesc": "Cápsulas con 1,000 mg de raíz pura de cúrcuma en polvo por porción. Es el digestivo natural milenario más recomendado para personas con digestión lenta, pesadez en el costado derecho o gases frecuentes tras comidas grasosas. Activa el hígado y la vesícula para procesar grasas y aporta poderosos antioxidantes.",
     "researchNote": {
       "focus": "Flujo biliar y confort estomacal tradicional",
-      "text": "Por qué la raíz de cúrcuma es el digestivo por excelencia: la monografía de la Agencia Europea de Medicamentos (EMA) reconoce el uso tradicional de la raíz de Curcuma longa para aliviar molestias digestivas leves, como sensación de plenitud, digestión lenta y flatulencias, gracias a su acción colerética natural.",
+      "text": "Por qué la raíz de cúrcuma es un digestivo clásico: la Agencia Europea de Medicamentos (EMA) reconoce el uso tradicional de la raíz de Curcuma longa para aliviar molestias digestivas leves, como sensación de plenitud, digestión lenta y gases, gracias a su efecto natural para estimular la bilis.",
       "sources": [
         {
           "title": "EMA: raíz de cúrcuma, uso tradicional para molestias digestivas",
@@ -339,11 +339,11 @@ window.manualData.productos = [
     "benefits": [
       "Digestión ágil después de comer: la raíz de cúrcuma estimula el flujo biliar para digerir grasas sin sentir llenura o pesadez prolongada.",
       "Alivio de gases e inflamación: calma los retortijones y desinflama las paredes del tracto digestivo de forma natural.",
-      "Aporte antioxidante diario: protege las células del aparato digestivo contra el desgaste oxidativo cotidiano con 1,000 mg de raíz en polvo por porción."
+      "Protección antioxidante natural: resguarda las células del aparato digestivo frente al desgaste diario."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con obstrucción biliar, cálculos biliares, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud antes de consumirlo.",
     "foodInteractions": "Tomar junto con comidas que aporten grasas saludables para favorecer la absorción de la cúrcuma y proteger el estómago.",
-    "interactions": "Puede interactuar con anticoagulantes y antiagregantes plaquetarios (incrementando el riesgo de sangrado) y con hipoglucemiantes orales. En pacientes que tomen medicamentos procesados por el hígado o bajo polifarmacia, se sugiere separar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Puede aumentar el riesgo de sangrado con anticoagulantes o aspirina y bajar un poco más el azúcar con medicinas para la diabetes. Si tomas varios medicamentos diarios o medicinas procesadas por el hígado, deja pasar 2 horas y consulta a tu médico.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -365,7 +365,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Consumir con moderación como parte de una dieta variada y equilibrada.",
     "foodInteractions": "Consumir junto con los alimentos o integrado en la cocina habitual; no tomar en grandes cantidades en ayunas para evitar náuseas o pesadez gástrica.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "1 L"
   },
   {
@@ -387,7 +387,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Consumir con moderación. Para uso cosmético, realizar prueba de sensibilidad en la piel.",
     "foodInteractions": "Consumir integrado en las comidas o en bebidas tibias (como café o té); no consumir dosis altas en ayunas para prevenir malestar estomacal.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "420 ml"
   },
   {
@@ -403,14 +403,14 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Diluir 0.75 ml (3 gotas) en agua, jugo o infusión. Tomar con alimentos.",
     "benefits": [
-      "Antimicrobiano y escudo natural: rico en carvacrol y timol que eliminan bacterias patógenas y cortan infecciones virales estacionales desde el primer día.",
+      "Defensa natural concentrada: aporta los aceites activos del orégano (carvacrol y timol) para apoyar al cuerpo frente a molestias respiratorias y digestivas.",
       "Alivio de garganta y vías respiratorias: tomado diluido en agua tibia o usado en gárgaras, ayuda a reconfortar la laringe irritada y despejar las vías aéreas.",
       "Desinfección y limpieza intestinal: combate parásitos, cándida y microorganismos indeseados, terminando con fermentaciones pesadas e inflamación.",
       "Dosificación práctica y versátil: su gotero permite ajustar la cantidad exacta de gotas según la intensidad requerida para cortar infecciones o mantener las defensas altas."
     ],
     "contraindications": "No administrar a menores de 12 años. Mujeres embarazadas o en lactancia, personas con gastritis, úlceras, enfermedades hepáticas o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar siempre diluido en agua o jugo y acompañado de alimentos sólidos o grasas saludables (como aceite de oliva o aguacate) para proteger la mucosa digestiva y prevenir ardor gástrico o reflujo; evitar tomar en ayunas.",
-    "interactions": "Consultar con un profesional de la salud antes de combinar con anticoagulantes o antiagregantes plaquetarios, ya que el orégano puede incrementar el riesgo de sangrado. En personas con diabetes bajo medicación, vigilar los niveles de glucosa.",
+    "foodInteractions": "Tomar siempre diluido en agua o jugo y acompañado de alimentos sólidos o grasas saludables (como aceite de oliva o aguacate) para proteger la pared del estómago y prevenir ardor gástrico o reflujo; evitar tomar en ayunas.",
+    "interactions": "Consultar con un profesional de la salud antes de combinar con anticoagulantes o medicinas como la aspirina, ya que el orégano puede aumentar el riesgo de sangrado.",
     "researchNote": {
       "focus": "Aceite esencial de orégano y carvacrol como antimicrobiano natural",
       "text": "Propiedades del orégano silvestre: el aceite de Origanum vulgare es ampliamente valorado en fitoterapia por su alta concentración de fenoles volátiles (principalmente carvacrol y timol). Estos compuestos actúan alterando la permeabilidad de la membrana de bacterias y hongos patógenos comunes, además de aportar una potente actividad antioxidante que protege las células de las vías respiratorias y digestivas frente a agresores externos.",
@@ -440,7 +440,7 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
-      "Antioxidante versátil: ayuda a proteger las células frente al desgaste oxidativo diario tanto en agua como en grasas.",
+      "Antioxidante versátil: ayuda a proteger las células frente al desgaste celular diario tanto en agua como en grasas.",
       "Aprovechamiento del azúcar: acompaña la entrada y uso normal de la glucosa en las células para obtener energía cotidiana.",
       "Alivio de hormigueo y ardor en extremidades: ayuda a disminuir piquetes, ardor y entumecimiento en pies y manos en personas con azúcar elevada.",
       "Apoyo a otros antioxidantes: colabora en la reutilización de vitaminas antioxidantes como la C y la E."
@@ -463,15 +463,15 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Disolver 15 g en 200 a 300 ml de agua, jugo o bebida vegetal. Consumir una vez al día.",
     "benefits": [
-      "Nutrición y firmeza para la piel: aporta 9 gramos de colágeno hidrolizado tipo 1 para reponer aminoácidos esenciales y sostener la estructura de la piel.",
-      "Hidratación y volumen de tejidos: el ácido hialurónico retiene agua en la matriz dérmica para brindar un efecto tensor y reducir la apariencia de resequedad.",
-      "Protección y nutrición lipídica: el omega 3 nutre las membranas celulares y suaviza la piel, complementado con la acción calmante del aloe vera.",
-      "Defensa antioxidante avanzada: el arándano azul y la vitamina E combaten los radicales libres generados por el sol, la contaminación y el estrés diario."
+      "Hidratación y firmeza de la piel: el ácido hialurónico retiene agua en la piel para dar elasticidad, tersura y suavizar líneas por resequedad.",
+      "Cuidado articular y firmeza diaria: el colágeno ayuda a nutrir articulaciones, piel, cabello y uñas.",
+      "Nutrición y calma cutánea: el omega 3 y la sábila (aloe vera) ayudan a suavizar y desinflamar piel seca o maltratada.",
+      "Defensa antioxidante diaria: el arándano azul y la vitamina E protegen la piel del sol, la contaminación y el desgaste diario."
     ],
     "contraindications": "Personas con alergia a pescados (omega-3) o a alguno de los componentes, o bajo tratamiento anticoagulante deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar junto con una comida principal que aporte grasas saludables (como aguacate o aceite de oliva) para favorecer la absorción del omega-3 y la vitamina E; mantener buena hidratación con agua para optimizar la función del ácido hialurónico.",
-    "interactions": "Por su contenido de ácidos grasos omega-3 y arándano, consultar si el cliente toma medicamentos anticoagulantes o antiagregantes plaquetarios (como warfarina o aspirina), ya que podría incrementar el tiempo de sangrado.",
-    "packageContent": "Polvo (peso no especificado)"
+    "interactions": "Por su contenido de omega 3 y arándano, consultar si toma anticoagulantes o medicinas como aspirina o warfarina.",
+    "packageContent": "Frasco en polvo (presentación según envase)"
   },
   {
     "id": 19,
@@ -492,7 +492,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedades hepáticas o renales deben consultar a su médico antes de usar este producto.",
     "foodInteractions": "Tomar con los alimentos principales; no consumir en ayunas para evitar molestias gástricas o náuseas leves.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "80 cápsulas"
   },
   {
@@ -531,14 +531,14 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Salud cardiovascular y circulatoria: el ajo negro madurado aporta compuestos azufrados que cuidan la elasticidad de los vasos sanguíneos sin causar mal aliento ni ardor estomacal.",
-      "Vitalidad celular y defensas: la hoja de moringa aporta flavonoides y clorofila que protegen al cuerpo frente al desgaste oxidativo cotidiano.",
+      "Circulación y corazón sano: el ajo negro concentra antioxidantes naturales del ajo madurado que cuidan los vasos sanguíneos sin causar mal aliento.",
+      "Energía verde diaria: la hoja de moringa aporta clorofila, vitaminas y minerales para apoyar la vitalidad y el azúcar en sangre.",
       "Aprovechamiento de la energía: las vitaminas B1, B2 y B6 facilitan la transformación de los alimentos en combustible celular y apoyan el sistema nervioso.",
-      "Sinergia antioxidante complementaria: la vitamina C acompaña la fórmula fortaleciendo la acción protectora celular de los extractos botánicos."
+      "Refuerzo extra con vitamina C: apoya las defensas diarias y complementa la protección antioxidante."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia al ajo o a la moringa, con trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con el desayuno o la comida del mediodía acompañado de un vaso con agua para favorecer la tolerancia digestiva y la absorción de sus micronutrientes.",
-    "interactions": "Por las propiedades hipotensoras y fluidificantes del ajo negro y la moringa, consultar al médico si el cliente consume fármacos anticoagulantes (warfarina), antiagregantes (aspirina), antihipertensivos o antidiabéticos orales.",
+    "interactions": "Porque el ajo negro y la moringa pueden bajar la presión y hacer más fluida la sangre, consultar al médico si toma anticoagulantes (warfarina), aspirina, medicinas para la presión o para la diabetes.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -561,10 +561,10 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a productos de la colmena (miel, propóleo, polen) o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado. Evitar en caso de alergia al ajo.",
     "foodInteractions": "Tomar con los alimentos principales (desayuno o comida) para favorecer la absorción de los flavonoides y prevenir irritación o reflujo gástrico por el ajo concentrado.",
-    "interactions": "Consultar con el médico o farmacéutico si toma medicamentos anticoagulantes (como warfarina) o antiagregantes plaquetarios (como aspirina o clopidogrel), ya que el ajo negro potencia el riesgo de sangrado.",
+    "interactions": "Consultar con el médico o farmacéutico si toma anticoagulantes (como warfarina) o medicinas como aspirina o clopidogrel, por posible riesgo de sangrado.",
     "researchNote": {
       "focus": "Sinergia de ajo negro fermentado y flavonoides de propóleo",
-      "text": "Aporte inmunológico del ajo negro y el propóleo: el ajo negro madurado concentra altos niveles de S-alil-cisteína (SAC), un derivado hidrosoluble con mayor capacidad antioxidante que el ajo fresco crudo, sin causar acidez gástrica. Al combinarse con el propóleo rico en galangina y pinocembrina, se crea una barrera natural que estimula la actividad de los glóbulos blancos y protege los epitelios de las vías respiratorias.",
+      "text": "Aporte inmunológico del ajo negro y el propóleo: el ajo negro madurado concentra altos niveles de S-alil-cisteína (SAC), un derivado soluble en agua con mayor capacidad antioxidante que el ajo fresco crudo, sin causar acidez gástrica. Al combinarse con el propóleo rico en galangina y pinocembrina, se crea una barrera natural que estimula la actividad de los glóbulos blancos y protege los epitelios de las vías respiratorias.",
       "sources": [
         {
           "title": "PubMed NIH: propiedades inmunomoduladoras y antioxidantes del ajo negro",
@@ -593,11 +593,11 @@ window.manualData.productos = [
     "benefits": [
       "Circulación fluida y corazón protegido: el ajo negro fermentado ayuda a mantener arterias despejadas y una circulación periférica confortable.",
       "Antioxidante de alta absorción: el proceso de maduración concentra compuestos azufrados como la S-alil cisteína que protegen las células cardiovasculares.",
-      "Tolerancia estomacal perfecta: no irrita la mucosa gástrica, no repite y se acompaña con vitaminas C y B6 para un refuerzo diario suave."
+      "Tolerancia estomacal perfecta: no irrita la pared del estómago, no repite y se acompaña con vitaminas C y B6 para un refuerzo diario suave."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia al ajo, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
     "foodInteractions": "Tomar junto con las comidas principales; la fermentación del ajo reduce su acidez natural pero sigue siendo conveniente acompañarlo de comida sólida para una digestión óptima.",
-    "interactions": "Consultar con el médico si toma medicamentos anticoagulantes, antiagregantes plaquetarios (como aspirina o clopidogrel), antihipertensivos o antidiabéticos, por posible potenciación de efectos hemorrágicos e hipotensores.",
+    "interactions": "Consultar con el médico si toma anticoagulantes, aspirina, medicinas para la presión o para controlar el azúcar, ya que puede potenciar su efecto.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -620,7 +620,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con alergias al huevo o soya deben evitar su consumo. Mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua, leche o bebida vegetal según el objetivo calórico individual.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "500 g"
   },
   {
@@ -664,7 +664,7 @@ window.manualData.productos = [
       "Protección dérmica y defensas: el zinc junto con las vitaminas A y E fortalece las barreras del sistema inmune y cuida la salud de la piel."
     ],
     "contraindications": "Personas con alergia a la espirulina, trastornos de la tiroides, gota, fenilcetonuria o bajo tratamiento médico deben consultar a un profesional de la salud. Precaución en enfermedades autoinmunes.",
-    "foodInteractions": "Consumir junto con los alimentos matutinos o del mediodía con agua o jugo; los alimentos protegen el estómago de posibles molestias por los minerales. Separar al menos 2 horas de suplementos de calcio, antiácidos, café o té para no reducir la absorción del hierro; puede oscurecer las heces o causar estreñimiento leve.",
+    "foodInteractions": "Tomar con alimentos o en licuados acompañados de algún alimento rico en vitamina C (naranja, kiwi o limón) para absorber mejor su hierro natural. Evitar tomar junto con suplementos adicionales de calcio, antiácidos, café o té.",
     "interactions": "Consultar con el médico si el cliente utiliza inmunosupresores, anticoagulantes o medicación tiroidea; por su aporte mineral (calcio y hierro), separar al menos 2 a 3 horas de antibióticos y 4 horas de levotiroxina.",
     "packageContent": "180 cápsulas"
   },
@@ -681,12 +681,12 @@ window.manualData.productos = [
     "timing": "Tres veces al día, antes de los alimentos",
     "intakeInstructions": "Agitar antes de usar. Tomar 30 ml tres veces al día antes de los alimentos; una vez abierto conservar en refrigeración.",
     "benefits": [
-      "Alivio del ardor estomacal: el jugo de aloe vera recubre la mucosa digestiva con mucílagos que apagan la acidez, el reflujo y la irritación esofágica.",
+      "Alivio del ardor estomacal: el jugo de aloe vera recubre el estómago con su gel natural para calmar acidez, reflujo e irritación.",
       "Protección urinaria activa: el jugo de arándano rojo impide que bacterias infecciosas se adhieran a las paredes de las vías urinarias.",
       "Refuerzo inmunológico y cicatrización: la vitamina C aporta antioxidantes que aceleran la regeneración de los tejidos digestivos y fortalecen las defensas."
     ],
-    "contraindications": "No consumir durante el embarazo ni la lactancia. Si hay alergia a algún componente o se sigue un tratamiento médico, consultar a un profesional de la salud. Consultar al médico en enfermedad renal o antecedentes de cálculos de oxalato.",
-    "foodInteractions": "Tomar preferentemente en ayunas o 20 a 30 minutos antes de los alimentos para permitir que el aloe vera recubra y calme la mucosa gástrica.",
+    "contraindications": "Mujeres embarazadas o en lactancia, niños menores de 12 años, personas con diarrea crónica, obstrucción intestinal, antecedentes de piedras en el riñón o enfermedad renal.",
+    "foodInteractions": "Tomar preferentemente en ayunas o 20 a 30 minutos antes de los alimentos para permitir que el aloe vera recubra y calme la pared del estómago.",
     "interactions": "En dosis elevadas o sensibles, el aloe vera puede acelerar el tránsito intestinal y reducir la absorción de medicamentos orales; se recomienda espaciar la toma al menos 2 horas de cualquier fármaco y consultar con su médico si toma diuréticos o fármacos para la diabetes. Por su contenido de arándano rojo, consultar si toma anticoagulantes (como warfarina).",
     "packageContent": "990 ml",
     "researchNote": {
@@ -722,7 +722,7 @@ window.manualData.productos = [
       "Rico sabor diario en ayunas: su sabor tropical facilita la toma constante cada mañana para blindar el estómago antes del primer alimento."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento médico deben consultar a un profesional de la salud. Consultar al médico en enfermedad renal diagnosticada, obstrucción intestinal o enfermedad inflamatoria intestinal.",
-    "foodInteractions": "Tomar en ayunas al levantarse o 20 a 30 minutos antes de las comidas principales para brindar alivio y protección a la mucosa digestiva.",
+    "foodInteractions": "Tomar en ayunas al levantarse o 20 a 30 minutos antes de las comidas principales para brindar alivio y protección a la pared del estómago.",
     "interactions": "Por su efecto estimulante sobre la motilidad digestiva, se recomienda separar su toma al menos 2 horas de medicamentos orales para no disminuir su absorción intestinal, y consultar con su médico si toma diuréticos o tratamientos para la diabetes.",
     "packageContent": "1 L",
     "researchNote": {
@@ -769,7 +769,7 @@ window.manualData.productos = [
     "shortDesc": "Malteada articular completa de 1.1 kg con colágeno, cartílago de tiburón, glucosamina, condroitina y omega-3. Diseñada para personas con desgaste articular severo, dolor en rodillas o caderas al caminar y rechinidos articulares; regenera cartílagos, lubrica articulaciones y aporta 9 g de proteína.",
     "researchNote": {
       "focus": "Nutrición articular, colágeno y cartílago en la movilidad",
-      "text": "La combinación de colágeno con glucosamina y condroitina aporta los bloques estructurales que componen el tejido conectivo y el líquido sinovial. La vitamina C actúa como cofactor biológico indispensable para la síntesis interna de colágeno, mientras que la vitamina D y el magnesio mantienen la densidad mineral ósea y la contractilidad muscular.",
+      "text": "La combinación de colágeno con glucosamina y condroitina aporta nutrientes estructurales que forman parte del cartílago y ayudan a lubricar las articulaciones. La vitamina C ayuda al cuerpo a producir colágeno nuevo, mientras que la vitamina D y el magnesio apoyan la fuerza de huesos y músculos.",
       "sources": [
         {
           "title": "PubMed NIH: colágeno hidrolizado en la funcionalidad articular",
@@ -788,9 +788,9 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Colágeno, cartílago de tiburón, glucosamina y condroitina (cantidades individuales no especificadas). Aporte por porción: proteínas (9 g), omega-3 (EPA 280 mg, DHA 210 mg, DPA 210 mg), vitamina C (390 mg), magnesio (150 mg), vitamina E (99.9 mg), zinc (9.9 mg), vitamina D (9.9 mg, posible error: mcg), fibra (4.4 g).",
+    "ingredients": "Mezcla articular de colágeno, cartílago de tiburón, glucosamina y condroitina. Aporte por porción de 30 g: proteínas (9 g), omega 3 (EPA 280 mg, DHA 210 mg, DPA 210 mg), vitamina C (390 mg), magnesio (150 mg), vitamina E (99.9 mg), zinc (9.9 mg), vitamina D (9.9 mcg por porción) y fibra (4.4 g).",
     "serving": "30 g",
-    "timing": "En ayunas o entre comidas",
+    "timing": "Una vez al día, preferentemente con el desayuno o una comida principal",
     "intakeInstructions": "Disolver 30 g (2 cucharadas) en 300-400 ml de agua, jugo o leche vegetal. Consumir una vez al día.",
     "benefits": [
       "Cuidado articular y flexibilidad: combina colágeno, cartílago de tiburón, glucosamina y condroitina para nutrir las articulaciones y favorecer la amortiguación natural en cada paso.",
@@ -799,7 +799,7 @@ window.manualData.productos = [
       "Nutrición diaria y digestión: aporta 9 g de proteína para mantener la vitalidad física y fibra que favorece el tránsito intestinal regular."
     ],
     "contraindications": "Personas con alergia a pescados (omega-3), trastornos de coagulación, enfermedad renal o hepática, o bajo tratamiento con anticoagulantes, antidiabéticos o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar disuelto en agua o bebida vegetal preferentemente junto con el desayuno o una comida principal; la presencia de alimentos optimiza la tolerancia digestiva y la absorción de los nutrientes.",
+    "foodInteractions": "Tomar junto con el desayuno o una comida principal disuelto en agua, jugo o leche vegetal para aprovechar mejor el omega 3 y las vitaminas.",
     "interactions": "Por su contenido de glucosamina, condroitina y cartílago de tiburón, consultar con el médico si el cliente toma anticoagulantes (como warfarina) o antidiabéticos orales para monitorear la glucosa.",
     "packageContent": "1.1 kg"
   },
@@ -879,7 +879,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Por cápsula (1 g): raíz de ashwagandha (Withania somnifera), 995 mg; extracto de pimienta negra (Piper nigrum L.), 5 mg, fuente de piperina. Cápsula vegetal. La etiqueta no declara la cantidad de piperina pura.",
+    "ingredients": "Por cápsula (1 g): raíz de ashwagandha (Withania somnifera) 995 mg y extracto de pimienta negra (Piper nigrum L., fuente natural de piperina) 5 mg, en cápsula vegetal.",
     "serving": "1 cápsula (1 g)",
     "timing": "Con alimentos, por la mañana o antes de dormir",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos. El envase contiene 60 porciones y rinde 60 días con este consumo diario.",
@@ -890,7 +890,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No recomendado durante embarazo o lactancia. Consultar a médico si se toman medicamentos para la tiroides, diabetes o inmunosupresores.",
     "foodInteractions": "Tomar con alimentos principales (desayuno o comida); la presencia de piperina mejora la absorción y los alimentos protegen el estómago de posibles molestias por la pimienta negra.",
-    "interactions": "La piperina puede aumentar la biodisponibilidad y los niveles en sangre de diversos fármacos (anticoagulantes, antidiabéticos, antihipertensivos y sedantes); consultar indispensablemente con el médico o farmacéutico antes de combinarlo.",
+    "interactions": "La pimienta negra puede aumentar la absorción y el efecto de varios medicamentos (anticoagulantes, antidiabéticos, pastillas para la presión o tranquilizantes); consultar primero a su médico.",
     "packageContent": "60 cápsulas vegetales"
   },
   {
@@ -911,7 +911,7 @@ window.manualData.productos = [
       "Protección de retina y agudeza visual: protege la mácula y las membranas celulares del daño por pantallas y sol, frenando la fatiga y resequedad ocular."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la microalga o bajo tratamiento médico deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar junto con los alimentos principales que contengan grasas saludables (huevo, aguacate, aceite de oliva) para maximizar la absorción de este carotenoide liposoluble.",
+    "foodInteractions": "Tomar junto con una comida principal que contenga grasas saludables (huevo, aguacate, aceite de oliva) para absorber mucho mejor la astaxantina.",
     "interactions": "Consultar con el médico si el cliente toma anticoagulantes, fármacos antihipertensivos o inmunosupresores; en tratamientos crónicos, espaciar al menos 2 horas de otros medicamentos.",
     "packageContent": "30 cápsulas"
   },
@@ -922,7 +922,7 @@ window.manualData.productos = [
     "benefitSummary": "Proteína de res, creatina y taurina",
     "category": "deportivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/BEEF-FEAR-CHOCO-5001.png",
-    "shortDesc": "Proteína de carne de res hidrolizada de alta concentración cargada con 7.6 g de creatina y 3 g de taurina por porción, diseñada para fuerza extrema e hipertrofia sin lácteos.",
+    "shortDesc": "Proteína hidrolizada de res combinada con creatina y taurina en sabor chocolate, pensada para apoyar la ganancia de fuerza y masa muscular sin lácteos.",
     "ingredients": "Proteína de carne hidrolizada (23 g por porción), creatina natural (7,600 mg), taurina (3,000 mg), perfil de aminoácidos completo.",
     "serving": "33 g (1 medida)",
     "timing": "Antes o después del entrenamiento",
@@ -935,7 +935,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con enfermedades hepáticas o renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar entre comidas o inmediatamente después del entrenamiento mezclada con agua o bebida de preferencia; mantener una hidratación abundante a lo largo del día por su aporte de creatina.",
-    "interactions": "Por su aporte de creatina, asegurar abundante consumo de agua y consultar con el médico en caso de utilizar medicamentos nefrotóxicos (como antiinflamatorios AINEs de uso frecuente) o padecer afecciones renales.",
+    "interactions": "Por su aporte de creatina, asegurar abundante agua durante el día y consultar al médico si usa con frecuencia medicinas que pueden sobrecargar los riñones (como antiinflamatorios).",
     "packageContent": "500 g"
   },
   {
@@ -949,7 +949,7 @@ window.manualData.productos = [
     "ingredients": "Por porción de 2 cápsulas (1.01 g): berberina HCL 1,000 mg y zinc 1 mg (procedente de 5 mg de glicinato de zinc).",
     "serving": "2 cápsulas (1.01 g)",
     "timing": "Con alimentos",
-    "intakeInstructions": "Consultar la etiqueta para conocer el modo de empleo. La porción de la información nutrimental es de 2 cápsulas (1.01 g).",
+    "intakeInstructions": "Tomar 2 cápsulas (1 porción) al día repartidas junto con los alimentos principales y abundante agua. El envase de 60 cápsulas rinde 30 días.",
     "yieldInfo": {
       "servingsPerContainer": 30,
       "servingsPerDay": 1,
@@ -985,7 +985,7 @@ window.manualData.productos = [
       "Uso con precaución médica: por su contenido de toronja, café verde y tejocote, revisar posibles interacciones antes de tomarlo."
     ],
     "contraindications": "No usar durante el embarazo, lactancia ni en menores de 18 años. Evitar si hay presión alta no controlada, arritmias, problemas del corazón o enfermedad renal o hepática. Consultar al médico si toma medicamentos diarios (contiene toronja y raíz de tejocote).",
-    "foodInteractions": "Tomar 20 a 30 minutos antes del desayuno con abundante agua para activar el metabolismo, favorecer el tránsito digestivo y proteger la mucosa gástrica.",
+    "foodInteractions": "Tomar 20 a 30 minutos antes del desayuno con abundante agua para activar el metabolismo, favorecer el tránsito digestivo y proteger la pared del estómago.",
     "interactions": "Contiene toronja (puede alterar los niveles de estatinas, medicamentos para la presión y sedantes), raíz de tejocote (evitar con medicamentos para el corazón o diuréticos), café verde y nopal (vigilar azúcar si usa antidiabéticos). Separar al menos 2 horas de cualquier medicina.",
     "packageContent": "30 cápsulas"
   },
@@ -993,7 +993,7 @@ window.manualData.productos = [
     "id": 38,
     "code": "7508304686836",
     "name": "CAFE CON MORINGA 22 sobres",
-    "benefitSummary": "Café gourmet con hongos adaptógenos y moringa para energía y defensas",
+    "benefitSummary": "Café gourmet con hongos funcionales y moringa para energía y defensas",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/CAFECONMORINGA.webp",
     "shortDesc": "Café gourmet arábico soluble con moringa y extractos de hongos Reishi, Shiitake y Maitake: despierta la mente, activa el metabolismo y blinda las defensas.",
@@ -1004,12 +1004,12 @@ window.manualData.productos = [
     "benefits": [
       "Energía limpia y enfoque mental: la cafeína natural del grano arábico despeja la mente y activa el rendimiento matutino sin causar temblores.",
       "Nutrición verde con moringa: incorpora fitonutrientes y antioxidantes de la hoja de moringa para proteger las células del desgaste cotidiano.",
-      "Trío de hongos adaptógenos: los extractos de Reishi, Shiitake y Maitake aportan beta-glucanos que fortalecen la respuesta del sistema inmune.",
+      "Trío de hongos orientales (Reishi, Shiitake y Maitake): aportan nutrientes naturales que respaldan el sistema de defensas.",
       "Bebida reconfortante y práctica: sobres individuales que rinden hasta tres tazas para disfrutar en casa o en el trabajo con un toque dulce y cremoso."
     ],
-    "contraindications": "NO CONSUMIR EN EMBARAZO. Personas intolerantes a los componentes deben evitarlo.",
+    "contraindications": "No consumir durante el embarazo ni en la lactancia. Evitar en intolerancia o alergia a alguno de sus ingredientes, o en hipertensión descontrolada.",
     "foodInteractions": "Consumir preferentemente por la mañana o después del desayuno; evitar su ingesta por la tarde o noche para no interferir con el ciclo del sueño.",
-    "interactions": "Por su contenido de cafeína y hongos adaptógenos con efecto sobre la glucosa y la presión, consultar en clientes con hipertensión arterial o bajo tratamiento con anticoagulantes, antidiabéticos o sedantes.",
+    "interactions": "Por su contenido de cafeína y hongos funcionales con efecto en glucosa y presión, consultar al médico si hay hipertensión arterial, diabetes o toma anticoagulantes.",
     "packageContent": "22 sobres"
   },
   {
@@ -1055,7 +1055,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas sensibles a la cafeína, hipertensión, trastornos de ansiedad, alergia a hongos o bajo tratamiento médico deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar durante la mañana disuelto en agua caliente, preferentemente después de ingerir algún alimento; evitar consumir al final del día para no alterar el descanso.",
-    "interactions": "Por su contenido de cafeína y extractos de hongos medicinales, consultar con el médico si el usuario toma fármacos anticoagulantes, antihipertensivos o hipoglucemiantes orales.",
+    "interactions": "Por su cafeína y extractos de hongos, consultar al médico si toma anticoagulantes, medicinas para la presión alta, tratamientos para bajar el azúcar o tranquilizantes.",
     "packageContent": "30 sobres"
   },
   {
@@ -1100,7 +1100,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento médico deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar 20 a 30 minutos antes de la comida principal con un vaso lleno de agua para promover la sensación de saciedad y optimizar el control del apetito.",
-    "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento para diabetes o polifarmacia, vigilar niveles de glucosa, espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en personas con diabetes o que toman varios medicamentos diarios, vigilar niveles de glucosa, espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -1126,7 +1126,7 @@ window.manualData.productos = [
     "packageContent": "60 cápsulas",
     "researchNote": {
       "focus": "Hígado, vesícula y digestión de grasas",
-      "text": "Por qué estas cuatro plantas ayudan al hígado y con la pesadez de grasas: el cardo mariano aporta silimarina, el compuesto vegetal más estudiado por sus efectos protectores sobre las células del hígado frente a toxinas, alcohol y grasas. El diente de león y el rábano negro estimulan de forma natural la secreción y flujo de bilis (acción colerética y colagoga), facilitando que el cuerpo emulsione y digiera comidas copiosas o grasosas. El betabel aporta betalaínas y antioxidantes que complementan el metabolismo hepático. Fórmula actualizada noviembre 2026 con dosis definidas por porción de 2 cápsulas.",
+      "text": "El cardo mariano aporta nutrientes protectores para el hígado frente a comidas grasosas y sobrecarga diaria; el diente de león y el rábano negro estimulan la salida de bilis para digerir mejor las grasas sin pesadez, y el betabel añade antioxidantes y fibra vegetal.",
       "sources": [
         {
           "title": "NCCIH / NIH: cardo mariano, uso tradicional y seguridad hepática",
@@ -1162,11 +1162,11 @@ window.manualData.productos = [
     "benefits": [
       "Alivio de piernas cansadas: ayuda a disminuir la pesadez, el hormigueo y la tensión acumulada en tobillos y pantorrillas tras largas jornadas de pie.",
       "Tono y elasticidad venosa: el extracto botánico fortalece las paredes de las venas y capilares favoreciendo el retorno venoso hacia el corazón.",
-      "Frasco familiar rendidor: presentación de 150 cápsulas que asegura 75 días de tratamiento continuo para una circulación cómoda y activa."
+      "Frasco rendidor de 150 cápsulas: rinde 25 días completos tomando 2 cápsulas tres veces al día antes de cada comida para una circulación más cómoda."
     ],
     "contraindications": "Contraindicado en embarazo, lactancia, personas con insuficiencia renal o hepática activa, úlcera péptica activa o trastornos de coagulación. Suspender al menos dos semanas antes de cirugías programadas.",
     "foodInteractions": "Tomar 2 cápsulas tres veces al día antes de los alimentos (o con las comidas si presenta sensibilidad gástrica) acompañadas de un vaso completo de agua.",
-    "interactions": "Consultar con el médico antes de combinar con medicamentos anticoagulantes (warfarina, acenocumarol) o antiagregantes plaquetarios (aspirina), ya que el castaño de indias puede incrementar el riesgo de hematomas y sangrado.",
+    "interactions": "Consultar con el médico antes de combinar con anticoagulantes (warfarina, acenocumarol) o medicinas como la aspirina para evitar coágulos, ni con medicinas para la diabetes o los riñones.",
     "packageContent": "150 cápsulas"
   },
   {
@@ -1180,7 +1180,7 @@ window.manualData.productos = [
     "ingredients": "L-carnitina tartrato (100 mg), polinicotinato de cromo (aporte de 20.32 mcg de cromo elemental) por cápsula.",
     "serving": "1 cápsula (400 mg)",
     "timing": "Antes de las comidas o con el desayuno",
-    "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
+    "intakeInstructions": "Tomar 1 cápsula al día con el desayuno (o 20 minutos antes si lo tolera bien el estómago).",
     "benefits": [
       "Aprovechamiento suave de carbohidratos: aporta 20.32 mcg de cromo elemental para acompañar la acción normal de la insulina con los alimentos.",
       "Complemento para rutina activa: suma 100 mg de L-carnitina tartrato como apoyo ligero junto con alimentación equilibrada y ejercicio.",
@@ -1189,7 +1189,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con diabetes, enfermedad renal, trastornos de la tiroides o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar 20 a 30 minutos antes de los alimentos o junto con el desayuno para favorecer la utilización de energía y evitar molestias gástricas derivadas del cromo.",
-    "interactions": "El cromo mejora la respuesta a la insulina; consultar y monitorear la glucosa si se consumen medicamentos hipoglucemiantes o insulina para evitar bajas excesivas de azúcar.",
+    "interactions": "El cromo mejora la respuesta a la insulina; consultar y revisar el azúcar en sangre si toma medicamentos para diabetes o insulina para evitar bajones.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -1233,7 +1233,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia y personas con enfermedad renal, insuficiencia cardíaca, hipertensión no controlada o bajo tratamiento con diuréticos ahorradores de potasio o medicamentos para la presión arterial (como enalapril o captopril) deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar siempre acompañado de alimentos y abundante agua para prevenir irritación gástrica y favorecer una absorción osmótica gradual.",
-    "interactions": "Precaución prioritaria: consultar al médico si toma medicamentos antihipertensivos (IECA como enalapril, captopril, o ARA-II como losartán) o diuréticos ahorradores de potasio (espironolactona), ya que pueden provocar concentraciones elevadas de potasio en sangre.",
+    "interactions": "PROHIBIDO combinar sin orden médica con pastillas para la presión (como enalapril, captopril o losartán) o diuréticos que retienen potasio (espironolactona) por riesgo de subir demasiado el potasio; evitar también en falla renal.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -1255,7 +1255,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con problemas hepáticos o biliares, o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Diluir la dosis en un vaso con agua fresca por la mañana en ayunas o entre comidas; resulta una bebida fresca, digestiva y desodorizante interno.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "500 ml"
   },
   {
@@ -1273,7 +1273,7 @@ window.manualData.productos = [
     "benefits": [
       "Aliento fresco y digestión limpia: la hierbabuena y la menta piperita calman la acidez y dejan una agradable sensación de frescura estomacal desde la primera toma.",
       "Desodorizante interno natural: la clorofila vegetal neutraliza toxinas metabólicas y frena los malos olores en la transpiración y el aliento.",
-      "Energía antioxidante con té matcha: aporta catequinas y clorofila que protegen a las células del desgaste oxidativo y mantienen la vitalidad diaria."
+      "Energía antioxidante con té matcha: aporta catequinas y clorofila que protegen a las células del desgaste celular diario y mantienen la vitalidad diaria."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, problemas hepáticos o biliares, o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Diluir en un vaso con agua y tomar preferentemente en ayunas o entre comidas para refrescar el sistema digestivo y mejorar la asimilación estomacal.",
@@ -1302,14 +1302,14 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/cloruro.jpg",
     "shortDesc": "Cápsulas que combinan 240 mg de magnesio elemental con calcio y vitaminas C y D. Diseñadas para disfrutar de todos los beneficios del cloruro de magnesio para calambres y articulaciones sin el sabor metálico del polvo.",
-    "ingredients": "Magnesio elemental (240 mg, proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg), vitamina D (4 mg: probable error de etiqueta: 4 mcg) por porción. Confirmar aporte elemental real en etiqueta física.",
+    "ingredients": "Por porción de 2 cápsulas: magnesio elemental (240 mg proveniente de cloruro de magnesio), vitamina C (10 mg), calcio (4 mg) y vitamina D.",
     "serving": "2 cápsulas (1 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
       "Músculos relajados sin sabor amargo: apoya el descanso muscular y ayuda a prevenir calambres nocturnos en cápsula fácil de tragar.",
-      "Aporte adicional de vitaminas C, D y calcio: añade pequeñas cantidades de vitamina C (10 mg), calcio (4 mg) y vitamina D (confirmar unidad en etiqueta física) como complemento diario.",
-      "Vitalidad física cotidiana: el magnesio ayuda a transformar los alimentos en energía durante jornadas pesadas (confirmar magnesio elemental en la etiqueta vigente)."
+      "Aporte adicional de vitamina C, D y calcio: añade pequeñas cantidades de estos nutrientes como complemento diario.",
+      "Vitalidad física cotidiana: el magnesio ayuda a transformar los alimentos en energía para reducir el cansancio diario."
     ],
     "contraindications": "Personas con enfermedad renal grave, trastornos cardíacos o bajo tratamiento con diuréticos, antibióticos o bifosfonatos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con las comidas principales, preferentemente con una comida que contenga algo de grasa saludable para favorecer la asimilación de la vitamina D y prevenir molestias gástricas por el magnesio.",
@@ -1323,10 +1323,10 @@ window.manualData.productos = [
     "benefitSummary": "Alivio articular herbal y ligereza",
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/MOROIZY.jpg",
-    "shortDesc": "Cápsulas de extracto de hamamelis, corteza de ajo, sauce blanco y vitaminas antioxidantes. Fórmula venotónica diseñada para reactivar la circulación de retorno, desahogar piernas cansadas o hinchadas, desinflamar várices y calmar el dolor punzante en extremidades por mala irrigación.",
+    "shortDesc": "Cápsulas con extracto de corteza de sauce blanco, corteza de ajo, hamamelis y vitaminas antioxidantes. Pensadas para aliviar molestias leves en articulaciones y apoyar la circulación para sentir piernas más ligeras.",
     "researchNote": {
       "focus": "Sauce blanco, salicina y confort articular",
-      "text": "La corteza de sauce blanco (Salix alba) es reconocida por la monografía de la EMA como remedio vegetal tradicional para el alivio del dolor articular leve, atribuido a su contenido de salicina y polifenoles. El hamamelis y el ajo aportan flavonoides que apoyan el tono vascular y la microcirculación, mientras que el zinc y la vitamina C contribuyen a la protección celular y la síntesis de colágeno.",
+      "text": "La corteza de sauce blanco (Salix alba) se reconoce tradicionalmente por la EMA para aliviar el dolor articular leve gracias a su salicina y compuestos antioxidantes. El hamamelis y el ajo apoyan la circulación y ligereza en las piernas, mientras el zinc y la vitamina C protegen las células y ayudan a formar colágeno.",
       "sources": [
         {
           "title": "EMA: corteza de sauce blanco (Salicis cortex) en el dolor articular leve",
@@ -1352,12 +1352,12 @@ window.manualData.productos = [
     "benefits": [
       "Alivio herbal tradicional: la corteza de sauce blanco aporta salicina natural para calmar el dolor y la inflamación articular leve de forma noble con el cuerpo.",
       "Circulación y piernas ligeras: el hamamelis y la corteza de ajo favorecen el flujo sanguíneo para deshinchar extremidades y aliviar la pesadez.",
-      "Protección de tejidos: las vitaminas C y E junto con el zinc defienden las células del desgaste oxidativo y ayudan a mantener los tejidos conectivos firmes.",
+      "Protección de tejidos: las vitaminas C y E junto con el zinc defienden las células del desgaste celular diario y ayudan a mantener los tejidos conectivos firmes.",
       "Vitalidad y energía: la vitamina B12 complementa la nutrición diaria para evitar el agotamiento físico asociado a molestias corporales constantes."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la aspirina o a los salicilatos, trastornos de coagulación, úlcera gástrica, o bajo tratamiento con anticoagulantes, antiagregantes plaquetarios, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
-    "foodInteractions": "Tomar preferentemente después de los alimentos acompañado de un vaso lleno de agua; la ingesta con comida protege la mucosa gástrica ante los derivados salicilatos del sauce blanco.",
-    "interactions": "Por contener extracto de sauce blanco (fuente natural de salicina) y ajo, consultar previamente en personas bajo tratamiento con anticoagulantes (warfarina), antiagregantes (aspirina), antiinflamatorios AINEs o fármacos antidiabéticos.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la aspirina, úlcera estomacal, problemas de sangrado o bajo tratamiento con anticoagulantes.",
+    "foodInteractions": "Tomar preferentemente después de los alimentos acompañado de un vaso lleno de agua; la ingesta con comida protege la pared del estómago ante los derivados salicilatos del sauce blanco.",
+    "interactions": "Por contener sauce blanco (fuente natural de salicina) y ajo, consultar al médico si toma anticoagulantes, medicinas como aspirina o antiinflamatorios frecuentes.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -1367,20 +1367,20 @@ window.manualData.productos = [
     "benefitSummary": "Regulación ovárica en SOP, fertilidad y acné",
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/MYO-DCHIRO1.png",
-    "shortDesc": "Doble inositol en cápsulas con arándano azul para regular el ciclo ovárico en SOP, normalizar periodos, frenar el acné hormonal y controlar los antojos de azúcar.",
+    "shortDesc": "Cápsulas con 500 mg de inositol combinado (Myo y D-Chiro) con extracto de chaya, diseñadas para acompañar la regularidad ovárica en síndrome de ovario poliquístico (SOP), mejorar la respuesta a la insulina y cuidar la piel hormonal.",
     "ingredients": "Myo-Inositol (1900 mg), D-Chiro-Inositol (50 mg), polvo de fruto de arándano azul (50 mg) por porción.",
     "serving": "4 cápsulas (2 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 4 cápsulas al día con alimentos.",
     "benefits": [
       "Regulación del ciclo menstrual y ovulación: apoya el restablecimiento de periodos regulares y la calidad ovocitaria en mujeres con SOP.",
-      "Control de acné y vello hormonal: ayuda a reducir el exceso de andrógenos que provoca brotes en la piel, caída de cabello y vello facial.",
+      "Apoyo hormonal femenino: ayuda a equilibrar las hormonas relacionadas con brotes de acné, caída de cabello o vello facial.",
       "Control de glucosa y frenado de antojos: optimiza el aprovechamiento del azúcar en sangre, calmando la ansiedad por carbohidratos y facilitando el control de peso.",
       "Protección antioxidante ovárica: el arándano azul aporta polifenoles que protegen los tejidos reproductivos contra el estrés oxidativo."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con antidiabéticos, anticoagulantes o medicamentos que afectan los niveles de glucosa deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar junto con las comidas (desayuno o comida) con agua para favorecer la absorción y mejorar la respuesta celular a la insulina durante la ingesta de alimentos.",
-    "interactions": "Al mejorar la sensibilidad a la insulina, puede potenciar el efecto de medicamentos hipoglucemiantes orales (metformina) e insulina; consultar al médico y monitorear glucosa si se padece diabetes o resistencia a la insulina.",
+    "interactions": "Al mejorar la respuesta a la insulina, puede sumar efecto con medicamentos para diabetes (metformina) e insulina; consultar al médico y vigilar los niveles de azúcar.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -1390,13 +1390,13 @@ window.manualData.productos = [
     "benefitSummary": "Proporción clínica 40:1 para SOP y ovulación",
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/MYO-DCHIRO-INOSITOL-POWDER1.jpg",
-    "shortDesc": "Dosis clínica de 4 g de inositoles en proporción fisiológica 40:1 en polvo soluble, ideal para corregir el SOP, ovular puntualmente y controlar la resistencia a la insulina.",
+    "shortDesc": "Dosis completa de 4 g de inositoles en la proporción natural 40:1 en polvo soluble, ideal para apoyar el equilibrio ovárico en síndrome de ovario poliquístico (SOP), la fertilidad y el aprovechamiento de los carbohidratos.",
     "ingredients": "Myo-Inositol (4000 mg), D-Chiro-Inositol (100 mg) por porción.",
     "serving": "4.1 g (1 cucharada)",
-    "timing": "En ayunas o entre comidas",
+    "timing": "Por la mañana o al mediodía, junto o justo antes de los alimentos",
     "intakeInstructions": "Disolver 4.1 g en agua, jugo o bebida vegetal. Consumir una vez al día.",
     "benefits": [
-      "Proporción de oro 40:1 para salud ovárica: aporta la relación fisiológica exacta para reactivar la función de los ovarios y restaurar la ovulación mensual.",
+      "Proporción ideal 40:1 para salud ovárica: aporta la relación natural recomendada de Myo y D-Chiro inositol para apoyar el ciclo regular y la calidad de los óvulos.",
       "Soporte metabólico contra resistencia a la insulina: mejora la captación de glucosa celular, reduciendo la grasa abdominal y los antojos de comida chatarra.",
       "Equilibrio hormonal femenino y fertilidad: ayuda a desvanecer quistes ováricos incipientes y apoya las condiciones ideales para buscar el embarazo.",
       "Polvo puro de máxima concentración: 4,100 mg de inositoles puros por porción que se disuelven de inmediato sin dejar grumos ni alterar el sabor de tu bebida."
@@ -1416,7 +1416,7 @@ window.manualData.productos = [
     "shortDesc": "Extracto estandarizado de máxima concentración con 1,050 mg de curcuminoides puros al 95%, reforzado con piperina (pimienta negra) para una absorción multiplicada y vitamina C. Diseñado para desinflamar rodillas, dedos, hombros y caderas agarrotadas por artritis o sobreuso.",
     "researchNote": {
       "focus": "Curcumina concentrada y articulaciones",
-      "text": "Los curcuminoides estandarizados al 95% ejercen una potente modulación de mediadores proinflamatorios como COX-2 y NF-kB en el tejido sinovial de las articulaciones. La adición de piperina de la pimienta negra incrementa notablemente la absorción entérica de la curcumina, mientras que la vitamina C actúa como antioxidante y cofactor en la síntesis de colágeno.",
+      "text": "Los extractos concentrados de cúrcuma (95% curcuminoides) ayudan a calmar la inflamación dentro de las articulaciones; la pimienta negra (piperina) ayuda a aprovechar mucho mejor la curcumina en el intestino, mientras la vitamina C protege las células y ayuda a formar colágeno.",
       "sources": [
         {
           "title": "PubMed NIH: curcuminoides en dolor y función en osteoartritis de rodilla",
@@ -1449,9 +1449,9 @@ window.manualData.productos = [
       "Absorción multiplicada con piperina: los 20 mg de pimienta negra garantizan que los curcuminoides lleguen al torrente sanguíneo y actúen directamente en el cartílago.",
       "Síntesis de colágeno nuevo: los 300 mg de vitamina C estimulan la regeneración de colágeno en cartílagos, tendones y vasos sanguíneos."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con obstrucción biliar, cálculos biliares, trastornos de coagulación o bajo tratamiento con anticoagulantes, antiagregantes plaquetarios, antidiabéticos o medicamentos de uso continuo procesados por el hígado deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar junto con una comida que aporte grasas saludables (aceite de oliva, aguacate o frutos secos); los lípidos dietéticos y la piperina multiplican la aprovechamiento y absorción de los curcuminoides.",
-    "interactions": "Consultar con el médico si el cliente toma anticoagulantes, antiagregantes plaquetarios o antidiabéticos orales, así como medicamentos metabolizados por enzimas hepáticas, ya que la curcumina y la piperina pueden alterar sus niveles en sangre.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con piedras u obstrucción en la vesícula, problemas de sangrado o bajo tratamiento con anticoagulantes.",
+    "foodInteractions": "Tomar junto con una comida que aporte algo de grasa saludable (aceite de oliva, aguacate o nueces) para que la pimienta negra y la grasa ayuden a aprovechar mucho mejor la curcumina.",
+    "interactions": "Consultar con el médico si toma anticoagulantes, medicinas como aspirina o tratamientos para el azúcar, así como medicamentos que procesa el hígado.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -1462,22 +1462,21 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/D3-1000u-1.jpg",
     "shortDesc": "Cápsulas que combinan vitamina D3 (1,000 UI), vitamina C (300 mg) y equinácea (200 mg). Diseñadas para blindar las vías respiratorias en invierno, acelerar la recuperación física y asegurar la absorción de calcio en los huesos.",
-    "ingredients": "Por cápsula de 1000 mg: Vitamina C (como ácido ascórbico) 300 mg, Vitamina D3 (como colecalciferol) 1000 UI / 25 mcg, Equinácea (Echinacea purpurea) 200 mg y excipiente c.b.p.",
+    "ingredients": "Por cápsula de 1,000 mg: vitamina C (ácido ascórbico) 300 mg, vitamina D3 (colecalciferol) 1,000 UI (25 mcg) y equinácea (Echinacea purpurea) 200 mg.",
     "serving": "1 cápsula (1000 mg) al día",
     "timing": "Por la mañana o con alimentos, preferentemente con una comida que contenga grasas",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos, preferentemente por la mañana. No exceder la porción diaria recomendada.",
     "benefits": [
       "Blindaje inmunológico activo: combina vitaminas C y D3 con equinácea para reforzar las defensas respiratorias y evitar recaídas en temporadas de frío.",
       "Fijación de calcio y densidad ósea: la vitamina D3 transporta el calcio directamente a huesos y dientes para mantenerlos densos y prevenir fragilidad.",
-      "Energía física y antioxidante: la vitamina C neutraliza radicales libres, estimula la formación de colágeno y combate el cansancio diario.",
-      "Protección estacional de 1 cápsula al día: porción práctica con el desayuno para personas que trabajan en oficinas con aire acondicionado o propensas a resfriarse en frío."
+      "Energía física y antioxidante: la vitamina C protege las células del desgaste diario, ayuda a formar colágeno y combate el cansancio."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con hipercalcemia, sarcoidosis, enfermedad renal grave, alergia a la equinácea (Asteraceae) o bajo tratamiento con anticoagulantes, inmunosupresores o antidiabéticos deben consultar a un profesional de la salud.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con exceso de calcio en sangre, enfermedades autoinmunes, problemas renales graves o alergia a plantas como equinácea, manzanilla o árnica.",
     "foodInteractions": "Tomar con el desayuno o la comida principal; incluir alimentos con grasas saludables para optimizar la absorción de la vitamina D3, mientras que los alimentos previenen la irritación estomacal por la vitamina C.",
     "interactions": "Consultar con un profesional de la salud en caso de tratamiento con medicamentos inmunosupresores, anticoagulantes o antidiabéticos. La equinácea estimula las defensas y no se aconseja en personas con enfermedades autoinmunes activas o bajo tratamiento inmunosupresor.",
     "researchNote": {
       "focus": "Sinergia de vitamina D3, ácido ascórbico y equinácea en la respuesta inmune",
-      "text": "Mecanismo inmunológico de la tríada preventiva: la vitamina D3 modula la diferenciación de linfocitos y promueve la síntesis de péptidos antimicrobianos en las células respiratorias. La vitamina C actúa como potente antioxidante hidrosoluble que neutraliza radicales libres generados durante procesos inflamatorios, mientras los polisacáridos de Echinacea purpurea activan los macrófagos locales en el tracto respiratorio superior.",
+      "text": "Mecanismo inmunológico de la tríada preventiva: la vitamina D3 modula la diferenciación de linfocitos y promueve la síntesis de péptidos antimicrobianos en las células respiratorias. La vitamina C actúa como potente antioxidante soluble en agua que protege las células del desgaste diario generados durante procesos inflamatorios, mientras los polisacáridos de Echinacea purpurea activan los macrófagos locales en el tracto respiratorio superior.",
       "sources": [
         {
           "title": "PubMed NIH: vitamina D3 en la prevención de infecciones agudas del tracto respiratorio",
@@ -1505,7 +1504,7 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día en ayunas.",
     "benefits": [
       "Digestión ágil y vientre plano: el lino y el nopal aportan fibra soluble que moviliza el intestino suavemente para evacuar a diario.",
-      "Digestión enzimática de proteínas: la bromelina de piña descompone alimentos pesados para que no fermenten en el estómago ni provoquen gases.",
+      "Digestión ligera de comidas pesadas: la bromelina de piña ayuda a digerir las proteínas para evitar fermentación, inflamación y gases.",
       "Drenaje de líquidos y energía: el guaraná y el naranjo activan el gasto calórico y reducen la retención de líquidos para deshinchar el cuerpo."
     ],
     "contraindications": "Personas con enfermedades crónicas, mujeres embarazadas o en lactancia deben consultar a un médico antes de usar.",
@@ -1541,7 +1540,7 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día en ayunas.",
     "benefits": [
       "Potente acción depurativa: el diente de león y la zarzaparrilla limpian el hígado y estimulan a los riñones para desechar toxinas y líquidos acumulados.",
-      "Termogénesis con tés antioxidantes: el té rojo, el té blanco y el guaraná activan el gasto calórico diario y dan energía sostenida.",
+      "Quema de energía con tés antioxidantes: el té rojo, té blanco y guaraná ayudan a activar el gasto calórico y dar energía.",
       "Regularidad intestinal: la linaza, el nopal y el aloe vera aseguran idas al baño diarias sin sensación de pesadez."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedades crónicas deben consultar a su médico.",
@@ -1590,7 +1589,7 @@ window.manualData.productos = [
     },
     "ingredients": "Citrato de magnesio (aporte de magnesio elemental aproximadamente 70 mg) (500 mg), Rhodiola Rosea (extracto de raíz estandarizado en rosavinas y salidrósido) (450 mg), polen de abeja en polvo (50 mg).",
     "serving": "2 cápsulas al día",
-    "timing": "Preferentemente con alimentos",
+    "timing": "Por la mañana, preferentemente con el desayuno",
     "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para resultados óptimos en la adaptación al estrés y la vitalidad, se recomienda un uso continuo de al menos 4 a 8 semanas.",
     "benefits": [
       "Energía limpia contra el burnout: la Rhodiola reactiva las reservas de energía celular, eliminando la debilidad y el agotamiento mental por exceso de trabajo.",
@@ -1615,8 +1614,8 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Digestión enzimática con papaya: las enzimas naturales de la papaya y el jengibre facilitan la digestión y evitan la pesadez estomacal.",
-      "Suavidad y protección intestinal: la malva aporta mucílagos que calman y desinflaman el tracto digestivo.",
+      "Digestión ligera con papaya: los compuestos naturales de la papaya y el jengibre facilitan la digestión y evitan pesadez estomacal.",
+      "Suavidad y protección intestinal: la malva aporta fibra suave vegetal que calma y desinflama el estómago e intestino.",
       "Nutrición verde y energía limpia: la espirulina y las hojas de té aportan clorofila, antioxidantes y vitalidad para el día."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o medicamentos de uso continuo procesados por el hígado deben consultar a un profesional de la salud.",
@@ -1645,7 +1644,7 @@ window.manualData.productos = [
     "benefitSummary": "Complejo multienzimático con papaína, bromelina, pancreatina y lipasa para digerir cualquier comida",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/ENENDIS.png",
-    "shortDesc": "El suplemento de enzimas digestivas más completo del catálogo: reúne papaína, bromelina, amilasa, lipasa y pancreatina con extracto de papaya y hierbabuena. Es la solución inmediata para personas con digestión pesadísima, intolerancia a comidas grasosas, harinas o proteínas, o que sienten que la comida se les queda atorada en el estómago por horas.",
+    "shortDesc": "Fórmula muy completa de enzimas digestivas que reúne papaína, bromelina, amilasa, lipasa y pancreatina con extracto de papaya y hierbabuena. Solución inmediata cuando la comida pesada, con grasa, harinas o carnes cae lenta o inflama.",
     "ingredients": "Papaya (400 mg), papaina (180 mg), bromelina (170 mg), fosfato de calcio (100 mg), amilasa (50 mg), pancreatina (50 mg), lipasa (30 mg), hierbabuena (20 mg) por porción.",
     "serving": "2 cápsulas",
     "timing": "Antes de las comidas",
@@ -1657,7 +1656,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la papaya, piña, menta, úlcera gástrica activa, pancreatitis aguda o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar 10 a 15 minutos antes de los alimentos principales o justo con el primer bocado de comidas copiosas para que las enzimas digestivas actúen directamente sobre proteínas, grasas y carbohidratos.",
-    "interactions": "Las enzimas bromelina y papaína poseen una leve actividad proteolítica y fibrinolítica, por lo que pueden potenciar la acción de medicamentos anticoagulantes y antiagregantes plaquetarios. Se aconseja separar la toma al menos 2 horas de cualquier medicamento oral y consultar con su médico.",
+    "interactions": "Las enzimas bromelina y papaína pueden hacer más fluida la sangre y aumentar el efecto de anticoagulantes o medicinas como la aspirina; espaciar al menos 2 horas de otras medicinas y consultar al médico.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Terapia de reemplazo enzimático digestivo oral",
@@ -1730,30 +1729,30 @@ window.manualData.productos = [
       "Protección y síntesis de colágeno: la vitamina C estimula la formación de colágeno, mientras la vitamina E y el selenio protegen los folículos del estrés oxidativo."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula.",
-    "foodInteractions": "Consumir junto con el desayuno o la comida principal; la presencia de alimentos mejora la asimilación de las vitaminas liposolubles (A, D, E) y evita molestias gástricas por los minerales.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "foodInteractions": "Consumir junto con el desayuno o la comida principal; los alimentos ayudan a aprovechar mejor las vitaminas A, D y E y reducen molestias gástricas.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "90 cápsulas"
   },
   {
     "id": 63,
     "code": "7503026253885",
     "name": "FENOGRECO",
-    "benefitSummary": "Semillas puras de fenogreco (1,500 mg) para recubrir la mucosa gástrica, dar saciedad y regular glucosa",
+    "benefitSummary": "Semillas puras de fenogreco (1,500 mg) para recubrir la pared del estómago, dar saciedad y regular glucosa",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/fenogreco-1.jpg",
-    "shortDesc": "Cápsulas con 1,500 mg de polvo puro de semilla de fenogreco por porción. Semilla ancestral rica en mucílagos y galactomananos que forman un gel protector sobre las paredes del estómago para apagar el reflujo, retrasar la absorción de azúcar y prolongar la saciedad.",
+    "shortDesc": "Cápsulas con 1,500 mg de polvo puro de semilla de fenogreco por porción. Semilla tradicional rica en fibra suave que forma un gel protector en el estómago y acompaña la salud digestiva y femenina.",
     "ingredients": "Fenogreco (Trigonella foenum-graecum) en polvo 1500 mg por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos.",
     "benefits": [
-      "Barrera protectora contra el reflujo: sus abundantes mucílagos crean una capa protectora sobre el estómago y el esófago que apaga la acidez de inmediato.",
+      "Barrera protectora contra el reflujo: su fibra vegetal suave forma una capa que calma la acidez, el ardor y la irritación estomacal.",
       "Control de glucosa y saciedad: ralentiza la absorción de carbohidratos tras las comidas, evitando picos de glucosa y frenando los antojos entre comidas.",
       "Evacuación suave y volumen fecal: su fibra soluble natural alimenta a las bacterias benéficas del colon y asegura evacuaciones regulares."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a legumbres o bajo tratamiento con antidiabéticos, anticoagulantes o hormonales deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con los alimentos (o 15 minutos antes de comer) acompañado de un vaso de agua natural; separar al menos 2 horas de medicamentos por su contenido de fibra.",
-    "interactions": "Por su elevada cantidad de mucílagos, puede retrasar o reducir la absorción intestinal de medicamentos orales; separar la toma al menos 2 horas de cualquier fármaco. Puede potenciar el efecto de hipoglucemiantes orales e interactuar con anticoagulantes; consultar con su médico o farmacéutico.",
+    "interactions": "Por su elevada fibra en gel, puede retrasar la absorción de pastillas tomadas por boca (separar al menos 2 horas). Consultar si toma medicinas para la diabetes porque puede bajar un poco más el azúcar.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Galactomananos, protección gástrica y metabolismo glucémico",
@@ -1790,7 +1789,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia al coco o trazas de almendra deben consultar a su médico.",
     "foodInteractions": "Tomar entre comidas, como parte del desayuno o después del entrenamiento, mezclada con agua o bebida vegetal; aporta saciedad y favorece la nutrición muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "510 g"
   },
   {
@@ -1804,10 +1803,10 @@ window.manualData.productos = [
     "ingredients": "Bardana (1135 mg), acedera (573 mg), olmo (143 mg), kelp (53 mg), cardo santo (53 mg), berro (53 mg), trébol rojo (53 mg), ruibarbo (37 mg) por 100 ml.",
     "serving": "56 ml (una o dos veces al día)",
     "timing": "Por la noche antes de acostarse y por la mañana 1 hora antes del primer alimento",
-    "intakeInstructions": "Agitar antes de usar. Diluir en igual cantidad de agua purificada. Tomar a sorbos lentamente.",
+    "intakeInstructions": "Agitar antes de usar. Tomar 30 a 60 ml mezclados con igual cantidad de agua purificada (tibia o caliente al gusto) y beber a sorbos lentamente. Hasta 2 o 3 veces al día.",
     "benefits": [
       "Drenaje celular y purificación linfática: la raíz de bardana y el cardo santo barren desechos y toxinas de la sangre, optimizando el funcionamiento de hígado y riñones.",
-      "Desinflamación y alivio digestivo: el olmo americano y la raíz de ruibarbo aportan mucílagos calmantes que suavizan la mucosa gástrica, alivian la acidez y desinflaman el colon.",
+      "Desinflamación y alivio digestivo: el olmo americano y la raíz de ruibarbo forman una capa suave que calma la mucosa del estómago, el reflujo y el intestino irritado.",
       "Nutrición mineral y defensas profundas: el alga kelp, el trébol rojo y el berro recargan a las células de minerales marinos, yodo natural y flavonoides protectores.",
       "Toma líquida tradicional a sorbos tibios: se diluye en igual cantidad de agua caliente y se disfruta despacio en ayunas y antes de acostarse para una absorción inmediata.",
       "Reconstituyente tras tratamientos agotantes: fórmula de elección para personas que buscan desintoxicar el hígado y la linfa tras tratamientos pesados (como quimioterapia, radioterapia o saturación por medicamentos) y combatir la fatiga celular crónica. Siempre en coordinación con su médico tratante."
@@ -1817,7 +1816,7 @@ window.manualData.productos = [
     "interactions": "En personas bajo quimioterapia o radioterapia, consultar indispensablemente con el equipo médico oncológico antes de su consumo. Por su contenido de kelp y extractos diuréticos, consultar si toma medicamentos para la tiroides, diuréticos o anticoagulantes.",
     "researchNote": {
       "focus": "Fórmula herbal tradicional de 8 plantas para depuración y protección celular",
-      "text": "Propiedades fitoquímicas de la mezcla Essiac / Flor-Essence: esta combinación sinérgica reúne plantas ricas en antraquinonas suaves (ruibarbo), lignanos y poliacetilenos (bardana), mucílagos polisacáridos (olmo) y flavonoides antioxidantes (trébol rojo y cardo santo). Estos extractos estimulan las secreciones digestivas y la actividad antioxidante celular frente al daño ocasionado por toxinas ambientales.",
+      "text": "Propiedades fitoquímicas de la mezcla Essiac / Flor-Essence: esta combinación sinérgica reúne plantas ricas en antraquinonas suaves (ruibarbo), lignanos y poliacetilenos (bardana), fibra vegetal suave polisacáridos (olmo) y flavonoides antioxidantes (trébol rojo y cardo santo). Estos extractos estimulan las secreciones digestivas y la actividad antioxidante celular frente al daño ocasionado por toxinas ambientales.",
       "sources": [
         {
           "title": "PubMed NIH: análisis fitoquímico y capacidad antioxidante de Flor-Essence",
@@ -1835,10 +1834,10 @@ window.manualData.productos = [
     "id": 67,
     "code": "7503026253618",
     "name": "FUNGONE",
-    "benefitSummary": "Complejo de 7 hongos medicinales adaptógenos para blindaje inmunológico, energía y enfoque mental",
+    "benefitSummary": "Complejo de 7 hongos funcionales para fortalecer defensas, energía y enfoque mental",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/Fungone1.jpg",
-    "shortDesc": "Poderosa fórmula que concentra siete hongos venerados en la micología tradicional: Reishi, Maitake, Chaga, Shiitake, Cordyceps, Turkey Tail y Melena de León. Aporta beta-glucanos para modular las defensas, oxigenar el cuerpo y proteger las células ante desgaste severo.",
+    "shortDesc": "Fórmula avanzada que reúne 7 hongos funcionales orientales (Reishi, Maitake, Chaga, Shiitake, Cordyceps, Cola de Pavo y Melena de León) en cápsulas. Ideal para reforzar el sistema de defensas, sostener la energía física y despejar la mente.",
     "ingredients": "Hongo Reishi (Ganoderma lucidum), hongo Maitake (Grifola frondosa), hongo Chaga (Inonotus obliquus), hongo Shiitake (Lentinula edodes), hongo Cordyceps (Cordyceps sinensis), hongo Turkey Tail (Trametes versicolor), hongo Melena de León (Hericium erinaceus) en polvo.",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
@@ -1847,12 +1846,12 @@ window.manualData.productos = [
       "Blindaje inmunológico con beta-glucanos: los polisacáridos naturales de los 7 hongos activan a los glóbulos blancos para una respuesta rápida y coordinada.",
       "Energía celular y resistencia física: el Cordyceps y el Chaga mejoran el aprovechamiento del oxígeno celular combatiendo el agotamiento y la fatiga diaria.",
       "Claridad mental y calma interna: la Melena de León apoya la concentración y agilidad mental mientras el Reishi ayuda a disipar el estrés acumulado.",
-      "Protección antioxidante profunda: defiende a las células frente al desgaste oxidativo y los contaminantes del ambiente.",
+      "Protección antioxidante profunda: defiende a las células frente al desgaste celular diario y los contaminantes del ambiente.",
       "Respaldo en tratamientos médicos agotantes: los extractos de Turkey Tail, Shiitake y Reishi son ampliamente reconocidos por mantener los glóbulos blancos activos y la vitalidad celular en personas sometidas a quimioterapia, radioterapia o uso prolongado de corticoides."
     ],
     "contraindications": "Mujeres embarazadas, en periodo de lactancia, personas con alergia a los hongos, trastornos autoinmunitarios, o bajo tratamiento inmunosupresor o anticoagulante deben consultar a un profesional de la salud antes de consumirlo.",
-    "foodInteractions": "Tomar con los alimentos matutinos o del mediodía para mejorar la digestión y asimilación de los betaglucanos y polisacáridos de los hongos medicinales, evitando pesadez gastrointestinal.",
-    "interactions": "Consultar con el médico antes de combinar con medicamentos anticoagulantes (como warfarina o aspirina), antidiabéticos o inmunosupresores, ya que los hongos adaptógenos (Reishi, Cordyceps, Maitake) poseen actividad inmunoestimulante, antiagregante y reguladora de la glucosa.",
+    "foodInteractions": "Tomar junto con el desayuno o comida principal acompañado de agua para cuidar la digestión y aprovechar mejor los hongos y minerales.",
+    "interactions": "Consultar al médico antes de combinar con anticoagulantes (warfarina o aspirina), medicinas para el azúcar o tratamientos que bajan las defensas.",
     "researchNote": {
       "focus": "Complejo de hongos medicinales adaptógenos y polisacáridos beta-glucanos",
       "text": "Mecanismos inmunomoduladores de los beta-glucanos fúngicos: los hongos medicinales contienen polisacáridos beta-1,3/1,6-glucanos que interactúan con receptores como Dectin-1 y TLR-2 en macrófagos y células dendríticas, activando una respuesta defensiva coordinada. Además, especies como Hericium erinaceus aportan erinacinas que estimulan la salud neuronal, y Cordyceps sinensis optimiza la producción de trifosfato de adenosina (ATP) celular.",
@@ -1904,7 +1903,7 @@ window.manualData.productos = [
     },
     "ingredients": "GABA (1200 mg), zinc (20 mg), selenio (100 mcg), vitamina B5 (20 mg), vitamina B12 (12 mcg) por porción.",
     "serving": "2 cápsulas (1.5 g)",
-    "timing": "Con alimentos",
+    "timing": "Con la cena o 30 a 60 minutos antes de dormir",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos. El envase de 90 cápsulas rinde 45 días.",
     "benefits": [
       "Calma para mente acelerada: el GABA ayuda a moderar la sobrecarga diaria y a bajar la inquietud en momentos de tensión.",
@@ -1913,7 +1912,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas bajo tratamiento con ansiolíticos, hipnóticos o anticonvulsivantes, o con condiciones médicas deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar por la tarde o noche con una cena ligera, 30 a 60 minutos antes de dormir; evitar consumir con café, bebidas energéticas o alcohol, ya que anulan su efecto relajante.",
-    "interactions": "Potencia los efectos depresores del sistema nervioso central al combinarse con medicamentos sedantes, ansiolíticos (como clonazepam o alprazolam), hipnóticos, antidepresivos o anticonvulsivantes; consultar con el médico tratante.",
+    "interactions": "No combinar con tranquilizantes, pastillas para dormir, antidepresivos fuertes ni medicinas para convulsiones sin permiso médico, ya que puede sumar sedación.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -1959,7 +1958,7 @@ window.manualData.productos = [
     "benefitSummary": "Ginkgo biloba con lecitina de soya, ajo, vitamina C y resveratrol para oxigenación cerebral, memoria y zumbido de oídos",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/ginko.jpg",
-    "shortDesc": "Cápsulas que combinan extracto de Ginkgo biloba con lecitina de soya, ajo desodorizado, vitamina C y resveratrol. Diseñadas para activar la microcirculación cerebral, despejar la niebla mental, calmar zumbidos en los oídos (tinnitus) y mejorar la retención de memoria en adultos.",
+    "shortDesc": "Cápsulas que combinan extracto de Ginkgo biloba con lecitina de soya, ajo desodorizado, vitamina C y resveratrol. Pensadas para activar la circulación hacia el cerebro y las extremidades, despejando la niebla mental.",
     "researchNote": {
       "focus": "Cuidado cognitivo, circulatorio y antioxidante de una fórmula con cinco ingredientes",
       "sources": [
@@ -1985,18 +1984,18 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Ajo (Allium sativum), Ginkgo biloba, lecitina de soya, vitamina C (ácido ascórbico) y resveratrol. Ingredientes en el orden declarado en la etiqueta.",
+    "ingredients": "Ajo (Allium sativum), Ginkgo biloba, lecitina de soya, vitamina C (ácido ascórbico) y resveratrol.",
     "serving": "3 cápsulas (1 porción)",
-    "timing": "Con alimentos",
+    "timing": "Con alimentos (por la mañana o al mediodía)",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. El envase contiene 30 porciones y rinde 30 días con una porción diaria.",
     "benefits": [
       "Oxigenación cerebral y memoria activa: el Ginkgo biloba dilata los microvasos sanguíneos de la cabeza, mejorando el flujo de oxígeno y nutrientes al cerebro.",
       "Alivio de zumbidos y mareos: descongestiona la circulación en el oído interno, aliviando ruidos molestos y sensación de inestabilidad al levantarse.",
       "Protección vascular y nutrición neuronal: la lecitina de soya y el resveratrol defienden las neuronas del envejecimiento y cuidan la flexibilidad arterial."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de la coagulación, epilepsia o bajo tratamiento con anticoagulantes, antiagregantes, antidepresivos (como sertralina o fluoxetina) o anticonvulsivantes deben consultar a un profesional de la salud. No consumir en caso de alergia a la soya o a alguno de sus ingredientes.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con problemas de sangrado, epilepsia o bajo tratamiento con anticoagulantes, medicinas como aspirina o antidepresivos.",
     "foodInteractions": "Tomar con los alimentos matutinos o del mediodía para favorecer una adecuada absorción de sus extractos y evitar molestias gástricas; no tomar tarde por la noche para no interferir con el inicio del sueño.",
-    "interactions": "Consultar obligatoriamente si toma anticoagulantes (como warfarina o acenocumarol), antiagregantes (como aspirina o clopidogrel) o antiinflamatorios (AINEs), por riesgo incrementado de hemorragia. También consultar si toma antidepresivos o anticonvulsivantes.",
+    "interactions": "Consultar obligatoriamente si toma anticoagulantes (warfarina o acenocumarol), medicinas como aspirina o clopidogrel, o antiinflamatorios frecuentes.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -2013,12 +2012,12 @@ window.manualData.productos = [
     "intakeInstructions": "Diluir 5 g en 200 a 250 ml de agua fría. Consumir después del entrenamiento o antes de dormir.",
     "benefits": [
       "Recuperación muscular post-entrenamiento: repone rápidamente los niveles de glutamina plasmática consumidos durante sesiones de alta intensidad, mitigando el dolor muscular tardío.",
-      "Protección contra el catabolismo: actúa como escudo anticatabólico para conservar el tejido muscular ganado ante entrenamientos exigentes o etapas de recorte calórico.",
-      "Integridad de la barrera intestinal y defensas: nutre directamente a los enterocitos del colon, sellando la mucosa digestiva y reforzando los glóbulos blancos."
+      "Protección del músculo ganado: ayuda a frenar el desgaste muscular tras entrenamientos exigentes o planes de definición.",
+      "Integridad de la barrera intestinal y defensas: nutre directamente a los enterocitos del colon, sellando la pared del estómago y reforzando los glóbulos blancos."
     ],
     "contraindications": "Personas con enfermedades hepáticas o renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar preferentemente después del entrenamiento o antes de dormir, mezclada en agua o jugo; puede consumirse sola o agregarse al batido de proteína post-ejercicio.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "300 g"
   },
   {
@@ -2034,8 +2033,8 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Escudo antioxidante celular: el L-glutatión reducido combate los radicales libres y previene el envejecimiento prematuro de los tejidos.",
-      "Protección de piel y luminosidad: la vitamina C y el ácido alfa lipoico reactivan el glutatión para mantener la piel firme y radiante.",
+      "Escudo antioxidante diario: el glutatión ayuda a defender las células contra el desgaste y el envejecimiento prematuro.",
+      "Protección de piel y luminosidad: la vitamina C ayuda a aprovechar al máximo el glutatión para cuidar la piel y mantenerla firme y luminosa.",
       "Limpieza y desintoxicación hepática: favorece la depuración profunda del hígado y ayuda a lucir un tono de piel más uniforme y luminoso."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con anticoagulantes, quimioterapia o inmunosupresores deben consultar a un profesional de la salud.",
@@ -2057,7 +2056,7 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Tránsito intestinal suave: la linaza aporta fibra vegetal soluble que ayuda a evacuar con regularidad sin provocar cólicos ni irritación.",
-      "Desinflamación y confort digestivo: la malva aporta mucílagos naturales que recubren la mucosa estomacal, calmando la acidez y quitando cólicos intestinales.",
+      "Desinflamación y confort digestivo: la malva aporta suavizantes vegetales naturales que protegen el estómago, calmando acidez y cólicos.",
       "Saciedad botánica con goji: las bayas de goji y la raíz de lima aportan antioxidantes y ayudan a prolongar la sensación de saciedad entre comidas.",
       "Facilidad para el uso diario: cápsulas prácticas para tomar con abundante agua antes de las comidas principales."
     ],
@@ -2108,7 +2107,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula.",
     "foodInteractions": "Tomar con un vaso grande de agua (250 ml) junto con los alimentos para aprovechar la acción de las enzimas digestivas y la lecitina sobre las comidas.",
-    "interactions": "Por su contenido de linaza y fibra soluble, puede retrasar o disminuir la absorción de medicamentos tomados por vía oral; se aconseja separar la toma al menos 2 horas de cualquier fármaco. Las bayas de goji y las enzimas pueden potenciar moderadamente anticoagulantes; consultar con su médico o farmacéutico en personas bajo polifarmacia.",
+    "interactions": "Por su contenido de linaza y fibra soluble, puede retrasar o disminuir la absorción de medicamentos tomados por vía oral; se aconseja separar la toma al menos 2 horas de cualquier fármaco. Las bayas de goji y las enzimas pueden potenciar moderadamente anticoagulantes; consultar con su médico o farmacéutico en personas bajo toma de varios medicamentos diarios.",
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Antioxidantes botánicos y apoyo metabólico",
@@ -2147,7 +2146,7 @@ window.manualData.productos = [
     "interactions": "Por su efecto laxante y la presencia de sábila, puede acelerar el tránsito intestinal y disminuir la absorción de fármacos tomados por vía oral; espaciar la toma al menos 2 horas de cualquier medicamento. En personas que toman diuréticos, vigilar el balance hidroelectrolítico y consultar al médico.",
     "researchNote": {
       "focus": "Laxante osmótico natural y fibra frutal para la regularidad intestinal",
-      "text": "Por qué la ciruela pasa y las frutas facilitan la evacuación: la ciruela pasa (Prunus domestica) y el tamarindo contienen naturalmente sorbitol y pectinas, componentes que retienen agua dentro de la luz intestinal (efecto osmótico suave), aumentando el volumen de las heces y haciéndolas mucho más blandas. Combinadas con la papaya (fuente de enzimas digestivas) y la sábila (mucílagos regeneradores), protegen las paredes del intestino facilitando una expulsión suave sin los retortijones característicos de los laxantes estimulantes.",
+      "text": "Por qué la ciruela pasa y las frutas facilitan la evacuación: la ciruela pasa (Prunus domestica) y el tamarindo contienen naturalmente sorbitol y pectinas, componentes que retienen agua dentro de la luz intestinal (efecto osmótico suave), aumentando el volumen de las heces y haciéndolas mucho más blandas. Combinadas con la papaya (fuente de enzimas digestivas) y la sábila (fibra vegetal suave regeneradores), protegen las paredes del intestino facilitando una expulsión suave sin los retortijones característicos de los laxantes estimulantes.",
       "sources": [
         {
           "title": "PubMed NIH: ciruela pasa (Prunus domestica) para el estreñimiento y regularidad intestinal",
@@ -2185,7 +2184,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con úlcera gástrica, gastritis hiperácida, enfermedad de la vesícula biliar u obstrucción o cálculos biliares deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar 15 a 20 minutos antes de las comidas principales para que sus principios amargos estimulen el vaciado de la vesícula biliar y preparen el estómago para la digestión de grasas.",
-    "interactions": "Estimula intensamente las vías biliares y la función hepática; puede modificar la concentración de medicamentos procesados por el hígado a través del citocromo P450, así como interactuar con antihipertensivos o hipoglucemiantes. Se aconseja separar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Estimula con fuerza las vías biliares y el hígado; puede alterar el efecto de medicamentos procesados por el hígado, medicinas para la presión o para el azúcar. Evitar si hay piedras en la vesícula.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Hígado graso y digestión de grasas",
@@ -2236,7 +2235,7 @@ window.manualData.productos = [
     "benefitSummary": "Equilibrio hormonal femenino, regularidad ovárica y sensibilidad a la insulina",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/Inositol1.jpg",
-    "shortDesc": "Myo-inositol (500 mg) en prácticas cápsulas (pese al nombre comercial en polvo) para acompañar el equilibrio hormonal femenino y el aprovechamiento diario de carbohidratos.",
+    "shortDesc": "Cápsulas prácticas de 500 mg de myo-inositol (presentación en cápsulas fáciles de tragar, no en polvo). Ideal para mujeres que buscan comodidad al tomarlo para el equilibrio hormonal y el aprovechamiento diario de los carbohidratos.",
     "ingredients": "Myo-inositol 500 mg por cápsula.",
     "serving": "1 cápsula (500 mg)",
     "timing": "Con alimentos",
@@ -2248,7 +2247,7 @@ window.manualData.productos = [
       "Cápsulas cómodas para llevar: envase de 120 cápsulas fácil de tomar con alimentos sin preparar bebidas."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con antidiabéticos o medicamentos que afectan el estado de ánimo deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar la cápsula junto con una comida principal y agua (pese al nombre comercial \"Powder\", esta presentación viene en cápsulas).",
+    "foodInteractions": "Tomar la cápsula junto con una comida principal y un vaso de agua.",
     "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en pacientes que tomen antidiabéticos (metformina) o psicofármacos (litio, ISRS), consultar a su médico para monitoreo de glucosa y estabilidad, espaciando la toma al menos 2 horas.",
     "packageContent": "120 cápsulas"
   },
@@ -2271,7 +2270,7 @@ window.manualData.productos = [
       "Protección urinaria y cutánea: el arándano rojo previene infecciones en la vejiga mientras las vitaminas A y E devuelven elasticidad y brillo a la piel."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la soya, antecedentes de cáncer de mama o endometrio, o bajo tratamiento hormonal deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar junto con las comidas matutinas o del mediodía que incluyan algo de grasa saludable (huevo, aguacate o aceite vegetal) para maximizar la absorción de las vitaminas liposolubles (A y E) y fitoestrógenos.",
+    "foodInteractions": "Tomar junto con el desayuno o comida del mediodía que incluya algo de grasa saludable (huevo, aguacate o aceite vegetal) para aprovechar mejor sus vitaminas y extractos.",
     "interactions": "Las isoflavonas y el camote silvestre actúan sobre receptores estrogénicos; consultar con el médico si se encuentra bajo terapia de reemplazo hormonal (TRH), anticonceptivos orales o antecedentes de patología ginecológica sensible a hormonas. Espaciar al menos 4 horas de levotiroxina.",
     "packageContent": "90 cápsulas"
   },
@@ -2294,7 +2293,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con úlcera gástrica, gastritis, reflujo severo, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con las comidas principales acompañado de agua para mejorar la tolerancia gástrica.",
-    "interactions": "Puede potenciar la acción de medicamentos anticoagulantes, antiagregantes plaquetarios (como aspirina o warfarina), fármacos para la diabetes y antihipertensivos. En personas con tratamientos médicos crónicos, espaciar al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Puede aumentar la acción de anticoagulantes, medicinas como aspirina o warfarina, y tratamientos para la diabetes o la presión.",
     "packageContent": "60 cápsulas",
     "researchNote": {
       "focus": "Antiemético y procinético natural",
@@ -2331,7 +2330,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con alergia a crustáceos o mariscos, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con una comida principal que contenga grasas para maximizar la absorción de los fosfolípidos y la astaxantina, y reducir cualquier molestia digestiva.",
-    "interactions": "Consultar con un profesional de la salud si toma medicamentos anticoagulantes o antiagregantes plaquetarios, ya que los ácidos grasos omega-3 en combinación con astaxantina pueden prolongar el tiempo de coagulación.",
+    "interactions": "Consultar con un médico si toma anticoagulantes o medicinas como aspirina, ya que los ácidos omega 3 pueden prolongar el tiempo de sangrado.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -2367,7 +2366,7 @@ window.manualData.productos = [
     "ingredients": "L-Carnitina tartrato (240 mg), extracto de guaraná (200 mg), cafeína (180 mg), L-tirosina (80 mg), extracto de Garcinia (50 mg), pimienta cayena (50 mg), vitamina B5 (20 mg), pimienta negra (5 mg), cromo (40 mcg) por porción.",
     "serving": "2 cápsulas (1.5 g)",
     "timing": "Antes del desayuno y antes de la comida",
-    "intakeInstructions": "Tomar 2 cápsulas antes del desayuno y 2 antes de la comida (4 cápsulas al día).",
+    "intakeInstructions": "Tomar 2 cápsulas antes del desayuno y 2 antes de la comida (o 30 a 45 minutos antes de entrenar). Evitar por la tarde o noche.",
     "benefits": [
       "Conversión de grasa en energía: la L-carnitina tartrato transporta los ácidos grasos hacia las células para utilizarlos como combustible durante la actividad física.",
       "Energía explosiva y alerta prolongada: el extracto de guaraná y la cafeína anhidra brindan un impulso inmediato de vigor y combaten el letargo antes de entrenar.",
@@ -2375,7 +2374,7 @@ window.manualData.productos = [
       "Enfoque mental y absorción superior: la L-tirosina y la vitamina B5 respaldan la agilidad mental, mientras que la piperina de la pimienta negra mejora la asimilación del conjunto."
     ],
     "contraindications": "Personas con hipertensión, enfermedades cardíacas, hepáticas o renales, sensibilidad a la cafeína, mujeres embarazadas o en lactancia deben consultar a su médico.",
-    "foodInteractions": "Tomar 30 a 60 minutos antes de la actividad física o junto con el desayuno; evitar su toma por la tarde o noche para no interferir con el descanso nocturno.",
+    "foodInteractions": "Tomar por la mañana antes de entrenar o con el desayuno ligero; evitar tomarlo por la tarde o noche para no afectar el sueño.",
     "interactions": "Por su contenido de cafeína y guaraná, consultar en clientes con hipertensión o bajo tratamiento con estimulantes, antihipertensivos o antidepresivos; evitar combinar con otras fuentes concentradas de cafeína o bebidas energéticas.",
     "packageContent": "100 cápsulas"
   },
@@ -2383,11 +2382,11 @@ window.manualData.productos = [
     "id": 85,
     "code": "7500645001521",
     "name": "L-CARNOSINE ZINC",
-    "benefitSummary": "Zinc L-carnosina con jengibre e inulina para regenerar la mucosa gástrica y sellar la pared del estómago",
+    "benefitSummary": "Zinc L-carnosina con jengibre e inulina para regenerar la pared del estómago y sellar la pared del estómago",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/ZN-–-ZINC-L-CARNOSINE-–-30-caps-–-Render-–-V2-–-Marzo2026.jpg",
     "shortDesc": "Cápsulas de zinc quelado con L-carnosina, jengibre en polvo e inulina de agave. Fórmula de grado médico diseñada para personas con gastritis crónica, ardor constante, reflujo severo o estómago hipersensible; se adhiere directamente a las zonas erosionadas para acelerar su reparación.",
-    "ingredients": "Zinc L-carnosina (50 mg, aporta 15 mg de zinc elemental), jengibre en polvo (50 mg), inulina de agave c.s.p. por cápsula.",
+    "ingredients": "Zinc L-carnosina (50 mg, aporta 15 mg de zinc elemental), jengibre en polvo (50 mg) e inulina de agave por cápsula.",
     "serving": "1 cápsula",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
@@ -2402,7 +2401,7 @@ window.manualData.productos = [
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Regeneración de mucosa gástrica y confort estomacal",
-      "text": "Por qué el zinc L-carnosina es el estándar para el estómago: el complejo de zinc y carnosina se une a las zonas inflamadas de la mucosa gástrica. Ensayos clínicos en PubMed demuestran que promueve la secreción de moco protector gástrico y apoya la recuperación de la barrera estomacal. El jengibre aporta gingeroles que mejoran el vaciamiento gástrico.",
+      "text": "Por qué el zinc L-carnosina es el estándar para el estómago: el complejo de zinc y carnosina se une a las zonas inflamadas de la pared del estómago. Ensayos clínicos en PubMed demuestran que promueve la secreción de moco protector gástrico y apoya la recuperación de la barrera estomacal. El jengibre aporta gingeroles que mejoran el vaciamiento gástrico.",
       "sources": [
         {
           "title": "PubMed NIH: zinc L-carnosina y protección de la barrera de la mucosa gástrica",
@@ -2430,11 +2429,11 @@ window.manualData.productos = [
     "benefits": [
       "Protección de la mácula ocular: la luteína y la zeaxantina se concentran naturalmente en la retina para filtrar la luz azul dañina de pantallas y del sol.",
       "Alivio del cansancio visual: ayuda a disminuir la fatiga ocular ocasionada por lectura prolongada y exposición continua a dispositivos electrónicos.",
-      "Defensa antioxidante del cristalino: protege los tejidos oculares contra cataratas y radicales libres, preservando la agudeza visual a cualquier edad."
+      "Cuidado antioxidante del cristalino: protege los tejidos del ojo contra el desgaste diario y ayuda a cuidar la agudeza visual."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a plantas de la familia Asteraceae o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar con una comida que aporte grasas saludables; la luteína y zeaxantina son carotenoides liposolubles cuya absorción intestinal aumenta significativamente en presencia de lípidos dietéticos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "foodInteractions": "Tomar con una comida que incluya algo de grasa saludable (aguacate, huevo, aceite de oliva) para que la luteína y zeaxantina se absorban mucho mejor.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -2444,7 +2443,7 @@ window.manualData.productos = [
     "benefitSummary": "L-Tirosina pura de 500 mg para concentración mental, motivación y resistencia bajo presión o jornadas intensas",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/L-TYROSINE1.webp",
-    "shortDesc": "Cápsulas de aminoácido puro L-Tirosina (500 mg). Es el precursor natural de la dopamina y noradrenalina: ideal para estudiantes en exámenes, profesionistas con alta demanda mental o personas con desgano, apatía y falta de enfoque por estrés prolongado.",
+    "shortDesc": "Cápsulas de 500 mg con L-Tirosina (350 mg), polvo de arándano azul (100 mg) y vitamina C (50 mg). Apoya la atención, el ánimo y el rendimiento mental en estudiantes, trabajo intenso o cansancio por estrés prolongado.",
     "researchNote": {
       "focus": "Exigencia mental y cuidado antioxidante",
       "sources": [
@@ -2460,7 +2459,7 @@ window.manualData.productos = [
     },
     "ingredients": "L-Tirosina (350 mg), polvo de arándano azul (100 mg), vitamina C (50 mg) por cápsula.",
     "serving": "1 cápsula (500 mg)",
-    "timing": "Con alimentos",
+    "timing": "Por la mañana, con el desayuno",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Enfoque mental y agilidad cognitiva: estimula la producción de dopamina para mantener la concentración afilada durante horas de trabajo intenso.",
@@ -2513,7 +2512,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos hormonales sensibles o bajo tratamiento con antidiabéticos, anticoagulantes o antihipertensivos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar junto con el desayuno o comida del mediodía para aprovechar el efecto tónico y digestivo del jengibre y la damiana sin causar acidez gástrica en ayunas.",
-    "interactions": "El jengibre puede potenciar medicamentos anticoagulantes o antiagregantes plaquetarios; la maca y damiana pueden interactuar con terapias hormonales y antidiabéticos. Consultar con su médico y espaciar al menos 2 horas de otros medicamentos.",
+    "interactions": "El jengibre puede aumentar el efecto de anticoagulantes o medicinas como aspirina; la maca y damiana pueden interactuar con tratamientos hormonales o para la presión.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -2530,13 +2529,13 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos.",
     "benefits": [
       "Triple acción andina sinérgica: la maca negra aporta vigor y potencia muscular, la roja protege próstata y huesos, y la amarilla equilibra la energía diaria.",
-      "Energía estable sin bajones ni taquicardia: nutre las glándulas suprarrenales para mantener un rendimiento físico y mental óptimo durante jornadas largas.",
+      "Energía estable sin nerviosismo ni taquicardia: apoya el cuerpo y la resistencia para sostener jornadas largas de trabajo o estudio.",
       "Absorción multiplicada con pimienta negra: la piperina natural optimiza la asimilación intestinal de los nutrientes bioactivos de las tres macas.",
-      "Tratamiento completo de 3 meses: frasco rendidor de 90 cápsulas que asegura 90 días de suplementación continua para consolidar resultados."
+      "Presentación de 90 cápsulas: frasco que rinde 1 mes completo (30 días) tomando 3 cápsulas al día con alimentos."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos hormonales o bajo tratamiento médico deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con alimentos en el desayuno o almuerzo. La piperina de la pimienta negra incrementa la absorción pero puede irritar el estómago si se toma con el estómago vacío.",
-    "interactions": "La piperina puede aumentar la biodisponibilidad y niveles en sangre de diversos fármacos (como antihipertensivos, teofilina o anticonvulsivos). Consultar al médico o farmacéutico y espaciar la toma al menos 2 a 3 horas de medicamentos de prescripción.",
+    "interactions": "La pimienta negra puede aumentar el efecto y la concentración de ciertos medicamentos (como pastillas para la presión o convulsiones); consultar en terapias hormonales.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -2568,7 +2567,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con enfermedad renal grave, trastornos cardíacos o bajo tratamiento con diuréticos, antibióticos o bifosfonatos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar acompañado de alimentos para favorecer una absorción gradual de las tres sales de magnesio y prevenir reblandecimiento fecal o náuseas.",
-    "interactions": "Espaciar al menos 2 horas de antibióticos (tetraciclinas, quinolonas) y bisfosfonatos. Consultar al médico en caso de uso simultáneo de diuréticos o fármacos para la presión arterial o patología renal.",
+    "interactions": "No suele causar interacciones graves; separar al menos 2 horas de antibióticos, levotiroxina y medicinas para los huesos (bisfosfonatos). Si toma varios medicamentos al día o tiene enfermedad renal, consultar primero al médico.",
     "packageContent": "120 cápsulas"
   },
   {
@@ -2600,7 +2599,7 @@ window.manualData.productos = [
     "benefitSummary": "Magnesio y B6 para músculos y actividad diaria",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/Magnesium-Dual1.jpg",
-    "shortDesc": "Fórmula diurna que combina citrato de magnesio (1,800 mg), bisglicinato de magnesio (500 mg), vitamina B6 (5 mg) e inulina (100 mg) por porción de 4 cápsulas para acompañar músculos y energía diaria sin estimulantes (confirmar magnesio elemental en etiqueta).",
+    "shortDesc": "Fórmula diurna con citrato de magnesio (1,800 mg), bisglicinato de magnesio (500 mg), vitamina B6 (5 mg) e inulina (100 mg) por porción de 4 cápsulas para acompañar el trabajo muscular y la energía diaria sin estimulantes.",
     "researchNote": {
       "focus": "Funcionamiento muscular y aprovechamiento de energía durante el día",
       "text": "Apoyo muscular y aprovechamiento de energía para la actividad diaria: el magnesio ayuda a músculos y nervios a funcionar bien, mientras que la vitamina B6 participa en el uso de los nutrientes. La fórmula AM combina citrato y bisglicinato de magnesio con B6 para acompañar estas funciones durante el día. La inulina añade un aporte secundario de fibra. Su enfoque se entiende desde la nutrición cotidiana, el movimiento y la obtención de energía de los alimentos.",
@@ -2622,7 +2621,7 @@ window.manualData.productos = [
     "benefits": [
       "Apoyo muscular durante el día: el magnesio del citrato y el bisglicinato ayuda a músculos y nervios a funcionar bien sin provocar somnolencia.",
       "Aprovechamiento de energía: el magnesio y la vitamina B6 (5 mg) participan en el uso de los nutrientes y la obtención de energía para la actividad cotidiana.",
-      "Con fibra prebiótica suave: la inulina (100 mg) añade un aporte secundario de fibra dentro de 4 cápsulas diarias (120 cápsulas; confirmar magnesio elemental en envase)."
+      "Con fibra prebiótica suave: la inulina (100 mg) añade un pequeño aporte de fibra en un frasco de 120 cápsulas (rinde 30 días tomando 4 cápsulas diarias)."
     ],
     "contraindications": "Consultar a médico si se tienen enfermedades renales o se está embarazada.",
     "foodInteractions": "Tomar con las comidas matutinas o del mediodía con un vaso de agua para asegurar excelente tolerancia gástrica y asimilación óptima de ambas fuentes orgánicas de magnesio junto a la fibra prebiótica.",
@@ -2663,7 +2662,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No se recomienda su uso simultáneo con medicamentos antidepresivos, ansiolíticos o inductores del sueño sin consultar a un profesional de la salud.",
     "foodInteractions": "Tomar 30 a 60 minutos antes de acostarse con un vaso de agua o una cena ligera; evitar café, té negro, chocolate y alcohol por la noche, ya que compiten con sus efectos inductores del sueño.",
-    "interactions": "Por su contenido de 5-HTP y L-teanina, no debe combinarse con antidepresivos (ISRS, IRSN, IMAO) por riesgo de síndrome serotoninérgico. Potencia fármacos sedantes, ansiolíticos y relajantes musculares.",
+    "interactions": "PROHIBIDO combinar con antidepresivos (como sertralina, fluoxetina, duloxetina o IMAO) por riesgo serio de exceso de serotonina. Aumenta el sueño si se junta con tranquilizantes, pastillas para dormir o alcohol.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -2676,8 +2675,8 @@ window.manualData.productos = [
     "shortDesc": "Cápsulas con extracto estandarizado de semilla de mango africano, ácido clorogénico, diente de león, pingüica y sales BHB para acelerar el metabolismo, controlar la saciedad y drenar líquidos.",
     "ingredients": "Mango africano (150 mg), pingüica (75 mg), diente de león (75 mg), ácido clorogénico (75 mg), extractos cítricos (50 mg), BHB (50 mg) por cápsula.",
     "serving": "1 cápsula (500 mg)",
-    "timing": "Con alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
+    "timing": "Por la mañana o mediodía, 20 a 30 minutos antes de comer",
+    "intakeInstructions": "Tomar 1 cápsula al día con un vaso grande de agua, 20 a 30 minutos antes de la comida principal (o junto con el alimento si hay estómago sensible).",
     "benefits": [
       "Saciedad y control de medidas: el mango africano (Irvingia gabonensis) apoya la respuesta a la saciedad, ayudando a moderar las porciones de comida y reducir talla de cintura.",
       "Gasto energético y uso de calorías: el ácido clorogénico y extractos cítricos estimulan la utilización de carbohidratos y grasas para la producción de energía activa.",
@@ -2709,7 +2708,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con enfermedades hepáticas, renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua o leche entera para incrementar el aporte calórico y proteico según las metas de ganancia muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "8 lb (3.63 kg)"
   },
   {
@@ -2738,10 +2737,10 @@ window.manualData.productos = [
     "id": 98,
     "code": "7500645000852",
     "name": "MELENA DE LEÓN",
-    "benefitSummary": "Hongo Melena de León puro (1,000 mg) para memoria, regeneración nerviosa, niebla mental y salud digestiva",
+    "benefitSummary": "Melena de León (500 mg) con L-Treonato de magnesio (450 mg) para memoria, enfoque y nervios",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/MELENA-LEON1.jpg",
-    "shortDesc": "Cápsulas con 1,000 mg de extracto puro del hongo adaptógeno Melena de León (Hericium erinaceus). Es el hongo nootrópico más venerado para disipar la niebla mental, estimular la regeneración de fibras nerviosas en neuropatías y proteger el eje intestino-cerebro.",
+    "shortDesc": "Cápsulas con 500 mg de extracto de hongo Melena de León, 450 mg de L-treonato de magnesio y quinoa por porción. Pensadas para despejar la niebla mental, apoyar la memoria y cuidar los nervios y la conexión intestino-cerebro.",
     "researchNote": {
       "focus": "Cuidado de la memoria con apoyo al funcionamiento nervioso",
       "sources": [
@@ -2760,13 +2759,14 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
-      "Claridad mental y adiós a la niebla: estimula los factores biológicos de regeneración neuronal para agilizar el pensamiento y la memoria.",
-      "Regeneración en neuropatía y nervios periféricos: nutre y protege las vainas nerviosas, aliviando sensaciones de hormigueo o pérdida de sensibilidad.",
-      "Armonía entre intestino y mente: sus beta-glucanos desinflaman la mucosa digestiva y favorecen la conexión saludable entre el estómago y el cerebro."
+      "Claridad mental y memoria: el hongo Melena de León con L-treonato de magnesio ayuda a despejar la mente, enfocarse y recordar mejor.",
+      "Cuidado de nervios sensibles: acompaña el bienestar del sistema nervioso frente a hormigueos o fatiga.",
+      "Equilibrio digestivo y mental: apoya la mucosa del estómago y la tranquilidad entre el intestino y la mente.",
+      "Fórmula limpia diaria: 90 cápsulas vegetales libres de gluten y soya."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a hongos, trastornos autoinmunes o bajo tratamiento con anticoagulantes o inmunosupresores deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar preferentemente con el desayuno o el almuerzo para favorecer la concentración y la claridad mental durante el día y promover una óptima asimilación de sus polisacáridos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento con anticoagulantes, antiagregantes o antidiabéticos se sugiere vigilancia médica, y en polifarmacia espaciar la toma 2 horas.",
+    "interactions": "No suele interferir de forma grave; si toma anticoagulantes, medicinas como aspirina, tratamientos para la diabetes o varios medicamentos diarios, consultar antes con su médico y espaciar 2 horas.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -2782,8 +2782,8 @@ window.manualData.productos = [
     "timing": "A cualquier hora",
     "intakeInstructions": "Consumir 20 g al día como edulcorante en bebidas o alimentos.",
     "benefits": [
-      "Nutrición enzimática pura de colmena: aporta azúcares simples de fácil digestión, enzimas activas y polen que recargan la vitalidad física de inmediato.",
-      "Alivio y suavidad para la garganta: su consistencia espesa cubre la mucosa faríngea calmando de inmediato la carraspera y la resequedad provocadas por aire frío o polvo.",
+      "Nutrición pura de colmena: aporta azúcares simples de fácil digestión, enzimas naturales y polen para recargar vitalidad física.",
+      "Alivio y suavidad para la garganta: su consistencia espesa cubre la garganta calmando de inmediato la carraspera y la resequedad provocadas por aire frío o polvo.",
       "Acción antimicrobiana natural: contiene peróxido de hidrógeno natural y compuestos fenólicos que combaten microorganismos en la boca y garganta.",
       "Endulzante 100% puro y sin procesar: recolectada de diversas floraciones mexicanas, sin azúcares añadidos, jarabes de maíz ni conservadores artificiales."
     ],
@@ -2811,7 +2811,7 @@ window.manualData.productos = [
       "Presentación práctica en cápsulas: 90 cápsulas de 500 mg fáciles de tomar sin el sabor herbal intenso del polvo."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. Personas con alergia, trastornos de la tiroides o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Consumir junto con el desayuno o la comida principal acompañado de líquidos; la ingesta con alimentos previene posibles molestias gástricas leves.",
+    "foodInteractions": "Tomar 1 cápsula antes de cada comida con un vaso de agua (o junto con los alimentos si hay gastritis o estómago sensible).",
     "interactions": "Por sus efectos sobre la glucemia y la presión arterial, consultar al médico si el cliente toma fármacos antidiabéticos, antihipertensivos o medicación para la tiroides; espaciar 2 horas de otros medicamentos.",
     "packageContent": "90 cápsulas"
   },
@@ -2830,7 +2830,7 @@ window.manualData.productos = [
     "benefits": [
       "Coenzima Q10 activa reducida: aporta 120 mg de ubiquinol puro Kaneka QH®, la forma lista para ser utilizada de inmediato por las células sin necesidad de conversión previa.",
       "Fuerza y bombeo para el corazón: nutre profundamente el músculo cardíaco para maximizar la fuerza de contracción y el rendimiento cardiovascular continuo.",
-      "Escudo antioxidante celular: protege las grasas corporales y las membranas celulares del desgaste oxidativo con la acción de la vitamina E y extracto de romero.",
+      "Escudo antioxidante celular: protege las grasas corporales y las membranas celulares del desgaste celular diario con la acción de la vitamina E y extracto de romero.",
       "Base lipídica con MCT y girasol: emulsionado en triglicéridos de cadena media y lecitina de girasol para una óptima asimilación en cada cápsula."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedad hepática o renal, o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud antes de consumirlo.",
@@ -2845,8 +2845,8 @@ window.manualData.productos = [
     "benefitSummary": "Colágeno tipo II no desnaturalizado UC-II® patentado con Boswellia, Curcumina y Ácido Hialurónico para regeneración de cartílago y dolor severo",
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/Boswelia1.jpg",
-    "shortDesc": "La fórmula articular más avanzada del catálogo. Reúne colágeno tipo II intacto UC-II® (40 mg clínicamente estudiados), Boswellia serrata (400 mg), cúrcuma al 95% y ácido hialurónico; detiene el desgaste del cartílago, reduce el dolor en rodillas y caderas y devuelve la flexibilidad sin inflamación.",
-    "ingredients": "Boswellia serrata extracto (400 mg), extracto de cúrcuma al 95% de curcuminoides (300 mg), vitamina C (100 mg), ácido hialurónico (100 mg), colágeno tipo II no desnaturalizado UC-II® (40 mg), piperina (5 mg) por cápsula.",
+    "shortDesc": "Una de las fórmulas articulares más completas del mostrador: reúne colágeno tipo II intacto UC-II (40 mg), Boswellia serrata (400 mg), cúrcuma al 95% (300 mg) y ácido hialurónico (100 mg) por porción de 2 cápsulas para frenar molestias de rodilla y cadera y recuperar flexibilidad.",
+    "ingredients": "Boswellia serrata extracto (400 mg), extracto de cúrcuma al 95% de curcuminoides (300 mg), vitamina C (100 mg), ácido hialurónico (100 mg), colágeno tipo II no desnaturalizado UC-II (40 mg), piperina (5 mg) por porción de 2 cápsulas (1 g).",
     "serving": "2 cápsulas (1 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día (1 con el desayuno y 1 con la cena).",
@@ -2854,11 +2854,11 @@ window.manualData.productos = [
       "Tecnología UC-II® patentada: aporta 40 mg de colágeno tipo II intacto que entrena al sistema de defensa para frenar la destrucción autoinmune del cartílago articular.",
       "Acción calmante rápida: la Boswellia serrata (400 mg) y la cúrcuma al 95% calman la hinchazón y devuelven la soltura articular en pocas semanas.",
       "Hidratación y lubricación interna: el ácido hialurónico retiene agua en el líquido sinovial para amortiguar las articulaciones en cada flexión.",
-      "Firmeza y absorción superior: la vitamina C impulsa la formación de colágeno y la piperina potencia la captación de los activos en una sola cápsula al día."
+      "Firmeza y absorción superior: la vitamina C ayuda a formar colágeno y la pimienta negra mejora la absorción diaria de los ingredientes."
     ],
     "contraindications": "No recomendado durante el embarazo o lactancia. Personas alérgicas al cartílago de pollo o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con un vaso de agua preferentemente junto con una comida que incluya grasas saludables para potenciar la absorción de la cúrcuma y los ácidos boswélicos.",
-    "interactions": "Consultar con el médico si el cliente consume fármacos anticoagulantes (warfarina), antiagregantes plaquetarios o antiinflamatorios, debido a las propiedades fluidificantes y antiinflamatorias de la cúrcuma y la boswellia.",
+    "interactions": "Consultar con el médico si toma anticoagulantes (warfarina), medicinas como aspirina o antiinflamatorios frecuentes, y evitar si hay piedras en la vesícula.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -2891,7 +2891,7 @@ window.manualData.productos = [
     "benefitSummary": "Vinagre de manzana con cúrcuma, jengibre y canela para activar la digestión gástrica, quemar grasa y aplanar el abdomen",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/VINAGRE1.jpg",
-    "shortDesc": "Cápsulas que reúnen 900 mg de vinagre de sidra de manzana en polvo con cúrcuma, jengibre, canela y pimienta negra. Todo el poder digestivo y reductor del vinagre de manzana sin dañar el esmalte de tus dientes ni el sabor ácido en la garganta. Para tomar antes de los alimentos fuertes para evitar pesadez, picos de glucosa y antojos dulces.",
+    "shortDesc": "Cápsulas cómodas con 900 mg de vinagre de sidra de manzana con la madre más cúrcuma, jengibre, canela y pimienta negra por porción de 3 cápsulas. Pensadas para acompañar comidas fuertes sin dañar el esmalte dental ni irritar la garganta.",
     "ingredients": "Vinagre de sidra de manzana en polvo (900 mg), cúrcuma (300 mg), jengibre (180 mg), canela (115 mg), pimienta negra (5 mg) por porción.",
     "serving": "3 cápsulas (1.5 g)",
     "timing": "Con alimentos",
@@ -2907,7 +2907,7 @@ window.manualData.productos = [
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Ácido acético y especias carminativas para vaciamiento gástrico",
-      "text": "Por qué tomar vinagre de manzana con especias: el ácido acético del vinagre promueve la actividad de las enzimas digestivas gástricas y favorece la respuesta a la insulina. El jengibre y la cúrcuma estimulan las secreciones biliares y gástricas, mientras que la piperina de la pimienta negra incrementa la biodisponibilidad de los curcuminoides hasta un 2000%.",
+      "text": "Por qué tomar vinagre de manzana con especias: el ácido acético del vinagre promueve la actividad de las enzimas digestivas gástricas y favorece la respuesta a la insulina. El jengibre y la cúrcuma estimulan las secreciones biliares y gástricas, mientras que la piperina de la pimienta negra incrementa la absorción de los curcuminoides hasta un 2000%.",
       "sources": [
         {
           "title": "PubMed NIH: vinagre de sidra de manzana y metabolismo glucémico y digestivo",
@@ -2934,13 +2934,13 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Vigor y rendimiento masculino: la maca negra y el extracto de ginseng favorecen la resistencia física, la vitalidad diaria y el rendimiento ante el esfuerzo continuado.",
-      "Soporte muscular y circulatorio: la creatina, arginina y aminoácidos BCAA brindan un estímulo continuo para el tono muscular y la microcirculación en hombres activos.",
+      "Soporte muscular y circulatorio: la creatina, arginina y aminoácidos BCAA ayudan al tono muscular y a una buena circulación durante el día.",
       "Energía celular y metabolismo: las vitaminas B1, B2, B5, B6, B12 y biotina convierten los carbohidratos y grasas de la dieta en energía aprovechable libre de fatiga.",
       "Salud ósea, defensas y antioxidantes: las vitaminas A, C, D3, E, K junto con zinc, magnesio, hierro, calcio y cobre protegen los tejidos y sostienen la salud del sistema inmune."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedad hepática, renal o bajo tratamiento con anticoagulantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Consumir junto con el desayuno o la comida principal acompañado de líquidos; tomar con alimentos reduce molestias gastrointestinales por los minerales y optimiza la absorción de las vitaminas liposolubles.",
-    "interactions": "Por su contenido de vitamina K, consultar al médico si se toman anticoagulantes cumarínicos (warfarina); por sus vasodilatadores y estimulantes (arginina, ginseng), consultar en personas bajo medicación antihipertensiva o antidiabética.",
+    "foodInteractions": "Consumir con el desayuno o la comida principal acompañado de agua para cuidar el estómago por los minerales y aprovechar mejor todas sus vitaminas.",
+    "interactions": "Por su vitamina K, consultar al médico si toma anticoagulantes (como warfarina). Por sus vasodilatadores y estimulantes, evitar con medicinas para la presión sin permiso médico.",
     "packageContent": "120 cápsulas"
   },
   {
@@ -2985,7 +2985,7 @@ window.manualData.productos = [
       "Soporte para huesos y defensas: el calcio, magnesio, hierro y las vitaminas D3, E y K protegen la estructura ósea y fortalecen la respuesta inmunitaria."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Consumir con el desayuno o comida del mediodía acompañado de un vaso de agua o jugo; los alimentos mejoran la digestibilidad de los minerales y la absorción de vitaminas liposolubles.",
+    "foodInteractions": "Consumir con el desayuno o la comida del mediodía con un vaso de agua o jugo; los alimentos evitan molestias por el hierro y mejoran el aprovechamiento de todas las vitaminas.",
     "interactions": "Contiene vitamina K y minerales (calcio y hierro); consultar al médico si se toman anticoagulantes (warfarina), y separar la toma al menos 2 a 3 horas de antibióticos y 4 horas de levotiroxina para la tiroides.",
     "packageContent": "120 cápsulas"
   },
@@ -3002,7 +3002,7 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Megadosis de 1,000 mg de vitamina C: aporte de máxima fuerza para blindar el sistema inmune, combatir el cansancio y neutralizar radicales libres.",
+      "Dosis alta de 1,000 mg de vitamina C: aporte concentrado para reforzar defensas, ayudar contra el cansancio y proteger las células todos los días.",
       "Absorción prolongada con bioflavonoides y rutina: los bioflavonoides cítricos evitan la degradación rápida de la vitamina C, multiplicando su retención en el cuerpo.",
       "Firmeza y salud de vasos sanguíneos: la rutina vegetal fortalece los capilares y la circulación mientras la vitamina C estimula la síntesis de colágeno.",
       "Cuidado de la piel, encías y articulaciones: ayuda a mantener cartílagos flexibles, encías sanas y un tono de piel uniforme y radiante."
@@ -3034,7 +3034,7 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/D3-1.jpg",
     "shortDesc": "Combinación de alta sinergia con vitaminas D3 y K2, magnesio y zinc en base de aceite de coco. Asegura que el calcio se absorba en el intestino y se fije exclusivamente en la matriz ósea, evitando que se calcifiquen las arterias o se formen piedras en los riñones.",
-    "ingredients": "Aceite de pulpa de coco en polvo (450 mg), óxido de magnesio (200 mg, aporta 120 mg de Mg elemental), óxido de zinc (20 mg, aporta 16 mg de Zn elemental), vitamina K2 (30 mcg), vitamina D3 (10 mcg / 400 UI) por cápsula.",
+    "ingredients": "Aceite de coco en polvo (450 mg), óxido de magnesio (200 mg, aporta 120 mg de magnesio elemental), óxido de zinc (20 mg, aporta 16 mg de zinc elemental), vitamina K2 (30 mcg) y vitamina D3 (10 mcg / 400 UI) por cápsula.",
     "serving": "1 cápsula (1.1 g)",
     "timing": "Con alimentos que contengan grasas",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos que contengan grasas.",
@@ -3042,11 +3042,11 @@ window.manualData.productos = [
       "Direcciona el calcio hacia los huesos: la vitamina D3 promueve la absorción de calcio y la vitamina K2 lo orienta hacia la estructura ósea, evitando que se acumule en arterias.",
       "Densidad ósea y relajación muscular: el magnesio elemental complementa la dureza de los huesos y previene calambres y rigidez en músculos.",
       "Sistema inmunológico y reparación: el zinc elemental apoya las defensas naturales y la regeneración celular de los tejidos conectivos.",
-      "Absorción superior con aceite de coco: aporta ácidos grasos saludables que facilitan la disolución y el aprovechamiento de las vitaminas liposolubles D3 y K2."
+      "Absorción superior con aceite de coco: sus grasas saludables ayudan a disolver y aprovechar mejor las vitaminas D3 y K2."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con hipercalcemia, sarcoidosis, enfermedad renal grave o bajo tratamiento con anticoagulantes cumarínicos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar con la comida principal o el desayuno; las vitaminas D3 y K2 son liposolubles y requieren grasas de la dieta para absorberse de manera óptima.",
-    "interactions": "Por su contenido de vitamina K2, consultar al médico en personas bajo tratamiento con anticoagulantes cumarínicos (warfarina o acenocumarol), ya que puede interferir con su efecto terapéutico; separar al menos 2 horas de antibióticos y levotiroxina.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con exceso de calcio en sangre, piedras renales, enfermedad renal grave o que tomen anticoagulantes como warfarina.",
+    "foodInteractions": "Tomar con el desayuno o la comida principal; las vitaminas D3 y K2 necesitan grasas de los alimentos para absorberse bien.",
+    "interactions": "Por su vitamina K2, consultar al médico si toma anticoagulantes (warfarina o acenocumarol). Separar el magnesio y el zinc al menos 2 horas de antibióticos y medicinas para la tiroides.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -3056,19 +3056,19 @@ window.manualData.productos = [
     "benefitSummary": "Vitamina E para protección celular",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/vitamina-e-1000-1200mg-zennaturamx-457200.webp",
-    "shortDesc": "Vitamina E en perlas de aceite de germen de trigo de Greenlife, diseñada para proteger las membranas celulares, cuidar el corazón y nutrir la piel a profundidad.",
+    "shortDesc": "Perlas de 1,200 mg con aceite de germen de trigo y vitamina E (66 mg / 66 UI por perla) de Greenlife, pensadas para proteger las células, cuidar el corazón y nutrir la piel a profundidad.",
     "ingredients": "Vitamina E (dl-alfa tocoferol acetato) 66 mg (66 UI), aceite de germen de trigo.",
     "serving": "1 perla (1200 mg)",
     "timing": "Durante la comida principal",
     "intakeInstructions": "Tomar 1 perla al día durante la comida principal.",
     "benefits": [
-      "Protección antioxidante de lípidos celulares: la vitamina E natural protege los ácidos grasos de las membranas celulares frente al desgaste oxidativo cotidiano.",
+      "Protección antioxidante de lípidos celulares: la vitamina E natural protege los ácidos grasos de las membranas celulares frente al desgaste celular diario cotidiano.",
       "Base oleosa de germen de trigo: el aceite natural de germen de trigo enriquece la fórmula con ácidos grasos esenciales que facilitan la absorción de la vitamina.",
       "Nutrición para la piel y la vista: aporta elasticidad a los tejidos cutáneos frente al fotoenvejecimiento y protege las arterias del corazón."
     ],
     "contraindications": "Personas con enfermedades hepáticas, renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
-    "foodInteractions": "Tomar con una comida principal que aporte grasas saludables (como aceite de oliva, aguacate o huevo) para optimizar su absorción intestinal como vitamina liposoluble.",
-    "interactions": "Dosis suplementarias de vitamina E pueden incrementar el riesgo de hemorragia; consultar con el médico si el cliente toma anticoagulantes (como warfarina) o antiagregantes plaquetarios (aspirina).",
+    "foodInteractions": "Tomar con una comida principal que incluya grasas saludables (aceite de oliva, aguacate o huevo) para aprovechar mucho mejor esta vitamina.",
+    "interactions": "Dosis extra de vitamina E pueden aumentar el riesgo de sangrado; consultar al médico si toma anticoagulantes (warfarina) o medicinas como aspirina.",
     "packageContent": "60 perlas"
   },
   {
@@ -3090,7 +3090,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con alergia a lácteos, enfermedades hepáticas o renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua, leche o bebida vegetal según el requerimiento calórico.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "500 g"
   },
   {
@@ -3104,15 +3104,15 @@ window.manualData.productos = [
     "ingredients": "Aislado de suero de leche al 90% (Microfiltración de Flujo Cruzado).",
     "serving": "23 g (1 porción)",
     "timing": "Post-entreno",
-    "intakeInstructions": "Tomar 23 g en 350 ml de agua o leche baja en grasa después del entrenamiento.",
+    "intakeInstructions": "Tomar 23 g en 250 a 350 ml de agua o leche baja en grasa después del entrenamiento.",
     "benefits": [
       "Pureza superior al 90%: la microfiltración de flujo cruzado conserva las fracciones bioactivas del suero eliminando casi la totalidad de grasas, carbohidratos y lactosa.",
       "Definición y mantenimiento muscular: aporta proteína de máxima concentración para proteger los músculos durante dietas bajas en calorías o entrenamientos de alta definición.",
       "Digestión excepcionalmente ligera: se disuelve sin esfuerzo en agua y se asimila con total suavidad gástrica, sin provocar sensación de pesadez ni inflamación abdominal."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. Personas con intolerancia a la leche deben evitar su consumo.",
-    "foodInteractions": "Tomar entre comidas o inmediatamente después del ejercicio, disuelta en 250 a 300 ml de agua o leche según los requerimientos calóricos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "foodInteractions": "Tomar entre comidas o inmediatamente después del ejercicio, disuelta en 250 a 350 ml de agua o leche según tus objetivos.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "1 kg"
   },
   {
@@ -3128,13 +3128,13 @@ window.manualData.productos = [
     "timing": "Post-entreno o entre comidas",
     "intakeInstructions": "Mezclar 34 g en 240 ml de agua o bebida de su preferencia. Tomar una vez al día.",
     "benefits": [
-      "Concentración récord de proteína: brinda 29 g de proteína neta por cada medida de 34 g, garantizando la mayor cantidad de aminoácidos por porción del catálogo.",
+      "Alta pureza de proteína: aporta 29 g de proteína neta por cada medida de 34 g, siendo una de las fuentes más concentradas disponibles.",
       "Crecimiento muscular sin grasas ni azúcares: optimiza la ganancia de masa magra limpia, siendo la aliada ideal para deportistas en control estricto de carbohidratos.",
       "Digestibilidad y absorción inmediata: su bajísimo contenido de lactosa y grasa permite una rápida asimilación estomacal sin hinchazón ni malestar digestivo."
     ],
     "contraindications": "Alérgicos a la proteína de leche deben evitar su consumo. Consultar a médico en caso de enfermedades renales o hepáticas.",
     "foodInteractions": "Tomar entre comidas o después de la sesión de ejercicio mezclada con agua o bebida de preferencia para una rápida recuperación muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "1.02 kg"
   },
   {
@@ -3147,7 +3147,7 @@ window.manualData.productos = [
     "shortDesc": "Fórmula en 30 cápsulas con espirulina (140 mg), raíz de tejocote (120 mg), piña (70 mg), nopal (70 mg), vitamina C (50 mg) y vitamina A (900 mcg) para acompañar el tránsito digestivo y planes de control de peso.",
     "ingredients": "Espirulina (140 mg), raíz de tejocote (120 mg), piña (70 mg), nopal (70 mg), vitamina C (50 mg), vitamina A (900 mcg) por cápsula.",
     "serving": "1 cápsula (450 mg)",
-    "timing": "Con alimentos",
+    "timing": "Por la mañana, antes del desayuno o con la comida matutina",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Nutrición verde con espirulina: aporta proteína vegetal, clorofila y micronutrientes (140 mg) como complemento en planes ligeros.",
@@ -3157,7 +3157,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en embarazo, lactancia y menores de 18 años. Evitar si hay problemas del corazón, arritmias, presión arterial descontrolada o enfermedad renal o hepática. Consultar antes si toma medicamentos cardíacos, diuréticos, anticoagulantes o antidiabéticos.",
     "foodInteractions": "Tomar 20 a 30 minutos antes del desayuno o con la comida matutina, acompañado de abundante agua durante el día para favorecer la fibra del nopal y tejocote y asimilar la vitamina A.",
-    "interactions": "El tejocote y el nopal tienen efecto hipoglucemiante y diurético; consultar y monitorear si se toman medicamentos antidiabéticos (insulina, metformina) o antihipertensivos. Espaciar al menos 2 horas de cualquier medicación.",
+    "interactions": "El tejocote y el nopal pueden bajar el azúcar y aumentar la salida de líquidos; consultar si toma medicinas para diabetes, presión o corazón.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -3169,7 +3169,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/Yumel1.webp",
     "shortDesc": "Gotas de extracto puro de corteza de Yumel (Guatteria gaumeri) en presentación de 30 ml. El remedio botánico tradicional más reconocido en México para fluidificar la bilis espesa, disolver lodo biliar y terminar con la pesadez y el dolor en el costado derecho tras comer alimentos grasosos.",
     "ingredients": "Guatteria gaumeri TM (Tintura Madre) 100 ml por 100 ml.",
-    "serving": "20 gotas en ¼ de vaso con agua",
+    "serving": "20 gotas en un cuarto de vaso con agua",
     "timing": "Tres veces al día, antes de los alimentos",
     "intakeInstructions": "Mezclar 20 gotas en un cuarto de vaso con agua natural. Tomar 3 veces al día antes de los alimentos.",
     "benefits": [
@@ -3232,7 +3232,7 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Apoyo a la energía diaria: el NAD (300 mg) participa en las reacciones naturales que convierten los alimentos en energía útil para el organismo.",
-      "Antioxidantes vegetales con resveratrol y acai: aportan polifenoles que ayudan a proteger las células frente al desgaste oxidativo diario.",
+      "Antioxidantes vegetales con resveratrol y acai: aportan polifenoles que ayudan a proteger las células frente al desgaste celular diario.",
       "Presentación práctica de 90 cápsulas: toma sencilla de 1 cápsula al día junto con alimentos que contengan algo de grasa."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con anticoagulantes, antidiabéticos o medicamentos que afectan la presión arterial deben consultar a un profesional de la salud.",
@@ -3253,13 +3253,13 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos. El envase de 90 cápsulas rinde 30 días.",
     "benefits": [
-      "Absorción lenta de carbohidratos: el nopal aporta fibra soluble y mucílagos que retardan la absorción intestinal de azúcares y grasas después de comer.",
+      "Absorción lenta de carbohidratos: el nopal aporta fibra soluble y gel natural que hacen más lenta la absorción de azúcares y grasas después de comer.",
       "Depuración botánica con neem: el neem (Azadirachta indica) es apreciado en la herbolaria tradicional por sus propiedades purificantes y reguladoras de la glucosa.",
       "Protección antioxidante celular: el ácido alfa lipoico resguarda los tejidos corporales del desgaste causado por los excesos de azúcar en la sangre.",
       "Compañero ideal de los alimentos: indicado para consumir antes o junto a las comidas principales para mantener cifras de glucosa más estables."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, enfermedad renal o hepática grave, o bajo tratamiento con antidiabéticos, antihipertensivos o anticoagulantes deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar justo antes o durante las comidas principales ricas en carbohidratos para moderar picos de glucosa y proteger la mucosa gástrica del sabor amargo del neem.",
+    "foodInteractions": "Tomar justo antes o durante las comidas principales ricas en carbohidratos para moderar picos de glucosa y proteger la pared del estómago del sabor amargo del neem.",
     "interactions": "Contiene tres potentes reguladores glucémicos naturales (neem, nopal y ácido alfa lipoico); si se combina con medicamentos antidiabéticos (metformina, sulfonilureas, insulina), puede causar hipoglucemia severa. Requiere supervisión médica estrecha y ajuste de dosis. Espaciar al menos 2 horas de otros fármacos.",
     "packageContent": "90 cápsulas"
   },
@@ -3277,7 +3277,7 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Precursor directo de NAD+: aporta 300 mg de NMN (beta-nicotinamida mononucleótido) para acompañar los procesos diarios de energía celular.",
-      "Polifenoles con trans-resveratrol y quercetina: reúne 100 mg de trans-resveratrol y 45 mg de quercetina para ayudar a defender las células del desgaste oxidativo.",
+      "Polifenoles con trans-resveratrol y quercetina: reúne 100 mg de trans-resveratrol y 45 mg de quercetina para ayudar a defender las células del desgaste celular diario.",
       "Respaldo herbal con astrágalo y pimienta negra: el astrágalo (100 mg) acompaña la vitalidad general y el extracto de pimienta negra (5 mg) facilita la absorción de la fórmula."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o inmunosupresores deben consultar a un profesional de la salud.",
@@ -3304,7 +3304,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con trastornos hemorrágicos, en tratamiento anticoagulante, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Tomar junto con las comidas principales (desayuno o comida) para favorecer su digestión mediante la secreción biliar y evitar el reflujo con olor a pescado.",
-    "interactions": "Dosis elevadas de omega 3 (cercanas a 3 g) pueden prolongar el tiempo de sangrado; consultar con el médico si se toman anticoagulantes, antiagregantes plaquetarios o antes de someterse a cirugías.",
+    "interactions": "Dosis elevadas de omega 3 pueden prolongar el tiempo de sangrado; consultar al médico si toma anticoagulantes, medicinas como aspirina o tiene cirugía programada.",
     "packageContent": "90 softgels"
   },
   {
@@ -3322,11 +3322,11 @@ window.manualData.productos = [
     "benefits": [
       "Salud del corazón y arterias limpias: aporta la dosis diaria de ácidos grasos EPA y DHA para reducir triglicéridos, activar la circulación y cuidar la presión.",
       "Flexibilidad y lubricación articular: desinflama rodillas y codos rígidos, devolviendo la movilidad sin dolor en cada paso.",
-      "Frasco económico de 100 días: presentación rendidora con vitamina E antioxidante que cubre más de tres meses de suplementación continua."
+      "Frasco económico de 120 cápsulas: rinde 4 meses completos (120 días) con vitamina E antioxidante."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia al pescado, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
     "foodInteractions": "Tomar con alimentos ricos en grasas para optimizar la asimilación del EPA y DHA y reducir cualquier sensación de repetición o reflujo.",
-    "interactions": "Consultar con el médico si se toman medicamentos anticoagulantes o antiagregantes plaquetarios por posible incremento en el tiempo de hemorragia.",
+    "interactions": "Consultar con el médico si toma anticoagulantes o medicinas como aspirina por posible aumento en el riesgo de sangrado.",
     "packageContent": "120 cápsulas"
   },
   {
@@ -3348,7 +3348,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia al pescado, trastornos de coagulación o bajo tratamiento con anticoagulantes deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
     "foodInteractions": "Tomar preferentemente con el desayuno (o repartido con comidas que contengan grasas) para mejorar su absorción y evitar eructos.",
-    "interactions": "Por su alta concentración de EPA y DHA, consultar indispensablemente si se administran anticoagulantes (warfarina) o antiagregantes (aspirina, clopidogrel) ante el riesgo incrementado de hematomas y sangrado.",
+    "interactions": "Por su alta dosis de omega 3 EPA y DHA, consultar indispensablemente al médico si toma anticoagulantes (warfarina) o medicinas como aspirina o clopidogrel.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -3381,7 +3381,7 @@ window.manualData.productos = [
       ],
       "focus": "Hongos y plantas para complementar la alimentación y el bienestar digestivo"
     },
-    "ingredients": "Extractos de diente de león, guanábana, shiitake, reishi, té verde, jengibre, ajo, polen de flores (cantidades no especificadas).",
+    "ingredients": "Mezcla de extractos de diente de león, guanábana, shiitake, reishi, té verde, jengibre, ajo y polen de flores.",
     "serving": "2 tabletas (1.5 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 tabletas al día con alimentos.",
@@ -3389,8 +3389,8 @@ window.manualData.productos = [
       "Aporte de hongos: reishi y shiitake contienen componentes naturales como beta-glucanos y complementan la mezcla alimentaria.",
       "Compuestos antioxidantes: té verde y ajo aportan componentes vegetales a la fórmula.",
       "Bienestar digestivo: jengibre y diente de león se usan tradicionalmente para acompañar la comodidad del estómago.",
-      "Apoyo diurético: el diente de león se usa tradicionalmente para favorecer la eliminación de orina.",
-      "Apoyo hepatobiliar: el diente de león tiene uso tradicional para favorecer la secreción de bilis, que participa en la digestión de las grasas.",
+      "Apoyo para eliminar líquidos: el diente de león acompaña tradicionalmente la salida suave de orina.",
+      "Apoyo digestivo y biliar: ayuda a mover la bilis para digerir mejor comidas grasosas.",
       "Investigación de sus ingredientes: en modelos experimentales, extractos específicos de diente de león, té verde, reishi y guanábana se han investigado por sus efectos sobre el crecimiento y la muerte celular programada, incluida la apoptosis, de células cancerosas. Estos hallazgos corresponden a ingredientes con preparaciones y concentraciones definidas; su incorporación durante tratamiento requiere revisión del oncólogo.",
       "Complemento vegetal: polen de flores y guanábana completan la mezcla de ingredientes."
     ],
@@ -3462,7 +3462,7 @@ window.manualData.productos = [
       "Aporte de cromo para el metabolismo: ayuda a que el cuerpo aproveche mejor la energía de los nutrientes de la dieta diaria."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, enfermedad renal, trastornos de la tiroides o bajo tratamiento con antidiabéticos, anticoagulantes o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar con alimentos en el desayuno o la comida para prevenir molestias gástricas derivadas de la vitamina C y favorecer la sinergia antioxidante de los bioflavonoides y el escaramujo.",
+    "foodInteractions": "Tomar con alimentos en el desayuno o la comida para evitar acidez estomacal por la vitamina C y aprovechar mejor los antioxidantes de la naranja y los pétalos de rosa.",
     "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo con anticoagulantes o quimioterapia, espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
     "researchNote": {
       "focus": "Sinergia de vitamina C, zinc quelado y extractos de rosa para piel e inmunidad",
@@ -3552,7 +3552,7 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos. Refrigerar después de abrir.",
     "benefits": [
-      "Equilibrio de la flora íntima y digestiva: aporta cepas probióticas específicas que colonizan el tracto íntimo femenino y el colon, evitando disbiosis e irritación.",
+      "Equilibrio de la flora íntima y digestiva: aporta cepas probióticas específicas que cuidan la flora vaginal y del colon frente a desequilibrios e irritación.",
       "Defensa activa en vías urinarias: el extracto de arándano rojo impide que las bacterias infecciosas se adhieran a las paredes de la vejiga.",
       "Refuerzo inmunológico y prebiótico: la vitamina C fortalece las defensas naturales y la inulina de achicoria mantiene activas y nutridas a las bacterias buenas."
     ],
@@ -3582,7 +3582,7 @@ window.manualData.productos = [
     "benefitSummary": "Megadosis de 100 billones de probióticos con 8 cepas para regeneración intestinal profunda y colon irritable",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/08/probioticos-2.jpg",
-    "shortDesc": "Es la fórmula probiótica más potente del catálogo: 100 billones de UFC por cápsula con 8 cepas probióticas de grado premium (Lactobacillus, Bifidobacterium y Streptococcus). Diseñada para casos de disbiosis severa, síndrome de intestino irritable, recuperación postratamientos médicos o inflamación intestinal crónica.",
+    "shortDesc": "Una de las fórmulas probióticas más potentes del mostrador: 100 billones de bacterias vivas por cápsula con 8 cepas seleccionadas (Lactobacillus, Bifidobacterium y Streptococcus). Ideal cuando la flora intestinal está muy alterada, en colon irritable o tras antibióticos.",
     "ingredients": "Bifidobacterium breve SP 85 (12.5 billones UFC, 62.5 mg), Bifidobacterium longum ssp. Longum SP 54 (12.5 billones UFC, 62.5 mg), Bifidobacterium longum ssp. Infantis SP 37 (12.5 billones UFC, 62.5 mg), Lactobacillus acidophilus LA3 (12.5 billones UFC, 62.5 mg), Lactobacillus delbrueckii ssp. Bulgaricus SP 96 (12.5 billones UFC, 62.5 mg), Lactobacillus casei BGP 93 (12.5 billones UFC, 62.5 mg), Lactobacillus plantarum BG 112 (12.5 billones UFC, 62.5 mg), Streptococcus thermophilus SP 4 (12.5 billones UFC, 62.5 mg) por cápsula.",
     "serving": "1 cápsula (500 mg)",
     "timing": "Con alimentos",
@@ -3594,7 +3594,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con inmunosupresión grave o bajo tratamiento con inmunosupresores deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar preferentemente con alimentos o 20 a 30 minutos antes de una comida ligera con agua a temperatura ambiente para asegurar la máxima viabilidad de los microorganismos a través del tracto digestivo.",
-    "interactions": "Los antibióticos orales inactivan las bacterias benéficas; es indispensable separar la toma al menos 2 a 3 horas antes o después del antibiótico. En pacientes con inmunosupresión o bajo polifarmacia, consultar previamente con su médico o farmacéutico.",
+    "interactions": "Los antibióticos por boca inactivan las bacterias benéficas; es indispensable separar la toma de 2 a 3 horas antes o después del antibiótico. Si toma varios medicamentos o tiene defensas bajas, consultar al médico.",
     "packageContent": "60 cápsulas",
     "researchNote": {
       "focus": "Microbiota de alta concentración y síndrome de intestino irritable",
@@ -3618,11 +3618,11 @@ window.manualData.productos = [
     "benefitSummary": "Fórmula 11 en 1: termogénico, saciedad, digestión y vientre plano",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ZN-PROBITY-RENDER-V2-AGOSTO2026.jpeg",
-    "shortDesc": "Fórmula 11 en 1 con té verde, acetil L-carnitina, chá de bugre, cromo, alcachofa, papaína, vinagre y frutas (cantidades individuales no detalladas) para acompañar planes de control de peso y digestión ligera.",
-    "ingredients": "Acetil L-carnitina, extracto de té verde, chá de bugre, vinagre de manzana, alcachofa, papaína, ciruela pasa, jamaica, lúpulo, espirulina, cromo (cantidades no especificadas).",
-    "serving": "1 cápsula (750 mg, aunque el nombre indica 600 mg)",
-    "timing": "20 a 30 minutos antes del desayuno o comida",
-    "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
+    "shortDesc": "Fórmula 11 en 1 con té verde, acetil L-carnitina, chá de bugre, cromo, alcachofa, papaína, vinagre y frutas para acompañar planes de control de peso y digestión ligera.",
+    "ingredients": "Acetil L-carnitina, extracto de té verde, chá de bugre, vinagre de manzana, alcachofa, papaína, ciruela pasa, jamaica, lúpulo, espirulina y cromo.",
+    "serving": "1 cápsula (750 mg)",
+    "timing": "Por la mañana (20 a 30 minutos antes del desayuno o junto con la comida)",
+    "intakeInstructions": "Tomar 1 cápsula al día por la mañana antes del desayuno (o junto con la comida si hay estómago sensible).",
     "benefits": [
       "Acompañamiento metabólico diario: reúne acetil L-carnitina, extracto de té verde y chá de bugre junto con actividad física y dieta ordenada.",
       "Apoyo a antojos con cromo y vinagre de manzana: ayuda a manejar mejor el consumo de carbohidratos dentro de un plan equilibrado.",
@@ -3642,22 +3642,22 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/ProHiman.jpg",
     "shortDesc": "Cápsulas que combinan plantas emolientes tradicionales (malva y linaza) con raíz de lima, lecitina de soya y omegas 3, 6 y 9. Es el complemento ideal para personas con digestión perezosa o heces duras y resecas, ya que lubrica las paredes intestinales de forma suave y sin provocar cólicos ni diarreas.",
-    "ingredients": "Raíz de lima, linaza, malva, complejo de omegas 3,6,9, lecitina de soya (cantidades no especificadas).",
+    "ingredients": "Raíz de lima, linaza, malva, complejo de omegas 3, 6 y 9 y lecitina de soya.",
     "serving": "1 cápsula (200 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
       "Lubricación y tránsito suave: la linaza aporta fibra vegetal y los omegas 3, 6 y 9 humectan el intestino facilitando la expulsión de las heces sin esfuerzo.",
-      "Calma y protección de mucosas: la malva contiene mucílagos tradicionales que suavizan las paredes intestinales irritadas por el estreñimiento.",
+      "Calma y suavidad digestiva: la malva aporta fibra vegetal suave que recubre las paredes irritadas por el estreñimiento y alivia la incomodidad al evacuar.",
       "Digestión de grasas: la raíz de lima y la lecitina de soya apoyan la digestión de comidas pesadas y el vaciamiento biliar."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a la soya o a la linaza, con obstrucción intestinal o bajo tratamiento anticoagulante deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar junto con alimentos y un vaso completo de agua (250 ml), asegurando abundante hidratación a lo largo del día para que la linaza y los mucílagos de la malva ejerzan su efecto lubricante intestinal.",
-    "interactions": "La linaza y los mucílagos pueden formar un gel que retrasa o disminuye la absorción de medicamentos orales; separar la toma al menos 2 horas de cualquier fármaco. Por su contenido de ácidos grasos y fitonutrientes, consultar al médico o farmacéutico si toma anticoagulantes.",
+    "foodInteractions": "Tomar junto con alimentos y un vaso grande de agua (250 ml), tomando abundante agua durante el día para que la linaza y la malva ayuden a evacuar con suavidad.",
+    "interactions": "La linaza y la malva forman un gel en el intestino que puede retrasar la absorción de pastillas tomadas al mismo tiempo; separar al menos 2 horas de cualquier medicina.",
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Emolientes botánicos y lubricación intestinal",
-      "text": "Por qué funciona Prohiman para la digestión lenta: la semilla de linaza y la flor de malva son ricas en mucílagos solubles que absorben agua y forman un gel resbaladizo en la luz del colon, favoreciendo el peristaltismo natural sin el efecto irritante de los laxantes estimulantes.",
+      "text": "Por qué funciona Prohiman para la digestión lenta: la semilla de linaza y la flor de malva son ricas en fibra vegetal suave solubles que absorben agua y forman un gel resbaladizo en la luz del colon, favoreciendo el peristaltismo natural sin el efecto irritante de los laxantes estimulantes.",
       "sources": [
         {
           "title": "EMA: semilla de lino (linaza), uso tradicional para estreñimiento habitual",
@@ -3690,7 +3690,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con condiciones médicas preexistentes, mujeres embarazadas o en lactancia deben consultar a su médico. Por su aporte de probióticos, consultar al médico en caso de inmunosupresión severa.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua o bebida vegetal según el objetivo calórico del plan de alimentación.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico. Por su aporte de probióticos, separar su toma al menos 2 a 3 horas de antibióticos orales.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico. Por su aporte de probióticos, separar su toma al menos 2 a 3 horas de antibióticos orales.",
     "packageContent": "488 g"
   },
   {
@@ -3711,9 +3711,9 @@ window.manualData.productos = [
       "Digestión ligera y absorción sin gases: enriquecida con probióticos vivos que cuidan la flora intestinal, evitando la pesadez de las proteínas lácteas tradicionales.",
       "Fórmula 100% limpia y vegana: libre de gomas artificiales, lácteos, gluten y soya, ideal para personas con digestión sensible."
     ],
-    "contraindications": "Personas con condiciones médicas preexistentes, mujeres embarazadas o en lactancia deben consultar a su médico.",
+    "contraindications": "Evitar si eres alérgico a la proteína de chícharo, arroz o a algún ingrediente. Si tienes enfermedad renal grave o defensas muy bajas (inmunosupresión severa), consultar al médico por su aporte proteico y probióticos.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento disuelta en agua fría o bebida vegetal preferida para apoyar la recuperación y síntesis de masa muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Por su aporte de probióticos, separar de 2 a 3 horas de los antibióticos. Si toma otros medicamentos continuos, espaciar las tomas al menos 2 horas.",
     "packageContent": "488 g"
   },
   {
@@ -3735,7 +3735,7 @@ window.manualData.productos = [
       "Aporte botánico con baya dorada: la uchuva (Physalis peruviana) enriquece la fórmula con fitonutrientes naturales protectores."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con anticoagulantes o hipotensores deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar obligatoriamente junto con una comida que contenga grasas saludables (como huevo, aguacate, frutos secos, lácteos o aceite de oliva), ya que la CoQ10 es liposoluble y requiere lípidos dietarios para absorberse de forma óptima.",
+    "foodInteractions": "Tomar obligatoriamente junto con una comida que incluya algo de grasa saludable (huevo, aguacate, frutos secos, lácteos o aceite de oliva) para que la coenzima Q10 se absorba muy bien.",
     "interactions": "Estructuralmente similar a la vitamina K; puede reducir la eficacia de medicamentos anticoagulantes como la warfarina. También puede tener un leve efecto reductor sobre la presión arterial y la glucosa; consultar al médico si toma antihipertensivos o anticoagulantes.",
     "packageContent": "30 cápsulas"
   },
@@ -3746,7 +3746,7 @@ window.manualData.productos = [
     "benefitSummary": "Equilibrio hormonal femenino, bochornos y energía",
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/RAIZ-SHATAVARI1-2.jpg",
-    "shortDesc": "Poderoso trío adaptógeno y hormonal con shatavari, schisandra y jalea real para equilibrar el ciclo femenino, aliviar cólicos, frenar bochornos y devolver la vitalidad física y mental.",
+    "shortDesc": "Poderoso trío herbal femenino con shatavari, schisandra y jalea real para equilibrar el ciclo femenino, aliviar cólicos, frenar bochornos y combatir la falta de energía física y nerviosa sin usar soya.",
     "ingredients": "Polvo de raíz de shatavari (500 mg), polvo de fruto de schisandra (350 mg), jalea real en polvo (50 mg), estearato de magnesio (100 mg) por cápsula.",
     "serving": "1 cápsula (1 g)",
     "timing": "Con alimentos",
@@ -3754,11 +3754,11 @@ window.manualData.productos = [
     "benefits": [
       "Equilibrio hormonal y alivio menstrual: el shatavari aporta fitoestrógenos naturales que regulan los ciclos irregulares y calman los cólicos y el síndrome premenstrual.",
       "Control de bochornos y sequedad: calma los sofocos repentinos, sudores nocturnos y la resequedad íntima durante la perimenopausia y menopausia.",
-      "Resistencia al estrés y fatiga: la baya de schisandra actúa como tónico adaptógeno que combate el agotamiento físico y la irritabilidad emocional.",
+      "Resistencia al estrés y fatiga: la baya de schisandra ayuda a sobrellevar el agotamiento físico, el cansancio y la irritabilidad.",
       "Recarga de vitalidad con jalea real: nutre a profundidad el organismo, revitaliza la piel y el cabello y aporta energía limpia para rendir todo el día."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a productos de la colmena (jalea real), trastornos hormonales sensibles o bajo tratamiento con anticoagulantes, antidiabéticos o inmunosupresores deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar con alimentos, preferentemente en el desayuno o la comida, acompañado de un vaso de agua para favorecer la absorción de adaptógenos y evitar malestar gástrico.",
+    "foodInteractions": "Tomar con alimentos, preferentemente en el desayuno o la comida, con un vaso de agua para absorber mejor sus extractos y cuidar el estómago.",
     "interactions": "El shatavari contiene saponinas con actividad fitoestrogénica; consultar al médico en personas bajo terapia hormonal o condiciones estrógeno-dependientes. La schisandra puede acelerar o frenar el metabolismo hepático de ciertos fármacos (CYP3A4); espaciar la toma al menos 2 horas.",
     "packageContent": "60 cápsulas"
   },
@@ -3775,14 +3775,14 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
     "benefits": [
-      "Defensa antienvejecimiento celular: aporta trans-resveratrol puro de alta concentración para proteger los tejidos frente al desgaste oxidativo prematuro.",
+      "Defensa antienvejecimiento celular: aporta trans-resveratrol puro de alta concentración para proteger los tejidos frente al desgaste celular diario prematuro.",
       "Salud cardiovascular y arterial: el extracto de semilla de uva aporta polifenoles que promueven la buena circulación y la elasticidad vascular.",
-      "Frutos rojos concentrados con acai: el fruto de acai aporta antocianinas que potencian la protección contra los radicales libres del entorno.",
+      "Frutos rojos concentrados con acai: el fruto de acai aporta antioxidantes naturales que refuerzan la protección de las células frente al sol y el entorno.",
       "Sinergia con vitamina C: apoya la síntesis natural de colágeno en los vasos sanguíneos y refuerza la respuesta defensiva del organismo."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con trastornos de coagulación o bajo tratamiento con anticoagulantes, antiagregantes, antidiabéticos o antihipertensivos deben consultar a un profesional de la salud. Suspender al menos 2 semanas antes de cirugías programadas por riesgo de sangrado.",
-    "foodInteractions": "Tomar junto con los alimentos principales, de preferencia con una comida que incluya grasas saludables para potenciar la biodisponibilidad del resveratrol.",
-    "interactions": "Por sus propiedades fluidificantes y acción sobre enzimas hepáticas, consultar con el médico si el cliente toma anticoagulantes (warfarina), antiagregantes plaquetarios (aspirina) o medicamentos de estrecho margen terapéutico.",
+    "contraindications": "Mujeres embarazadas o en lactancia, personas con problemas de sangrado o bajo tratamiento con anticoagulantes, medicinas como aspirina, antidiabéticos o en espera de cirugía.",
+    "foodInteractions": "Tomar junto con los alimentos principales, preferentemente en una comida que incluya algo de grasa saludable para aprovechar mucho mejor el resveratrol.",
+    "interactions": "Puede hacer más fluida la sangre y alterar cómo procesa el hígado algunas medicinas delicadas; consultar si toma anticoagulantes (warfarina), medicinas como aspirina o tratamientos crónicos.",
     "packageContent": "120 cápsulas"
   },
   {
@@ -3815,23 +3815,23 @@ window.manualData.productos = [
     "benefitSummary": "Trío tradicional de sábila, nopal y cuachalalate para aliviar gastritis severa, ardor y reflujo",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/Sabila_NopalyCuachalalate1.webp",
-    "shortDesc": "Bebida espesa y depurada (sin aloína) que reúne las tres plantas más efectivas de México para el estómago: sábila, nopal y corteza de cuachalalate con vitamina C. Es la fórmula predilecta para calmar el ardor intenso, la gastritis, agruras constantes y cicatrizar la mucosa gástrica.",
+    "shortDesc": "Bebida espesa y depurada (sin aloína) que reúne las tres plantas más efectivas de México para el estómago: sábila, nopal y corteza de cuachalalate con vitamina C. Es la fórmula predilecta para calmar el ardor intenso, la gastritis, agruras constantes y cicatrizar la pared del estómago.",
     "ingredients": "Agua purificada, pulpa de sábila, pulpa de nopal, corteza de cuachalalate, ácido cítrico, ácido ascórbico (vitamina C), benzoato de sodio. Sin aloína.",
     "serving": "30 ml (3 veces al día)",
     "timing": "Antes de cada alimento",
     "intakeInstructions": "Tomar 30 ml 3 veces al día, antes de cada alimento. Agitar antes de usar. Refrigerar después de abrir.",
     "benefits": [
       "Triple protección estomacal: la sábila, el nopal y el cuachalalate trabajan juntos para calmar el ardor y desinflamar la pared gástrica.",
-      "Mucílagos cicatrizantes: el nopal y el gel de sábila crean un escudo natural contra los jugos gástricos irritantes.",
+      "Gel natural calmante: el nopal y la sábila crean un escudo suave que protege el estómago contra la acidez.",
       "Seguro y sin aloína: libre de aloína laxante, apto para tomarlo antes de cada alimento para preparar el estómago."
     ],
     "contraindications": "Personas con enfermedades crónicas, mujeres embarazadas o en lactancia deben consultar a su médico.",
-    "foodInteractions": "Tomar 20 a 30 minutos antes de cada comida o en ayunas para que los mucílagos de la sábila y el nopal, junto con el cuachalalate, formen una capa protectora sobre la mucosa gástrica.",
-    "interactions": "Por su contenido de mucílagos y fibra soluble, puede retardar o reducir la absorción de medicamentos orales; se recomienda espaciar la toma al menos 2 horas de cualquier fármaco y consultar con su médico si toma medicamentos para la diabetes o diuréticos.",
+    "foodInteractions": "Tomar de 20 a 30 minutos antes de cada comida o en ayunas para que el gel natural de la sábila y el nopal junto con el cuachalalate cubran y calmen el estómago.",
+    "interactions": "Por su fibra y gel natural, puede retrasar la absorción de pastillas tomadas por boca; separar al menos 2 horas de cualquier medicina. Vigilar glucosa en diabetes.",
     "packageContent": "1 L",
     "researchNote": {
       "focus": "Protección botánica de mucosas digestivas",
-      "text": "Por qué funciona el trío sábila-nopal-cuachalalate: los mucílagos del nopal (Opuntia ficus-indica) y la sábila tapizan físicamente el estómago amortiguando la acidez, mientras que los taninos del cuachalalate actúan como astringentes naturales que ayudan a desinflamar los tejidos.",
+      "text": "Por qué funciona el trío sábila-nopal-cuachalalate: los fibra vegetal suave del nopal (Opuntia ficus-indica) y la sábila tapizan físicamente el estómago amortiguando la acidez, mientras que los taninos del cuachalalate actúan como astringentes naturales que ayudan a desinflamar los tejidos.",
       "sources": [
         {
           "title": "UNAM: nopal y sábila en la protección gástrica tradicional",
@@ -3854,7 +3854,7 @@ window.manualData.productos = [
     "shortDesc": "Cápsulas de 1,000 mg con una potente mezcla de jengibre, cardamomo, raíz de angélica, sábila y fibra de agave azul, reforzadas con magnesio, zinc y vitaminas B. Es el producto todoterreno para personas que sufren de digestión pesada, gases atrapados, inflamación después de comer y ardor de estómago.",
     "researchNote": {
       "focus": "Digestión pesada, carminativo y protección gástrica",
-      "text": "Por qué Sdomachus alivia la plenitud gástrica: combina plantas carminativas (cardamomo, jengibre y angélica) reconocidas por la EMA para expulsar gases y reducir espasmos, con mucílagos protectores de sábila y agave azul que calman la acidez. El magnesio ayuda a evitar espasmos en el tubo digestivo.",
+      "text": "Por qué Sdomachus alivia la plenitud gástrica: combina plantas carminativas (cardamomo, jengibre y angélica) reconocidas por la EMA para expulsar gases y reducir espasmos, con fibra vegetal suave protectores de sábila y agave azul que calman la acidez. El magnesio ayuda a evitar espasmos en el tubo digestivo.",
       "sources": [
         {
           "title": "EMA: cardamomo y frutos carminativos para alivio de gases y pesadez",
@@ -3866,7 +3866,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Agave azul (Agave tequilana), sábila (Aloe vera), jengibre (Zingiber officinale), cardamomo (Elettaria cardamomum), vitaminas B12 y B6, magnesio, zinc, selenio, copalchi (Coutarea latiflora) y raíz de angélica (Angelica archangelica L.). Ingredientes en el orden declarado en la etiqueta.",
+    "ingredients": "Agave azul (Agave tequilana), sábila (Aloe vera), jengibre (Zingiber officinale), cardamomo (Elettaria cardamomum), vitaminas B12 y B6, magnesio, zinc, selenio, copalchi (Coutarea latiflora) y raíz de angélica (Angelica archangelica L.).",
     "serving": "2 cápsulas (2 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos. Cada cápsula contiene 1,000 mg de fórmula. El envase contiene 30 porciones y rinde 30 días con una porción diaria.",
@@ -3877,7 +3877,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, enfermedad renal o hepática, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos, diuréticos o inmunosupresores deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar con las comidas principales (o 15 minutos antes si se busca activar la digestión) con agua natural.",
-    "interactions": "El jengibre, la sábila y el copalchi pueden interactuar con fármacos antidiabéticos, diuréticos y anticoagulantes. En personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "El jengibre, la sábila y el copalchi pueden interactuar con medicinas para la diabetes, pastillas para orinar y anticoagulantes. Si tomas varios medicamentos diarios, deja pasar unas 2 horas y consulta a tu médico.",
     "packageContent": "60 cápsulas de 1000 mg"
   },
   {
@@ -3893,13 +3893,13 @@ window.manualData.productos = [
     "timing": "Una vez al día",
     "intakeInstructions": "Tomar una tableta al día.",
     "benefits": [
-      "Defensa antioxidante celular: el selenio de levadura neutraliza los radicales libres y protege los tejidos frente al desgaste diario.",
+      "Defensa antioxidante celular: el selenio protege las células frente al desgaste diario y el envejecimiento prematuro.",
       "Funcionamiento de la tiroides: aporta un mineral indispensable para la adecuada producción y equilibrio de las hormonas tiroideas.",
       "Salud capilar, uñas y defensas: fortalece el sistema inmunitario y contribuye al mantenimiento de cabello y uñas firmes."
     ],
     "contraindications": "Personas con enfermedades crónicas, mujeres embarazadas o en lactancia deben consultar a su médico.",
     "foodInteractions": "Consumir con el desayuno o comida del mediodía acompañado de un vaso de agua; los alimentos favorecen una excelente tolerancia digestiva.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "90 tabletas"
   },
   {
@@ -3922,7 +3922,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a algún componente, trastornos hepáticos o renales, o bajo tratamiento con hormonas, anticoagulantes o antidiabéticos deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar en el desayuno o con la comida del mediodía con alimentos que contengan grasas saludables (huevo, aguacate) para absorber la vitamina D3 y los fitoesteroles, y amortiguar la intensidad del shilajit en el estómago. Moderar el consumo conjunto de cafeína o estimulantes si existe sensibilidad nerviosa o hipertensión.",
-    "interactions": "Por el contenido de zinc, espaciar al menos 2 horas de antibióticos (tetraciclinas, fluoroquinolonas). Por su perfil modulador hormonal e hipoglucemiante leve, consultar al médico si se toman antidiabéticos o terapia hormonal sustitutiva.",
+    "interactions": "Por el zinc, separar al menos 2 horas de antibióticos. Por su efecto sobre hormonas y posible baja suave de azúcar, consultar si usa medicamentos hormonales, insulina o pastillas para diabetes.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -3971,7 +3971,7 @@ window.manualData.productos = [
     "shortDesc": "Lecitina de soya pura y colina con jengibre e inulina para disolver grasas en el hígado, limpiar arterias y acelerar la memoria y concentración.",
     "researchNote": {
       "focus": "Manejo de grasas, hígado y función cerebral",
-      "text": "Apoyo al manejo de las grasas, al hígado y a la función cerebral: la colina participa en el transporte de grasas desde el hígado y, junto con los fosfolípidos de la lecitina, aporta materiales para la cubierta de las células. También permite producir acetilcolina, que el cerebro utiliza en la memoria y el aprendizaje. La fórmula combina lecitina de soya con colina bitartrato, mientras que jengibre e inulina acompañan el bienestar digestivo. Estas funciones nutricionales explican el interés de sus ingredientes dentro del enfoque del producto.",
+      "text": "Apoyo al manejo de las grasas, el hígado y la memoria: la colina ayuda a transportar las grasas desde el hígado y junto con las grasas naturales de la lecitina forma parte de la cubierta de las células. También permite producir una sustancia llamada acetilcolina que el cerebro usa en la memoria y el aprendizaje, mientras jengibre e inulina acompañan el bienestar digestivo.",
       "sources": [
         {
           "title": "NIH ODS: colina, metabolismo de grasas, hígado y función cerebral",
@@ -3979,45 +3979,45 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Lecitina de soya (1200 mg), colina bitartrato (100 mg), jengibre en polvo (50 mg), inulina de agave c.s.p. por porción.",
+    "ingredients": "Lecitina de soya (1200 mg), colina bitartrato (100 mg), jengibre en polvo (50 mg) e inulina de agave por porción.",
     "serving": "2 cápsulas (1.3 g)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
       "Metabolismo y limpieza hepática: la colina transporta y quema las grasas estancadas, combatiendo el hígado graso de raíz.",
-      "Fosfolípidos para membranas celulares: la lecitina de soya nutre las capas protectoras de las células en órganos vitales y sistema circulatorio.",
+      "Cuidado de las células del cuerpo: la lecitina de soya aporta grasas saludables que protegen la cubierta natural de las células y los vasos sanguíneos.",
       "Claridad mental y concentración: la colina es un nutriente esencial que el cerebro utiliza en los procesos cotidianos de memoria y aprendizaje.",
       "Confort digestivo e intestinal: el jengibre ayuda a una digestión liviana mientras la inulina de agave aporta fibra soluble para la flora intestinal."
     ],
     "contraindications": "Personas con alergia a la soya no deben consumir este producto. Mujeres embarazadas o en lactancia deben consultar a un profesional de la salud.",
     "foodInteractions": "Tomar junto con los alimentos del desayuno o la comida; la presencia de comida ayuda a emulsionar las grasas y previene molestias estomacales leves por el jengibre.",
-    "interactions": "No presenta interacciones farmacológicas conocidas de riesgo; en personas polimedicadas o con tratamientos anticoagulantes por el jengibre, espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Si tomas varios medicamentos al día o tratamientos anticoagulantes (por el jengibre), deja pasar al menos 2 horas y consulta primero a tu médico.",
     "packageContent": "30 cápsulas"
   },
   {
     "id": 146,
     "code": "7502217902526",
     "name": "TÉ PIÑALIM (Infusión)",
-    "benefitSummary": "Té de piña, linaza y 3 tés termogénicos para depurar el colon, aplanar el abdomen y evacuar a diario",
+    "benefitSummary": "Té de piña, linaza y tres tés para activar la digestión, desinflamar el abdomen y evacuar a diario",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/Pinalimte1.webp",
-    "shortDesc": "El té depurativo y digestivo más popular de México en su versión original de infusión. Combina pulpa de piña y linaza con té verde, té rojo y té blanco. Es el té caliente de cabecera para tomar por las noches; despierta al día siguiente con el abdomen desinflamado y asegura una evacuación completa y natural.",
+    "shortDesc": "El té digestivo más buscado en su versión tradicional en infusión. Combina pulpa de piña y linaza con té verde, té rojo y té blanco para tomar caliente por las noches, ayudar a despertar con el vientre más ligero e ir al baño de forma natural.",
     "ingredients": "Pulpa de piña (20%), linaza (20%), té verde (20%), té rojo (20%), té blanco (20%).",
     "serving": "1 sobre (3 g) en 200 ml de agua caliente",
     "timing": "Preferentemente por la noche",
-    "intakeInstructions": "Colocar un sobre en agua caliente (65 grados), esperar 3 a 5 minutos y endulzar al gusto. Tomar una taza al día.",
+    "intakeInstructions": "Colocar un sobre en 200 ml de agua caliente (65 grados), esperar de 3 a 5 minutos y endulzar al gusto. Tomar 1 taza al día, preferentemente por la noche.",
     "benefits": [
       "Evacuación matutina puntual y vientre plano: la linaza y la piña movilizan suavemente el colon durante la noche para una evacuación placentera sin retortijones.",
-      "Efecto termogénico y depurativo: los tés verde, rojo y blanco oxidan grasas y eliminan líquidos retenidos para deshinchar el cuerpo.",
+      "Apoyo para activar el metabolismo: los tés verde, rojo y blanco ayudan a aprovechar mejor las grasas y a disminuir la retención de líquidos.",
       "Rico sabor a piña caliente: una taza relajante antes de dormir que limpia el aparato digestivo mientras descansas."
     ],
-    "contraindications": "Personas con enfermedades crónicas, mujeres embarazadas o en lactancia deben consultar a su médico.",
+    "contraindications": "No usar en embarazo, lactancia, menores de 18 años, obstrucción intestinal ni dolor abdominal fuerte. Por su cafeína natural, usar con precaución si hay sensibilidad a estimulantes o presión arterial descontrolada.",
     "foodInteractions": "Tomar caliente preferentemente por la noche después de la cena, o tras una comida copiosa; asegurar un consumo constante de agua (al menos 2 litros diarios) para optimizar la acción de la linaza sobre el tránsito intestinal.",
-    "interactions": "Los mucílagos de la linaza pueden retrasar la absorción de medicamentos orales; se recomienda distanciar su toma al menos 2 horas de cualquier fármaco. Por su leve efecto diurético y contenido de cafeína en los tés, consultar al médico si se toman antihipertensivos o diuréticos.",
+    "interactions": "La fibra viscosa de la linaza puede retrasar la absorción de pastillas tomadas por boca; separar la toma al menos 2 horas de cualquier medicina. Por su cafeína y efecto ligero para eliminar líquidos, consultar al médico si toma medicamentos para la presión o para orinar.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Infusión herbal depurativa y regularidad intestinal",
-      "text": "Por qué Piñalim es tan efectivo para el tránsito: la combinación de mucílagos de linaza con los polifenoles de Camellia sinensis y la pulpa de piña crea una infusión caliente que estimula suavemente el vaciado del colon al amanecer.",
+      "text": "Por qué Piñalim es tan efectivo para el tránsito: la combinación de fibra vegetal suave de linaza con los polifenoles de Camellia sinensis y la pulpa de piña crea una infusión caliente que estimula suavemente el vaciado del colon al amanecer.",
       "sources": [
         {
           "title": "EMA: linaza (Lini semen) para la regularidad intestinal",
@@ -4040,13 +4040,13 @@ window.manualData.productos = [
     "shortDesc": "Tabletas energéticas con vitamina B1 (tiamina), vitamina E, ácido fólico, CoQ10, cafeína, guaraná, jalea real, polen, miel, lecitina de soya, calcio y magnesio para despejar el sueño y dar empuje diurno.",
     "ingredients": "Vitamina B1 (tiamina), vitamina E, ácido fólico, CoQ10, cafeína, jalea real, polen de flores, lecitina de soya, miel de abeja, guaraná, gluconato de calcio, sulfato de magnesio.",
     "serving": "1 a 2 tabletas (500 mg c/u)",
-    "timing": "Según indicación",
-    "intakeInstructions": "Tomar de 1 a 2 tabletas al día.",
+    "timing": "Por la mañana con el desayuno (evitar por la tarde o noche)",
+    "intakeInstructions": "Tomar de 1 a 2 tabletas por la mañana con el desayuno y un vaso de agua. Evitar por la tarde o noche para no quitar el sueño.",
     "benefits": [
       "Alerta mental inmediata: la cafeína y el guaraná ayudan a despejar la somnolencia y sostener el enfoque por la mañana.",
       "Energía con vitamina B1 y CoQ10: apoyan el aprovechamiento de nutrientes para sobrellevar el cansancio físico diurno.",
       "Vitaminas E, ácido fólico y jalea real con polen y miel: complementan la nutrición diaria junto con lecitina de soya.",
-      "Calcio y magnesio minerales: acompañan el aporte mineral diario en tabletas de 1 a 2 al día (evitar por la tarde o noche)."
+      "Complemento mineral de calcio y magnesio: acompaña la nutrición diaria de músculos y huesos durante el día."
     ],
     "contraindications": "No usar durante el embarazo, lactancia ni en menores de edad. Evitar si hay alergia a productos de abeja (jalea real, polen, miel) o a la soya. Contiene cafeína y guaraná: evitar en hipertensión no controlada, arritmias o sensibilidad a estimulantes.",
     "foodInteractions": "Tomar por la mañana con el desayuno que contenga grasas saludables (para aprovechar la vitamina E y CoQ10). Evitar tomar por la tarde o noche debido al contenido de cafeína y guaraná para no perturbar el descanso.",
@@ -4072,7 +4072,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con enfermedad renal, hipotensión, diabetes, o bajo tratamiento con diuréticos, antihipertensivos o antidiabéticos deben consultar a un profesional de la salud. Evitar sin valoración médica si existe obstrucción biliar o cálculos biliares.",
     "foodInteractions": "Tomar junto con las comidas principales acompañado de agua natural.",
-    "interactions": "Posee efecto diurético y favorece el metabolismo lipídico y de glucosa; puede potenciar la acción de medicamentos diuréticos, antihipertensivos e hipoglucemiantes orales. En personas bajo tratamiento médico continuo, separar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Ayuda a eliminar líquidos y puede bajar un poco más el azúcar o la presión. Si toma pastillas para la diabetes, la presión o para orinar, consulte primero a su médico y separe la toma al menos 2 horas de otras medicinas.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Eryngium carlinae y metabolismo lipídico tradicional",
@@ -4093,10 +4093,10 @@ window.manualData.productos = [
     "id": 149,
     "code": "7500645000746",
     "name": "TREONATO DE MAGNESIO",
-    "benefitSummary": "Magnesio L-Treonato (Magtein) para memoria de trabajo, claridad cerebral, migrañas y concentración profunda",
+    "benefitSummary": "Magnesio L-Treonato con vitamina C y D para memoria, claridad mental y descanso",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/TREONATO-MAGNESIO1.jpg",
-    "shortDesc": "Cápsulas de Magnesio L-Treonato puro. Es la única forma de magnesio capaz de cruzar la barrera hematoencefálica para elevar los niveles de magnesio dentro del cerebro; mejora la memoria de corto y largo plazo, combate la lentitud mental y previene migrañas por estrés.",
+    "shortDesc": "Cápsulas de L-Treonato de magnesio con vitamina C y D. Forma de magnesio pensada para llegar con facilidad al cerebro, apoyar la memoria y la concentración y ayudar a soltar la pesadez mental por estrés.",
     "researchNote": {
       "focus": "Funcionamiento nervioso y protección antioxidante",
       "sources": [
@@ -4120,12 +4120,12 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos.",
     "benefits": [
       "Nutrición directa para el cerebro: eleva la concentración de magnesio en las neuronas, acelerando el aprendizaje y la retención de información.",
-      "Alivio de migrañas y fatiga mental: relaja los vasos sanguíneos craneales y disuelve la pesadez mental tras jornadas extenuantes.",
-      "Sueño lúcido y reparador: calma la sobreactividad eléctrica cerebral nocturna para un descanso profundo sin sensación de pesadez al despertar."
+      "Menos fatiga mental: ayuda a despejar la cabeza pesada después de jornadas largas de trabajo o estudio.",
+      "Descanso más tranquilo: acompaña la calma mental por la noche para despertar sin sensación de pesadez."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con insuficiencia renal o bajo tratamiento con anticoagulantes, antidiabéticos o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar con alimentos ligeros por la mañana o bien por la tarde/noche para apoyar la función cognitiva y el descanso cerebral; no causa la laxitud digestiva de otros magnesios.",
-    "interactions": "Separar la toma al menos 2 a 3 horas de antibióticos (tetraciclinas y quinolonas), bifosfonatos y levotiroxina para evitar que el magnesio reduzca su absorción intestinal.",
+    "contraindications": "Consultar primero con un médico en embarazo, lactancia, problemas de riñón o si toma medicamentos para adelgazar la sangre, la diabetes o para orinar.",
+    "foodInteractions": "Tomar con alimentos ligeros por la mañana, tarde o noche para apoyar la mente y el descanso; no suele soltar el estómago como otros magnesios.",
+    "interactions": "Separar la toma al menos 2 a 3 horas de antibióticos, medicamentos para los huesos (bisfosfonatos) y pastillas para la tiroides (levotiroxina), para que el magnesio no estorbe su absorción.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -4162,19 +4162,19 @@ window.manualData.productos = [
       "Calma mental con teanina y azahar: ayudan a bajar las revoluciones y disipar la tensión mental del día para relajarse y prepararse para dormir plácidamente.",
       "Respaldo nocturno complementario con vitamina D3: apoya el bienestar general en el descanso sin provocar pesadez al despertar."
     ],
-    "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes, trastornos hepáticos o bajo tratamiento con antidepresivos de prescripción médica, ansiolíticos, hipnóticos o anticoagulantes deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar preferentemente 30 a 60 minutos antes de dormir con agua o un refrigerio ligero a base de carbohidratos (como fruta o galleta) que favorece el paso del triptófano al cerebro; evitar cenas con exceso de proteínas puras que compiten por su absorción.",
-    "interactions": "No combinar con antidepresivos (ISRS como sertralina o fluoxetina, o IMAO) sin supervisión médica por riesgo de síndrome serotoninérgico. Potencia la acción de medicamentos sedantes y ansiolíticos.",
+    "contraindications": "Consultar antes con su médico en embarazo, lactancia, alergia a sus ingredientes, problemas del hígado o si toma pastillas para la depresión, los nervios, para dormir o adelgazar la sangre.",
+    "foodInteractions": "Tomar de 30 a 60 minutos antes de dormir con agua o una fruta ligera; evitar tomarlo justo después de una cena muy pesada en carnes o proteínas para que se aproveche mejor.",
+    "interactions": "NO combinar con medicamentos para la depresión (como sertralina o fluoxetina) ni otros antidepresivos por riesgo de reacción grave por exceso de serotonina. También aumenta el sueño si se junta con tranquilizantes o pastillas para dormir.",
     "packageContent": "30 cápsulas"
   },
   {
     "id": 151,
     "code": "7500645001446",
     "name": "ZEN GREENS 200G",
-    "benefitSummary": "Bebida verde con 3 fibras, 22 superalimentos, enzimas digestivas y probióticos para desinflamar y desintoxicar",
+    "benefitSummary": "Bebida verde con 3 fibras, 14 extractos vegetales, enzimas digestivas y probióticos para desinflamar y activar la digestión",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/ZenGreen1.jpg",
-    "shortDesc": "Polvo verde multivitamínico y digestivo que combina tres tipos de fibra prebiótica, enzimas vegetales, probióticos vivos y 14 extractos botánicos desintoxicantes. Ideal para tomar cada mañana en agua o jugo verde para aplanar el abdomen, activar la digestión, eliminar toxinas y llenarse de energía limpia.",
+    "shortDesc": "Polvo verde digestivo que reúne tres fibras prebióticas, enzimas vegetales, probióticos vivos y 14 extractos de plantas y vegetales. Ideal para tomar cada mañana en agua o jugo verde para desinflamar el abdomen, aliviar la digestión pesada y dar energía limpia.",
     "ingredients": "Inulina (1500 mg), FOS (1000 mg), fibra de acacia (500 mg), espinaca (200 mg), apio (200 mg), pepino (200 mg), nopal (200 mg), piña (300 mg), alfalfa (100 mg), extracto de té verde (200 mg), extracto de aloe vera (200 mg), cúrcuma (200 mg), jengibre (150 mg), extracto de alcachofa (100 mg), guaraná (100 mg), clorofila (50 mg), pimienta negra (5 mg), bromelina (30 mg), papaína (30 mg), enzimas vegetales (40 mg), Lactobacillus rhamnosus GG (3 millones de UFC), Bifidobacterium bifidum (2 millones de UFC) por porción.",
     "serving": "1 medida (6 g)",
     "timing": "Preferentemente por la mañana en ayunas o con el desayuno",
@@ -4184,9 +4184,9 @@ window.manualData.productos = [
       "Digestión ligera con enzimas vegetales: la bromelina, la papaína y otras enzimas vegetales descomponen los alimentos rápidamente, mientras el jengibre, la cúrcuma, la alcachofa y el extracto de aloe vera reconfortan el estómago y la vesícula.",
       "Verdes desintoxicantes y energía natural: aporta espinaca, apio, pepino, nopal, piña y alfalfa con clorofila purificante, complementados con extracto de té verde y guaraná para activar la vitalidad diaria, y pimienta negra para máxima absorción."
     ],
-    "contraindications": "No recomendado durante el embarazo o la lactancia sin consulta médica. Personas sensibles a la cafeína (presente en guaraná y té verde) deben tener precaución. Personas con trastornos hepáticos o que toman anticoagulantes deben consultar a un profesional de la salud. Por su contenido de cúrcuma y alcachofa, evitar sin valoración médica en obstrucción o cálculos biliares. Precaución en inmunosupresión grave por su contenido de probióticos. Consultar al médico en caso de enfermedad renal o antecedentes de cálculos de oxalato.",
-    "foodInteractions": "Disolver una medida en un vaso grande con agua (250 a 300 ml) o licuado y tomar por la mañana en ayunas o con el desayuno; mantener una adecuada hidratación a lo largo del día para permitir que la fibra prebiótica se expanda sin generar distensión.",
-    "interactions": "Por su contenido de probióticos, separar al menos 2 a 3 horas de antibióticos orales. La presencia de cúrcuma y alcachofa requiere consultar al médico si se toman medicamentos anticoagulantes o fármacos procesados por el hígado; en general, espaciar al menos 2 horas de cualquier medicamento oral.",
+    "contraindications": "No usar en embarazo ni lactancia. Precaución si es sensible a la cafeína (contiene guaraná y té verde). Consultar antes al médico si tiene problemas del hígado, riñones, piedras en riñón o vesícula, defensas muy bajas o si toma anticoagulantes.",
+    "foodInteractions": "Disolver una medida en un vaso grande de agua (250 a 300 ml) o licuado por la mañana en ayunas o con el desayuno, y tomar suficiente agua durante el día para evitar gases o pesadez.",
+    "interactions": "Separar al menos 2 a 3 horas de antibióticos (por los probióticos) y al menos 2 horas de cualquier otra medicina. Consultar al médico si toma anticoagulantes o medicamentos procesados por el hígado.",
     "packageContent": "200 g",
     "researchNote": {
       "focus": "Fórmulas verdes integrales para digestión y bienestar metabólico",
@@ -4211,7 +4211,7 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/ZincYJengibre.jpg",
     "shortDesc": "Cápsulas de zinc elemental (20 mg) acompañadas de 400 mg de raíz de jengibre puro. Diseñadas para fortalecer el sistema inmune, la piel y el cabello, garantizando una digestión cómoda y sin náuseas al tomar el mineral.",
-    "ingredients": "Raíz de jengibre (Zingiber officinale) en polvo (400 mg), zinc elemental (20 mg, como gluconato, citrato u óxido) por cápsula.",
+    "ingredients": "Raíz de jengibre (Zingiber officinale) en polvo (400 mg) y zinc elemental (20 mg) por cápsula.",
     "serving": "1 cápsula (500 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
@@ -4221,8 +4221,8 @@ window.manualData.productos = [
       "Cuidado capilar, de uñas y piel: ayuda a frenar la caída del cabello por falta de minerales, fortalece uñas frágiles y combate brotes en la piel.",
       "Presentación rendidora de 90 cápsulas: 3 meses completos de protección con una sola cápsula al día tomada con alimentos."
     ],
-    "contraindications": "No administrar a menores de 12 años. Mujeres embarazadas o en lactancia, personas con alergia al jengibre, trastornos de coagulación o bajo tratamiento con anticoagulantes, antidiabéticos o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar siempre con una comida completa (desayuno o comida); evitar tomar en ayunas, ya que el zinc con el estómago vacío puede provocar náuseas o malestar estomacal súbito.",
+    "contraindications": "No dar a menores de 12 años. Consultar al médico en embarazo, lactancia, alergia al jengibre, problemas de sangrado o si toma anticoagulantes, pastillas para la diabetes o para orinar.",
+    "foodInteractions": "Tomar siempre con una comida completa (desayuno o comida); evitar en ayunas porque el zinc con el estómago vacío puede revolver el estómago o dar náuseas.",
     "interactions": "Separar la toma al menos 2 horas de antibióticos (como tetraciclinas o quinolonas) y de suplementos con hierro o calcio para no interferir en su absorción. Por el jengibre, consultar si usa medicamentos anticoagulantes.",
     "researchNote": {
       "focus": "Zinc elemental con jengibre para absorción gastrointestinal confortable",
@@ -4248,7 +4248,7 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/06/ZINCYAVENA_1.webp",
     "shortDesc": "Cápsulas de zinc elemental puro (20 mg). El mineral indispensable para madurar las defensas del organismo, acelerar la recuperación de resfriados, frenar la caída del cabello y mantener la piel limpia y radiante.",
-    "ingredients": "Zinc elemental 20 mg (como gluconato, citrato u óxido) por cápsula.",
+    "ingredients": "Zinc elemental (20 mg) por cápsula.",
     "serving": "1 cápsula (500 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día con alimentos.",
@@ -4259,8 +4259,8 @@ window.manualData.productos = [
       "Dosis diaria completa (20 mg): una sola cápsula al día cubre los requerimientos del cuerpo para más de 300 procesos vitales."
     ],
     "contraindications": "Mujeres embarazadas o en lactancia, personas con alergia a alguno de los componentes o bajo tratamiento con antibióticos, penicilamina o diuréticos deben consultar a un profesional de la salud.",
-    "foodInteractions": "Tomar siempre junto con alimentos del desayuno o la comida para prevenir náuseas y malestar estomacal. Evitar tomarlo al mismo tiempo que café cargado o cereales con alto contenido de fitatos que disminuyen su absorción.",
-    "interactions": "El zinc reduce la absorción de antibióticos del grupo de las fluoroquinolonas y tetraciclinas, así como de la levotiroxina; se debe separar la toma un mínimo de 2 a 3 horas. No presenta otras interacciones adversas a dosis habituales. Separar aproximadamente 2 horas de suplementos de hierro, calcio o antiácidos para evitar competencia en su absorción.",
+    "foodInteractions": "Tomar siempre con alimentos en el desayuno o la comida para evitar náuseas. Evitar tomarlo junto con café cargado, salvado o cereales integrales crudos porque reducen su absorción.",
+    "interactions": "Separar de 2 a 3 horas de antibióticos y de pastillas para la tiroides (levotiroxina), y unas 2 horas de suplementos de hierro, calcio o antiácidos para que no se estorben al absorberse.",
     "researchNote": {
       "focus": "Zinc elemental en la maduración leucocitaria y la integridad dérmica",
       "text": "Importancia fisiológica del zinc en el organismo: el zinc es un oligoelemento crucial para la transcripción genética y la producción de citoquinas en los linfocitos T. La deficiencia de zinc se traduce de inmediato en mayor susceptibilidad a infecciones respiratorias y retraso en la cicatrización. Una dosis de 20 mg diarios restaura los depósitos celulares sin sobrecargar las vías de transporte intestinal.",
@@ -4284,7 +4284,7 @@ window.manualData.productos = [
     "benefitSummary": "Citrato de calcio puro de alta absorción con Vitamina D3 que fortalece huesos sin estreñimiento ni pesadez",
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/05/CALCIUM-CITRATE1.jpg",
-    "shortDesc": "Citrato de calcio orgánico con vitamina D3 y extracto de avena. La sal de calcio predilecta para personas con osteopenia, osteoporosis o fragilidad ósea que no toleran el carbonato de calcio comercial; se absorbe sin requerir ácido gástrico y no provoca gases ni estreñimiento.",
+    "shortDesc": "Citrato de calcio orgánico (2 cápsulas de 510 mg aportan 1,000 mg de citrato de calcio, junto con extracto de avena y vitamina D3). Opción suave para fortalecer huesos en personas que no toleran el calcio común, ya que se absorbe fácil y no provoca gases ni estreñimiento.",
     "ingredients": "Citrato de calcio (1,000 mg por porción), extracto de avena (Avena sativa L.) (20 mg), vitamina D3 (colecalciferol) (10 mcg / 400 UI).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
@@ -4294,9 +4294,9 @@ window.manualData.productos = [
       "Fijación activa con vitamina D3: aporta 400 UI de colecalciferol para depositar el mineral directamente en el hueso y frenar la pérdida de densidad ósea.",
       "Nutrición mineral con avena botánica: aporta oligoelementos vegetales que enriquecen la fórmula para el cuidado diario de huesos, dientes y uñas quebradizas."
     ],
-    "contraindications": "Personas con hipercalcemia, insuficiencia renal o que tomen digitálicos deben consultar a su médico antes de consumirlo. No recomendado en caso de hipersensibilidad a alguno de sus componentes.",
-    "foodInteractions": "Puede tomarse con o sin alimentos gracias a la alta solubilidad del citrato de calcio; consumirlo preferentemente junto con el almuerzo o cena para favorecer la absorción sinérgica con la vitamina D3.",
-    "interactions": "El calcio quelante puede reducir la absorción de levotiroxina para la tiroides, bisfosfonatos y ciertos antibióticos (quinolonas y tetraciclinas); espaciar la toma al menos 4 horas de la levotiroxina y 2 a 3 horas de los antibióticos y suplementos de hierro.",
+    "contraindications": "Personas con calcio elevado en sangre, problemas en los riñones, alergia a alguno de sus ingredientes o que tomen medicamentos para el corazón (como digoxina) deben consultar primero a su médico.",
+    "foodInteractions": "Puede tomarse con o sin alimentos porque se disuelve fácil; tomarlo preferentemente con la comida o cena ayuda a aprovechar mejor la vitamina D3.",
+    "interactions": "El calcio puede estorbar la absorción de pastillas para la tiroides (separar al menos 4 horas), medicamentos para los huesos (bisfosfonatos), antibióticos y suplementos de hierro (separar de 2 a 3 horas).",
     "packageContent": "60 cápsulas"
   },
   {
@@ -4308,9 +4308,9 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/ABANGREENVERDE.png",
     "shortDesc": "Jarabe tradicional con miel pura de abeja, propóleo, vitamina C y nueve extractos botánicos (gordolobo, eucalipto, bugambilia, saúco, malva y fenogreco). Suaviza la garganta rasposa, ablanda flemas retenidas y reconforta las vías respiratorias.",
     "ingredients": "Miel de abeja, propóleo, extractos de: eucalipto (Eucalyptus), bugambilia (Bougainvillea), gordolobo (Verbascum thapsus), fenogreco (Trigonella foenum-graecum), saúco (Sambucus), malva (Malva sylvestris), mentol, esencia de miel, vitamina C (ácido ascórbico).",
-    "serving": "12 ml (1 cucharada) cada 4 horas",
+    "serving": "12 ml (1 cucharada) cada 4 a 6 horas, máximo 4 a 6 tomas al día",
     "timing": "Cada 4 horas, con o sin alimentos",
-    "intakeInstructions": "Adultos y niños mayores de 10 años: Tomar 1 cucharada (12 ml) cada 4 horas. Agitar bien el envase antes de cada uso. No exceder la porción diaria recomendada.",
+    "intakeInstructions": "Adultos y niños mayores de 10 años: tomar 1 cucharada (12 ml) cada 4 a 6 horas (máximo 4 a 6 tomas al día). En niños de 1 a 9 años, consultar antes al pediatra. Agitar bien antes de usar.",
     "benefits": [
       "Suaviza la garganta y calma la tos: la miel de abeja y la malva forman una película protectora emoliente que alivia el ardor y los accesos de tos.",
       "Expectoración y despeje de flemas: el gordolobo y la bugambilia ayudan a fluidificar las secreciones acumuladas en el pecho para expulsarlas fácilmente.",
@@ -4318,12 +4318,12 @@ window.manualData.productos = [
       "Refuerzo de defensas familiares: el propóleo, saúco y la vitamina C fortalecen la respuesta del cuerpo para una recuperación rápida y completa.",
       "Sabor agradable con toque de limón: fórmula deliciosa y dulce que facilita la toma constante tanto en jóvenes como en adultos."
     ],
-    "contraindications": "No administrar a menores de 1 año (riesgo de botulismo infantil por la miel). Personas con alergia a productos apícolas (miel, propóleo, polen) o a alguno de los componentes. No consumir durante el embarazo o periodo de lactancia sin consultar a un profesional de la salud. Contiene azúcares naturales; consumir con moderación en caso de diabetes.",
+    "contraindications": "Prohibido en bebés menores de 1 año por el contenido de miel. Evitar en alergia a productos de abeja (miel, propóleo, polen). Consultar en embarazo o lactancia, y moderar en diabetes por la miel.",
     "foodInteractions": "Tomar directamente con cuchara o disuelto en una taza de infusión tibia, preferentemente después de los alimentos o antes de descansar para lubricar la garganta y calmar la irritación respiratoria.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas con diabetes considerar el aporte de azúcares naturales de la miel, y en polifarmacia espaciar la toma al menos 2 horas de medicamentos orales.",
+    "interactions": "No tiene interacciones graves conocidas; en diabetes considerar el azúcar natural de la miel, y si toma varios medicamentos diarios, separar la toma al menos 2 horas.",
     "researchNote": {
       "focus": "Jarabe balsámico multitarget para tos, irritación de garganta y defensas",
-      "text": "Sinergia botánica y apícola en vías respiratorias: la combinación de miel natural con gordolobo (Verbascum thapsus), saúco (Sambucus nigra) y eucalipto ofrece un triple mecanismo: los mucílagos de la malva calman la irritación mecánica de la mucosa faríngea; las saponinas del gordolobo fluidifican las secreciones bronquiales; y los bioflavonoides del propóleo y saúco refuerzan la defensa antioxidante celular ante infecciones estacionales.",
+      "text": "Sinergia botánica y apícola en vías respiratorias: la combinación de miel natural con gordolobo (Verbascum thapsus), saúco (Sambucus nigra) y eucalipto ofrece un triple mecanismo: los fibra vegetal suave de la malva calman la irritación mecánica de la garganta; las saponinas del gordolobo fluidifican las secreciones bronquiales; y los bioflavonoides del propóleo y saúco refuerzan la defensa antioxidante celular ante infecciones estacionales.",
       "sources": [
         {
           "title": "EMA: monografía sobre flor de saúco (Sambucus nigra) para el resfriado común",
@@ -4349,10 +4349,10 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/ABANGREEN-ROJO.png",
     "shortDesc": "Jarabe de máxima potencia con miel de abeja, propóleo, ajo negro madurado, aceite de orégano, plantas pectorales y vitamina C. Diseñado para combatir catarros severos, tos persistente, pecho apretado y defensas debilitadas.",
-    "ingredients": "Miel de abeja, propóleo, extractos de: gordolobo (Verbascum thapsus), ajo negro (Allium nigrum), orégano (Origanum vulgare), bugambilia (Bougainvillea), fenogreco (Trigonella foenum-graecum), eucalipto (Eucalyptus), saúco (Sambucus), malva rosa (Alcea rosea), mentol, vitamina C (ácido ascórbico).",
-    "serving": "20 ml (2 vasos dosificadores) cada 4 horas (adultos)",
+    "ingredients": "Miel de abeja, propóleo y extractos de gordolobo, ajo negro madurado, orégano, bugambilia, fenogreco, eucalipto, saúco, malva rosa, mentol y vitamina C.",
+    "serving": "Adultos: 20 ml (2 vasitos dosificadores) cada 4 a 6 horas (máximo 4 tomas al día)",
     "timing": "Cada 4 horas, con o sin alimentos",
-    "intakeInstructions": "Adultos: Tomar 2 vasos dosificadores (20 ml) cada 4 horas. Niños: Tomar 1 vaso dosificador (10 ml) cada 4 horas. Agitar bien el envase antes de cada uso. No exceder la porción diaria recomendada.",
+    "intakeInstructions": "Adultos: tomar 20 ml cada 4 a 6 horas (máximo 4 tomas al día). Niños mayores de 4 años: tomar 10 ml cada 4 a 6 horas (en menores de 4 años consultar al pediatra; prohibido en menores de 1 año). Agitar bien antes de usar.",
     "benefits": [
       "Mayor potencia antibacteriana y antiviral: incorpora ajo negro y orégano concentrado para combatir las infecciones respiratorias más resistentes.",
       "Descongestión profunda del pecho: el gordolobo, malva rosa y saúco aflojan y desprenden flemas espesas y pegadas en bronquios.",
@@ -4362,10 +4362,10 @@ window.manualData.productos = [
     ],
     "contraindications": "No administrar a menores de 1 año (riesgo de botulismo infantil por la miel). Personas con alergia a productos apícolas (miel, propóleo, polen) o a alguno de los componentes. Mujeres embarazadas o en periodo de lactancia deben consultar a su médico antes de consumirlo. Contiene azúcares naturales; consumir con moderación en caso de diabetes.",
     "foodInteractions": "Tomar directamente o diluido en infusión tibia, de preferencia con o después de los alimentos matutinos o del mediodía para facilitar una digestión suave y favorecer el confort respiratorio.",
-    "interactions": "Por el extracto de ajo negro, consultar con el médico o farmacéutico si toma anticoagulantes o antiagregantes plaquetarios (como warfarina o aspirina), ya que puede sumar un leve efecto antiagregante.",
+    "interactions": "Por el ajo negro, consultar al médico si toma medicamentos para adelgazar la sangre o evitar coágulos (como warfarina o aspirina), ya que puede aumentar el riesgo de sangrado.",
     "researchNote": {
       "focus": "Jarabe reforzado con ajo negro y orégano para afecciones respiratorias severas",
-      "text": "Por qué la fórmula con ajo negro y orégano es más efectiva en catarros rebeldes: el orégano aporta carvacrol que combate microorganismos que colonizan el tracto respiratorio superior, mientras el ajo negro fermentado suministra polifenoles y S-alil-cisteína con alto poder antiinflamatorio bronquial. La base de miel y gordolobo garantiza una acción emoliente prolongada sobre la mucosa faríngea.",
+      "text": "Por qué la fórmula con ajo negro y orégano es más efectiva en catarros rebeldes: el orégano aporta carvacrol que combate microorganismos que colonizan el tracto respiratorio superior, mientras el ajo negro fermentado suministra polifenoles y S-alil-cisteína con alto poder antiinflamatorio bronquial. La base de miel y gordolobo garantiza una acción emoliente prolongada sobre la garganta.",
       "sources": [
         {
           "title": "PubMed NIH: propiedades antimicrobianas del ajo y orégano en afecciones respiratorias",
@@ -4390,16 +4390,16 @@ window.manualData.productos = [
     "ingredients": "Metilsulfonilmetano (MSM) (125 mg), glucosamina (100 mg), cúrcuma (Curcuma longa) (100 mg), nogal (Juglans regia) (50 mg), vitamina C (30 mg), calcio (40 mg), magnesio (30 mg), vitamina B2 (riboflavina) (2 mg), vitamina B6 (piridoxina) (2 mg), zinc (10 mg), hierro (5 mg), potasio (5 mg), vitamina B12 (cianocobalamina) (100 mcg), fósforo (0.9 mg).",
     "serving": "1 cápsula al día",
     "timing": "Después de los alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día, preferentemente después de los alimentos, acompañada de agua. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 1 cápsula al día después de comer con agua. Para uso continuo prolongado, consultar con un médico.",
     "benefits": [
-      "Confort y flexibilidad articular: el msm, la glucosamina y la cúrcuma trabajan en conjunto para desinflamar las articulaciones, nutrir el cartílago y devolver la soltura al movimiento diario.",
-      "Protección herbal y colágeno: el nogal complementa el aporte vegetal y la vitamina c favorece la formación natural de colágeno para cuidar tendones, ligamentos y cartílagos.",
+      "Confort y flexibilidad articular: el MSM, la glucosamina y la cúrcuma trabajan en conjunto para desinflamar las articulaciones, nutrir el cartílago y devolver la soltura al movimiento diario.",
+      "Protección herbal y colágeno: el nogal complementa el aporte vegetal y la vitamina C favorece la formación natural de colágeno para cuidar tendones, ligamentos y cartílagos.",
       "Estructura ósea y fuerza muscular: el calcio, el magnesio, el potasio y el fósforo aportan minerales indispensables para conservar huesos densos y asegurar una potente contracción muscular sin calambres.",
-      "Vitalidad y rendimiento físico: las vitaminas b2, b6 y b12 junto con el zinc y el hierro nutren las células, ayudan a formar glóbulos rojos y reducen la sensación de fatiga corporal."
+      "Vitalidad y rendimiento físico: las vitaminas B2, B6 y B12 junto con el zinc y el hierro nutren las células, ayudan a formar glóbulos rojos y reducen la sensación de fatiga corporal."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula.",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 18 años. Evitar si es alérgico a mariscos o crustáceos (por la glucosamina), a la nuez de nogal o a cualquier componente de la fórmula.",
     "foodInteractions": "Tomar con las comidas principales acompañado de un vaso de agua; los alimentos favorecen la tolerancia gástrica de los minerales y facilitan la asimilación de la cúrcuma y la glucosamina.",
-    "interactions": "Por su contenido de glucosamina y cúrcuma, consultar con el médico en caso de tomar medicamentos anticoagulantes o antiagregantes plaquetarios (como warfarina o aspirina), o antidiabéticos orales. Separar al menos 2 horas de otros medicamentos.",
+    "interactions": "Por su glucosamina y cúrcuma, consultar al médico si toma medicamentos para adelgazar la sangre o evitar coágulos (warfarina o aspirina) o pastillas para la diabetes. Separar al menos 2 horas de otras medicinas.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -4415,14 +4415,14 @@ window.manualData.productos = [
     "timing": "Dentro de los 60 minutos posteriores al entrenamiento o como colación proteica",
     "intakeInstructions": "Mezclar 1 medida (39.5 g) con 350 ml de agua fría o leche vegetal. Agitar en shaker durante 20 a 30 segundos hasta disolver. Se recomienda consumir de 1 a 2 porciones al día, dependiendo de las necesidades proteicas y nivel de actividad física.",
     "benefits": [
-      "Máximo aporte proteico vegetal: combina proteína de chícharo y arroz con leucina, isoleucina y valina para detonar la síntesis de proteína muscular.",
+      "Alto aporte proteico vegetal: combina proteína de chícharo y arroz con aminoácidos BCAA (leucina, isoleucina y valina) para ayudar a reparar y formar músculo.",
       "Sabor chocolate gourmet con cocoa y cacao: elaborado con polvo de cocoa y cacao fino de aroma endulzado con stevia natural y un toque de sal rosa.",
-      "Digestión ligera y flora intestinal sana: incluye lactobacillus acidophilus y bifidobacterium bifidum que garantizan una digestión rápida sin inflamación estomacal.",
-      "Recuperación electrolítica balanceada: la sal rosa aporta oligoelementos que hidratan y mejoran la recuperación neuromuscular post-entrenamiento."
+      "Digestión ligera: incluye probióticos vivos (Lactobacillus acidophilus y Bifidobacterium bifidum) junto con cocoa, cacao real y stevia sin caer pesado.",
+      "Minerales después de entrenar: la sal rosa aporta minerales naturales que ayudan a hidratar y reponer el cuerpo tras el ejercicio."
     ],
     "contraindications": "Mujeres embarazadas, en periodo de lactancia o personas con alguna condición médica (especialmente renal o hepática) deben consultar a su profesional de la salud antes de consumir este producto. Este producto es fabricado en instalaciones que también procesan lácteos y derivados de soya.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua o leche vegetal para favorecer la recuperación física y la masa muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No tiene interacciones conocidas; si toma varios medicamentos diarios, espaciar la toma 2 horas (y separar de antibióticos por los probióticos).",
     "packageContent": "578 g"
   },
   {
@@ -4435,16 +4435,16 @@ window.manualData.productos = [
     "shortDesc": "Multivitamínico deportivo en cápsulas enriquecido con glutamina, glicina y un espectro completo de minerales para proteger el organismo del desgaste por entrenamiento continuo.",
     "ingredients": "Glicina, ácido ascórbico (vitamina C), glutamina, carbonato de calcio, fosfato de potasio, sulfato de magnesio, niacina (vitamina B3), D-tocoferol acetato (vitamina E), pantotenato de calcio (vitamina B5), sulfato ferroso, riboflavina (vitamina B2), tiamina (vitamina B1), óxido de zinc, sulfato de manganeso, gluconato de cobre, retinol palmitato (vitamina A), ácido fólico, biotina, filoquinona (vitamina K), colecalciferol (vitamina D3) y cianocobalamina (vitamina B12).",
     "serving": "3 cápsulas al día",
-    "timing": "1 cápsula antes de cada alimento (distribuir con las comidas principales)",
-    "intakeInstructions": "Tomar 3 cápsulas al día (1 antes de cada alimento) para optimizar la absorción de vitaminas liposolubles. No exceder la porción diaria recomendada.",
+    "timing": "3 cápsulas al día, repartidas con las comidas principales (desayuno, comida y cena)",
+    "intakeInstructions": "Tomar 3 cápsulas al día, 1 con cada comida principal (desayuno, comida y cena) para cuidar el estómago y aprovechar mejor todas sus vitaminas. No exceder la dosis diaria.",
     "benefits": [
       "Recuperación y protección con aminoácidos: la glutamina y la glicina apoyan la regeneración muscular, cuidan los tejidos conectivos y alivian el estrés físico del entrenamiento.",
-      "Energía y vitalidad física: el complejo de vitaminas B1, B2, B3, B5, B12, biotina y ácido fólico activa el metabolismo energético celular y reduce la sensación de fatiga.",
-      "Escudo antioxidante e inmunológico: las vitaminas A, C, E junto con zinc, cobre y manganeso combaten el daño de los radicales libres y fortalecen las defensas naturales.",
-      "Soporte para huesos y músculos: el calcio, magnesio, potasio, hierro, vitamina D3 y vitamina K favorecen la contracción muscular, la oxigenación y la solidez ósea."
+      "Energía diaria: el complejo B completo ayuda a convertir los alimentos en energía y reducir el cansancio.",
+      "Defensas y cuidado celular: las vitaminas A, C y E con zinc, cobre y manganeso protegen las células del desgaste físico y apoyan defensas.",
+      "Huesos y fuerza: el calcio, magnesio, potasio, hierro y vitaminas D3 y K apoyan huesos firmes y músculos activos."
     ],
     "contraindications": "Personas con enfermedades hepáticas o renales, mujeres embarazadas o en periodo de lactancia deben consultar a su médico antes de usar este producto. No exceder la dosis diaria indicada.",
-    "foodInteractions": "Consumir junto con el desayuno o la comida del mediodía; la presencia de alimentos previene la irritación gástrica de los minerales y mejora la absorción de las vitaminas liposolubles.",
+    "foodInteractions": "Tomar 1 cápsula junto con el desayuno, la comida y la cena; los alimentos evitan molestias en el estómago y ayudan a absorber mejor las vitaminas A, D3, E y K.",
     "interactions": "Contiene vitamina K y minerales que pueden interactuar con fármacos; consultar al médico si se toman anticoagulantes (warfarina), y separar la toma al menos 2 a 3 horas de antibióticos y 4 horas de levotiroxina para la tiroides.",
     "packageContent": "90 cápsulas"
   },
@@ -4452,7 +4452,7 @@ window.manualData.productos = [
     "id": 160,
     "code": "7503025737362",
     "name": "MCT OIL BIRDMAN",
-    "benefitSummary": "Energía cetogénica pura y enfoque mental",
+    "benefitSummary": "Aceite puro de coco de rápida absorción para energía limpia y enfoque mental",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/MCTOIL-BIRDMAN.webp",
     "shortDesc": "Aceite MCT 100% vegetal con 98% de ácido caprílico puro de coco, ideal para activar energía rápida y lucidez mental en café o licuados.",
@@ -4467,30 +4467,30 @@ window.manualData.productos = [
     ],
     "contraindications": "Personas con enfermedades hepáticas o renales, mujeres embarazadas o en periodo de lactancia deben consultar a su médico antes de usar este producto. No exceder la dosis diaria indicada.",
     "foodInteractions": "Consumir mezclado con alimentos, licuados, aderezos o café; iniciar con dosis pequeñas (media cucharada) y aumentar gradualmente para permitir la adaptación digestiva y evitar náuseas o diarrea.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "420 ml"
   },
   {
     "id": 161,
     "code": "7503016797498",
     "name": "VGREEN",
-    "benefitSummary": "Té verde, adaptógenos y vitalidad activa",
+    "benefitSummary": "Té verde, guaraná y plantas revitalizantes para energía y resistencia al cansancio",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/VGREEN.png",
-    "shortDesc": "Cápsulas energizantes con té verde concentrado, guaraná, rodiola y plantas adaptógenas para activar la vitalidad, quemar energía y mantener el enfoque diario.",
+    "shortDesc": "Cápsulas energizantes con té verde concentrado, guaraná, rodiola y plantas revitalizantes para activar el día y mantener la concentración.",
     "ingredients": "Polvo de hoja de té verde (Camellia sinensis) (620 mg), polvo de raíz de zarzaparrilla (Smilax aristolochiaefolia) (100 mg), polvo de hoja de toronjil (Melissa officinalis) (100 mg), mezcla HGO: polvo de hoja de damiana de campo (Turnera diffusa), polvo de semilla de guaraná (Paullinia cupana) (10 mg), polvo de raíz de rodiola rosea (Rhodiola rosea) (3.4 mg), polvo de flor de castilla, polvo de fruto de schisandra (Schisandra chinensis).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente por la mañana",
     "intakeInstructions": "Tomar 2 cápsulas al día, de preferencia por la mañana, acompañadas de suficiente agua. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), se recomienda consultar con un profesional de la salud.",
     "benefits": [
       "Activación y energía limpia: el té verde y el guaraná aportan cafeína natural y polifenoles que ayudan a elevar el gasto energético y mantener el estado de alerta.",
-      "Resistencia al estrés y fatiga: la rodiola, la schisandra y la damiana de campo actúan como adaptógenos vegetales que mejoran el rendimiento físico y mental ante jornadas demandantes.",
+      "Resistencia ante jornadas pesadas: la rodiola, schisandra y damiana de campo ayudan a sostener el ánimo y el rendimiento físico y mental.",
       "Confort digestivo y depuración: la zarzaparrilla y la flor de castilla favorecen la eliminación de líquidos retenidos y ayudan a desinflamar de forma suave.",
       "Serenidad y balance funcional: el toronjil calma la tensión nerviosa y brinda equilibrio emocional para una energía despierta sin inquietud."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula.",
     "foodInteractions": "Consumir con el desayuno o antes de la comida del mediodía acompañado de un vaso de agua; evitar tomarlo por la noche debido a la presencia de té verde y guaraná estimulantes.",
-    "interactions": "Por su contenido de cafeína y plantas adaptógenas, consultar al médico si el cliente toma fármacos antihipertensivos, anticoagulantes, antidepresivos o ansiolíticos; espaciar al menos 2 horas de otros medicamentos.",
+    "interactions": "Por su cafeína y plantas energizantes, consultar al médico si toma medicamentos para la presión, adelgazar la sangre, la depresión o los nervios; separar al menos 2 horas de otras medicinas.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -4519,15 +4519,15 @@ window.manualData.productos = [
       ]
     },
     "ingredients": "Extracto de Ashwagandha (Withania somnifera) estandarizado al 2.5% de withanólidos (600 mg por porción diaria), L-Teanina (200 mg por porción diaria), Bisglicinato de Magnesio (aporta 225 mg de magnesio elemental por porción diaria).",
-    "serving": "Porción diaria por confirmar en la etiqueta vigente",
+    "serving": "1 a 3 cápsulas al día (según la porción indicada en el envase)",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 1 cápsula al día como toma habitual de mantenimiento, o hasta 3 cápsulas repartidas con los alimentos según la necesidad individual o indicación profesional.",
+    "intakeInstructions": "Tomar de 1 a 3 cápsulas al día repartidas con los alimentos y agua, siguiendo las indicaciones del envase.",
     "benefits": [
       "Tranquilidad activa durante el día: modula los picos de cortisol para enfrentar jornadas difíciles con serenidad y cabeza fría.",
       "Cero nudos ni tensión muscular: el bisglicinato de magnesio relaja contracturas en espalda, cuello y mandíbula provocadas por estrés.",
       "Mente enfocada y sin somnolencia: la L-Teanina genera una calma despierta que permite concentrarse y trabajar sin agobio."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula. Personas con hipertiroidismo, trastornos autoinmunitarios o bajo tratamiento farmacológico (sedantes, ansiolíticos, hipoglucemiantes, antihipertensivos) deben consultar a un profesional de la salud antes de consumirlo.",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 18 años. Consultar al médico si padece problemas de tiroides, enfermedades autoinmunes o si toma medicamentos para dormir, los nervios, el azúcar o la presión.",
     "foodInteractions": "Tomar con alimentos matutinos para control del estrés diurno, o con la cena para favorecer la relajación y el descanso reparador; tomar con alimentos disminuye la posibilidad de heces blandas por el magnesio.",
     "interactions": "Puede potenciar medicamentos sedantes, ansiolíticos y fármacos para la presión arterial o la glucosa. Separar la toma al menos 2 horas de antibióticos orales y medicamentos para la tiroides.",
     "packageContent": "30 cápsulas"
@@ -4551,8 +4551,8 @@ window.manualData.productos = [
       "Jarabe bebible de 990 ml: presentación familiar generosa para tomar antes de cada comida y mantener el estómago en calma todo el día."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes de la fórmula.",
-    "foodInteractions": "Tomar preferentemente en ayunas o 20 a 30 minutos antes de los alimentos para que los mucílagos del nopal y el aloe, junto con el cuachalalate, recubran y calmen la mucosa digestiva.",
-    "interactions": "Por su abundancia de mucílagos y fibra soluble, puede retrasar o reducir la absorción de medicamentos orales; se recomienda espaciar la toma al menos 2 horas de cualquier tratamiento farmacológico y consultar con su médico o farmacéutico si toma hipoglucemiantes o diuréticos.",
+    "foodInteractions": "Tomar preferentemente en ayunas o de 20 a 30 minutos antes de comer para que la fibra espesa del nopal y la sábila proteja y calme el estómago.",
+    "interactions": "Por su fibra vegetal espesa, puede retrasar la absorción de pastillas; separar al menos 2 horas de cualquier medicina y consultar al médico si toma medicamentos para el azúcar o para orinar.",
     "packageContent": "990 ml",
     "researchNote": {
       "focus": "Gastroprotección y confort digestivo",
@@ -4578,9 +4578,9 @@ window.manualData.productos = [
     "timing": "Preferentemente por la mañana",
     "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml) y dejar infusionar 3 a 5 minutos. Retirar el sobre y disfrutar.",
     "benefits": [
-      "Antioxidantes protectores EGCG: rico en epigalocatequina galato (EGCG), un polifenol que protege a las células contra el daño de los radicales libres.",
+      "Rico en antioxidantes naturales: aporta epigalocatequina galato (EGCG) y compuestos del té verde que protegen las células del desgaste diario.",
       "Metabolismo y energía limpia: contiene una suave dosis de cafeína natural que estimula el gasto calórico diario y ayuda a mantener la mente activa y enfocada.",
-      "Depuración celular y longevidad: neutraliza los radicales libres que envejecen los tejidos, promoviendo arterias limpias y un corazón sano.",
+      "Bienestar diario: sus antioxidantes cuidan los tejidos y acompañan el cuidado natural de la circulación y el corazón.",
       "Infusión tradicional en sobres: práctico formato de 30 sobres individuales para disfrutar caliente o frío a lo largo del día."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Contiene cafeína de forma natural. Consumir con precaución en personas sensibles a la cafeína.",
@@ -4602,12 +4602,12 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos que contengan grasas para optimizar la absorción. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
       "Potencia restauradora de 5000 UI: dosis intensiva de colecalciferol que eleva con rapidez la vitamina D en sangre y maximiza la fijación de calcio en huesos y dientes.",
-      "Base de aceite de oliva puro: al ser una vitamina liposoluble, el aceite de oliva asegura una absorción líquida óptima desde el primer momento de la ingesta.",
+      "Base de aceite de oliva puro: como la vitamina D3 se aprovecha mejor con grasas, el aceite de oliva ayuda a que el cuerpo la absorba desde el primer momento.",
       "Fuerza muscular e inmunidad: contribuye a la fuerza de la contracción muscular, reduce el riesgo de caídas en adultos mayores y fortalece las defensas respiratorias."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia sin supervisión médica. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes.",
-    "foodInteractions": "Tomar junto con una comida principal que aporte grasas saludables; la vitamina D3 es liposoluble y su absorción intestinal se maximiza en presencia de lípidos en los alimentos.",
-    "interactions": "No presenta interacciones farmacológicas frecuentes a dosis estándar; en caso de tomar diuréticos tiazídicos, digitálicos (digoxina) o polifarmacia, consultar con su médico para monitorear los niveles de calcio sérico.",
+    "foodInteractions": "Tomar con una comida que incluya grasas saludables (aguacate, huevo o aceite), ya que la vitamina D3 necesita grasa para absorberse bien.",
+    "interactions": "Consultar con su médico para vigilar los niveles de calcio si toma pastillas para orinar o la presión (diuréticos), medicinas para el corazón (digoxina) o varios tratamientos diarios.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -4628,32 +4628,32 @@ window.manualData.productos = [
       "Nutrición articular y árnica botánica: el extracto concentrado de árnica alivia golpes y torceduras, mientras la glucosamina reconforta cartílagos en rodillas, cuello y espalda.",
       "Presentación generosa de 240 g: frasco rendidor para aplicar de 2 a 3 veces al día con masaje suave en zonas adoloridas."
     ],
-    "contraindications": "No se use en menores de 12 años. Evitar contacto con ojos, mucosas y heridas abiertas. Si se presenta irritación o reacción alérgica, suspender su uso y consultar a un profesional de la salud.",
+    "contraindications": "Uso exclusivamente externo sobre piel sana (no ingerir). No usar en menores de 12 años ni cerca de ojos, boca o heridas abiertas. Evitar en alergia a la aspirina o salicilatos, y consultar en embarazo o lactancia; suspender si irrita la piel.",
     "foodInteractions": "Al ser un producto de aplicación tópica externa, no interactúa con los alimentos ni bebidas.",
     "interactions": "Al ser de uso externo local, no presenta interacciones farmacológicas sistémicas conocidas; por su contenido de salicilato de metilo, evitar aplicarlo simultáneamente con otros fármacos tópicos en la misma zona o en áreas muy extensas si se usan anticoagulantes orales.",
     "packageContent": "240 g"
   },
   {
     "id": 168,
-    "code": "'7503016797382",
+    "code": "7503016797382",
     "name": "HPR PROS GREEN",
     "benefitSummary": "Desinflamación prostática avanzada con licopeno y polen",
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/HPR-PROSGREEN-LIFE.png",
-    "shortDesc": "Terapia prostática avanzada con licopeno, polen de flores, pygeum, omega 3 y zinc para reducir la próstata crecida, desahogar la orina y desinflamar conductos.",
-    "ingredients": "Polen de flores, Omega 3 (150 mg), vitamina E (50 mg), zinc (20 mg), licopeno (10 mg), vitamina B6 (10 mg), polen de flores, pelos de elote, perejil, buchu, pygeum (en cantidades no especificadas).",
+    "shortDesc": "Fórmula masculina con licopeno, polen de flores, pygeum, omega 3 y zinc para desahogar las molestias al orinar y cuidar la salud de la próstata.",
+    "ingredients": "Omega 3 (150 mg), vitamina E (50 mg), zinc (20 mg), licopeno (10 mg), vitamina B6 (10 mg), polen de flores, pelos de elote, perejil, buchu y pygeum.",
     "serving": "1 cápsula al día",
     "timing": "Preferentemente con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos. No exceder la dosis diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
-      "Reducción del tamaño prostático: el licopeno y el polen de flores actúan directamente sobre el tejido glandular para reducir la hinchazón y molestias.",
+      "Apoyo prostático natural: el licopeno y el polen de flores acompañan el cuidado de la próstata y ayudan a disminuir las molestias al orinar.",
       "Desahogo urinario continuo: el pygeum, buchu y pelos de elote eliminan la retención de orina, permitiendo vaciar la vejiga sin esfuerzo ni dolor.",
       "Acción antiinflamatoria con omega 3: los ácidos grasos esenciales y la vitamina E calman la irritación de los conductos urinarios masculinos.",
       "Salud celular prostática: el zinc de alta dosis y la vitamina B6 protegen las células masculinas y apoyan la función hormonal cotidiana."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Personas con alergia a productos apícolas (polen) deben evitar su consumo.",
+    "contraindications": "Uso exclusivo para hombres adultos; no usar en menores de 18 años. Evitar si hay alergia al polen, productos de abeja o derivados del pescado (Omega 3).",
     "foodInteractions": "Tomar con el desayuno o la comida del mediodía; la presencia de Omega 3, licopeno y vitamina E requiere grasas de la dieta para su óptima absorción, y el zinc se tolera mejor con alimentos.",
-    "interactions": "Espaciar al menos 2 horas de antibióticos (tetraciclinas, quinolonas) por el contenido de zinc. Por sus extractos botánicos de soporte urinario (buchu, pelos de elote, perejil) y fitoesteroles (pygeum), consultar al médico si se toman diuréticos de prescripción o tratamientos para la próstata.",
+    "interactions": "Separar al menos 2 horas de antibióticos por el zinc. Consultar al médico si toma pastillas para orinar (diuréticos), medicamentos para adelgazar la sangre (por el Omega 3) o tratamientos médicos para la próstata.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -4663,7 +4663,7 @@ window.manualData.productos = [
     "benefitSummary": "Infusión tradicional mexicana de 7 plantas calmantes con azahar, tila y valeriana para nervios alterados y descanso nocturno",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/TE-7-AZAHARES-scaled.png",
-    "shortDesc": "Infusión en sobres individuales con la mezcla botánica tradicional de azahar, flor de tila, pasiflora, toronjil, manzanilla, menta y valeriana. El té de cabecera en los hogares mexicanos para calmar los nervios tras un susto o coraje y conciliar el sueño en familia.",
+    "shortDesc": "Infusión tradicional en sobres con mezcla de nueve plantas calmantes: azahar, tila, pasiflora, toronjil, manzanilla, hierbabuena, yerbaniz, zapote blanco y flor de manita. El té clásico para soltar los nervios tras un susto o coraje y preparar el descanso nocturno.",
     "researchNote": {
       "focus": "Infusión tradicional para la calma y el descanso",
       "sources": [
@@ -4703,7 +4703,7 @@ window.manualData.productos = [
     "id": 170,
     "code": "7503024738339",
     "name": "TÉ ABANGREEN",
-    "benefitSummary": "Té herbal respiratorio en sobres con bugambilia, gordolobo, eucalipto, saúco y tejocote para despejar el pecho",
+    "benefitSummary": "Té herbal respiratorio en sobres con eucalipto, gordolobo, saúco, tejocote, tabachín y propóleo para despejar el pecho",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/TE-ABANGREEN-scaled.png",
     "shortDesc": "Infusión tradicional mexicana en prácticos sobres para preparar caliente. Reúne eucalipto, tejocote, gordolobo, tabachín, saúco y propóleo para abrir el pecho, calmar la tos y reconfortar la garganta irritada.",
@@ -4719,7 +4719,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Personas con alergia a productos apícolas (propóleo) deben evitar su consumo.",
     "foodInteractions": "Tomar caliente o tibio después de las comidas o por la tarde/noche para descongestionar las vías respiratorias; no requiere precauciones dietéticas especiales.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en caso de tratamientos crónicos o polifarmacia, se sugiere espaciar la toma al menos 2 horas de los medicamentos orales y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; en caso de tratamientos crónicos o toma de varios medicamentos diarios, se sugiere espaciar la toma al menos 2 horas de los medicamentos orales y consultar con su médico o farmacéutico.",
     "researchNote": {
       "focus": "Infusión pectoral tradicional de bugambilia, gordolobo, eucalipto y saúco",
       "text": "Herbolaria mexicana para el aparato respiratorio: la bugambilia (Bougainvillea glabra) y el tejocote (Crataegus mexicana) forman parte de la farmacopea tradicional mexicana para el pecho cerrado. En infusión caliente, sus flavonoides y taninos suaves bañan la laringe mientras los vapores de cineol del eucalipto facilitan la expansión alveolar y la ventilación.",
@@ -4749,14 +4749,14 @@ window.manualData.productos = [
     "timing": "Preferentemente después de las comidas",
     "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
-      "Poder desinflamante botánico: infusión de flores de árnica para reconfortar el cuerpo adolorido tras golpes, torceduras o fatiga muscular intensa.",
+      "Poder desinflamante botánico: infusión de hojas de árnica mexicana para reconfortar el cuerpo adolorido tras golpes, torceduras o fatiga muscular intensa.",
       "Uso versátil en compresas o infusión: se puede tomar tibia o aplicar directamente en paños fríos sobre zonas con moretones o articulaciones cansadas.",
       "Confort corporal reconfortante: reconforta los músculos fatigados después de largas jornadas de trabajo físico o esfuerzo deportivo.",
-      "Flores seleccionadas en sobres individuales: presentación práctica de 30 sobres para preparar una infusión concentrada en pocos minutos."
+      "Hojas seleccionadas en sobres individuales: presentación práctica de 30 sobres para preparar una infusión concentrada en pocos minutos."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años.",
     "foodInteractions": "Consumir la infusión preferentemente después de los alimentos; no consumir en exceso ni de forma prolongada.",
-    "interactions": "Consultar con el médico si el cliente toma anticoagulantes o antiagregantes plaquetarios, ya que las lactonas de las asteráceas pueden interactuar con los procesos de coagulación; espaciar 2 horas de cualquier medicación oral.",
+    "interactions": "Consultar con el médico si toma medicamentos para adelgazar la sangre o evitar coágulos (warfarina o aspirina), ya que el árnica puede aumentar el riesgo de sangrado; separar 2 horas de otras medicinas.",
     "packageContent": "30 sobres"
   },
   {
@@ -4772,13 +4772,13 @@ window.manualData.productos = [
     "timing": "20 a 30 minutos antes de comer o después de las comidas",
     "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
-      "Apaga el fuego gástrico: la infusión caliente de corteza de cuachalalate neutraliza de inmediato la sensación de acidez y ardor en el estómago.",
-      "Cicatrización tradicional de la mucosa: regenera los tejidos irritados de la boca del estómago provocados por comida irritante o estrés.",
+      "Calma el ardor estomacal: la infusión tibia ayuda a aliviar la sensación de acidez en el estómago.",
+      "Cuidado tradicional de la mucosa: acompaña la protección del estómago irritado por comida picante o estrés.",
       "Digestión tranquila y ligera: asienta el estómago tras comidas muy condimentadas, salsas o café, evitando que los ácidos suban al esófago."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años.",
     "foodInteractions": "Tomar una taza caliente preferentemente 20 a 30 minutos antes de comer o justo después de los alimentos para ayudar a neutralizar la sensación de acidez y ardor estomacal.",
-    "interactions": "Por sus compuestos astringentes y taninos, puede interferir con la absorción de minerales (como el hierro) y de medicamentos orales; se sugiere separar la infusión al menos 2 horas de cualquier medicamento o suplemento y consultar con su médico o farmacéutico.",
+    "interactions": "Por sus compuestos vegetales naturales, puede disminuir la absorción de hierro y de algunos medicamentos; separar la toma al menos 2 horas de pastillas o suplementos.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Infusión herbal tradicional para confort estomacal",
@@ -4810,7 +4810,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Uso ocasional (máximo 7 días consecutivos). Personas con afecciones gastrointestinales deben consultar a un profesional de la salud. Contraindicado en obstrucción intestinal o dolor abdominal agudo de origen desconocido; no usar por más de 7 días continuos.",
     "foodInteractions": "Tomar una taza tibia preferentemente por la noche antes de dormir. Mantener una hidratación abundante durante el día siguiente para facilitar el tránsito intestinal y evitar retortijones o pesadez.",
-    "interactions": "Contiene hojas de sen con derivados antraquinónicos. Puede interactuar con diuréticos tiazídicos, de asa y corticosteroides potenciando la pérdida de potasio y el riesgo de hipocalemia; asimismo, puede potenciar la toxicidad de glucósidos digitálicos (digoxina). No tomar simultáneamente con medicamentos orales; separar al menos 2 horas.",
+    "interactions": "Por ser un laxante herbal fuerte, puede causar pérdida de potasio si se junta con pastillas para orinar (diuréticos) o corticoides, y alterar el efecto de medicamentos para el corazón como la digoxina. Separar al menos 2 horas de cualquier medicina tomada por boca.",
     "researchNote": {
       "focus": "Infusión herbolaria estandarizada de sen para estreñimiento agudo ocasional",
       "text": "Por qué la hoja de sen es el laxante vegetal de rescate más reconocido: las hojas de Senna alexandrina contienen senósidos naturales que llegan intactos al colon, donde la flora bacteriana los activa en metabolitos que estimulan las contracciones propulsoras del intestino e incrementan la secreción de agua y electrolitos. Esto produce un efecto evacuatorio predecible entre 6 y 12 horas después de su ingesta. La Agencia Europea de Medicamentos y la OMS recomiendan su uso puntual para estreñimiento de corto plazo (no más de 7 días continuos).",
@@ -4844,9 +4844,9 @@ window.manualData.productos = [
       "Antioxidantes y metabolismo: el té verde aporta catequinas que ayudan al metabolismo y dan vitalidad durante el día.",
       "Sabor reconfortante y especiado: una taza caliente que reconforta el cuerpo y acompaña la sobremesa de forma saludable."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Contiene cafeína de forma natural. Consumir con precaución en personas sensibles a la cafeína.",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 18 años. Contiene cafeína natural del té verde: usar con precaución si hay sensibilidad a estimulantes y evitar tarde por la noche.",
     "foodInteractions": "Tomar caliente o tibio inmediatamente después de las comidas principales para agilizar la digestión estomacal, prevenir gases y combatir la pesadez.",
-    "interactions": "El jengibre y la canela pueden influir sobre los niveles de glucosa en sangre y la agregación plaquetaria; se aconseja consultar con el médico si se toman fármacos antidiabéticos o anticoagulantes, espaciando su consumo al menos 2 horas de otros medicamentos.",
+    "interactions": "El jengibre y la canela pueden influir en el azúcar y la coagulación de la sangre; consultar al médico si toma pastillas para la diabetes o para adelgazar la sangre, y separar 2 horas de otras medicinas.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Termogénesis suave y confort digestivo",
@@ -4882,7 +4882,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Por su contenido de cúrcuma y jengibre, consultar al médico en caso de obstrucción o cálculos biliares, trastornos de coagulación o uso de anticoagulantes.",
     "foodInteractions": "Tomar una taza caliente después de las comidas principales para apoyar la digestión y reducir gases.",
-    "interactions": "La cúrcuma y el jengibre pueden potenciar el efecto de anticoagulantes, antiagregantes plaquetarios y medicamentos para la diabetes. En personas bajo tratamiento médico continuo o fármacos procesados por el hígado, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "La cúrcuma y el jengibre pueden aumentar el efecto de anticoagulantes, medicinas como aspirina y pastillas para la diabetes. Si toma medicación diaria o tiene problemas de vesícula, consultar al médico y separar al menos 2 horas.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Infusión carminativa y antiinflamatoria digestiva",
@@ -4911,11 +4911,11 @@ window.manualData.productos = [
       "Digestión suave y desinflamada: calma la pesadez de estómago después de comidas condimentadas y previene los retortijones.",
       "Alivio de gases y acidez: ayuda a disipar el ardor estomacal y expulsa los gases acumulados en el vientre.",
       "Calma el estrés y relaja el cuerpo: una taza caliente por la tarde o noche apaga la tensión nerviosa y prepara el organismo para un descanso profundo.",
-      "Infusión tradicional reconfortante: sobres individuales sin cafeína, apta para toda la familia y para tomar a cualquier hora del día."
+      "Infusión tradicional sin cafeína: sobres individuales suaves para disfrutar después de comer o antes de dormir."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años.",
     "foodInteractions": "Tomar una taza caliente o tibia después de las comidas o por la noche antes de dormir para relajar las paredes digestivas, aliviar cólicos y facilitar la digestión.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Antiespasmódico botánico y calma digestiva",
@@ -4946,13 +4946,13 @@ window.manualData.productos = [
     "intakeInstructions": "Calentar agua a 65 grados. Colocar el sobre en una taza, agregar agua caliente (200 ml), dejar infusionar 3 a 5 minutos, retirar el sobre y disfrutar.",
     "benefits": [
       "Eliminación de líquidos retenidos: la cola de caballo y los pelos de elote facilitan la diuresis suave para deshinchar piernas y vientre.",
-      "Limpieza y desinflamación de la vejiga: la pingüica y el palo azul calman la irritación urinaria, combaten bacterias y refrescan el tracto renal.",
+      "Limpieza y calma en la vejiga: la pingüica y el palo azul ayudan a desinflamar y refrescar las vías urinarias.",
       "Sensación de ligereza diaria: ayuda a depurar el organismo a través de los riñones y alivia la molestia de retención al final del día.",
       "Sabor herbal suave y reconfortante: infusión en sobres individuales libre de cafeína, perfecta para disfrutar caliente o fría a lo largo del día."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. Personas con problemas renales o bajo tratamiento médico deben consultar a un profesional de la salud. No usar sin valoración médica ante obstrucción urinaria o sospecha de cálculo impactado.",
     "foodInteractions": "Tomar después de los alimentos y asegurar una ingesta abundante de agua a lo largo del día (1.5 a 2 litros) para respaldar la función diurética y la limpieza del tracto urinario.",
-    "interactions": "Consultar con un profesional de la salud si está tomando medicamentos diuréticos, antihipertensivos o litio, debido a que el incremento en la excreción urinaria puede descompensar electrolitos o elevar la toxicidad del litio.",
+    "interactions": "Consultar al médico si toma pastillas para orinar (diuréticos), medicinas para la presión o litio, ya que al aumentar la salida de orina puede bajar sales minerales o alterar el efecto de esos tratamientos.",
     "packageContent": "30 sobres"
   },
   {
@@ -4970,12 +4970,12 @@ window.manualData.productos = [
     "benefits": [
       "Alivio natural de molestias por alérgenos y cambios de clima: ayuda a calmar estornudos, escurrimiento nasal y picazón de garganta por polen o polvo.",
       "Protección de vías respiratorias y pulmones: reconforta los bronquios y ayuda a mantener una respiración libre y sin opresión.",
-      "Poder antioxidante para vasos sanguíneos: neutraliza radicales libres protegiendo los capilares y la circulación de todo el cuerpo.",
+      "Cuidado de vasos sanguíneos: ayuda a proteger los capilares y la circulación frente al desgaste diario.",
       "Dosis completa de 1,000 mg diarios: dos cápsulas aportan la concentración óptima recomendada para mantener defensas sólidas todo el año."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes.",
     "foodInteractions": "Tomar preferentemente con una comida que contenga algo de grasas saludables (como aguacate o aceite de oliva) para mejorar sustancialmente la absorción intestinal de la quercetina.",
-    "interactions": "Consultar con el médico si se toman antibióticos (como quinolonas), anticoagulantes o antiagregantes plaquetarios, ya que la quercetina puede potenciar el efecto antiplaquetario y alterar la absorción de ciertos fármacos.",
+    "interactions": "Consultar al médico si toma antibióticos (como quinolonas) o medicamentos para adelgazar la sangre o evitar coágulos, ya que la quercetina puede aumentar el riesgo de sangrado y alterar la absorción de ciertos fármacos.",
     "researchNote": {
       "focus": "Quercetina como modulador de la respuesta alérgica y antioxidante vascular",
       "text": "Acción biológica del flavonoide quercetina: la quercetina ejerce un efecto estabilizador sobre la membrana de mastocitos y basófilos, regulando la degranulación y liberación de histamina mediada por alérgenos ambientales. Asimismo, inhibe enzimas proinflamatorias como la lipoxigenasa y fosfolipasa A2, protegiendo el epitelio respiratorio y la elasticidad microvascular.",
@@ -5003,7 +5003,7 @@ window.manualData.productos = [
     "ingredients": "Aceite de hígado de bacalao (vitaminas A y D), hipofosfitos de sodio, calcio, potasio, magnesio y hierro, extractos de eucalipto, saúco, lobaria pulmonaria, gordolobo y cassia fístula.",
     "serving": "Adultos: 15 ml, 3 veces al día",
     "timing": "Según necesidad, con o sin alimentos",
-    "intakeInstructions": "Adultos: Tomar 1 copita de 15 ml, 3 veces al día. Jóvenes: Tomar 1 copita de 15 ml, 2 veces al día. Niños: Tomar media copita, 3 veces al día. Agitar antes de usar.",
+    "intakeInstructions": "Adultos: tomar 15 ml 3 veces al día. Jóvenes: 15 ml 2 veces al día. Niños mayores de 4 años: 7.5 ml (media copita) 3 veces al día (en niños de 1 a 3 años consultar al pediatra; no dar a menores de 1 año). Agitar antes de usar.",
     "benefits": [
       "Regeneración de epitelios pulmonares: las vitaminas A y D naturales del aceite de bacalao nutren y reparan las mucosas respiratorias, acelerando la recuperación de los pulmones tras neumonías, bronquitis severas o infecciones respiratorias prolongadas.",
       "Expectoración profunda con lobaria y gordolobo: extractos botánicos que desprenden flemas viscosas de los bronquios y calman la tos seca y persistente.",
@@ -5011,7 +5011,7 @@ window.manualData.productos = [
       "Despeje balsámico de pecho y garganta: el eucalipto y el saúco abren las vías aéreas y reducen la opresión en el pecho desde la primera toma."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 1 año. No se consuma si es intolerante o sensible a cualquiera de los ingredientes (especialmente pescado).",
-    "foodInteractions": "Tomar con o inmediatamente después de los alimentos del desayuno o la comida para prevenir el retrogusto o reflujo a pescado y optimizar la asimilación de las vitaminas liposolubles A y D.",
+    "foodInteractions": "Tomar con o justo después del desayuno o la comida para evitar que repita el sabor a pescado y aprovechar mejor las vitaminas A y D.",
     "interactions": "Consultar con el médico si toma anticoagulantes (como warfarina) o medicamentos retinoides; evitar duplicar suplementos con altas dosis de vitamina A o D sin supervisión médica.",
     "researchNote": {
       "focus": "Aceite de hígado de bacalao y vitaminas A, D3 y C en la inmunidad respiratoria",
@@ -5036,7 +5036,7 @@ window.manualData.productos = [
     "benefitSummary": "Inositol puro en polvo para salud ovárica, balance hormonal y glucosa",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ZN-PURE-INOSITOL-RENDER-V2-AGOSTO2026.jpeg",
-    "shortDesc": "Inositol 100 % puro en polvo sin sabor (envase de 50 g para 10 días a 5 g/día) para acompañar el aprovechamiento normal de azúcares y el cuidado ovárico en bebida diaria.",
+    "shortDesc": "Inositol 100% puro en polvo sin sabor (envase de 50 g para 10 días a 5 g/día) para acompañar el aprovechamiento normal de azúcares y el cuidado ovárico en bebida diaria.",
     "ingredients": "Inositol (100% puro).",
     "serving": "5 g al día (1 cucharadita)",
     "timing": "Preferentemente acompañado de algún alimento",
@@ -5049,7 +5049,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 18 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes.",
     "foodInteractions": "Disolver la porción en agua, jugo o té y consumir junto con o justo antes de las comidas principales para favorecer la regulación de glucosa y su asimilación digestiva.",
-    "interactions": "No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento con antidiabéticos (metformina, insulina) monitorear la glucosa por posible sinergia hipoglucemiante, y en personas con polifarmacia se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No tiene interacciones graves conocidas; si toma medicamentos para el azúcar (metformina o insulina), vigile su glucosa porque puede bajar un poco más, y si toma varios tratamientos diarios, separe la toma al menos 2 horas.",
     "packageContent": "50 g"
   },
   {
@@ -5065,13 +5065,13 @@ window.manualData.productos = [
     "timing": "Preferentemente con alimentos",
     "intakeInstructions": "Tomar 4 cápsulas al día, preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (más de 3 meses), consultar con un profesional de la salud.",
     "benefits": [
-      "Máxima tolerancia digestiva sin efecto laxante: el quelato de bisglicinato no suelta el estómago ni provoca diarrea, siendo el mejor para estómagos sensibles.",
-      "400 mg de magnesio elemental completo: dosis clínica integral para relajar el sistema neuromuscular, calmar la tensión y disminuir la fatiga diaria.",
+      "Suave con el estómago: el bisglicinato de magnesio se tolera muy bien y no suele provocar diarrea.",
+      "Aporte completo de 400 mg elementales: ayuda a relajar músculos tensos, calmar el estrés y disminuir el cansancio diario.",
       "Con inulina de agave: fibra prebiótica soluble que protege la microbiota intestinal y optimiza el paso de nutrientes."
     ],
     "contraindications": "Consultar antes al médico si hay enfermedad de los riñones, ya que aporta 400 mg de magnesio elemental (encima del límite suplementario habitual de 350 mg al día). No consumir durante el embarazo, lactancia ni en menores de 18 años sin supervisión.",
-    "foodInteractions": "Tomar junto con la cena o con un refrigerio nocturno ligero; el bisglicinato tiene excelente tolerancia gástrica y la glicina apoya la relajación y el descanso nocturno.",
-    "interactions": "Espaciar al menos 2 horas de antibióticos (tetraciclinas, quinolonas) y bisfosfonatos para evitar que el magnesio reduzca su absorción. En caso de tratamiento médico continuo o enfermedad renal, consultar con su médico antes de usarlo.",
+    "foodInteractions": "Tomar con la cena o un refrigerio ligero por la noche para que caiga muy suave al estómago y acompañe el descanso nocturno.",
+    "interactions": "Separar al menos 2 horas de antibióticos y medicamentos para los huesos (bisfosfonatos). Si tiene enfermedad renal o toma tratamientos diarios, consultar antes al médico.",
     "packageContent": "120 cápsulas"
   },
   {
@@ -5089,13 +5089,13 @@ window.manualData.productos = [
     "benefits": [
       "Descanso y ligereza en piernas: el castaño de indias y el hamamelis tonifican las venas superficiales y alivian la sensación de pesadez tras estar de pie.",
       "Acción calmante y reconfortante: la árnica y la manzanilla calman la tensión acumulada y reconfortan zonas fatigadas mediante un suave masaje ascendente.",
-      "Soporte de la microcirculación dérmica: la centella asiática y el ginkgo biloba favorecen el flujo sanguíneo periférico y mejoran el aspecto de la piel.",
-      "Frescura y alivio térmico inmediato: el saúco aporta antioxidantes que refrescan la piel al instante, desvaneciendo el ardor y la hinchazón en pantorrillas y tobillos."
+      "Cuidado de la circulación en la piel: la centella asiática y el ginkgo biloba ayudan a mejorar el aspecto y descanso de las piernas.",
+      "Frescura y calma al instante: el saúco deja una sensación fresca que alivia el ardor y la hinchazón en pantorrillas y tobillos."
     ],
     "contraindications": "Uso exclusivamente externo/tópico (no ingerir). Evitar contacto con ojos y mucosas. Si se presenta irritación o reacción alérgica, suspender su uso. Uso exclusivamente externo: no aplicar sobre piel lesionada, heridas abiertas o úlceras varicosas. Evitar en alergia a salicilatos/aspirina o plantas Asteraceae (árnica, manzanilla) y consultar en embarazo o lactancia.",
     "foodInteractions": "Al ser un producto de aplicación tópica externa, no interactúa con los alimentos ni bebidas.",
     "interactions": "Al ser de uso externo local, no presenta interacciones farmacológicas sistémicas conocidas; evitar aplicar simultáneamente con otras cremas o medicamentos tópicos en la misma zona sin indicación médica. Si se usa en zonas extensas de forma continua junto con anticoagulantes (como warfarina), consultar al médico por su contenido de salicilato de metilo, árnica y ginkgo.",
-    "packageContent": "Gel tópico (cantidad no especificada)"
+    "packageContent": "Gel tópico (contenido neto según presentación del envase)"
   },
   {
     "id": 183,
@@ -5112,10 +5112,10 @@ window.manualData.productos = [
     "benefits": [
       "Sensación de ligereza circulatoria: el castaño de indias y el hamamelis tonifican las paredes vasculares para disminuir la hinchazón y el ardor en piernas.",
       "Efecto térmico relajante: el salicilato de metilo produce una sensación reconfortante de calor localizado que distiende los músculos tensos de las pantorrillas.",
-      "Reactivación del flujo periférico: el ginkgo biloba y la centella asiática estimulan la microcirculación cutánea y ayudan a descongestionar zonas con cansancio.",
+      "Descanso circulatorio: el ginkgo biloba y la centella asiática acompañan el masaje para descongestionar piernas cansadas.",
       "Masaje estimulante de descanso: ideal para aplicar al finalizar el día mediante movimientos circulares ascendentes, devolviendo agilidad al caminar."
     ],
-    "contraindications": "Uso exclusivamente externo/tópico (no ingerir). Evitar contacto con ojos y mucosas. Si se presenta irritación o reacción alérgica, suspender su uso. Uso exclusivamente externo: no aplicar sobre piel lesionada, heridas abiertas o úlceras varicosas. Evitar en alergia a salicilatos/aspirina y consultar en embarazo o lactancia.",
+    "contraindications": "Solo uso externo sobre piel sana (no ingerir). No aplicar en ojos, boca, heridas abiertas ni úlceras. Evitar en alergia a la aspirina y consultar en embarazo o lactancia; suspender si causa irritación.",
     "foodInteractions": "Al tratarse de un gel de uso tópico externo para piernas, no presenta interacción con los alimentos.",
     "interactions": "Al ser de uso externo local, no presenta interacciones farmacológicas sistémicas conocidas; por su contenido de salicilato de metilo, evitar su aplicación simultánea con otros productos tópicos en la misma zona. Si se aplica en zonas extensas de forma continua junto con anticoagulantes (como warfarina), consultar al médico por su contenido de salicilato de metilo y ginkgo.",
     "packageContent": "240 g"
@@ -5131,7 +5131,7 @@ window.manualData.productos = [
     "ingredients": "Bayas de Saúco (Sambucus nigra), Equinácea (Echinacea purpurea), Ajo Negro (Allium sativum fermentado), Vitamina C (ácido ascórbico) (300 mg), Vitamina D3 (colecalciferol) (10 mcg / 400 UI), Zinc (elemental) (20 mg).",
     "serving": "2 cápsulas al día",
     "timing": "Preferentemente con alimentos",
-    "intakeInstructions": "Tomar 2 cápsulas al día (porción completa), preferentemente con alimentos. No exceder la porción diaria recomendada. Para un uso prolongado (&gt;3 meses), se recomienda consultar con un profesional de la salud.",
+    "intakeInstructions": "Tomar 2 cápsulas al día, preferentemente con alimentos. No exceder la dosis diaria; para uso continuo prolongado, consultar con un médico.",
     "benefits": [
       "Trío esencial de micronutrientes: vitamina C, vitamina D3 y zinc trabajan en equipo para mantener a los glóbulos blancos activos y listos para defender el cuerpo.",
       "Respuesta herbolaria de choque: los extractos de saúco y equinácea cortan los malestares de garganta y acortan los resfriados comunes.",
@@ -5140,7 +5140,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas, en periodo de lactancia, personas con alergia a plantas de la familia Asteraceae (equinácea), al ajo o a alguno de los componentes, con enfermedades autoinmunes, o bajo tratamiento con inmunosupresores, anticoagulantes (warfarina) o antidiabéticos deben consultar a un profesional de la salud antes de consumirlo. La vitamina D3 en dosis elevadas puede acumularse; no exceder la dosis recomendada sin supervisión médica.",
     "foodInteractions": "Tomar con alimentos matutinos o del mediodía; la presencia de zinc y vitamina C se tolera mucho mejor con comida en el estómago, previniendo náuseas o acidez estomacal.",
-    "interactions": "Consultar con un profesional de la salud en personas con enfermedades autoinmunes (como lupus o artritis reumatoide) o bajo tratamiento con inmunosupresores, dado que la equinácea y los betaglucanos ejercen un estímulo activo sobre las defensas.",
+    "interactions": "La equinácea estimula las defensas, por lo que no se recomienda en enfermedades autoinmunes o tratamientos inmunosupresores. Por el ajo negro y el zinc, consultar si toma anticoagulantes (warfarina) o medicinas para el azúcar, y separar al menos 2 horas de antibióticos.",
     "researchNote": {
       "focus": "Fórmula multitarget con vitaminas, zinc y extractos de saúco, equinácea y ajo negro",
       "text": "Mecanismo sinérgico de la fórmula inmune: combina la inhibición directa de la replicación de virus estacionales mediada por los flavonoides del saúco (Sambucus nigra), la estimulación de la fagocitosis por las alquilamidas de Echinacea purpurea, el aporte antioxidante de la S-alil-cisteína del ajo negro y la modulación genética de linfocitos por la tríada de vitamina D3, zinc y ácido ascórbico.",
@@ -5161,10 +5161,10 @@ window.manualData.productos = [
     "id": 185,
     "code": "7502214013263",
     "name": "ASTRÁGALO",
-    "benefitSummary": "Raíz de astrágalo adaptógena para defensas profundas, resistencia pulmonar y vitalidad",
+    "benefitSummary": "Raíz de astrágalo tradicional para fortalecer defensas, vías respiratorias y vitalidad",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/ASTRAGALO.png",
-    "shortDesc": "Cápsulas de extracto puro de Astrágalo (320 mg). Tónico adaptógeno milenario formulado para blindar el sistema inmune en personas que se enferman constantemente, fortalecer los pulmones débiles y recuperar la vitalidad física.",
+    "shortDesc": "Cápsulas de extracto puro de astrágalo (320 mg). Planta tradicional usada para reforzar el sistema inmune en personas que se enferman seguido y acompañar la vitalidad física.",
     "ingredients": "Extracto de raíz de Astrágalo (Astragalus membranaceus) (320 mg por cápsula).",
     "serving": "1 cápsula al día",
     "timing": "Con alimentos",
@@ -5180,7 +5180,7 @@ window.manualData.productos = [
     "interactions": "Consultar con un profesional de la salud si toma medicamentos inmunosupresores (como corticosteroides o trasplantes), litio o fármacos para la presión arterial, ya que el astrágalo estimula el sistema inmune y posee un leve efecto diurético e hipotensor.",
     "researchNote": {
       "focus": "Astragalus membranaceus y polisacáridos bioactivos en la resistencia inmune",
-      "text": "Acción biológica de la raíz de astrágalo: en la fitoterapia tradicional, el astrágalo es la planta reina para tonificar el sistema inmune. Sus polisacáridos purificados (astragaloglicanos) estimulan la proliferación de células T y aumentan los títulos de inmunoglobulinas secretoras, protegiendo las mucosas respiratorias sin sobreestimular el sistema inmunológico.",
+      "text": "Acción biológica de la raíz de astrágalo: en la fitoterapia tradicional, el astrágalo es la planta reina para tonificar el sistema inmune. Sus polisacáridos purificados (astragaloglicanos) estimulan la proliferación de células T y aumentan los títulos de anticuerpos naturales secretoras, protegiendo las mucosas respiratorias sin sobreestimular el sistema inmunológico.",
       "sources": [
         {
           "title": "PubMed NIH: polisacáridos de Astragalus membranaceus y su actividad inmunomoduladora",
@@ -5201,23 +5201,23 @@ window.manualData.productos = [
     "benefitSummary": "Calostro bovino liofilizado en cápsulas para defensas profundas, regeneración intestinal y recuperación física",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/CALOSTRO-BOVINO.png",
-    "shortDesc": "Cápsulas de calostro bovino puro liofilizado (200 mg). Aporta anticuerpos naturales (inmunoglobulinas IgG) y factores biológicos para blindar las defensas, regenerar la pared digestiva y acelerar la recuperación física tras tratamientos agotantes como quimioterapia, radioterapia o semanas de antibióticos fuertes.",
+    "shortDesc": "Cápsulas de calostro bovino puro (200 mg) rico en proteínas y anticuerpos naturales para reforzar las defensas, cuidar el intestino y apoyar la recuperación física en etapas de desgaste (en pacientes en tratamiento oncológico, consultar antes al médico).",
     "ingredients": "Calostro bovino liofilizado (200 mg por cápsula).",
     "serving": "1 cápsula al día",
     "timing": "Con alimentos",
     "intakeInstructions": "Adultos y niños mayores de 12 años: Tomar 1 cápsula de Calostro Bovino al día, con alimentos. No exceder la dosis diaria recomendada.",
     "benefits": [
-      "Aporte directo de anticuerpos (IgG): proporciona inmunoglobulinas puras que refuerzan la primera línea de defensa del cuerpo contra virus y bacterias.",
-      "Sellado y regeneración intestinal: sus factores bioactivos desinflaman la mucosa digestiva, reducen permeabilidad y mejoran la absorción de nutrientes.",
-      "Recuperación acelerada en convalecencia: restaura la fuerza física, el tono muscular y la vitalidad en adultos mayores o personas tras tratamientos agotantes como quimioterapia, radioterapia o tratamientos intensivos con antibióticos.",
+      "Aporte de anticuerpos naturales: brinda proteínas de defensa que ayudan al cuerpo frente a virus y bacterias.",
+      "Cuidado de la pared intestinal: ayuda a desinflamar y fortalecer el intestino para aprovechar mejor los nutrientes.",
+      "Apoyo en convalecencia: acompaña la recuperación de energía física tras infecciones o tratamientos pesados (si está en tratamiento médico serio, usar bajo autorización médica).",
       "Toma cómoda en cápsulas: una sola cápsula al día con alimentos para mantener el sistema inmunológico activo sin necesidad de preparar polvos."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 12 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes (especialmente derivados lácteos).",
-    "foodInteractions": "Tomar con agua a temperatura ambiente o fría, preferentemente 30 minutos antes del desayuno o con una comida ligera; no mezclar con líquidos muy calientes (superiores a 50 grados) para evitar desnaturalizar las inmunoglobulinas.",
+    "foodInteractions": "Tomar con agua fría o al tiempo unos 30 minutos antes del desayuno o con comida ligera; no mezclar con bebidas muy calientes para no dañar sus proteínas y anticuerpos naturales.",
     "interactions": "Consultar con su médico si se encuentra bajo terapia inmunosupresora intensiva (como en pacientes trasplantados). No presenta interacciones medicamentosas desfavorables en personas sanas.",
     "researchNote": {
       "focus": "Calostro bovino liofilizado en la función inmune y la barrera digestiva",
-      "text": "Propiedades biológicas del calostro bovino: es el primer fluido lácteo secretado tras el parto, extraordinariamente rico en inmunoglobulinas (principalmente IgG), lactoferrina y factores bioactivos. Estos compuestos protegen la mucosa gastrointestinal contra la colonización de patógenos y modulan positivamente la actividad de los glóbulos blancos en todo el organismo.",
+      "text": "Propiedades biológicas del calostro bovino: es el primer fluido lácteo secretado tras el parto, extraordinariamente rico en anticuerpos naturales (principalmente IgG), lactoferrina y factores bioactivos. Estos compuestos protegen la mucosa gastrointestinal contra la colonización de patógenos y modulan positivamente la actividad de los glóbulos blancos en todo el organismo.",
       "sources": [
         {
           "title": "PubMed NIH: calostro bovino y mantenimiento de la permeabilidad intestinal",
@@ -5244,17 +5244,17 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Adultos y niños mayores de 12 años: Tomar 1 cápsula de Células Madre al día, con alimentos. No exceder la dosis diaria recomendada.",
     "benefits": [
-      "Defensas y mucosa intestinal con calostro bovino: aporta inmunoglobulinas y proteínas de soporte para la vitalidad diaria.",
+      "Defensas y cuidado intestinal con calostro bovino: aporta anticuerpos naturales y proteínas de apoyo para la vitalidad diaria.",
       "Vigor y descanso frente al desgaste: el hongo reishi y el fo-ti acompañan la resistencia física ante jornadas pesadas.",
       "Nutrición verde con espirulina: aporta aminoácidos, clorofila y micronutrientes naturales de fácil aprovechamiento.",
       "Respaldo de astrágalo: apoya las defensas estacionales y la recuperación de adultos tras periodos exigentes (en tratamientos médicos serios, consultar siempre al médico)."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 12 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes (especialmente derivados lácteos y hongos).",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 12 años. Evitar en alergia a lácteos u hongos, y consultar al médico si padece problemas de hígado, tiroides o enfermedades autoinmunes.",
     "foodInteractions": "Tomar por la mañana con el desayuno y abundante agua para facilitar la hidratación y digestión de las microalgas ricas en clorofila y oligoelementos.",
     "interactions": "Consultar con el médico si toma anticoagulantes o fármacos inmunosupresores, ya que las microalgas contienen vitamina K natural y compuestos con actividad estimulante del sistema inmunitario.",
     "researchNote": {
       "focus": "Sinergia de calostro bovino, hongo reishi, espirulina y plantas adaptógenas",
-      "text": "Aporte nutricional y celular de la mezcla: el calostro bovino suministra factores de transferencia e inmunoglobulinas que refuerzan la inmunidad mucosal; la espirulina (Spirulina maxima) aporta ficocianina con alto poder antioxidante y hierro bioasimilable; y el hongo Ganoderma lucidum junto con el astrágalo proporcionan polisacáridos que modulan favorablemente las defensas leucocitarias.",
+      "text": "Aporte nutricional y celular de la mezcla: el calostro bovino suministra factores de transferencia e anticuerpos naturales que refuerzan la inmunidad mucosal; la espirulina (Spirulina maxima) aporta ficocianina con alto poder antioxidante y hierro bioasimilable; y el hongo Ganoderma lucidum junto con el astrágalo proporcionan polisacáridos que modulan favorablemente las defensas leucocitarias.",
       "sources": [
         {
           "title": "PubMed NIH: ficocianina de espirulina y activación de defensas antioxidantes",
@@ -5282,13 +5282,13 @@ window.manualData.productos = [
     "intakeInstructions": "Añadir 20 gotas (1 ml) del extracto en agua, jugo o tomar directamente. Una vez al día. Agitar antes de usar. No exceder la dosis diaria recomendada.",
     "benefits": [
       "Acción antiséptica y desinfectante bucal: baña directamente la garganta inflamada aliviando la molestia al pasar saliva y la resequedad.",
-      "Cicatrizante natural para aftas y encías: ayuda a desinflamar encías sensibles y cerrar fuegos o pequeñas heridas en la cavidad oral.",
+      "Alivio para encías y aftas: ayuda a desinflamar encías sensibles y cuidar pequeñas molestias en la boca.",
       "Defensas naturales para toda la temporada: aporta resinas y bálsamos apícolas que actúan como escudo frente a catarros y enfriamientos.",
       "Uso directo o en bebidas calientes: se puede aplicar directamente en gotas en la boca, disolver en agua con limón o añadir a un té tibio."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No administrar en menores de 3 años. Personas con alergia a productos apícolas (propóleo, miel) o a plantas de la familia Asteraceae (equinácea) deben evitar su consumo.",
-    "foodInteractions": "Tomar las gotas diluidas en medio vaso de agua, jugo o té tibio, preferentemente con o después de los alimentos para evitar sensación de aspereza o ardor en la mucosa oral y gástrica.",
-    "interactions": "No presenta interacciones farmacológicas conocidas a dosis habituales; en personas bajo tratamiento con anticoagulantes orales o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "foodInteractions": "Diluir las gotas en medio vaso de agua, jugo o té tibio, de preferencia con o después de los alimentos para evitar ardor en boca o estómago.",
+    "interactions": "No presenta interacciones farmacológicas conocidas a dosis habituales; en personas bajo tratamiento con anticoagulantes orales o toma de varios medicamentos diarios, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
     "researchNote": {
       "focus": "Extracto de propóleo apícola para el cuidado de garganta y cavidad oral",
       "text": "Propiedades farmacológicas del propóleo: el propóleo es una sustancia resinosa elaborada por las abejas para esterilizar su colmena. Contiene más de 300 compuestos bioactivos, entre ellos ácidos fenólicos y flavonoides, que ejercen un efecto bacteriostático local y estimulan la regeneración del tejido mucoso bucofaríngeo, siendo un referente tradicional en faringitis y laringitis.",
@@ -5324,7 +5324,7 @@ window.manualData.productos = [
       "Hierbas seleccionadas de calidad: corte fino en sobre individual para una infusión rápida y uniforme sin necesidad de colador."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda su consumo en menores de 12 años. No se consuma si es intolerante o sensible a cualquiera de los ingredientes.",
-    "foodInteractions": "Tomar una taza caliente preferentemente por la noche antes de dormir o después de la cena para aliviar la tensión digestiva y favorecer el descanso y la motilidad intestinal.",
+    "foodInteractions": "Tomar una taza tibia por la noche antes de dormir o después de cenar para relajar el vientre y acompañar una digestión tranquila.",
     "interactions": "Por la presencia de toronjil, puede potenciar de forma leve el efecto de medicamentos sedantes, ansiolíticos o inductores del sueño. Se sugiere separar su toma al menos 2 horas de otros fármacos y consultar con su médico o farmacéutico.",
     "packageContent": "30 bolsitas de té",
     "researchNote": {
@@ -5362,7 +5362,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado durante el embarazo y la lactancia. No administrar en caso de dolor abdominal no diagnosticado, obstrucción intestinal, íleo paralítico o diarrea severa. Personas con presión arterial baja o bajo tratamiento con hipotensores o anticoagulantes deben consultar a su médico antes de usarlo.",
     "foodInteractions": "Tomar 15 a 20 minutos antes de la comida principal con un vaso lleno de agua (250 ml), manteniendo un consumo continuo de líquidos durante el día para permitir que la inulina, linaza y nopal ejerzan su acción sin provocar pesadez.",
-    "interactions": "Por su aporte de fibras solubles y mucílagos, puede reducir o retrasar la absorción de medicamentos orales; espaciar la toma al menos 2 horas de cualquier fármaco. La forskolina puede interactuar con medicamentos para la presión arterial y anticoagulantes; consultar con su médico o farmacéutico.",
+    "interactions": "Por su fibra vegetal espesa, puede retrasar la absorción de pastillas tomadas por boca; separar al menos 2 horas de cualquier medicina. La forskolina puede interactuar con medicamentos para la presión y anticoagulantes.",
     "packageContent": "30 tabletas",
     "researchNote": {
       "focus": "Ciruela, fibra soluble y función colónica",
@@ -5399,7 +5399,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas, en periodo de lactancia o personas con alguna condición médica (especialmente renal o hepática) deben consultar a su profesional de la salud.",
     "foodInteractions": "Tomar con agua fría o jugo antes o después del entrenamiento; mantener un aporte constante y abundante de agua a lo largo del día para apoyar la función renal e hidratación muscular.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; asegurar abundante consumo de agua y consultar al médico en personas que toman medicamentos con potencial nefrotóxico (como antiinflamatorios AINEs frecuentes).",
+    "interactions": "No tiene interacciones conocidas; beber abundante agua y consultar al médico si toma seguido medicamentos que pueden afectar los riñones (como antiinflamatorios frecuentes tipo ibuprofeno o naproxeno).",
     "packageContent": "300 g"
   },
   {
@@ -5415,7 +5415,7 @@ window.manualData.productos = [
     "timing": "Oral, directamente",
     "intakeInstructions": "Ingerir directamente el contenido de la ampolleta. EN NINGÚN CASO DEBERÁ INYECTARSE.",
     "benefits": [
-      "Acompaña el rendimiento cerebral y memoria: la combinación sinérgica de ácido glutámico, vitamina B1 y fosfato monosódico apoya el funcionamiento diario del cerebro durante jornadas de estudio y trabajo.",
+      "Apoyo para el desgaste físico y mental: reúne vitaminas del complejo B, jalea real fresca e inositol para acompañar el rendimiento diario en etapas de cansancio.",
       "Energía y metabolismo nervioso: las vitaminas del complejo B (B1, B2, B3, B6 y B12) favorecen la transformación de los alimentos en energía y reducen la sensación de agotamiento.",
       "Complemento de calcio, jalea real e inositol: aporta 100 mg de gluconato de calcio (aprox. 9 mg de calcio elemental), 5 mg de jalea real y 15 mg de inositol."
     ],
@@ -5440,7 +5440,7 @@ window.manualData.productos = [
       "Potente precursor de glutatión: aporta 600 mg de N-acetil cisteína pura para elevar los niveles corporales de glutatión, el antioxidante maestro celular.",
       "Salud respiratoria y fluidificación: ayuda a romper y fluidificar las secreciones mucosas en vías respiratorias, facilitando una respiración libre y despejada.",
       "Sinergia antioxidante con selenio: la L-selenometionina actúa en conjunto con el NAC para proteger los pulmones y desintoxicar las células hepáticas.",
-      "Refuerzo metabólico con molibdeno: el molibdeno participa en la degradación adecuada de aminoácidos azufrados para una óptima asimilación celular."
+      "Cápsulas vegetales de marca NOW: presentación de 100 cápsulas de 600 mg con selenio, práctica para usar dos veces al día."
     ],
     "contraindications": "Consulte a su médico si está embarazada, en período de lactancia, tomando medicamentos o padece alguna enfermedad.",
     "foodInteractions": "Tomar con el estómago vacío acompañado de un vaso grande de agua; asegurar abundante hidratación hídrica a lo largo de la jornada para apoyar su acción mucolítica y antioxidante.",
@@ -5465,7 +5465,7 @@ window.manualData.productos = [
       "Enriquecida con calcio y fósforo: fortificada con minerales esenciales para el mantenimiento de huesos densos y dientes fuertes.",
       "Defensas blindadas y protección celular: incorpora vitaminas antioxidantes A, C y E con hierro, zinc y fósforo para mantener alta la energía diaria."
     ],
-    "contraindications": "Contraindicado en personas con alergia o intolerancia a la soya. En caso de afecciones tiroideas o tratamientos hormonales, consultar con su médico antes de consumir cantidades elevadas de soya.",
+    "contraindications": "Prohibido en alergia o intolerancia a la soya. Consultar al médico si padece problemas de tiroides o usa terapias hormonales, y moderar su uso en diabetes por su contenido de jarabe de maíz y maltodextrina.",
     "foodInteractions": "Tomar con el desayuno, merienda o incorporada en batidos y cereales a cualquier hora del día según el gusto del usuario.",
     "interactions": "Por su contenido de soya y minerales agregados (calcio, hierro), si el usuario toma levotiroxina para la tiroides se debe espaciar al menos 4 horas la toma de este producto, y 2 horas de antibióticos orales.",
     "packageContent": "1080 g"
@@ -5490,11 +5490,11 @@ window.manualData.productos = [
       "Frasco 1 con 11 plantas mexicanas (90 cápsulas): mezcla neem, tecomate, guarumbo, nopal, guayule, eucalipto, sábila, zarzaparrilla, damiana, hierba del sapo y ajo para acompañar el manejo diario del azúcar.",
       "Frasco 2 multivitamínico y mineral (60 cápsulas): aporta vitaminas A, D3, E, C y complejo B junto con hierro, zinc, calcio, magnesio, picolinato de cromo y jalea real para sostener la vitalidad.",
       "Doble frasco en cápsulas (no son gotas): se toman en paralelo siempre con alimentos para proteger el estómago y aprovechar las vitaminas.",
-      "Uso con vigilancia de glucosa: al reunir plantas hipoglucemiantes y cromo, requiere monitoreo con glucómetro y aviso médico si toma insulina o pastillas para diabetes."
+      "Uso con vigilancia de glucosa: al reunir plantas que bajan el azúcar y cromo, requiere revisar la glucosa con glucómetro y avisar al médico si usa insulina o pastillas para diabetes."
     ],
     "contraindications": "No consumir en embarazo, lactancia, menores de 18 años, alergia a la jalea real o productos de abeja, o enfermedad renal o hepática grave.",
-    "foodInteractions": "Tomar las cápsulas siempre junto con las comidas principales. Los alimentos facilitan la absorción de los minerales y vitaminas liposolubles (A, D3, E) del Frasco 2 y atenúan el fuerte sabor herbal y amargo de los extractos botánicos del Frasco 1.",
-    "interactions": "El Frasco 1 contiene múltiples plantas con notable efecto hipoglucemiante (neem, guarumbo, nopal, tecomate); si se toman antidiabéticos (insulina, metformina), el riesgo de hipoglucemia es elevado y requiere monitoreo médico riguroso. Por los minerales del Frasco 2 (hierro, calcio, zinc, magnesio), espaciar al menos 2 a 3 horas de antibióticos (quinolonas, tetraciclinas) y levotiroxina.",
+    "foodInteractions": "Tomar las cápsulas siempre junto con las comidas principales para aprovechar mejor las vitaminas A, D3, E y los minerales del Frasco 2, y cuidar el estómago ante las plantas amargas del Frasco 1.",
+    "interactions": "El Frasco 1 contiene varias plantas que bajan el azúcar en sangre (neem, guarumbo, nopal, tecomate); si toma insulina o pastillas para diabetes, el riesgo de bajón de azúcar es alto y requiere control médico estricto. Por los minerales del Frasco 2, separar de 2 a 3 horas de antibióticos y 4 horas de levotiroxina.",
     "packageContent": "150 cápsulas (2 frascos: 90 + 60)"
   },
   {
@@ -5510,14 +5510,14 @@ window.manualData.productos = [
     "timing": "En ayunas",
     "intakeInstructions": "Tomar 1 cápsula al día en ayunas, con un vaso de agua.",
     "benefits": [
-      "Empujón matutino con naranjo amargo y cayena: combinación termogénica intensa enfocada únicamente en adultos sanos sin presión alta ni cardiopatías.",
+      "Empujón matutino con naranjo amargo y cayena: mezcla activadora intensa pensada solo para adultos sanos sin presión alta ni problemas del corazón.",
       "Maitake, cúrcuma, moringa, arándano y espirulina: mezcla botánica antioxidante para acompañar vitalidad y nutrición diaria.",
       "Inulina, olivo y enebro: suman fibra prebiótica suave y plantas tradicionales para la digestión y el manejo de líquidos.",
       "Fórmula de 1 cápsula en ayunas: no combinar con café, té verde ni otros estimulantes por su contenido de naranjo amargo (sinefrina)."
     ],
     "contraindications": "No consumir durante el embarazo ni en período de lactancia. Contraindicado en personas con hipertensión no controlada, arritmias o cardiopatías (por el naranjo amargo/sinefrina), úlcera péptica activa o insuficiencia renal o hepática. No apto para menores de 18 años.",
     "foodInteractions": "Tomar 20 a 30 minutos antes del desayuno con un vaso completo de agua natural. Si se presenta sensibilidad digestiva o acidez por la cayena, tomar junto con el primer bocado del desayuno.",
-    "interactions": "El naranjo amargo (sinefrina) actúa como estimulante; evitar combinar con cafeína u otros estimulantes, descongestionantes nasales o medicamentos antihipertensivos. La moringa y cúrcuma pueden potenciar fármacos antidiabéticos y anticoagulantes. Consultar al médico antes de consumirlo.",
+    "interactions": "El naranjo amargo es estimulante; no juntar con café, energizantes, descongestionantes ni medicinas para la presión. La moringa y la cúrcuma pueden aumentar el efecto de pastillas para la diabetes y anticoagulantes; consultar antes al médico.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -5527,20 +5527,20 @@ window.manualData.productos = [
     "benefitSummary": "Té Piñalim reforzado con aguaje peruano para el equilibrio femenino, digestión y figura",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/TE-PINALIM-PLUS.webp",
-    "shortDesc": "La evolución de Piñalim que añade aguaje peruano a la mezcla clásica de piña, linaza y los tres tés. Pensado especialmente para la mujer que busca aplanar el vientre, activar el tránsito intestinal lento y al mismo tiempo nutrirse con fitoestrógenos naturales que favorecen el equilibrio femenino y la silueta.",
+    "shortDesc": "La versión de Piñalim que añade aguaje peruano y corazón de alcachofa a la mezcla clásica de piña, linaza y tres tés. Pensado para ayudar a desinflamar el vientre, mover el intestino lento y acompañar el bienestar femenino.",
     "ingredients": "Pulpa de piña (16%), linaza (14%), té verde, té rojo y té blanco (14% cada uno), aguaje peruano (14%) y corazón de alcachofa (14%).",
     "serving": "1 sobre (1 taza) al día, preferentemente por la noche",
     "timing": "Por la noche",
-    "intakeInstructions": "Colocar agua caliente a 65 grados en una taza, agregar la bolsita y reposar de 3 a 5 minutos. Endulzar al gusto. Si es la primera vez, comenzar con la mitad de la dosis.",
+    "intakeInstructions": "Colocar la bolsita en una taza con 200 ml de agua caliente (65 grados) y reposar de 3 a 5 minutos; endulzar al gusto. Tomar 1 taza al día, preferentemente por la noche (iniciar con medio sobre la primera vez; evitar tarde si es sensible a la cafeína).",
     "benefits": [
       "Tránsito intestinal con piña, linaza y alcachofa: combina fibra de linaza, pulpa de piña y corazón de alcachofa para suavizar la digestión y aliviar el abdomen pesado.",
       "Mezcla de tres tés tradicionales (verde, rojo y blanco): aporta catequinas y cafeína natural leve para acompañar rutinas de control de peso.",
       "Enriquecido con aguaje peruano (14%): fruto amazónico con carotenoides y fitonutrientes pensado como complemento femenino.",
-      "Infusión nocturna práctica (30 sobres): iniciar con medio sobre si es primera vez o evitar de noche en personas sensibles a la cafeína."
+      "Infusión nocturna práctica: 30 sobres individuales listos para disfrutar por la noche y acompañar una digestión ligera."
     ],
     "contraindications": "Contraindicado durante el embarazo, la lactancia y en menores de 18 años. No consumir en caso de obstrucción biliar, cálculos en la vesícula o dolor abdominal agudo. Personas sensibles a la cafeína o con afecciones gastrointestinales inflamatorias deben moderar o evitar su consumo.",
     "foodInteractions": "Tomar caliente preferentemente por la noche después de la cena, manteniendo una adecuada hidratación con agua natural durante todo el día para respaldar la evacuación y la acción de la linaza y la alcachofa.",
-    "interactions": "La linaza puede retrasar la absorción de medicamentos por vía oral, por lo que se debe separar la infusión al menos 2 horas de cualquier fármaco. El corazón de alcachofa estimula la bilis y puede interactuar con fármacos hepatobiliares y anticoagulantes; consultar con su médico o farmacéutico.",
+    "interactions": "Separar al menos 2 horas de cualquier medicina tomada por boca (por la linaza). La alcachofa estimula la bilis y puede interactuar con medicinas para el hígado, la vesícula y anticoagulantes; consultar antes al médico.",
     "packageContent": "30 sobres",
     "researchNote": {
       "focus": "Aguaje peruano, fitonutrientes y salud digestiva femenina",
@@ -5575,8 +5575,8 @@ window.manualData.productos = [
       "Vitamina C antioxidante: complementa el cuidado celular y fortalece las defensas naturales del cuerpo."
     ],
     "contraindications": "Contraindicado durante el embarazo y la lactancia. No administrar en personas con dolor abdominal agudo de causa desconocida, obstrucción intestinal, sangrado gastrointestinal activo o diarrea severa.",
-    "foodInteractions": "Tomar 2 copitas (60 ml) 20 a 30 minutos antes de cada alimento para recubrir y proteger la mucosa gástrica ante irritantes, o en ayunas al despertar.",
-    "interactions": "El aloe vera puede acelerar el tránsito intestinal y disminuir la absorción de medicamentos tomados por vía oral; se aconseja separar la toma al menos 2 horas de cualquier medicamento y consultar al médico si se utilizan diuréticos o hipoglucemiantes orales.",
+    "foodInteractions": "Tomar 2 copitas (60 ml) 20 a 30 minutos antes de cada alimento para recubrir y proteger la pared del estómago ante irritantes, o en ayunas al despertar.",
+    "interactions": "La sábila puede acelerar el tránsito intestinal y reducir la absorción de pastillas; separar al menos 2 horas de cualquier medicamento y consultar al médico si toma pastillas para la diabetes o para orinar.",
     "packageContent": "1 L",
     "researchNote": {
       "focus": "Pulpa botánica de aloe para la digestión diaria",
@@ -5607,9 +5607,9 @@ window.manualData.productos = [
       "Drenaje de líquidos y silueta: el té verde y la manzana favorecen la quema de energía y ayudan a eliminar toxinas y líquidos acumulados.",
       "Riqueza en polifenoles protectores: los extractos de uva y cacao aportan flavonoides antioxidantes para el cuidado celular integral."
     ],
-    "contraindications": "No consumir durante el embarazo. No tomarlo personas muy nerviosas. No tomarlo personas que estén tomando medicamentos. No tomarlo personas diabéticas e hipertensas.",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 18 años. Evitar en personas muy nerviosas, hipertensas, diabéticas o que tomen medicamentos diarios sin autorización médica.",
     "foodInteractions": "Tomar por la mañana después del desayuno con abundante agua (al menos un vaso completo de 250 a 300 ml) y mantener buena hidratación durante todo el día; no tomar con el estómago vacío por el té verde y la gayuba.",
-    "interactions": "Consultar con el médico si se toman diuréticos, antihipertensivos, antidiabéticos o estimulantes. La gayuba (arbutina) requiere un pH urinario adecuado y no debe combinarse con acidificantes extremos sin supervisión médica.",
+    "interactions": "Consultar al médico si toma pastillas para orinar, la presión, la diabetes o estimulantes. Por la gayuba, no usar por periodos largos (máximo 1 a 2 semanas seguidas) ni mezclar con dosis muy altas de vitamina C.",
     "packageContent": "15 cápsulas"
   },
   {
@@ -5631,11 +5631,11 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo. No usar si es intolerante o sensible a los ingredientes.",
     "foodInteractions": "Tomar por la mañana o por la noche acompañado de un vaso lleno de agua (250 ml), asegurando un aporte constante de agua durante todo el día para permitir que las fibras de linaza y nopal se hidraten y faciliten la motilidad sin pesadez.",
-    "interactions": "El alto contenido de mucílagos y fibra soluble puede interferir con la absorción intestinal de medicamentos; se debe distanciar su toma al menos 2 horas de cualquier fármaco oral. Si el paciente toma antihipertensivos o anticoagulantes, consultar con su médico o farmacéutico.",
+    "interactions": "Su fibra vegetal espesa puede estorbar la absorción de medicinas tomadas por boca; separar al menos 2 horas de cualquier medicamento y consultar al médico si toma pastillas para la presión o anticoagulantes.",
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Fibras combinadas y termogénesis vegetal",
-      "text": "Por qué D Master es un digestivo balanceado: une mucílagos protectores (linaza, sábila, nopal) con activos botánicos (té verde y Citrus aurantiifolia), logrando un balance entre estimulación colónica y protección mucosa.",
+      "text": "Por qué D Master es un digestivo balanceado: une fibra vegetal suave protectores (linaza, sábila, nopal) con activos botánicos (té verde y Citrus aurantiifolia), logrando un balance entre estimulación colónica y protección mucosa.",
       "sources": [
         {
           "title": "EMA: linaza y plantas emolientes para el confort digestivo",
@@ -5655,20 +5655,20 @@ window.manualData.productos = [
     "benefitSummary": "Jarabe tradicional de pulpa de cuatecomate con eucalipto y gordolobo de 1 Litro para tos persistente, fumadores y salud bronquial",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/Cuartecomate1.webp",
-    "shortDesc": "Gran jarabe elaborado con pulpa pura de cuatecomate (Crescentia alata), hojas de eucalipto y flores de gordolobo. El remedio herbolario de referencia en México para calmar la tos añeja, limpiar el pecho en fumadores y desinflamar vías respiratorias tras bronquitis o neumonía.",
+    "shortDesc": "Jarabe tradicional de 1 Litro elaborado con pulpa de cuatecomate, hojas de eucalipto y flores de gordolobo. Muy buscado para calmar la tos persistente, aliviar el pecho irritado en fumadores y despejar las vías respiratorias.",
     "ingredients": "Frutos de Cuatecomate (Crescentia sp.), Hojas de Eucalipto (Eucalyptus globulus), Flores de Gordolobo (Gnaphalium sp.), Agua, Sacarosa, Alcohol (1.9%).",
-    "serving": "10 ml (2 cucharadas soperas)",
+    "serving": "10 ml (2 cucharaditas o medida del dosificador)",
     "timing": "Después de los alimentos",
-    "intakeInstructions": "Tomar 10 ml (2 cucharadas soperas) después de los alimentos. No es recomendable para niños.",
+    "intakeInstructions": "Tomar 10 ml (2 cucharaditas o medida del dosificador) después de los alimentos. No recomendable para niños.",
     "benefits": [
       "El poder tradicional del cuatecomate: desinflama los conductos bronquiales, calma los espasmos de tos y ayuda a restaurar la fuerza pulmonar.",
-      "Limpieza profunda para fumadores y tos añeja: ablanda y moviliza flemas oscuras o resecas, aliviando la opresión de pecho y el carraspeo persistente que queda tras neumonías, gripes mal cuidadas o años de fumar.",
+      "Despeje para tos persistente y fumadores: ayuda a aflojar flemas espesas y calmar la carraspera y la opresión en el pecho.",
       "Acción expectorante con eucalipto y gordolobo: suaviza la garganta adolorida, abre las vías aéreas y facilita expulsar las secreciones sin esfuerzo.",
       "Presentación rendidora de 1 Litro: volumen generoso que asegura un tratamiento completo para toda la familia durante los meses fríos."
     ],
     "contraindications": "No consumir durante el embarazo y lactancia. No es recomendable para niños. Contiene 1.9% de alcohol.",
     "foodInteractions": "Tomar una cucharada después de los alimentos o disuelta en una taza de té tibio para suavizar la garganta y descongestionar el pecho; en caso de reflujo, evitar tomarlo inmediatamente antes de acostarse.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; por su contenido de azúcares y mucílagos botánicos, se sugiere espaciar su toma al menos 2 horas de cualquier medicamento recetado.",
+    "interactions": "No tiene interacciones conocidas graves; por su contenido de azúcar y extractos herbales, tomar en cuenta el azúcar en diabetes y separar 2 horas de otros medicamentos.",
     "researchNote": {
       "focus": "Cuatecomate (Crescentia alata) en la etnobotánica de afecciones pulmonares",
       "text": "Uso tradicional del cuatecomate en afecciones bronquiales: la pulpa de Crescentia alata contiene iridoides y taninos que han mostrado propiedades antiinflamatorias sobre el tracto respiratorio. Su uso popular en jarabe cocido alivia la opresión torácica y facilita la eliminación de mucosidades adheridas en cuadros de tos persistente.",
@@ -5692,24 +5692,24 @@ window.manualData.productos = [
     "benefitSummary": "Fórmula avanzada de calostro bovino (1000 mg) con arabinogalactano, olivo, astrágalo y eleuterococo",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/SUPER-CALOSTRUM-NOW.webp",
-    "shortDesc": "Poderoso complejo que combina 1,000 mg de calostro bovino seco con fibra prebiótica InmunEnhancer (arabinogalactano de alerce) y extractos botánicos de hoja de olivo, astrágalo y eleuterococo. La fórmula más completa para defensas y energía tras tratamientos agotantes o desgaste severo.",
+    "shortDesc": "Fórmula concentrada que combina 1,000 mg de calostro bovino seco con fibra prebiótica de alerce y extractos de hoja de olivo, astrágalo y eleuterococo para apoyar defensas y energía tras etapas de desgaste (si está en tratamiento médico serio, usar bajo permiso de su médico).",
     "ingredients": "Calostro Bovino Seco (1,000 mg), InmunEnhancer™ (Arabinogalactano de Alerce) (200 mg), Hoja de Olivo (Extracto, min. 6% Oleuropeína) (200 mg), Raíz de Astrágalo (Astragalus membranaceus) (100 mg), Eleuthero (Raíz de Eleuterococo) (100 mg).",
     "serving": "2 cápsulas al día",
     "timing": "Con el estómago vacío",
     "intakeInstructions": "Tomar 2 cápsulas al día, preferiblemente con el estómago vacío para una mejor absorción.",
     "benefits": [
-      "Calostro bovino de alta potencia (1,000 mg): aporta inmunoglobulinas naturales para consolidar la resistencia del sistema inmune ante amenazas externas.",
+      "Calostro bovino de alta potencia (1,000 mg): aporta anticuerpos naturales para reforzar las defensas del organismo.",
       "InmunEnhancer de alerce: fibra prebiótica soluble que nutre las bacterias protectoras del intestino y estimula la respuesta de los glóbulos blancos.",
       "Hoja de olivo estandarizada en oleuropeína: activo botánico reconocido por su acción antiviral y antioxidante celular para temporadas de frío.",
-      "Resistencia y energía adaptógena con astrágalo y eleuterococo: aumentan la vitalidad física, elevan la resistencia pulmonar y eliminan el agotamiento diario.",
-      "Fórmula de grado internacional para defensas muy bajas: ideal para personas con inmunidad colapsada, expuestas a alto desgaste diario o saliendo de tratamientos médicos agresivos como quimioterapia, radioterapia o uso prolongado de antibióticos."
+      "Resistencia física con astrágalo y eleuterococo: apoyan la energía diaria y la resistencia respiratoria sin nerviosismo.",
+      "Fórmula para recuperación: pensada para personas con defensas bajas o convalecientes (en pacientes bajo quimioterapia o radioterapia, consultar antes al oncólogo)."
     ],
     "contraindications": "Contiene leche. No fabricado con trigo, gluten, soja, huevo, pescado o marisco.",
-    "foodInteractions": "Tomar con el estómago vacío y un vaso completo de agua natural; evitar consumir con bebidas hirviendo para preservar la integridad de las inmunoglobulinas y los extractos botánicos.",
+    "foodInteractions": "Tomar con el estómago vacío y un vaso de agua natural al tiempo; evitar líquidos muy calientes para no dañar sus anticuerpos ni los extractos de plantas.",
     "interactions": "Consultar con un profesional de la salud antes de combinar con medicamentos inmunosupresores, antidiabéticos o anticoagulantes, ya que el calostro combinado con astrágalo, eleuterococo y hoja de olivo modula las defensas, la glucemia y la presión arterial.",
     "researchNote": {
       "focus": "Sinergia de calostro bovino, arabinogalactano y extractos botánicos inmunoactivos",
-      "text": "Mecanismos de acción combinada en el sistema inmune: el calostro bovino aporta transferencia directa de inmunoglobulinas a la mucosa intestinal, mientras el arabinogalactano de alerce estimula los receptores celulares inmunes y la producción de ácidos grasos de cadena corta. La oleuropeína del olivo y los polisacáridos del astrágalo y eleuterococo aumentan la actividad de las células Natural Killer y los macrófagos.",
+      "text": "Mecanismos de acción combinada en el sistema inmune: el calostro bovino aporta transferencia directa de anticuerpos naturales a la mucosa intestinal, mientras el arabinogalactano de alerce estimula los receptores celulares inmunes y la producción de ácidos grasos de cadena corta. La oleuropeína del olivo y los polisacáridos del astrágalo y eleuterococo aumentan la actividad de las células Natural Killer y los macrófagos.",
       "sources": [
         {
           "title": "PubMed NIH: arabinogalactano de alerce y respuesta inmune en humanos",
@@ -5743,7 +5743,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Uso externo únicamente. Evitar el contacto con ojos y mucosas. Sólo para un periodo máximo de 4 días. No usar en niños menores de 3 años.",
     "foodInteractions": "Al ser un ungüento de aplicación tópica externa, no interactúa con los alimentos.",
-    "interactions": "Al ser de aplicación tópica, no interactúa con fármacos orales sistémicos; evitar combinar en la misma zona con otros agentes queratolíticos o corticoides tópicos sin prescripción médica.",
+    "interactions": "Al usarse por fuera no interactúa con pastillas; evitar mezclar en la misma zona con otras cremas exfoliantes fuertes o pomadas con cortisona sin indicación médica.",
     "packageContent": "125 g"
   },
   {
@@ -5754,7 +5754,7 @@ window.manualData.productos = [
     "category": "locomotor",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/CARTILAGO.png",
     "shortDesc": "Cartílago de tiburón 100% puro en cápsulas sin rellenos ni conservadores. Aporte natural de sulfato de condroitina nativo, colágeno marino y calcio orgánico para personas con desgaste articular en rodillas o caderas que buscan un remedio natural y noble para amortiguar el impacto al caminar.",
-    "ingredients": "100% Cartílago de Tiburón en polvo. Sin excipientes ni aditivos.",
+    "ingredients": "100% Cartílago de tiburón en polvo en cápsulas, sin rellenos ni aditivos.",
     "serving": "3 cápsulas antes de cada comida (9 cápsulas al día)",
     "timing": "Antes de cada alimento (desayuno, comida y cena)",
     "intakeInstructions": "Tomar 3 cápsulas antes de cada alimento (desayuno, comida y cena) = 9 cápsulas al día. Recomendado a partir de 12 años.",
@@ -5764,8 +5764,8 @@ window.manualData.productos = [
       "Presentación económica con 135 cápsulas: frasco rendidor (90 + 45 cápsulas gratis) de cartílago puro sin conservadores ni rellenos para un tratamiento continuo de 3 cápsulas antes de cada comida."
     ],
     "contraindications": "Contiene derivados de pescado (tiburón). No consumir si se es alérgico a los productos del mar. No se recomienda en menores de 12 años. Consultar con un profesional de la salud si se está embarazada, en período de lactancia o bajo tratamiento médico.",
-    "foodInteractions": "Tomar disuelto en agua o jugo de frutas cítricas preferentemente junto con los alimentos; la vitamina C de los cítricos estimula la síntesis y asimilación de los componentes del cartílago.",
-    "interactions": "Por su contenido natural de sulfato de condroitina y sales minerales, consultar con el médico si el cliente toma anticoagulantes (warfarina) o antidiabéticos orales. En polifarmacia, espaciar 2 horas de otros medicamentos.",
+    "foodInteractions": "Tomar las cápsulas antes de cada comida con un vaso de agua o jugo cítrico (la vitamina C ayuda a aprovechar mejor los nutrientes del cartílago).",
+    "interactions": "Por su condroitina y minerales naturales, consultar al médico si toma anticoagulantes (warfarina) o pastillas para la diabetes. Si toma otros medicamentos diarios, separar 2 horas entre tomas.",
     "packageContent": "135 cápsulas (90 + 45 gratis)"
   },
   {
@@ -5776,18 +5776,18 @@ window.manualData.productos = [
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/LEVADURA.png",
     "shortDesc": "Frasco con 250 tabletas de levadura de cerveza pura, fuente natural de complejo B, proteínas y minerales para fortalecer cabello, piel y vitalidad.",
-    "ingredients": "Levadura de cerveza (Saccharomyces cerevisiae), Avicel, Estearato de magnesio.",
+    "ingredients": "Levadura de cerveza (Saccharomyces cerevisiae), celulosa vegetal y estearato de magnesio.",
     "serving": "3 tabletas antes de cada comida (9 tabletas al día)",
     "timing": "Antes de cada comida",
     "intakeInstructions": "Tomar 3 tabletas antes de cada comida (desayuno, comida y cena) = 9 tabletas al día. Recomendado a partir de 12 años.",
     "benefits": [
       "Fuente natural de vitaminas del complejo B: ayuda a transformar los alimentos en energía constante y combate la debilidad física y el agotamiento diario.",
-      "Belleza de piel, cabello y uñas: aporta aminoácidos y minerales que fortalecen la queratina natural, frenando la caída capilar y el quiebre de uñas.",
+      "Belleza de piel, cabello y uñas: aporta aminoácidos y minerales que fortalecen el cabello y evitan uñas quebradizas.",
       "Nutrición vegetal y digestión: aporta proteínas de fácil asimilación y fibra que apoyan el buen funcionamiento intestinal y el equilibrio de la flora."
     ],
-    "contraindications": "Contraindicado en caso de alergia a levaduras (Saccharomyces cerevisiae), gota o hiperuricemia (por su contenido de purinas), y en personas bajo tratamiento con antidepresivos inhibidores de la monoaminooxidasa (IMAO) por su contenido de tiramina.",
+    "contraindications": "No usar en alergia a la levadura, gota o ácido úrico alto, ni si toma antidepresivos antiguos tipo IMAO porque puede causar una subida peligrosa de la presión arterial.",
     "foodInteractions": "Tomar 3 tabletas antes de cada comida principal (desayuno, comida y cena) con un vaso de agua natural.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; contraindicado estrictamente en personas bajo tratamiento con antidepresivos tipo IMAO por riesgo de crisis hipertensiva debido a la tiramina; en polifarmacia general, espaciar 2 horas de medicamentos.",
+    "interactions": "Prohibido combinar con antidepresivos tipo IMAO por riesgo de subida peligrosa de la presión arterial. Si toma otros medicamentos diarios, separar la toma 2 horas.",
     "packageContent": "250 tabletas (150 g)"
   },
   {
@@ -5810,7 +5810,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contiene derivados de pescado.",
     "foodInteractions": "Tomar con las comidas principales para favorecer la digestión y absorción de los ácidos grasos omega 3, 6 y 9 y evitar el reflujo graso o malestar estomacal.",
-    "interactions": "Consultar con el médico o farmacéutico si toma medicamentos anticoagulantes o antiagregantes plaquetarios, ya que la combinación de ácidos grasos poliinsaturados puede prolongar el tiempo de sangrado.",
+    "interactions": "Consultar al médico si toma medicamentos para adelgazar la sangre o evitar coágulos (warfarina o aspirina), ya que el omega 3 puede aumentar el riesgo de sangrado.",
     "packageContent": "90 cápsulas (117 g)"
   },
   {
@@ -5820,7 +5820,7 @@ window.manualData.productos = [
     "benefitSummary": "Melatonina (5 mg), L-triptófano (295 mg) y Rhodiola rosea (200 mg) para apoyar la conciliación del sueño y el descanso tras días de estrés",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/2MR.png",
-    "shortDesc": "Cápsulas nocturnas que combinan L-triptófano (295 mg), extracto de Rhodiola rosea (200 mg) y melatonina (5 mg). Diseñadas para ayudar a conciliar el sueño en personas con desajuste de horario o desgaste por estrés (revisar etiqueta física y no combinar con antidepresivos).",
+    "shortDesc": "Cápsulas nocturnas con L-triptófano (295 mg), Rhodiola rosea (200 mg) y melatonina (5 mg) para ayudar a conciliar el sueño tras desgaste por estrés o desajuste de horario. No combinar con antidepresivos ni pastillas para dormir.",
     "researchNote": {
       "focus": "Conciliación del sueño y rutina de descanso nocturno",
       "sources": [
@@ -5845,11 +5845,11 @@ window.manualData.productos = [
     "benefits": [
       "Conciliación rápida del descanso: los 5 mg de melatonina ayudan a regular el reloj del sueño cuando cuesta conciliarlo.",
       "Apoyo natural para dormir mejor: los 295 mg de L-triptófano sirven como base para la producción nocturna de melatonina y serotonina.",
-      "Manejo del desgaste por estrés: la Rhodiola rosea acompaña la adaptación ante días intensos; se aconseja tomar solo bajo revisión si se es sensible a adaptógenos nocturnos."
+      "Manejo del desgaste por estrés: la Rhodiola rosea ayuda a sobrellevar días intensos; si es sensible a plantas energizantes por la noche, probar primero con orientación profesional."
     ],
-    "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda en menores de 18 años.",
+    "contraindications": "No usar en embarazo, lactancia ni menores de 18 años. No combinar con medicamentos para la depresión (como sertralina o fluoxetina) ni con pastillas para dormir.",
     "foodInteractions": "Tomar con una cena ligera o 30 a 60 minutos antes de ir a dormir acompañado de medio vaso de agua; evitar el consumo simultáneo de alcohol, cafeína o estimulantes.",
-    "interactions": "Efecto potenciador sobre medicamentos sedantes, hipnóticos, ansiolíticos y relajantes musculares. Se aconseja no conducir vehículos ni operar maquinaria tras su ingesta.",
+    "interactions": "PROHIBIDO combinar con antidepresivos sin orden médica por riesgo de reacción grave por exceso de serotonina. Aumenta el sueño si se junta con tranquilizantes, pastillas para dormir o alcohol.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -5872,7 +5872,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia.",
     "foodInteractions": "Tomar siempre acompañada de una comida completa con presencia de grasas saludables (como aceite de oliva, aguacate o alimentos con proteína); nunca tomar con el estómago vacío para evitar ardor gástrico o reflujo.",
-    "interactions": "Consultar con el médico si se toman medicamentos anticoagulantes, antiagregantes plaquetarios o antidiabéticos, ya que el aceite de orégano puede incrementar el riesgo de hemorragia y potenciar el descenso de glucosa.",
+    "interactions": "Consultar al médico si toma medicamentos para adelgazar la sangre o evitar coágulos, o pastillas para la diabetes, ya que el aceite de orégano puede aumentar el riesgo de sangrado o bajar un poco más el azúcar.",
     "researchNote": {
       "focus": "Orégano orgánico encapsulado para inmunidad y equilibrio microbiano",
       "text": "Beneficios del orégano encapsulado: la especie Lippia graveolens contiene elevados niveles de monoterpenos bioactivos que han demostrado propiedades inhibidoras contra microorganismos oportunistas tanto en el tracto respiratorio como en el intestino. La formulación en cápsula protege los principios activos hasta su liberación entérica, evitando la irritación de la mucosa bucal y esofágica.",
@@ -5909,7 +5909,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Mujeres embarazadas, en periodo de lactancia o personas con alguna condición médica deben consultar a su profesional de la salud.",
     "foodInteractions": "Tomar con agua fresca o jugo natural antes o después del ejercicio; mantener una ingesta hídrica adecuada y abundante durante toda la jornada.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; asegurar abundante consumo de agua y consultar al médico en personas que toman medicamentos con potencial nefrotóxico (como antiinflamatorios AINEs frecuentes).",
+    "interactions": "No tiene interacciones conocidas; beber abundante agua y consultar al médico si toma seguido medicamentos que pueden afectar los riñones (como antiinflamatorios frecuentes tipo ibuprofeno o naproxeno).",
     "packageContent": "300 g"
   },
   {
@@ -5920,7 +5920,7 @@ window.manualData.productos = [
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/PATA-DE-VACA.png",
     "shortDesc": "Cápsulas de pata de vaca (Bauhinia forficata, 300 mg por cápsula) de uso tradicional sudamericano y mexicano para acompañar el manejo diario del azúcar después de comer (30 cápsulas).",
-    "ingredients": "Pata de Vaca (Bauhinia forficata) 300 mg, excipiente c.b.p. 500 mg.",
+    "ingredients": "Pata de vaca (Bauhinia forficata) 300 mg por cápsula de 500 mg.",
     "serving": "1 cápsula al día",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula de Pata de Vaca al día, con alimentos.",
@@ -5932,7 +5932,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o lactancia.",
     "foodInteractions": "Tomar justo antes o durante la comida principal rica en carbohidratos para moderar los picos de glucosa posprandiales y facilitar la asimilación de sus flavonoides activos.",
-    "interactions": "La pata de vaca posee una acción hipoglucemiante comprobada; si se combina con medicamentos antidiabéticos (metformina, glibenclamida, insulina), debe monitorearse estrechamente la glucemia para prevenir caídas excesivas de glucosa. Consultar al médico para ajuste de dosis.",
+    "interactions": "La pata de vaca ayuda a bajar el azúcar en la sangre; si se combina con insulina o pastillas para la diabetes, vigilar la glucosa seguido y consultar al médico para ajustar la dosis.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -5943,7 +5943,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/PALO-AZUL.png",
     "shortDesc": "Dúo botánico de palo azul y uva ursi en cápsulas para combatir infecciones urinarias, desahogar riñones y calmar el dolor al orinar.",
-    "ingredients": "Palo Azul (Cyclolepis genistoides) 150 mg, Uva Ursi (Arctostaphylos uva-ursi) 150 mg, excipiente c.b.p. 500 mg.",
+    "ingredients": "Palo azul (Cyclolepis genistoides) 150 mg y uva ursi (Arctostaphylos uva-ursi) 150 mg por cápsula de 500 mg.",
     "serving": "1 cápsula al día",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula de Palo Azul Uva Ursi al día.",
@@ -5977,7 +5977,7 @@ window.manualData.productos = [
     ],
     "contraindications": "La ingesta excesiva de Zinc (más de 40 mg al día en adultos) puede interferir con la absorción de cobre.",
     "foodInteractions": "Tomar siempre junto con el desayuno o el almuerzo para evitar náuseas o malestar estomacal. Evitar acompañar de cereales integrales crudos con alto contenido de ácido fítico o café solo en el mismo momento, ya que disminuyen su absorción.",
-    "interactions": "Separar la toma al menos 2 a 3 horas de antibióticos (como ciprofloxacino o doxiciclina) y de hormona tiroidea (levotiroxina), ya que el zinc reduce su biodisponibilidad.",
+    "interactions": "Separar de 2 a 3 horas de antibióticos y de pastillas para la tiroides (levotiroxina), ya que el zinc reduce su absorción.",
     "researchNote": {
       "focus": "Gluconato de zinc en la absorción intestinal y la respuesta inmunológica",
       "text": "Ventajas del gluconato de zinc: al encontrarse quelado con ácido glucónico, presenta una mayor solubilidad y una cinética de absorción predecible en el duodeno en comparación con sales inorgánicas como el óxido de zinc. Esto permite una liberación progresiva de iones Zn2+ que activan la enzima timulina, vital para la respuesta celular frente a patógenos.",
@@ -6014,7 +6014,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo o período de lactancia. No usar si es intolerante o sensible a los ingredientes. Consultar al médico en enfermedad renal, obstrucción de vías urinarias, cálculos grandes, enfermedad hepática u obstrucción biliar.",
     "foodInteractions": "Tomar antes de cada alimento principal acompañado de un vaso completo de agua; es indispensable mantener una ingesta de al menos 2 litros de agua potable a lo largo del día para favorecer la eliminación de sedimentos renales.",
-    "interactions": "Consultar con el médico si se toman diuréticos, antihipertensivos o medicamentos hipoglucemiantes, ya que la chanca piedra y las plantas diuréticas pueden potenciar la baja de presión arterial, glucosa o niveles de potasio.",
+    "interactions": "Consultar al médico si toma pastillas para orinar (diuréticos), para la presión o para la diabetes, ya que puede bajar más la presión, el azúcar o el potasio.",
     "packageContent": "90 tabletas"
   },
   {
@@ -6024,7 +6024,7 @@ window.manualData.productos = [
     "benefitSummary": "Bebida vegetal depurativa de alpiste",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/BEBIDA-DE-ALPISTLE.png",
-    "shortDesc": "Harina de alpiste desilificado en polvo soluble para preparar una bebida tradicional digestiva que apoya la depuración y el cuidado circulatorio.",
+    "shortDesc": "Harina de alpiste desilificado en polvo soluble (con azúcar y maltodextrina) para preparar una bebida tradicional digestiva y ligera.",
     "ingredients": "Harina de alpiste (Phalaris canariensis), Maltodextrina, Azúcar, Goma xantana.",
     "serving": "10 g (2 cucharadas) en 100 ml de agua",
     "timing": "Cualquier momento del día",
@@ -6034,9 +6034,9 @@ window.manualData.productos = [
       "Aporte de enzimas y proteínas vegetales: contiene enzimas y aminoácidos propios de la semilla que apoyan la digestión y el metabolismo de las grasas.",
       "Cuidado cardiovascular tradicional: su uso popular como bebida matutina acompaña el cuidado de la tensión arterial y la salud de las arterias."
     ],
-    "contraindications": "Contraindicado en personas con alergia a las gramíneas, alpiste, soya, almendra o coco. No sustituye la leche materna ni las fórmulas infantiles en niños pequeños.",
+    "contraindications": "Prohibido en alergia a las gramíneas, alpiste, soya, almendra o coco. No sustituye leche materna ni fórmulas infantiles. Por su contenido de azúcar y maltodextrina, moderar o consultar al médico en diabetes.",
     "foodInteractions": "Disolver en agua fría o tibia y tomar con el desayuno o como colación a media tarde.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "500 g"
   },
   {
@@ -6052,13 +6052,13 @@ window.manualData.productos = [
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar según la dosificación correspondiente a la edad y nivel de actividad física, con alimentos.",
     "benefits": [
-      "Oxidación de grasa corporal: transporta los ácidos grasos de cadena larga hacia el interior de las mitocondrias para quemarlos como energía durante el ejercicio.",
+      "Quema de grasa como energía: ayuda a transportar las grasas hacia las células para usarlas como combustible durante el ejercicio.",
       "Energía sostenida sin estimulantes: potencia el rendimiento físico y la resistencia aeróbica en el gimnasio sin provocar taquicardia ni nerviosismo.",
       "Definición muscular magra: ayuda a reducir el porcentaje de grasa corporal preservando el músculo ganado en etapas de acondicionamiento.",
       "Pureza Prowinner garantizada: cápsulas con 500 mg de L-carnitina pura de grado farmacéutico, fáciles de dosificar antes de cada entrenamiento."
     ],
     "contraindications": "No recomendado en menores de 6 años ni en mujeres embarazadas.",
-    "foodInteractions": "Tomar preferentemente de 30 a 45 minutos antes del entrenamiento cardiovascular o junto con el desayuno, disuelta en agua o jugo.",
+    "foodInteractions": "Tomar las cápsulas con un vaso de agua junto con las comidas o de 30 a 45 minutos antes de entrenar.",
     "interactions": "No presenta interacciones farmacológicas conocidas; en personas con antecedentes de convulsiones o bajo tratamiento con hormonas tiroideas (levotiroxina), consultar con su médico antes de consumirla de forma continuada.",
     "packageContent": "90 cápsulas"
   },
@@ -6076,12 +6076,12 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar según la dosificación correspondiente. Beber suficiente agua.",
     "benefits": [
       "Defensa antimicrobiana natural: el aceite esencial de orégano aporta carvacrol y timol para combatir microorganismos indeseados en el tracto digestivo.",
-      "Protección y absorción con coco: el aceite de coco virgen aporta ácidos grasos que calman la mucosa gástrica y facilitan la acción del orégano.",
+      "Protección y absorción con coco: el aceite de coco virgen aporta ácidos grasos que calman la pared del estómago y facilitan la acción del orégano.",
       "Comodidad y cero picor: su presentación en cápsula blanda evita la fuerte sensación quemante del orégano puro en la boca y la garganta."
     ],
     "contraindications": "No recomendado en mujeres embarazadas o en período de lactancia.",
-    "foodInteractions": "Tomar siempre acompañado de los alimentos principales o diluido en un vaso de agua o jugo; nunca tomar en ayunas ni puro directamente para evitar irritación de la mucosa digestiva.",
-    "interactions": "Por las propiedades del aceite esencial de orégano, consultar al médico si el cliente toma fármacos anticoagulantes, antiagregantes plaquetarios o antidiabéticos orales; espaciar al menos 2 horas de otros medicamentos.",
+    "foodInteractions": "Tomar las cápsulas siempre con comida y un vaso de agua; evitar en ayunas para prevenir ardor o molestias en el estómago.",
+    "interactions": "Consultar al médico si toma medicamentos para adelgazar la sangre, evitar coágulos o controlar la diabetes; separar al menos 2 horas de otras medicinas.",
     "packageContent": "50 cápsulas"
   },
   {
@@ -6093,7 +6093,7 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/07/L-LISINA-PROWINNER.png",
     "shortDesc": "Cápsulas de L-Lisina 100% pura para frenar brotes de herpes labial, estimular la síntesis de colágeno firme y blindar el sistema inmune.",
     "ingredients": "L-Lisina 100% pura.",
-    "serving": "Niños mayores de 12 años: 1 caps, 2 veces/día. Adultos no deportistas: 1 caps con cada comida. Adultos deportistas: 2 caps con cada comida.",
+    "serving": "Niños mayores de 12 años: 1 cápsula, 2 veces al día. Adultos no deportistas: 1 cápsula, 3 veces al día. Adultos deportistas: 2 cápsulas, 3 veces al día.",
     "timing": "Con el estómago vacío o entre comidas",
     "intakeInstructions": "Tomar según la dosificación correspondiente a la edad y nivel de actividad física, con el estómago vacío o entre comidas.",
     "benefits": [
@@ -6103,7 +6103,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No recomendado en menores de 6 años ni en mujeres embarazadas.",
     "foodInteractions": "Tomar preferentemente alejada de comidas copiosas en proteínas (con el estómago vacío o entre comidas) con agua o jugo, para evitar competencia en los transportadores intestinales de aminoácidos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas con polifarmacia o suplementación con calcio en dosis muy altas, separar las tomas 2 horas ya que la lisina puede incrementar la absorción del calcio.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; en personas con toma de varios medicamentos diarios o suplementación con calcio en dosis muy altas, separar las tomas 2 horas ya que la lisina puede incrementar la absorción del calcio.",
     "packageContent": "90 cápsulas"
   },
   {
@@ -6127,7 +6127,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "5-HTP (5-Hidroxitriptófano) 100 mg, Celulosa microcristalina c.b.p. 500 mg.",
+    "ingredients": "5-HTP (5-Hidroxitriptófano) 100 mg por cápsula de 500 mg (con celulosa microcristalina).",
     "serving": "1 cápsula al día",
     "timing": "Con las comidas",
     "intakeInstructions": "Tomar 1 cápsula (500 mg) al día, preferiblemente con las comidas, o según indicación de un especialista.",
@@ -6159,9 +6159,9 @@ window.manualData.productos = [
       "Energía saludable con aceite de coco: aporta triglicéridos de cadena media del aceite de coco orgánico para nutrir las células y sostener la vitalidad física diaria.",
       "Sabor a chocolate natural y minerales marinos: enriquecida con cacao orgánico, un toque de sal marina, ácido málico y stevia para una textura sedosa y delicioso sabor chocolate."
     ],
-    "contraindications": "Personas con enfermedades hepáticas, renales, mujeres embarazadas o en lactancia deben consultar a su médico.",
+    "contraindications": "Contiene soya, almendras y ajonjolí (sésamo); evitar en caso de alergia. Personas con enfermedades del hígado o riñones, embarazo o lactancia deben consultar primero a su médico.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua, leche o bebida vegetal según objetivo calórico y requerimientos proteicos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "1.77 kg"
   },
   {
@@ -6178,13 +6178,13 @@ window.manualData.productos = [
     "intakeInstructions": "Mezclar de 1 a 2 medidas (30 g cada una) en 360 ml de tu bebida favorita. Agitar hasta disolver.",
     "benefits": [
       "Máxima pureza con aislado de suero y péptidos: combina suero ionizado microfiltrado y péptidos hidrolizados de rápida liberación para nutrir y reconstruir el tejido muscular magro.",
-      "Refuerzo anabólico con aminoácidos libres: adicionada con valina, isoleucina y lisina para intensificar la síntesis de proteínas musculares y acortar los tiempos de recuperación.",
+      "Apoyo muscular extra: incluye valina, isoleucina y lisina para ayudar a recuperar el músculo más rápido tras entrenar.",
       "Definición muscular con L-carnitina: incorpora L-carnitina para acelerar la quema de ácidos grasos como energía y lograr una musculatura magra y definida.",
       "Digestión ultra rápida con enzimas digestivas: la acción combinada de proteasa y peptidasa descompone las proteínas al instante, garantizando absorción inmediata sin inflamación."
     ],
     "contraindications": "No debe ser consumido por personas con hipersensibilidad a los ingredientes. Alérgenos: SOYA, LÁCTEOS, HUEVO, TRIGO, NUEZ Y CACAHUATE.",
     "foodInteractions": "Tomar entre comidas o después del entrenamiento mezclada con agua fría o leche de preferencia para una rápida disponibilidad de aminoácidos.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; si tomas varios medicamentos diarios, deja pasar unas 2 horas entre tomas y consulta primero a tu médico.",
     "packageContent": "5 lb (2.27 kg)"
   },
   {
@@ -6205,8 +6205,8 @@ window.manualData.productos = [
       "Digestión ligera y energía B12: la piña y la papaya evitan la pesadez estomacal, mientras la vitamina B12 mantiene tu energía activa."
     ],
     "contraindications": "No consumir durante el embarazo. Contiene soya (lecitina).",
-    "foodInteractions": "Tomar con un vaso grande de agua (250 ml) preferentemente junto con los alimentos o justo antes para aprovechar la actividad enzimática sobre las comidas y garantizar la adecuada hidratación de la fibra de linaza.",
-    "interactions": "Las fibras y mucílagos (linaza y malva) pueden reducir la absorción de medicamentos orales administrados simultáneamente; se aconseja separar la toma al menos 2 horas de fármacos. En personas bajo tratamiento médico continuo, consultar con su médico o farmacéutico.",
+    "foodInteractions": "Tomar con un vaso grande de agua (250 ml) junto con los alimentos o justo antes para aprovechar sus enzimas de piña y papaya y mantener hidratada la fibra de linaza.",
+    "interactions": "La fibra espesa de la linaza y la malva puede bajar la absorción de pastillas tomadas al mismo tiempo; separar la toma al menos 2 horas de otras medicinas y consultar al médico si usa tratamientos continuos.",
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Emulsión de lípidos, fibra saciante y salud digestiva",
@@ -6242,7 +6242,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No está indicado para mujeres embarazadas y niños menores de 12 años.",
     "foodInteractions": "Disolver 2 cucharadas en un vaso grande con agua (250 ml) o jugo 15 a 20 minutos antes de los alimentos; beber suficiente agua a lo largo del día para que la fibra de linaza y nopal aumente de volumen y promueva una evacuación suave.",
-    "interactions": "Contiene toronja, la cual puede alterar significativamente la concentración de medicamentos metabolizados por el citocromo P450 (como estatinas, antihipertensivos y sedantes). Además, la linaza y el nopal pueden reducir la absorción de medicamentos orales; separar la toma al menos 2 a 3 horas y consultar con su médico o farmacéutico.",
+    "interactions": "Contiene toronja, que puede alterar el efecto de muchos medicamentos (como pastillas para el colesterol, la presión o los nervios). Además, la linaza y el nopal pueden reducir la absorción de pastillas; consultar al médico antes de usar y separar de 2 a 3 horas de cualquier medicina.",
     "packageContent": "500 g",
     "researchNote": {
       "focus": "Fibra dietética insoluble y soluble de linaza y nopal",
@@ -6279,7 +6279,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No consumir durante el embarazo ni en período de lactancia. Contraindicado en personas con episodios frecuentes de hipoglucemia o sin alteración de glucosa. Personas bajo tratamiento antidiabético deben vigilar sus niveles y consultar a su médico antes de usarlo. No apto para menores de 18 años.",
     "foodInteractions": "Tomar inmediatamente después o durante los alimentos principales para mitigar el intenso sabor amargo de la raíz de wereke y acompañar el proceso digestivo y glucémico.",
-    "interactions": "El wereke y el nopal tienen un fuerte efecto hipoglucemiante; consultar y monitorear estrictamente los niveles de glucosa si se toman medicamentos para la diabetes (metformina, insulina, sulfonilureas), ya que puede presentarse hipoglucemia. Espaciar al menos 2 horas de cualquier otro medicamento.",
+    "interactions": "El wereke y el nopal bajan mucho el azúcar en la sangre; si toma insulina o pastillas para la diabetes, debe revisar su glucosa seguido y consultar al médico para evitar bajones fuertes. Separar al menos 2 horas de otras medicinas.",
     "packageContent": "150 cápsulas"
   },
   {
@@ -6297,12 +6297,12 @@ window.manualData.productos = [
     "benefits": [
       "Concentración superior al 80% de carvacrol: la mayor pureza del mercado para una acción antiséptica, antibacteriana y antiviral vegetal de alta potencia.",
       "Choque inmunológico ante los primeros síntomas: ideal para tomar en las primeras señales de resfriado, gripe o carraspera para frenar el malestar a tiempo.",
-      "Gárgaras desinfectantes para garganta: unas gotas diluidas en agua tibia ayudan a desinflamar las anginas y limpiar la mucosa faríngea irritada.",
+      "Gárgaras desinfectantes para garganta: unas gotas diluidas en agua tibia ayudan a desinflamar las anginas y limpiar la garganta irritada.",
       "Gotero calibrado para toda la familia: facilita una dosificación segura y exacta por gotas tanto para adultos como para niños mayores de 6 años."
     ],
     "contraindications": "No usar durante el embarazo.",
     "foodInteractions": "Tomar siempre diluido en agua, jugo o una cucharada de aceite comestible, y acompañado de alimentos sólidos o grasas saludables; nunca ingerir en ayunas para prevenir ardor gástrico o irritación de la mucosa.",
-    "interactions": "Consultar con el médico o farmacéutico si toma anticoagulantes o antiagregantes plaquetarios por posible potenciación del riesgo de sangrado. En personas con diabetes bajo tratamiento, vigilar los niveles de glucosa.",
+    "interactions": "Consultar al médico si toma medicamentos para adelgazar la sangre o evitar coágulos, ya que puede aumentar el riesgo de sangrado; si usa medicinas para la diabetes, vigilar su glucosa.",
     "researchNote": {
       "focus": "Carvacrol estandarizado al 80%: potencia antiséptica y antimicrobiana",
       "text": "Por qué importa la estandarización del carvacrol: el carvacrol es el principal componente activo del orégano responsable de romper las paredes celulares de microorganismos perjudiciales. Al estar estandarizado al 80%, garantiza una potencia homogénea y predecible en cada gota, siendo especialmente útil en enjuagues bucofaríngeos y como coadyuvante natural de rescate en infecciones agudas de vías altas.",
@@ -6332,9 +6332,9 @@ window.manualData.productos = [
     "timing": "Cualquier momento del día",
     "intakeInstructions": "Masticar la pastilla o disolverla completamente en la boca (sublingual o debajo de la lengua) hasta que se deshaga. No tragar entera.",
     "benefits": [
-      "Triple forma de vitamina B12: combina cianocobalamina, metilcobalamina y dibencozida para garantizar una excelente disponibilidad en todas las vías enzimáticas del cuerpo.",
+      "Triple forma de vitamina B12: combina tres presentaciones listas para que el cuerpo las aproveche de inmediato en sangre y nervios.",
       "Vitalidad y alivio de la debilidad física: fundamental para la síntesis de glóbulos rojos sanos, combatiendo la pesadez, palidez y fatiga por deficiencia de B12.",
-      "Nutrición del sistema nervioso: protege las vainas de mielina que recubren los nervios, ayudando a evitar sensación de hormigueo, debilidad o entumecimiento.",
+      "Cuidado de los nervios: nutre los nervios periféricos para ayudar a disminuir hormigueo, debilidad o entumecimiento.",
       "Pastillas masticables con sabor a fresa: deliciosa tableta que se disuelve en la boca, ideal para adultos mayores, personas vegetarianas o quienes tienen baja absorción gástrica."
     ],
     "contraindications": "Contiene lecitina de soya y fructosa. Consulte a su médico si está embarazada, en período de lactancia, tomando medicamentos o padece alguna condición médica.",
@@ -6400,7 +6400,7 @@ window.manualData.productos = [
       "Calidad internacional certificada: elaborado bajo estándares de pureza de la marca NOW en cápsulas vegetales aptas para suplementación diaria prolongada."
     ],
     "contraindications": "Consulte a su médico si está embarazada, en período de lactancia, tomando medicamentos (especialmente anticoagulantes o para la presión arterial) o padece alguna condición médica.",
-    "foodInteractions": "Tomar con una comida que incluya grasas saludables, como aguacate, huevo o aceite de oliva, para maximizar la absorción de ambas vitaminas liposolubles.",
+    "foodInteractions": "Tomar con una comida que incluya algo de grasa saludable (aguacate, huevo o aceite de oliva) para absorber mucho mejor ambas vitaminas.",
     "interactions": "Por su contenido de vitamina K2, consultar al médico si el cliente toma anticoagulantes como warfarina o acenocumarol, ya que la vitamina K interactúa directamente con su mecanismo de acción.",
     "packageContent": "100 cápsulas"
   },
@@ -6411,14 +6411,14 @@ window.manualData.productos = [
     "benefitSummary": "L-glutamina, NAG y zinc L-carnosina para reparar la pared del intestino y el estómago",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/L-GLUTAMINE-NAG.jpg",
-    "shortDesc": "Polvo soluble sabor frambuesa-limón que reúne los nutrientes más potentes para sellar y recuperar la barrera del estómago y el intestino: 2 g de L-glutamina, NAG, zinc L-carnosina, aloe vera, inulina y vitamina D3. Es el producto estrella para personas con intestino irritable, permeabilidad intestinal, acidez fuerte o digestión muy delicada.",
+    "shortDesc": "Polvo soluble sabor frambuesa-limón con 2 g de L-glutamina, NAG, zinc L-carnosina, aloe vera, inulina y vitamina D3 para ayudar a reparar y proteger la pared del estómago y el intestino. Muy buscado en intestino irritable, acidez fuerte o digestión delicada.",
     "ingredients": "Inulina de agave (2.58 g), L-Glutamina (2 g), N-Acetil-D-Glucosamina (NAG) (800 mg, origen no crustáceo), Aloe vera en polvo (100 mg), Zinc L-carnosina (100 mg, aporta 21 mg de zinc elemental), Vitamina D3 (10 mcg), Sabor frambuesa-limón, Ácido cítrico, Glucósidos de esteviol.",
     "serving": "1 scoop (6 g) al día",
     "timing": "Con alimentos, preferentemente con la comida principal",
     "intakeInstructions": "Mezclar 1 scoop (6 g) en 250 ml de agua, jugo o bebida de tu preferencia. Consumir 1 vez al día, preferentemente con alimentos.",
     "benefits": [
       "Reparación y nutrición del intestino: la L-glutamina y la NAG alimentan y sellan las células de la pared intestinal para una digestión óptima.",
-      "Escudo protector contra el ardor: el zinc L-carnosina y el aloe vera protegen la mucosa gástrica y calman la irritación de raíz.",
+      "Escudo protector contra el ardor: el zinc L-carnosina y el aloe vera protegen la pared del estómago y calman la irritación de raíz.",
       "Fibra y defensas con gran sabor: la inulina de agave nutre la flora benéfica, la vitamina D3 refuerza las defensas, y su mezcla con sabor a frambuesa, ácido cítrico y esteviol ofrece una bebida deliciosa y refrescante."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda en menores de 18 años. No consumir si es intolerante o sensible a los ingredientes.",
@@ -6447,14 +6447,14 @@ window.manualData.productos = [
     "benefitSummary": "Citrato de magnesio en cápsulas para relajar músculos tensos, energía limpia y digestión regular",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/CITRATO-MAGNESIO1-1.jpg",
-    "shortDesc": "Citrato de magnesio en cápsulas (la etiqueta declara 750 mg por porción de 3 cápsulas, mientras la toma sugerida marca 1 cápsula) para apoyar músculos relajados y digestión suave; confirmar porción en envase físico.",
-    "ingredients": "Citrato de magnesio (750 mg por porción de 3 cápsulas), excipientes c.b.p. (celulosa microcristalina, estearato de magnesio, dióxido de silicio).",
-    "serving": "1 cápsula al día",
+    "shortDesc": "Citrato de magnesio en cápsulas prácticas para relajar los músculos, apoyar la energía diaria y acompañar una digestión regular sin el sabor ácido del polvo (ajustar de 1 a 3 cápsulas al día según la porción buscada y las indicaciones del envase).",
+    "ingredients": "Citrato de magnesio (750 mg por porción de 3 cápsulas), en cápsula con celulosa microcristalina, estearato de magnesio y dióxido de silicio.",
+    "serving": "1 a 3 cápsulas al día (3 cápsulas aportan 750 mg)",
     "timing": "Con alimentos",
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente con alimentos para mejorar la absorción. No exceder la dosis diaria recomendada.",
     "benefits": [
       "Aporte de citrato de magnesio en cápsula: acompaña el buen funcionamiento de músculos y nervios durante la jornada diaria.",
-      "Apoyo digestivo suave: el citrato de magnesio puede ayudar al tránsito intestinal según la porción consumida (verificar en etiqueta física si se requieren 1 o 3 cápsulas).",
+      "Apoyo digestivo suave: el citrato de magnesio puede ayudar al tránsito intestinal de forma amable según la cantidad diaria consumida.",
       "Fórmula práctica de 90 cápsulas: fácil de tragar con alimentos y un vaso grande de agua para quienes prefieren evitar el sabor ácido del polvo."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia. No se recomienda en menores de 18 años. No consumir si es intolerante o sensible a los ingredientes de la fórmula.",
@@ -6469,7 +6469,7 @@ window.manualData.productos = [
     "benefitSummary": "Glicinato de magnesio con brócoli para relajación profunda, músculos y descanso nocturno",
     "category": "metabolismo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/04/GLICINATO1.webp",
-    "shortDesc": "Cápsulas vegetales con 250 mg de glicinato de magnesio y tallo de brócoli como apoyo suave en la rutina de relajación muscular y nocturna (confirmar magnesio elemental en la etiqueta física).",
+    "shortDesc": "Cápsulas vegetales con 250 mg de glicinato de magnesio y tallo de brócoli como apoyo suave para relajar los músculos y acompañar el descanso nocturno.",
     "researchNote": {
       "focus": "Músculos y nervios dentro de una rutina de relajación",
       "text": "Funcionamiento muscular y nervioso dentro de una rutina de relajación: el magnesio del glicinato complementa el aporte de este mineral y acompaña el cuidado de músculos y nervios. En adultos con dificultades para descansar, un ensayo con bisglicinato de magnesio observó mejoras en algunos indicadores de sueño. Este interés se integra como acompañamiento de una rutina de preparación para el descanso. El tallo de brócoli completa la mezcla vegetal, mientras que estearato de magnesio, excipientes y cápsula vegetal permiten preparar y contener la fórmula.",
@@ -6484,7 +6484,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Glicinato de magnesio (250 mg), Estearato de magnesio (150 mg), Tallo de Brócoli en polvo (Brassica oleracea var. Italica) (100 mg), excipientes c.b.p. 500 mg (cápsula vegetal).",
+    "ingredients": "Glicinato de magnesio (250 mg), estearato de magnesio (150 mg) y tallo de brócoli en polvo (Brassica oleracea var. Italica) (100 mg) en cápsula vegetal de 500 mg.",
     "serving": "1 cápsula al día",
     "timing": "Preferentemente por la noche",
     "intakeInstructions": "Tomar 1 cápsula al día, preferentemente por la noche acompañada de un vaso de agua. No exceder la dosis diaria recomendada.",
@@ -6517,7 +6517,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contiene derivados de pescado. Contraindicado en personas con alergia confirmada al pescado o mariscos. Contiene un desecante no ingerible dentro del envase; mantener fuera del alcance de los niños.",
     "foodInteractions": "Tomar siempre acompañado de alimentos (desayuno o comida) para asegurar una absorción óptima de los ácidos grasos omega-3 y evitar el retrogusto o malestar digestivo.",
-    "interactions": "Consultar con el pediatra o médico familiar en caso de niños que tomen anticoagulantes o suplementos vitamínicos adicionales para no sobrepasar las dosis recomendadas de vitaminas liposolubles A y D.",
+    "interactions": "Consultar con el pediatra si el niño toma medicamentos para la coagulación o suplementos adicionales con vitamina E o aceite de pescado.",
     "researchNote": {
       "focus": "Ácidos grasos omega 3 (DHA/EPA) en el desarrollo neurológico y visual infantil",
       "text": "Por qué el omega 3 es indispensable en la infancia: el ácido docosahexaenoico (DHA) representa más del 30% de los lípidos estructurales de la corteza cerebral y la retina. La suplementación con aceite de salmón en edad escolar apoya la velocidad de procesamiento cognitivo, la atención en el aula y la agudeza visual, con la protección antioxidante de la vitamina E.",
@@ -6552,7 +6552,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Consulte a su médico si está embarazada, en período de lactancia, tomando medicamentos anticoagulantes (como warfarina) o padece alguna condición médica.",
     "foodInteractions": "Tomar con una comida que aporte grasas saludables (como aguacate, frutos secos o aceite de oliva) para asegurar una adecuada absorción intestinal.",
-    "interactions": "Por su contenido de vitamina K2, consultar al médico antes de consumir si se toman medicamentos anticoagulantes cumarínicos (como warfarina o acenocumarol), ya que puede reducir su efectividad.",
+    "interactions": "Por su contenido de vitamina K2, consultar antes al médico si toma anticoagulantes (como warfarina o acenocumarol), ya que puede reducir su efecto.",
     "packageContent": "100 cápsulas"
   },
   {
@@ -6563,7 +6563,7 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/tonico-indio-tzapotlatena-1l.webp",
     "shortDesc": "Tónico líquido amargo de uso ancestral elaborado a base de extractos hidroalcohólicos de plantas mexicanas como cuachalalate, boldo, alcachofa, calea y damiana. Se toma una pequeña copita (10 ml) antes o después de comidas copiosas para estimular los jugos digestivos, calmar cólicos y asentar el estómago.",
-    "ingredients": "Extractos hidroalcohólicos de: Aristolochia sp., Calea zacatechichi, Cymbia scolymus, Juliana adstringens, Medicago sativa, Peumus boldus, Selaginella lepidophylla, Senecio vulneraria, Turnera diffusa.",
+    "ingredients": "Extractos hidroalcohólicos de plantas tradicionales (entre ellas cuachalalate, boldo, alcachofa, prodigiosa o calea, damiana, alfalfa, doradilla, guaco y árnica mexicana).",
     "serving": "10 ml (1 copita) al día",
     "timing": "Antes de los alimentos",
     "intakeInstructions": "Tomar 1 copita (10 ml), equivalente a 2 cucharadas soperas, antes de los alimentos.",
@@ -6574,7 +6574,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contiene alcohol (extracto hidroalcohólico). Consultar con médico en caso de embarazo, lactancia o condiciones médicas.",
     "foodInteractions": "Tomar una copita (10 ml) diluida en medio vaso con agua 15 a 20 minutos antes de los alimentos fuertes para estimular los jugos gástricos y biliares, o justo después de comer en caso de pesadez estomacal.",
-    "interactions": "Por su contenido de boldo y alcachofa (estímulo biliar y hepático), puede interactuar con anticoagulantes y fármacos procesados por enzimas del hígado. Por su base hidroalcohólica, evitar el consumo conjunto con medicamentos que causen efecto disulfiram (como metronidazol) o sedantes; separar al menos 2 horas y consultar al médico o farmacéutico.",
+    "interactions": "Por contener boldo, alcachofa y base con alcohol, evitar juntarlo con antibióticos como el metronidazol, pastillas para dormir, anticoagulantes o medicinas procesadas por el hígado; separar 2 horas y consultar al médico.",
     "packageContent": "1 L",
     "researchNote": {
       "focus": "Fitoterapia tradicional de amargos digestivos",
@@ -6605,13 +6605,13 @@ window.manualData.productos = [
     "intakeInstructions": "Mezclar 1 cucharada sopera (5 g) en leche, agua, bebidas vegetales (batidos/smoothies), o utilizar para preparaciones de repostería.",
     "benefits": [
       "Potente fuente de flavonoides: el cacao criollo mexicano aporta abundantes antioxidantes naturales que protegen el corazón y las células cerebrales.",
-      "Magnesio natural y ánimo positivo: contiene magnesio y teobromina que elevan la dopamina, relajan los músculos y dan energía limpia y alegre.",
+      "Energía y buen ánimo: contiene magnesio y teobromina naturales del cacao que ayudan a levantar el ánimo de forma limpia.",
       "Pureza 100% sin azúcares ni lácteos: polvo fino de cacao no alcalinizado ideal para preparar leche dorada, smoothies keto, avenas o repostería funcional."
     ],
     "contraindications": "Contiene cafeína natural. Consumir con moderación en personas sensibles a la cafeína.",
     "foodInteractions": "Consumir integrado en leche, bebidas vegetales, avena, licuados o repostería; preferentemente durante la mañana o primera mitad del día.",
     "interactions": "Por su contenido natural de teobromina y trazas de cafeína, moderar su consumo en personas bajo tratamiento con estimulantes o fármacos antiarrítmicos; espaciar 2 horas de medicamentos orales.",
-    "packageContent": "Presentación variable (peso no especificado)"
+    "packageContent": "Bolsa en polvo (contenido neto según presentación)"
   },
   {
     "id": 233,
@@ -6627,15 +6627,15 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 2 capletas al día, preferentemente por la noche, con un vaso lleno de agua. No exceder la dosis diaria recomendada.",
     "benefits": [
       "La hoja de sen activa el tránsito intestinal para desahogar el estreñimiento ocasional y quitar la pesadez del vientre abultado.",
-      "Las flores de malva aportan mucílagos que suavizan y protegen las paredes del intestino, ayudando a que la evacuación sea fluida y reduciendo retortijones.",
+      "La flor de malva aporta fibra vegetal suave que protege las paredes del intestino para facilitar una salida fluida y con menos cólicos.",
       "Formato práctico en capletas para quienes buscan la eficacia depurativa del sen con la comodidad de tomarlo directo con agua antes de dormir."
     ],
     "contraindications": "Evitar su uso en caso de embarazo, lactancia, problemas gastrointestinales severos o si se está tomando algún medicamento.",
     "foodInteractions": "Tomar 2 capletas preferentemente por la noche antes de dormir con un vaso lleno de agua (250 ml), asegurando abundante consumo de líquidos al día siguiente para apoyar la evacuación y prevenir deshidratación o cólicos.",
-    "interactions": "Contiene hojas de sen. Puede interactuar con diuréticos, digitálicos (digoxina) y corticosteroides debido al riesgo de pérdida de potasio e hipocalemia. Además, los mucílagos de la malva y el tránsito acelerado pueden disminuir la absorción de medicamentos orales; se debe separar la toma al menos 2 horas de cualquier fármaco.",
+    "interactions": "Contiene hojas de sen. Puede causar pérdida de potasio si se junta con pastillas para orinar (diuréticos), corticoides o medicamentos para el corazón (como digoxina). También puede estorbar la absorción de otras medicinas; separar al menos 2 horas.",
     "researchNote": {
       "focus": "Sinergia de sen y malva: estimulación colónica con protección emoliente",
-      "text": "Por qué la combinación de sen con malva es tan eficaz: mientras los senósidos de la hoja de sen (Cassia angustifolia) aceleran el tránsito colónico estimulando las contracciones del intestino grueso, los mucílagos de la flor de malva (Malva sylvestris) crean una capa gelatinosa protectora sobre el epitelio intestinal. Esta película emoliente suaviza el paso fecal y reduce notablemente los espasmos o cólicos que a veces provoca el sen solo, logrando una evacuación desahogada y confortable.",
+      "text": "Por qué la combinación de sen con malva es tan eficaz: mientras los senósidos de la hoja de sen (Cassia angustifolia) aceleran el tránsito colónico estimulando las contracciones del intestino grueso, los fibra vegetal suave de la flor de malva (Malva sylvestris) crean una capa gelatinosa protectora sobre el epitelio intestinal. Esta película emoliente suaviza el paso fecal y reduce notablemente los espasmos o cólicos que a veces provoca el sen solo, logrando una evacuación desahogada y confortable.",
       "sources": [
         {
           "title": "EMA: monografía comunitaria sobre Senna alexandrina / Cassia angustifolia",
@@ -6662,9 +6662,9 @@ window.manualData.productos = [
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/ACTIKROLL.jpg",
     "shortDesc": "Jarabe infantil con jalea real, complejo B y ácido glutámico para abrir el apetito de inmediato, agilizar la memoria escolar y quitar el desgano en niños.",
     "ingredients": "Agua Purificada, Sacarosa, Fructosa, Glicerofosfato de Sodio, Jalea Real, Ácido Glutámico, Nicotinamida (B3), Pantotenato de Calcio (B5), Clorhidrato de piridoxina (B6), Riboflavina 5 fosfato (B2), Clorhidrato de tiamina (B1), Ácido Fólico, Cianocobalamina (B12), Propilenglicol, Ácido Cítrico, Metilparabeno sódico, Propilparabeno sódico, Sabor crema vainilla y Sabor tutifruti.",
-    "serving": "Niños 1 a 6 años: ½ cucharadita (2.5 ml) 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml) 3 veces al día.",
+    "serving": "Niños 1 a 6 años: media cucharadita (2.5 ml) 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml) 3 veces al día.",
     "timing": "Con alimentos",
-    "intakeInstructions": "Agítese antes de usarse. Utilizar el vaso dosificador incluido. Niños de 1 a 6 años: ½ cucharadita (2.5 ml), 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml), 3 veces al día.",
+    "intakeInstructions": "Agítese antes de usarse. Utilizar el vaso dosificador incluido. Niños de 1 a 6 años: media cucharadita (2.5 ml), 3 veces al día. Niños mayores de 6 años: 1 cucharadita (5.0 ml), 3 veces al día.",
     "benefits": [
       "Vitalidad natural con jalea real: aporta nutrientes concentrados de la colmena que ayudan a estimular el apetito infantil y combatir la desgana diaria.",
       "Agilidad mental y concentración escolar: el ácido glutámico y el glicerofosfato despiertan la retención de memoria y el rendimiento intelectual en clases.",
@@ -6684,7 +6684,7 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/NOPAL-PROSA.avif",
     "shortDesc": "Frasco rendidor con 150 cápsulas de puro nopal deshidratado sin aditivos para atrapar grasas de la comida, regular los picos de glucosa y activar el tránsito intestinal diario.",
-    "ingredients": "Nopal en polvo (Opuntia ficus) 100% puro. Sin excipientes de relleno.",
+    "ingredients": "Nopal en polvo (Opuntia ficus) 100% puro, sin rellenos ni aditivos.",
     "serving": "2 cápsulas, 3 veces al día (6 cápsulas al día)",
     "timing": "Antes de los alimentos",
     "intakeInstructions": "Tomar 2 cápsulas, 3 veces al día (6 cápsulas al día), antes de los alimentos, con un vaso abundante de agua.",
@@ -6693,9 +6693,9 @@ window.manualData.productos = [
       "Control activo de glucosa: ayuda a que el cuerpo absorba los carbohidratos de forma lenta y gradual, evitando subidas bruscas de azúcar tras comer.",
       "Gran rendimiento económico: frasco con 150 cápsulas que rinde hasta casi un mes completo de suplementación natural."
     ],
-    "contraindications": "Contraindicado en caso de obstrucción esofágica o intestinal, íleo paralítico o dolor abdominal agudo. Personas con diabetes bajo tratamiento farmacológico deben supervisar sus niveles de glucosa por posible potenciación del efecto hipoglucemiante.",
+    "contraindications": "No tomar si tiene obstrucción intestinal, dificultad para tragar o dolor abdominal fuerte. Quienes usan insulina o pastillas para la diabetes deben vigilar su glucosa porque puede bajar un poco más.",
     "foodInteractions": "Tomar 15 a 20 minutos antes de los alimentos acompañado obligatoriamente de un vaso lleno de agua (250 ml) y mantener una hidratación abundante durante el día para permitir que la fibra de nopal se expanda correctamente y evite pesadez o malestar digestivo.",
-    "interactions": "La alta concentración de fibra soluble y mucílagos puede retrasar o reducir la absorción de fármacos orales; es indispensable separar la toma al menos 2 horas de cualquier medicamento. En pacientes con antidiabéticos, monitorear la glucosa por posible efecto aditivo.",
+    "interactions": "Su alta cantidad de fibra espesa puede retrasar la absorción de pastillas; es obligatorio separar la toma al menos 2 horas de cualquier medicina. En diabetes, vigilar el azúcar por posible bajón extra.",
     "packageContent": "150 cápsulas",
     "researchNote": {
       "focus": "Opuntia ficus-indica, fibra viscosa y metabolismo",
@@ -6731,11 +6731,11 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado durante el embarazo y la lactancia. No consumir en casos de oclusión intestinal, estenosis esofágica, dolor abdominal de origen desconocido o diarrea aguda.",
     "foodInteractions": "Tomar 15 a 20 minutos antes de los alimentos principales con un vaso completo de agua (250 ml), manteniendo un consumo continuo de agua a lo largo del día para que la fibra soluble y la sábila actúen adecuadamente sobre el tracto digestivo.",
-    "interactions": "Su riqueza en mucílagos y fibra puede interferir con la absorción intestinal de medicamentos administrados por vía oral; se recomienda separar la toma al menos 2 horas de cualquier tratamiento farmacológico. Puede potenciar la acción de hipoglucemiantes orales; consultar con su médico o farmacéutico.",
+    "interactions": "Su fibra espesa puede estorbar la absorción de pastillas tomadas por boca; separar al menos 2 horas de cualquier medicamento y consultar al médico si usa pastillas o insulina para la diabetes.",
     "packageContent": "150 cápsulas",
     "researchNote": {
       "focus": "Fibra soluble y mucílagos en formato cápsula",
-      "text": "Por qué nopal y sábila en cápsula: el polvo deshidratado de nopal y sábila se rehidrata en el estómago al tomarlo con agua, liberando mucílagos que protegen la mucosa y fibra que ayuda al tránsito intestinal.",
+      "text": "Por qué nopal y sábila en cápsula: el polvo deshidratado de nopal y sábila se rehidrata en el estómago al tomarlo con agua, liberando fibra vegetal suave que protegen la mucosa y fibra que ayuda al tránsito intestinal.",
       "sources": [
         {
           "title": "UNAM: Opuntia ficus-indica (nopal) en la medicina tradicional",
@@ -6763,7 +6763,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en personas con úlcera péptica activa, gastritis hemorrágica, trastornos de la coagulación o alergia al ajo. Suspender antes de intervenciones quirúrgicas o procedimientos odontológicos invasivos.",
     "foodInteractions": "Tomar 2 cápsulas antes de los alimentos (o junto con comidas sólidas si presenta sensibilidad gástrica) para prevenir ardor estomacal o reflujo.",
-    "interactions": "Consultar obligatoriamente con el médico o farmacéutico si toma anticoagulantes (warfarina) o antiagregantes plaquetarios (aspirina), por aumento en el riesgo de sangrado. Suspender su uso 10 a 14 días antes de cirugías programadas.",
+    "interactions": "Consultar obligatoriamente al médico si toma medicamentos para adelgazar la sangre o evitar coágulos (warfarina o aspirina) por riesgo de sangrado. Suspender de 10 a 14 días antes de cirugías.",
     "packageContent": "150 cápsulas"
   },
   {
@@ -6785,28 +6785,28 @@ window.manualData.productos = [
     ],
     "contraindications": "Hipersensibilidad a las vitaminas del complejo B o a cualquiera de los componentes. En caso de embarazo, lactancia o insuficiencia renal grave, consultar con un profesional de la salud antes de consumirlo.",
     "foodInteractions": "Tomar por la mañana con el desayuno o primer alimento del día para favorecer la energía matutina y evitar náuseas o acidez en estómagos sensibles.",
-    "interactions": "Por el contenido de magnesio y vitamina B6, espaciar al menos 2 horas de antibióticos y levodopa. No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento crónico o polifarmacia, se sugiere consultar con su médico o farmacéutico.",
+    "interactions": "Por el contenido de magnesio y vitamina B6, espaciar al menos 2 horas de antibióticos y levodopa. No presenta interacciones farmacológicas conocidas de gravedad; en personas bajo tratamiento crónico o toma de varios medicamentos diarios, se sugiere consultar con su médico o farmacéutico.",
     "packageContent": "60 tabletas"
   },
   {
     "id": 239,
     "code": "7503021404787",
     "name": "CREMA FACIAL NUTRITIVA DE BAYAS DE GOJI",
-    "benefitSummary": "Crema facial diurna con ácido hialurónico, aceite de argán, aloe vera, bayas de goji y filtros UV (FPS 45 declarado)",
+    "benefitSummary": "Crema facial hidratante de día con bayas de goji, ácido hialurónico, colágeno y filtro solar FPS 45",
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/BAYAS-DE-GOJI.jpg",
-    "shortDesc": "Crema facial diurna nutritiva con ácido hialurónico, aceite de argán, extracto de aloe vera, colágeno, bayas de goji y filtros solares (benzofenona-3, octil metoxicinamato y octil salicilato; FPS 45 declarado sin certificación ISO). Pensada para hidratar y suavizar piel normal, seca o madura por la mañana.",
-    "ingredients": "Ingredientes activos: benzofenona-3, octil metoxicinamato, octil salicilato, ácido hialurónico (hialuronato de sodio), aceite de argán (Argania spinosa), extracto de aloe vera (Aloe barbadensis), colágeno y extracto de bayas de goji (Lycium barbarum); en base emulsiva con conservadores y posible fragancia (concentraciones e INCI completo no declarados en etiqueta).",
+    "shortDesc": "Crema facial hidratante de día con ácido hialurónico, aceite de argán, aloe vera, colágeno, bayas de goji y filtros solares integrados. Pensada para suavizar y nutrir la piel normal, seca o madura durante la mañana.",
+    "ingredients": "Filtros solares (benzofenona-3, octil metoxicinamato y octil salicilato), ácido hialurónico, aceite de argán, extracto de aloe vera, colágeno y extracto de bayas de goji en crema base hidratante.",
     "serving": "Capa uniforme en rostro y cuello por la mañana",
     "timing": "Exclusivamente de DÍA por la mañana (15 a 20 minutos antes de salir al sol; NO usar de noche)",
-    "intakeInstructions": "USO TÓPICO EXTERNO DIURNO. Aplicar por la mañana sobre rostro y cuello limpios y secos con movimientos ascendentes, evitando ojos y mucosas; esperar 15 a 20 minutos antes de maquillarse o exponerse al sol (reaplicar cada 3 a 4 h en sol directo). NO usar de noche porque contiene filtros solares químicos. Su FPS 45 declarado no tiene certificación ISO ni filtro para rayos UVA largos: en playa o manchas (paño), aplicar encima protector solar FPS 50+ de amplio espectro.",
+    "intakeInstructions": "USO EXTERNO SOLO DE DÍA. Aplicar por la mañana sobre rostro y cuello limpios, evitando ojos y boca, de 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol directo). NO usar de noche porque contiene filtros solares. Si va a estar bajo el sol fuerte, en playa o tratando manchas (paño), aplicar encima un bloqueador amplio espectro FPS 50+.",
     "benefits": [
       "Hidratación profunda y elasticidad: el ácido hialurónico capta agua en la superficie mientras el aceite de argán nutre la barrera lipídica de la piel seca o madura.",
       "Suavidad y confort en el rostro: el aloe vera y el colágeno forman una película hidratante ligera que reduce la sensación de tirantez durante el día.",
       "Defensa antioxidante de origen botánico: el extracto de bayas de goji aporta polisacáridos y carotenoides que ayudan a proteger la piel frente al desgaste diario.",
       "Apoyo complementario contra rayos UVB y UVA cortos: reúne benzofenona-3, octil metoxicinamato y octil salicilato para el cuidado cotidiano (sumar protector FPS 50+ amplio espectro en exposición directa al sol)."
     ],
-    "contraindications": "Uso externo exclusivo; no usar en niños ('No lo use en niños' en etiqueta). Evitar en embarazo y lactancia por precaución con filtros solares químicos (benzofenona-3 y octil metoxicinamato). Contraindicado en alergia a salicilatos, fotoalergia a oxibenzona, alergia a frutos secos/aceite de argán o bayas de goji, y sobre heridas, dermatitis activa o rosácea inflamada.",
+    "contraindications": "Solo uso externo; no usar en niños. Evitar en embarazo y lactancia por sus filtros solares, en alergia a la aspirina, frutos secos (aceite de argán) o filtros solares, y sobre heridas, piel irritada o rosácea inflamada.",
     "foodInteractions": "Al ser una crema cosmética de uso facial tópico, no presenta interacción con los alimentos.",
     "interactions": "Evitar aplicar encima protectores o maquillajes con avobenzona sin encapsular (el octil metoxicinamato acelera su degradación al sol); preferir filtros minerales (óxido de zinc o dióxido de titanio) o fotoestables modernos. No aplicar sobre piel irritada por retinoides o ácidos exfoliantes.",
     "researchNote": {
@@ -6847,11 +6847,11 @@ window.manualData.productos = [
     "intakeInstructions": "Tomar 1 perla de Aceite de Oliva al día. No exceder la porción máxima recomendada.",
     "benefits": [
       "Ácido oleico y grasas saludables: aporta ácidos grasos monoinsaturados omega-9 que ayudan a cuidar los vasos sanguíneos y mantener niveles adecuados de colesterol.",
-      "Protección celular antioxidante: contiene polifenoles y vitamina E natural del olivo que protegen las células contra el desgaste oxidativo cotidiano.",
+      "Protección celular antioxidante: contiene polifenoles y vitamina E natural del olivo que protegen las células contra el desgaste celular diario cotidiano.",
       "Comodidad en perlas sin sabor oleoso: práctico formato que permite consumir las virtudes de la dieta mediterránea de manera fácil y dosificada todos los días."
     ],
     "contraindications": "No consumir en caso de diarrea aguda, cólicos biliares activos o hipersensibilidad al aceite de oliva. Mujeres embarazadas o en periodo de lactancia deben consultar a su médico antes de consumirlo.",
-    "foodInteractions": "Tomar con los alimentos principales (desayuno o comida) para facilitar su digestión y potenciar la absorción de nutrientes liposolubles.",
+    "foodInteractions": "Tomar con las comidas principales (desayuno o comida) para digerirlo fácil y aprovechar mejor las vitaminas que se absorben con grasa.",
     "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento para la presión arterial o la glucosa, se sugiere mantener sus controles habituales y espaciar la toma 2 horas de otros medicamentos.",
     "packageContent": "60 perlas"
   },
@@ -6859,7 +6859,7 @@ window.manualData.productos = [
     "id": 241,
     "code": "7501062910113",
     "name": "LEVADURA DE CERVEZA 300g PRONAT",
-    "benefitSummary": "Levadura desamargada pura en polvo rudo",
+    "benefitSummary": "Levadura desamargada pura en polvo para licuados, sopas y nutrición diaria",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/LEVADURA-CERVEZA-300-G-PRONAT.webp",
     "shortDesc": "Levadura de cerveza desecada y desamargada 100% pura en polvo para enriquecer licuados, sopas y cereales con proteína vegetal y complejo B.",
@@ -6872,9 +6872,9 @@ window.manualData.productos = [
       "Complejo B para energía sostenida: contiene vitaminas B naturales que apoyan el metabolismo energético, la vitalidad física y la fortaleza del sistema nervioso.",
       "Salud dérmica, cabello y uñas: nutre desde adentro para devolver el brillo al cabello maltratado y aumentar la resistencia de las uñas."
     ],
-    "contraindications": "Contraindicado en caso de alergia a las levaduras o a la soya, gota o hiperuricemia (por su contenido de purinas), y en personas bajo tratamiento con antidepresivos inhibidores de la monoaminooxidasa (IMAO) por su contenido de tiramina.",
+    "contraindications": "No usar en alergia a levaduras o soya, gota o ácido úrico elevado, ni si toma antidepresivos antiguos tipo IMAO porque puede causar subida peligrosa de la presión.",
     "foodInteractions": "Consumir espolvoreada en jugos, licuados, sopas, ensaladas o fruta con el desayuno o la comida del mediodía para enriquecer el aporte nutricional diario.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; contraindicado estrictamente con antidepresivos inhibidores de la monoaminooxidasa (IMAO) por su contenido de tiramina; en polifarmacia, espaciar 2 horas de cualquier fármaco.",
+    "interactions": "Prohibido combinar con antidepresivos tipo IMAO porque puede disparar la presión arterial. Si toma otros medicamentos diarios, separar 2 horas entre tomas.",
     "packageContent": "300 g"
   },
   {
@@ -6895,8 +6895,8 @@ window.manualData.productos = [
       "Fácil de incorporar a tu día: polvo muy soluble que se puede disolver en agua, café, licuados, yogur o espolvorear en fruta sin alterar su sabor."
     ],
     "contraindications": "No usar en bebidas carbonatadas (puede generar gas o efervescencia excesiva).",
-    "foodInteractions": "Disolver 1 o 2 cucharadas en agua, café, té o alimentos en cualquier momento del día; comenzar con dosis pequeñas para permitir la adaptación gradual de la flora intestinal y acompañar de una adecuada ingesta de agua para evitar gases o distensión.",
-    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o polifarmacia, se sugiere espaciar la toma al menos 2 horas de medicamentos orales para no interferir con su absorción intestinal y consultar con su médico o farmacéutico.",
+    "foodInteractions": "Disolver 1 o 2 cucharadas en agua, café, té o alimentos a cualquier hora; iniciar con porción pequeña y tomar buena cantidad de agua para evitar gases o inflamación.",
+    "interactions": "No presenta interacciones farmacológicas conocidas; en personas bajo tratamiento médico continuo o toma de varios medicamentos diarios, se sugiere espaciar la toma al menos 2 horas de medicamentos orales para no interferir con su absorción intestinal y consultar con su médico o farmacéutico.",
     "packageContent": "150 g",
     "researchNote": {
       "focus": "Fibra prebiótica fermentable y microbiota colónica",
@@ -6932,9 +6932,9 @@ window.manualData.productos = [
       "Respiración fresca en pecho y nariz: el eucalipto, romero y menta aportan sensación despejada al respirar.",
       "Agradable sabor frutal listo para tomar: preparado con jarabe de frutas, útil para tomar directo o mezclado en té tibio."
     ],
-    "contraindications": "No consumir en menores de 3 años ni en mujeres embarazadas. Puede cristalizarse; calentar al baño maría para recuperar su estado original.",
+    "contraindications": "No dar a menores de 3 años ni usar en embarazo o lactancia. Evitar en alergia al propóleo o al ajo, y moderar o consultar en diabetes por su jarabe de frutas con glucosa. Si se cristaliza, entibiar a baño maría.",
     "foodInteractions": "Tomar con o después de los alimentos, o disuelto en una taza de té tibio para fluidificar flemas y calmar la garganta; evitar tomar inmediatamente antes de recostarse si padece reflujo gastroesofágico.",
-    "interactions": "Por la presencia de extractos de ajo y equinácea, consultar si toma medicamentos anticoagulantes o fármacos inmunosupresores. Considerar el aporte de carbohidratos en personas con diabetes.",
+    "interactions": "Por el ajo y la equinácea, consultar al médico si toma anticoagulantes o medicamentos que bajan las defensas. En diabetes, considerar el aporte de azúcar del jarabe.",
     "researchNote": {
       "focus": "Fórmula fitoterapéutica integral con 14 activos para afecciones bronquiales y tos",
       "text": "Acción combinada en afecciones respiratorias altas y bajas: esta fórmula combina antimicrobianos directos ricos en alicina y polifenoles (ajo, cebolla morada, propóleo), inmunomoduladores comprobados (equinácea), antiespasmódicos de las vías aéreas (tomillo rico en timol) y emolientes demulcentes (gordolobo y malva silvestre). Esta sinergia ataca simultáneamente la causa infecciosa, la inflamación local y la congestión mucosa.",
@@ -6968,17 +6968,17 @@ window.manualData.productos = [
     "timing": "Por la mañana o por la noche",
     "intakeInstructions": "Tomar 1 cápsula al día por la mañana o por la noche, con un vaso de agua. No exceder la porción indicada.",
     "benefits": [
-      "Defensas activas desde el intestino: los probióticos equilibran la flora intestinal donde se concentra la mayor parte de las células inmunes.",
-      "Hongos adaptógenos Chaga y Reishi: aportan antioxidantes naturales y beta-glucanos que protegen las células y ayudan a mitigar el estrés.",
+      "Hongos Chaga y Reishi: aportan antioxidantes naturales y compuestos que cuidan las células y acompañan en días de estrés.",
+      "hongos funcionales Chaga y Reishi: aportan antioxidantes naturales y beta-glucanos que protegen las células y ayudan a mitigar el estrés.",
       "Energía activa con L-carnitina: facilita el transporte de ácidos grasos hacia las células para utilizarlos como fuente de vitalidad limpia.",
       "Toma práctica de 1 cápsula al día: fórmula concentrada que fortalece el sistema inmunológico, acelera la quema de grasa y desinflama el vientre."
     ],
     "contraindications": "No consumir durante el embarazo o lactancia sin autorización profesional. Consultar si se toman anticoagulantes, inmunosupresores o medicamentos de uso crónico.",
     "foodInteractions": "Tomar preferentemente con el desayuno o el almuerzo acompañado de un vaso completo de agua, lo que favorece la supervivencia de los probióticos y la tolerancia digestiva a los hongos medicinales.",
-    "interactions": "Consultar con el médico antes de combinar con anticoagulantes, antiagregantes plaquetarios o inmunosupresores, debido a que el hongo Chaga y el Reishi poseen propiedades antiagregantes y reguladoras del sistema inmune.",
+    "interactions": "Consultar al médico si toma medicamentos para adelgazar la sangre, evitar coágulos o tratamientos que bajan las defensas.",
     "researchNote": {
       "focus": "Hongos adaptógenos Chaga y Reishi en sinergia con probióticos y L-carnitina",
-      "text": "Eje intestino-inmunidad y metabolismo energético: los probióticos refuerzan la barrera epitelial del colon compitiendo con bacterias oportunistas, mientras los fenoles y betulina del hongo Chaga (Inonotus obliquus) neutralizan radicales libres. La L-carnitina optimiza la beta-oxidación de ácidos grasos en las mitocondrias, reduciendo la sensación de fatiga física.",
+      "text": "Eje intestino-inmunidad y metabolismo energético: los probióticos refuerzan la barrera epitelial del colon compitiendo con bacterias oportunistas, mientras los fenoles y betulina del hongo Chaga (Inonotus obliquus) protege las células del desgaste diario. La L-carnitina optimiza la beta-oxidación de ácidos grasos en las células, reduciendo la sensación de fatiga física.",
       "sources": [
         {
           "title": "PubMed NIH: propiedades biológicas y antioxidantes del hongo Chaga (Inonotus obliquus)",
@@ -7011,7 +7011,7 @@ window.manualData.productos = [
       "Concentración escolar y visión aguda: incorpora ácidos grasos omega 3 para agilizar la memoria en la escuela y proteger la retina ocular."
     ],
     "contraindications": "No administrar a niños menores de 3 años sin supervisión médica. Contraindicado en caso de alergia a alguno de los componentes. Precaución en fenilcetonuria. Supervisar el masticado completo para evitar atragantamiento.",
-    "foodInteractions": "Consumir junto con los alimentos principales para asegurar la adecuada absorción de las vitaminas liposolubles y del omega-3; masticar completamente antes de deglutir.",
+    "foodInteractions": "Dar junto con el desayuno o la comida principal para aprovechar mejor las vitaminas y el omega 3; masticar muy bien cada gomita antes de tragar.",
     "interactions": "Evitar administrar junto con grandes cantidades de té, café o bebidas con taninos que reduzcan la absorción del zinc; espaciar al menos 2 horas de antibióticos orales si el menor está medicado.",
     "packageContent": "110 gomitas aprox."
   },
@@ -7019,7 +7019,7 @@ window.manualData.productos = [
     "id": 248,
     "code": "75060221101120",
     "name": "FORTI Q OSITOS",
-    "benefitSummary": "Gomitas multivitamínicas para niños con vitaminas A, C, D, E y Complejo B para defensas, energía y crecimiento",
+    "benefitSummary": "Gomitas infantiles con ácido glutámico, L-lisina, complejo B, vitamina C, zinc, calcio y omega 3 para energía y etapa escolar",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/FORTI-Q-OSITOS-.webp",
     "shortDesc": "Gomitas en forma de ositos con ácido glutámico, L-lisina, zinc, calcio, omega 3, vitamina C y complejo B (sin vitaminas A, D ni E). Diseñadas para niños con poco apetito, desgaste escolar o necesidad de complemento nutricional diario.",
@@ -7030,11 +7030,11 @@ window.manualData.productos = [
     "benefits": [
       "Defensas y nutrición diaria infantil: la vitamina C, el zinc y el calcio acompañan el cuidado inmune y el desarrollo diario en etapa escolar.",
       "Energía física y rendimiento escolar: el complejo B completo (B1, B2, B3, B6, B12 y ácido fólico), el ácido glutámico, la L-lisina y el omega 3 respaldan el aprendizaje y el ánimo activo.",
-      "Formato práctico en 110 gomitas masticables: sabor frambuesa-fresa sin azúcar añadido (endulzado con sucralosa)."
+      "Formato práctico en 110 gomitas masticables: sabor fresa y zarzamora sin azúcar añadido (endulzado con sucralosa)."
     ],
     "contraindications": "No administrar a niños menores de 3 años sin supervisión médica. Contraindicado en caso de alergia a alguno de los componentes. Precaución en fenilcetonuria. Supervisar el masticado completo para evitar atragantamiento.",
     "foodInteractions": "Ofrecer con el desayuno o la comida; masticar completamente antes de tragar. No consumir inmediatamente antes de cepillarse los dientes para proteger el esmalte dental.",
-    "interactions": "No presenta interacciones farmacológicas conocidas a dosis de consumo infantil recomendadas; evitar combinar con otros multivitamínicos masticables que contengan dosis altas de zinc o vitamina E para prevenir excesos.",
+    "interactions": "No tiene interacciones conocidas en las dosis infantiles recomendadas; evitar juntar con otros multivitamínicos con zinc o complejo B para no exceder la dosis diaria.",
     "researchNote": {
       "focus": "Nutrientes esenciales, minerales y vitaminas B en el crecimiento infantil",
       "text": "Aporte nutricional para el desarrollo escolar: la combinación de ácido glutámico con vitaminas del complejo B interviene en la síntesis de mensajeros nerviosos y en la obtención de energía celular a partir de los alimentos. El zinc y la vitamina C fortalecen la respuesta inmunitaria frente a contagios escolares, mientras el calcio asegura la adecuada mineralización ósea y dental durante etapas de estirón.",
@@ -7069,9 +7069,9 @@ window.manualData.productos = [
       "Energía y vitalidad diaria: las vitaminas B1, B2, B3, B6 y B12 apoyan la transformación de los alimentos en energía constante para el estudio y el juego.",
       "Base vegetal suave y digestiva: enriquecido con extractos de zanahoria, espinaca, berro, menta, manzanilla y jugos frutales que cuidan el estómago y facilitan la toma."
     ],
-    "contraindications": "Contraindicado en hipercalcemia, hipercalciuria, litiasis renal, hiperparatiroidismo. Precaución en alergias a plantas de la familia umbelíferas (cilantro) o asteráceas (manzanilla).",
+    "contraindications": "No usar si tiene calcio elevado en sangre o en orina, piedras en riñón o problemas de paratiroides. Evitar si hay alergia al cilantro, zanahoria o manzanilla.",
     "foodInteractions": "Tomar preferentemente antes de las comidas principales (desayuno o comida); agitar bien antes de usar y mantener refrigerado una vez abierto.",
-    "interactions": "Por su contenido de calcio, puede reducir la absorción de levotiroxina para la tiroides (separar al menos 4 horas) y de ciertos antibióticos como quinolonas y tetraciclinas (separar 2 a 3 horas). No administrar simultáneamente con suplementos de hierro.",
+    "interactions": "Por su calcio, puede estorbar la absorción de medicinas para la tiroides (separar al menos 4 horas) y de varios antibióticos (separar de 2 a 3 horas). No dar junto con suplementos de hierro.",
     "packageContent": "250 ml"
   },
   {
@@ -7081,42 +7081,42 @@ window.manualData.productos = [
     "benefitSummary": "Hierro bivalente, complejo B y vitalidad",
     "category": "nutricional",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/FLORADIX-FRUITY.webp",
-    "shortDesc": "Tónico alemán de hierro bivalente con vitamina C, complejo B y jugos frutales que combate el cansancio y nutre la sangre sin provocar estreñimiento.",
+    "shortDesc": "Tónico alemán de hierro suave de fácil absorción con vitamina C, complejo B y jugos de frutas que ayuda a combatir el cansancio sin provocar estreñimiento.",
     "ingredients": "Hierro (de gluconato ferroso) 7.5 mg, Vitamina C (ácido ascórbico), Vitaminas B1, B2, B6, B12, Extracto acuoso de levadura, Extractos de zanahoria, espinaca, grama, alga marina, hibisco, Frutos de alcaravea (Carum carvi), Concentrados de jugos de fruta (pera, uva, grosella, zarzamora, cereza, naranja, remolacha, limón, manzana), Algarroba, Miel, Extracto de germen de trigo (contiene gluten).",
     "serving": "Adultos: 10 ml dos veces al día. Niños (6 a 12 años): 10 ml una vez al día.",
     "timing": "30 minutos antes de las comidas (desayuno y comida), en ayunas",
     "intakeInstructions": "Agitar vigorosamente antes de usar. Utilizar el vasito dosificador. No consumir directamente de la botella. Refrigerar después de abrir y consumir en 4 semanas.",
     "benefits": [
-      "Formación de glóbulos rojos y hemoglobina: el gluconato ferroso bivalente repone las reservas de hierro en la sangre para transportar oxígeno eficazmente a todos los tejidos.",
+      "Apoyo para sangre fuerte: aporta hierro de fácil absorción para reponer reservas y ayudar a transportar oxígeno sin caer pesado.",
       "Absorción superior con vitamina C: la vitamina C favorece la asimilación del hierro a nivel gástrico, evitando la pesadez estomacal y el estreñimiento típico de otros suplementos de hierro.",
       "Energía activa contra el cansancio: las vitaminas B1, B2, B6 y B12 reactivan la vitalidad celular y ayudan a eliminar la fatiga física y el desgano matutino.",
       "Sinergia herbal digestiva: extractos de zanahoria, espinaca, hibisco, alga marina y alcaravea con jugos de frutas y miel que reconfortan el estómago y aportan delicioso sabor natural."
     ],
-    "contraindications": "Contiene germen de trigo (gluten). Contraindicado en enfermedad celíaca o sensibilidad al gluten. Contraindicado en hemocromatosis, hemosiderosis, talasemias o anemias sideroblásticas. Consultar en úlceras y gastritis activa.",
+    "contraindications": "Contiene gluten (germen de trigo): no apto en enfermedad celíaca o alergia al trigo. Prohibido si tiene exceso de hierro acumulado o anemias que no sean por falta de hierro; consultar en úlcera o gastritis activa.",
     "foodInteractions": "Tomar con el estómago vacío aproximadamente 30 minutos antes del desayuno o comida con un vaso de agua o jugo cítrico; la vitamina C estimula la absorción del hierro. Evitar tomar al mismo tiempo que café, té, lácteos o vino tinto, ya que reducen drásticamente la absorción del hierro.",
-    "interactions": "El hierro quelante reduce la absorción de levotiroxina para la tiroides (separar 4 horas), bisfosfonatos, levodopa y antibióticos (tetraciclinas y quinolonas, separar 2 a 3 horas); no ingerir simultáneamente con suplementos de calcio o antiácidos.",
+    "interactions": "El hierro estorba la absorción de pastillas para la tiroides (separar 4 horas), medicinas para los huesos o Parkinson (levodopa) y varios antibióticos (separar de 2 a 3 horas). No tomar junto con calcio o antiácidos.",
     "packageContent": "250 ml"
   },
   {
     "id": 251,
     "code": "198715573923",
     "name": "COLOSTRUM POWDER",
-    "benefitSummary": "Calostro bovino puro en polvo estandarizado al 20% de inmunoglobulinas IgG para máxima absorción",
+    "benefitSummary": "Calostro bovino puro en polvo concentrado al 20% de anticuerpos naturales para máxima absorción",
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/COLOSTRUM-HUMBLE.jpg",
-    "shortDesc": "Calostro bovino puro en polvo con 4,000 mg por porción y 20% garantizado de IgG (800 mg de anticuerpos puros). Fórmula soluble enriquecida con lactoferrina, factores biológicos y oligosacáridos para elevar las defensas, regenerar el intestino y recuperar fuerzas tras quimioterapia, radioterapia o antibióticos intensivos.",
-    "ingredients": "Calostro bovino en polvo (4000 mg por porción), estandarizado al 20% de Inmunoglobulinas G (IgG). Contiene trazas de IgA, IgM, lactoferrina, factores de crecimiento (IGF-1, IGF-2, TGF-beta, EGF), polipéptidos ricos en prolina (PRPs) y oligosacáridos.",
+    "shortDesc": "Calostro bovino puro en polvo (4,000 mg por porción con 20% de anticuerpos naturales). Fórmula soluble para apoyar las defensas, cuidar el intestino y acompañar la recuperación física en etapas de desgaste (en pacientes bajo quimioterapia o radioterapia, usar solo con visto bueno de su médico).",
+    "ingredients": "Calostro bovino en polvo (4,000 mg por porción), estandarizado al 20% de anticuerpos naturales (800 mg de IgG), con proteínas de defensa (lactoferrina) y nutrientes naturales de apoyo intestinal.",
     "serving": "4 g (1 scoop, 4 medidas del dosificador) al día",
     "timing": "En ayunas (30 minutos antes del desayuno) o antes de dormir",
-    "intakeInstructions": "Mezclar 4 g (1 scoop / 4 medidas del dosificador) en 100 a 150 ml de agua natural, leche de almendras o batido frío. Agitar hasta disolver. No mezclar con líquidos calientes (superiores a 45 a 50 grados) para no desnaturalizar las inmunoglobulinas.",
+    "intakeInstructions": "Mezclar 4 g (1 scoop / 4 medidas) en 100 a 150 ml de agua natural, leche vegetal o batido frío. No usar líquidos calientes para no dañar sus proteínas y anticuerpos naturales.",
     "benefits": [
-      "La mayor concentración de anticuerpos (800 mg de IgG por porción): calostro puro de primera calidad estandarizado al 20% de inmunoglobulinas G para elevar las defensas al nivel más alto.",
-      "Regeneración profunda de la pared intestinal: rico en lactoferrina y factores biológicos que sellan la barrera digestiva y reparan la mucosa desgastada por medicamentos agresivos, tratamientos para Helicobacter pylori, antibióticos de amplio espectro o quimioterapia y radioterapia.",
-      "Rico en polipéptidos (PRPs) y oligosacáridos: equilibra la respuesta inmune natural y alimenta selectivamente a la flora benéfica del estómago.",
+      "Alta concentración de anticuerpos (800 mg por porción): calostro puro para apoyar las defensas del organismo.",
+      "Cuidado de la pared intestinal: aporta lactoferrina y nutrientes que ayudan a recuperar el estómago e intestino desgastados tras antibióticos o tratamientos pesados (con visto bueno médico en tratamientos oncológicos).",
+      "Protección digestiva natural: acompaña el equilibrio de las defensas y alimenta la flora buena del intestino.",
       "Polvo soluble sin saborizantes artificiales: se disuelve fácilmente en agua fría, leche vegetal o batidos matutinos para tomar en ayunas."
     ],
     "contraindications": "Contiene derivados de leche. Contraindicado en alergia a la proteína de la leche de vaca (APLV). Precaución en intolerancia severa a la lactosa. Consultar en inmunosupresión clínica (trasplantes).",
-    "foodInteractions": "Tomar disuelto en agua o bebida fría o a temperatura ambiente, preferentemente 30 minutos antes del desayuno o entre comidas; evitar mezclar con líquidos calientes para no inactivar las inmunoglobulinas.",
+    "foodInteractions": "Tomar disuelto en agua o bebida fría o al tiempo unos 30 minutos antes del desayuno o entre comidas; evitar líquidos calientes para no dañar sus anticuerpos naturales.",
     "interactions": "Consultar con un profesional de la salud en personas bajo terapia inmunosupresora (como trasplantes de órganos). En personas bajo medicación oral rutinaria, espaciar la toma al menos 2 horas.",
     "researchNote": {
       "focus": "Calostro bovino estandarizado al 20% de IgG y lactoferrina en la salud mucosal",
@@ -7152,9 +7152,9 @@ window.manualData.productos = [
       "Energía explosiva y concentración mental: el guaraná aporta cafeína natural para la alerta física, mientras que la L-tirosina y L-teanina promueven un enfoque limpio sin nerviosismo.",
       "Soporte metabólico y electrolítico: los triglicéridos de cadena media (MCT), vitaminas B6, B12, vitamina C, calcio, sodio y pimienta negra optimizan la energía y la hidratación muscular."
     ],
-    "contraindications": "Contraindicado en hipertensión, arritmias, enfermedad coronaria, infarto previo, ansiedad, trastornos de pánico, esquizofrenia, embarazo, lactancia y menores de 15 años.",
+    "contraindications": "No usar si tiene presión alta, arritmias, problemas del corazón o infarto previo, ansiedad fuerte, esquizofrenia, embarazo, lactancia o en menores de 15 años.",
     "foodInteractions": "Tomar disuelto en agua unos 20 a 30 minutos antes de la sesión de ejercicio; evitar tomar en ayunas si se presenta sensibilidad gástrica y no consumir por la tarde o noche para no interferir con el sueño.",
-    "interactions": "Contiene estimulantes (guaraná) y vasodilatadores (L-citrulina); consultar en personas con medicación hipotensora o fármacos para disfunción eréctil (sildenafil); no combinar con antidepresivos IMAO, antiarrítmicos ni otras fuentes concentradas de cafeína.",
+    "interactions": "Contiene estimulantes (guaraná) y vasodilatadores (citrulina). No combinar con café, energizantes, ciertos antidepresivos (IMAO) o medicinas para el ritmo cardíaco; consultar al médico si toma pastillas para la presión o disfunción eréctil (sildenafil).",
     "packageContent": "175 g"
   },
   {
@@ -7175,9 +7175,9 @@ window.manualData.productos = [
       "Romero para confort digestivo y hepático: apoya la digestión de las grasas, disminuye la hinchazón estomacal y ofrece potente protección celular.",
       "Cápsula 100% vegetal: polvo botánico puro sin aditivos agresivos, apto para vegetarianos y fácil de incorporar a la rutina diaria."
     ],
-    "contraindications": "Contraindicado en embarazo y lactancia (efectos emenagogos y abortivos). No usar en menores de 12 años. Precaución en hipoglucemia, anemia ferropénica (taninos).",
+    "contraindications": "Prohibido en embarazo y lactancia (puede estimular el útero). No dar a menores de 12 años. Precaución si tiende a sufrir bajones de azúcar o tiene anemia por falta de hierro.",
     "foodInteractions": "Tomar 15 a 30 minutos antes o durante la comida más fuerte del día (rica en carbohidratos) con un vaso de agua para amortiguar la absorción de azúcares y grasas.",
-    "interactions": "Las hojas de moringa y guayaba reducen la glucemia; no combinar con insulina o hipoglucemiantes orales sin estricta supervisión médica por riesgo de hipoglucemia. Por el contenido de taninos, espaciar al menos 2 a 3 horas de suplementos con hierro, zinc o calcio, y consultar si se toman medicamentos diuréticos o para la presión arterial.",
+    "interactions": "La moringa y la hoja de guayaba bajan el azúcar en la sangre; no combinar con insulina o pastillas para la diabetes sin control médico por riesgo de bajones fuertes. Separar de 2 a 3 horas de suplementos de hierro, zinc o calcio, y consultar si toma pastillas para la presión o para orinar.",
     "packageContent": "30 cápsulas"
   },
   {
@@ -7200,7 +7200,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en insuficiencia hepática, cirrosis, hepatitis viral activa, transaminasas elevadas, obstrucción biliar severa, embarazo y lactancia. No usar en menores de 18 años.",
     "foodInteractions": "Diluir 20 gotas en medio vaso de agua purificada y tomar 15 a 20 minutos antes de los alimentos para estimular el vaciado biliar y facilitar la digestión de comidas con grasas.",
-    "interactions": "Por su acción hepatobiliar directa, interactúa con medicamentos para el colesterol (estatinas, fibratos), paracetamol en uso frecuente y fármacos metabolizados por el hígado o con potencial hepatotóxico. Evitar el consumo simultáneo de alcohol o jugo de toronja; separar la toma al menos 2 horas de cualquier medicamento y consultar indispensablemente a un médico o farmacéutico.",
+    "interactions": "Por su acción directa en hígado y vesícula, consultar siempre al médico si toma medicinas para el colesterol (estatinas), usa paracetamol seguido o toma fármacos que pasan por el hígado. Evitar alcohol y jugo de toronja, y separar 2 horas de otras medicinas.",
     "packageContent": "30 ml",
     "researchNote": {
       "focus": "Vesícula, bilis y digestión pesada",
@@ -7235,8 +7235,8 @@ window.manualData.productos = [
       "El aliado perfecto de la voz: reconforta cuerdas vocales irritadas por hablar mucho, cambios de clima, aire acondicionado o polvo.",
       "Formato de bolsillo práctico: ideal para llevar en el bolso, coche o trabajo y disfrutar de un rescate refrescante en cualquier momento sin agua."
     ],
-    "contraindications": "Contraindicado en alergias a productos apícolas (propóleo, miel, polen). Contraindicado en diabetes mellitus (3 g de sacarosa por porción). No administrar a infantes menores de 4 años (riesgo de atragantamiento).",
-    "foodInteractions": "Disolver lentamente en la boca entre comidas o cuando se requiera alivio faríngeo; evitar beber líquidos inmediatamente después para permitir que el propóleo y la menta permanezcan en contacto con la garganta.",
+    "contraindications": "Evitar en alergia a productos de abeja (propóleo, miel, polen) y en diabetes (aporta 3 g de azúcar por porción). No dar a menores de 4 años por riesgo de atragantamiento.",
+    "foodInteractions": "Disolver lentamente en la boca entre comidas o cuando necesite calmar la garganta; evitar tomar líquidos justo después para que actúe más tiempo.",
     "interactions": "No presenta interacciones farmacológicas conocidas a dosis de consumo; en personas bajo tratamiento anticoagulante continuo se recomienda precaución con tomas masivas de propóleo, y en diabetes considerar el contenido de azúcar.",
     "researchNote": {
       "focus": "Perlas demulcentes de propóleo y menta para confort bucofaríngeo",
@@ -7285,7 +7285,7 @@ window.manualData.productos = [
       "Formato de bolsillo práctico y discreto: frasco compacto para llevar siempre consigo y usar en cualquier momento de emergencia emocional."
     ],
     "contraindications": "Contraindicado en diabetes mellitus (3 g de sacarosa por porción). Contraindicado en embarazo (alcaloides con actividad estimulante uterina). Precaución en conducción y maquinaria pesada.",
-    "foodInteractions": "Tomar diluido en agua o infusión tibia 30 a 60 minutos antes de acostarse o tras una cena liviana; evitar el consumo concomitante de café, bebidas alcohólicas o estimulantes.",
+    "foodInteractions": "Dejar disolver debajo de la lengua de 30 a 45 minutos antes de dormir o en momentos de tensión; evitar junto con café, bebidas energéticas o alcohol.",
     "interactions": "Potencia los efectos de fármacos sedantes, ansiolíticos (benzodiacepinas), hipnóticos y alcohol; consultar con el médico tratante antes de combinar con psicofármacos.",
     "packageContent": "30 g"
   },
@@ -7296,7 +7296,7 @@ window.manualData.productos = [
     "benefitSummary": "Jarabe de Tiamina (Vitamina B1) de 340 ml para debilidad nerviosa, temblores por estrés y reactivación de energía física",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/TIAMINA-scaled.jpg",
-    "shortDesc": "Jarabe reconstituyente con Vitamina B1 (tiamina pura). La vitamina esencial para el sistema nervioso periférico y la transformación de carbohidratos en energía: ideal para personas con debilidad muscular, hormigueo en extremidades, agotamiento físico o temblor fino por estrés o consumo de alcohol.",
+    "shortDesc": "Jarabe multivitamínico reconstituyente con vitamina B1 (tiamina), B5, B6, B12, ácido glutámico y vitaminas C, D y E. Pensado para personas con debilidad física, desgaste nervioso o dificultad para tragar pastillas.",
     "ingredients": "Vitamina B1 (tiamina), Vitamina B6 (piridoxina), Vitamina B12 (cianocobalamina), Ácido Pantoténico (B5), Ácido Glutámico, Vitamina C, Vitamina E, Vitamina D, Extracto de hoja de espinaca, Extracto de semilla de maíz, Agua bidestilada.",
     "serving": "Adultos: 5 ml (1 cucharadita) 4 veces al día (total 20 ml). Niños (4 a 12 años): 5 ml 2 veces al día (total 10 ml).",
     "timing": "Espaciar las tomas; al menos dos de ellas deben coincidir con alimentos principales (desayuno y comida)",
@@ -7306,9 +7306,9 @@ window.manualData.productos = [
       "Activación de energía física y muscular: convierte los nutrientes en combustible directo para los músculos y el corazón, desvaneciendo la flojera y la debilidad.",
       "Formato bebible de fácil deglución: jarabe de agradable sabor para adultos mayores o personas con dificultad para tragar pastillas."
     ],
-    "contraindications": "Precaución en trastornos convulsivos (epilepsia, esquizofrenia). Contraindicado en hipervitaminosis D. No usar en menores de 4 años.",
+    "contraindications": "Precaución en convulsiones o exceso de vitamina D/calcio. No usar en menores de 4 años; consultar en embarazo, lactancia y diabetes (considerar el jarabe).",
     "foodInteractions": "Tomar junto con los alimentos matutinos o del mediodía para favorecer el aprovechamiento metabólico de las vitaminas del complejo B; evitar tomar junto con café cargado, té negro o alcohol que reducen la asimilación de la tiamina.",
-    "interactions": "La vitamina B6 (piridoxina) en dosis continuas puede disminuir la eficacia de la levodopa en personas con Parkinson. Los diuréticos del asa aumentan la excreción de tiamina y los antiácidos reducen la absorción de la vitamina B12.",
+    "interactions": "La vitamina B6 puede restar efecto a la levodopa en Parkinson. Algunos diuréticos fuertes aumentan la pérdida de vitamina B1 y los antiácidos reducen la absorción de vitamina B12.",
     "researchNote": {
       "focus": "Vitaminas del complejo B en el metabolismo energético y el apetito",
       "text": "Por qué las vitaminas B despiertan el apetito y la fuerza: la tiamina (B1) y la piridoxina (B6) son cofactores indispensables para descarboxilar carbohidratos y convertirlos en energía disponible. Su deficiencia leve suele manifestarse como inapetencia, astenia y desgano físico. Su presentación en jarabe líquido facilita una absorción gástrica rápida tanto en niños como en adultos mayores.",
@@ -7345,8 +7345,8 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado sobre heridas abiertas, quemaduras, úlceras, excoriaciones o piel recién rasurada. No cubrir con vendas oclusivas ni aplicar calor externo. Contraindicado en embarazo y lactancia, alergia a la aspirina o desinflamatorios como ibuprofeno o naproxeno, y menores de 12 años.",
     "foodInteractions": "Al ser un gel de aplicación tópica externa, no interactúa con los alimentos.",
-    "interactions": "Por contener salicilato de metilo y alcanfor, no aplicar en áreas corporales muy extensas ni de forma prolongada si se consumen anticoagulantes orales (como warfarina), por posible absorción transdérmica; no mezclar con otros productos tópicos en la misma zona.",
-    "packageContent": "Gel tópico (cantidad no especificada)"
+    "interactions": "Por contener salicilato de metilo y alcanfor, no untar en zonas muy extensas ni por tiempo prolongado si toma anticoagulantes (como warfarina), ni mezclar con otras pomadas en la misma zona.",
+    "packageContent": "Gel tópico (contenido neto según presentación del envase)"
   },
   {
     "id": 259,
@@ -7368,7 +7368,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en cánceres hormonodependientes o sensibles a estrógenos (como cáncer de mama, ovario o matriz), endometriosis severa, miomas uterinos no controlados, enfermedad hepática, embarazo y lactancia, y menores de 18 años.",
     "foodInteractions": "Tomar por la mañana o al mediodía siempre acompañado de alimentos que incluyan grasas saludables (aguacate, huevo o aceite vegetal) para absorber la vitamina E y fitoesteroles, y amortiguar los extractos botánicos. Evitar en ayunas y no tomar de noche para no interferir con el sueño por el guaraná y ginseng.",
-    "interactions": "Por contener fitoestrógenos potentes (soya, dong quai, black cohosh), no combinar con terapia de reemplazo hormonal (TRH) ni anticonceptivos orales sin indicación médica. Plantas como castaño de indias, dong quai y ginseng pueden potenciar medicamentos anticoagulantes y antiagregantes plaquetarios (warfarina, aspirina). Espaciar al menos 2 a 3 horas de cualquier otro medicamento y consultar al médico o farmacéutico.",
+    "interactions": "Por su efecto similar al estrógeno, no combinar con terapias hormonales ni anticonceptivos sin indicación médica. Puede aumentar el riesgo de sangrado con anticoagulantes o aspirina; separar 2 horas de otras medicinas y consultar al médico.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -7388,9 +7388,9 @@ window.manualData.productos = [
       "Regularización del flujo menstrual: ayuda a normalizar periodos atrasados, escasos o con coágulos, promoviendo un ciclo limpio y puntual.",
       "Saca el frío y la pesadez del vientre: el jengibre estimula la circulación pélvica, reconforta la matriz y calma náuseas e inflamación estomacal."
     ],
-    "contraindications": "Contraindicado en embarazo (efectos emenagogos), lactancia y menores de edad. Precaución en úlcera péptica y trastornos de sangrado.",
+    "contraindications": "Prohibido en embarazo (puede estimular el útero), lactancia y menores de edad. Precaución si tiene úlcera estomacal o problemas de sangrado.",
     "foodInteractions": "Medir 15 ml y tomar diluido en un vaso de agua tibia o al tiempo, 15 a 20 minutos antes de los alimentos matutinos o del mediodía para activar el confort digestivo y uterino.",
-    "interactions": "El jengibre y la canela pueden incrementar el efecto de medicamentos anticoagulantes o antiagregantes plaquetarios (warfarina, aspirina) y potenciar fármacos antidiabéticos (insulina, metformina). Consultar al médico o farmacéutico antes de combinar con estos tratamientos.",
+    "interactions": "El jengibre y la canela pueden aumentar el efecto de medicamentos para adelgazar la sangre (warfarina, aspirina) y bajar más el azúcar con insulina o pastillas para la diabetes. Consultar antes al médico.",
     "packageContent": "355 ml"
   },
   {
@@ -7411,9 +7411,9 @@ window.manualData.productos = [
       "Minerales contra la sobrecarga nerviosa: el magnesio y calcio evitan que el cuerpo se tense por estrés durante jornadas intelectuales pesadas.",
       "Toma matutina en ampolleta: diluir una ampolleta en medio vaso de agua o jugo cítrico con el desayuno para rendir al máximo todo el día."
     ],
-    "contraindications": "Contraindicado en epilepsia, trastornos convulsivos, esquizofrenia, hemocromatosis, enfermedad renal, embarazo y lactancia.",
+    "contraindications": "Prohibido en epilepsia, convulsiones, esquizofrenia, exceso de hierro acumulado (hemocromatosis), enfermedad renal, alergia a la soya, embarazo y lactancia.",
     "foodInteractions": "Tomar siempre durante o inmediatamente después del desayuno (nunca en ayunas) acompañado de alimentos sólidos y agua para evitar náuseas por el hierro y zinc y optimizar la absorción de sus micronutrientes.",
-    "interactions": "La piridoxina (B6) puede reducir la eficacia de la levodopa en Parkinson. El calcio, magnesio y hierro pueden disminuir la absorción de antibióticos (fluoroquinolonas, tetraciclinas) y levotiroxina; separar la toma un mínimo de 3 a 4 horas y consultar con su médico o farmacéutico.",
+    "interactions": "La vitamina B6 puede restar efecto a la levodopa en Parkinson. El calcio, magnesio y hierro reducen la absorción de antibióticos, medicinas para los huesos y pastillas para la tiroides; separar de 3 a 4 horas y consultar al médico.",
     "researchNote": {
       "focus": "Tónico neuroenergético: fosfolípidos, ácido glutámico y hematopoyéticos",
       "text": "Acción sinérgica sobre el rendimiento mental y la fatiga: el ácido glutámico actúa como precursor metabólico cerebral mientras la lecitina de soya suministra fosfatidilcolina para la integridad de las vainas neuronales. El hierro y el ácido fólico optimizan el transporte de oxígeno al tejido cerebral, eliminando la sensación de agotamiento mental o cabeza embotada en jornadas de estudio o trabajo extenuante.",
@@ -7445,12 +7445,12 @@ window.manualData.productos = [
     "benefits": [
       "Citrato de calcio de asimilación óptima: aporta aproximadamente 1500 mg de citrato de calcio de fácil aprovechamiento, ideal para personas con bypass, manga gástrica o absorción delicada.",
       "Proteína de suero para masa muscular: la proteína WPC de alto valor biológico nutre la masa magra y evita la pérdida muscular durante dietas o tras cirugías.",
-      "Microbiota fuerte con 15 cepas: complejo de bacterias benéficas Lactobacillus, Bifidobacterium y Bacillus coagulans que regeneran la flora intestinal y mejoran la absorción de nutrientes.",
+      "Flora intestinal equilibrada: mezcla 15 cepas de bacterias buenas (Lactobacillus, Bifidobacterium y Bacillus coagulans) para cuidar el intestino y el aprovechamiento diario.",
       "Fibra prebiótica de inulina de agave: nutre las bacterias amigas del intestino y favorece una evacuación suave y regular sin provocar inflamación abdominal."
     ],
-    "contraindications": "Contiene WPC (proteína de suero). Contraindicado en alergia a la proteína de la leche de vaca. Contraindicado en hipercalcemia e hiperparatiroidismo.",
-    "foodInteractions": "Tomar disuelto en agua con o después de los alimentos; evitar consumirlo simultáneamente con bebidas muy cargadas de cafeína o comidas ricas en fitatos (como salvado crudo) que reduzcan la absorción del calcio.",
-    "interactions": "El calcio reduce la absorción de levotiroxina para la tiroides y bisfosfonatos (separar al menos 4 horas), así como de ciertos antibióticos como quinolonas y tetraciclinas (separar 2 a 3 horas). No administrar simultáneamente con suplementos de hierro.",
+    "contraindications": "Contiene proteína de leche (WPC): prohibido en alergia a la leche de vaca. No usar si tiene calcio elevado en sangre, piedras en riñón o problemas de paratiroides. Consultar al médico en embarazo, lactancia o si toma tratamientos que bajan las defensas.",
+    "foodInteractions": "Disolver en agua con o después de los alimentos; evitar tomarlo junto con café cargado o salvado crudo para absorber mejor el calcio.",
+    "interactions": "El calcio y los probióticos requieren separar la toma al menos 4 horas de pastillas para la tiroides (levotiroxina) y medicinas para los huesos (bisfosfonatos), y de 2 a 3 horas de antibióticos y suplementos de hierro.",
     "packageContent": "1.1 kg"
   },
   {
@@ -7470,7 +7470,7 @@ window.manualData.productos = [
       "Ayuda en la higiene y limpieza de zonas cutáneas que requieren cuidado localizado.",
       "Por recomendaciones sanitarias se debe evitar su consumo por vía oral y no utilizarse como remedio ingerido."
     ],
-    "contraindications": "Uso externo únicamente; prohibida la ingestión oral continua por riesgo de acumulación (argiria). No usar en embarazo, lactancia ni niños pequeños, ni aplicar dentro de heridas profundas o quemaduras graves sin indicación médica.",
+    "contraindications": "Uso externo únicamente; prohibida la ingestión oral continua por riesgo de acumulación en el cuerpo (puede manchar la piel de forma permanente). No usar en embarazo, lactancia, niños pequeños ni sobre heridas profundas o quemaduras graves.",
     "foodInteractions": "Producto de uso tópico y enjuague externo sin tragar; no interactúa con alimentos.",
     "interactions": "No usar en ojos ni heridas abiertas profundas sin supervisión médica; evitar su uso por vía oral junto con antibióticos, levotiroxina o cualquier medicamento prescrito.",
     "packageContent": "500 ml"
@@ -7489,7 +7489,7 @@ window.manualData.productos = [
     "intakeInstructions": "Ingerir la cápsula con un vaso completo de agua natural. No exceder la dosis recomendada sin supervisión profesional.",
     "benefits": [
       "Conversión eficiente de alimentos en energía: el ácido pantoténico es el bloque de construcción de la coenzima A (CoA), indispensable para obtener energía de grasas, carbohidratos y proteínas.",
-      "Respaldo en periodos de estrés y fatiga: ayuda al correcto funcionamiento de las glándulas suprarrenales, favoreciendo una respuesta equilibrada del cuerpo ante el cansancio prolongado.",
+      "Respaldo en épocas de estrés y fatiga: ayuda al cuerpo a responder mejor y sostener la energía cuando hay cansancio prolongado.",
       "Salud y luminosidad de la piel: contribuye a la regeneración celular de la piel y apoya el equilibrio de la producción de grasa cutánea en casos de imperfecciones o brotes.",
       "Aporte de calcio mineral: aporta 45 mg de calcio elemental en cápsula vegetal hipromelosa sin ingredientes de origen animal, de suave tolerancia estomacal."
     ],
@@ -7502,10 +7502,10 @@ window.manualData.productos = [
     "id": 265,
     "code": "7502214013409",
     "name": "ZEOLITA",
-    "benefitSummary": "Zeolita clinoptilolita microporosa pura para atrapar toxinas digestivas, metales pesados y gases fétidos",
+    "benefitSummary": "Zeolita purificada para atrapar desechos digestivos, metales y gases pesados",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/ZEOLITA.avif",
-    "shortDesc": "Cápsulas con 320 mg de zeolita clinoptilolita purificada de origen natural. Mineral microporoso con estructura de panal y carga negativa que actúa como un imán en el tubo digestivo: atrapa toxinas metabólicas, amonio, metales y gases de fermentación para eliminarlos de forma segura en las evacuaciones sin absorberse en la sangre.",
+    "shortDesc": "Cápsulas con 320 mg de zeolita purificada de origen natural. Mineral poroso que actúa como esponja en el tubo digestivo para atrapar sustancias de desecho, metales y gases pesados de la fermentación y eliminarlos en las evacuaciones sin pasar a la sangre.",
     "ingredients": "Zeolita (Clinoptilolita) 320 mg, Cápsula vegetal.",
     "serving": "1 cápsula al día",
     "timing": "Con el estómago vacío, preferentemente 30 a 60 minutos antes del desayuno o justo antes de dormir",
@@ -7515,9 +7515,9 @@ window.manualData.productos = [
       "Freno a la fermentación fétida y gases: fija el exceso de gases pútridos y acidez en el colon, reduciendo la distensión abdominal severa.",
       "Mineral purificado en cápsula vegetal: se toma con abundante agua para limpiar y desintoxicar el tracto digestivo de forma práctica y segura."
     ],
-    "contraindications": "Contraindicado en embarazo, lactancia, menores de 12 años, íleo paralítico, obstrucción intestinal severa, estreñimiento crónico no tratado e insuficiencia renal grave.",
+    "contraindications": "Prohibido en embarazo, lactancia, menores de 12 años, obstrucción intestinal, estreñimiento severo sin tratar o problemas graves en los riñones.",
     "foodInteractions": "Tomar con el estómago vacío, preferentemente 30 a 60 minutos antes del desayuno o al menos 2 horas después de la cena, siempre acompañado de un vaso grande de agua (mínimo 250 a 300 ml) para favorecer su tránsito y evitar constipación.",
-    "interactions": "Posee una alta capacidad de adsorción física que puede atrapar medicamentos en el tubo digestivo y anular o reducir drásticamente su absorción (incluyendo antibióticos, litio, hormonas tiroideas, antihipertensivos y suplementos minerales como hierro, zinc y calcio). Es mandatorio separar la toma al menos 2 a 3 horas antes o después de cualquier medicamento o suplemento, y consultar previamente al médico o farmacéutico.",
+    "interactions": "Actúa como esponja en el intestino y puede atrapar medicinas o suplementos (antibióticos, litio, pastillas para tiroides, presión, hierro, zinc o calcio) impidiendo que hagan efecto. Es obligatorio separarla de 2 a 3 horas antes o después de cualquier medicina.",
     "packageContent": "30 cápsulas",
     "researchNote": {
       "focus": "Clinoptilolita, quelación adsorbente gastrointestinal y microbiota",
@@ -7541,19 +7541,19 @@ window.manualData.productos = [
     "benefitSummary": "5 plantas tradicionales mexicanas con tlanchalagua y tejocote para deshinchar el vientre y quemar grasa",
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/08/TLANCHALAGUA-scaled.webp",
-    "shortDesc": "Cápsulas de herbolaria mexicana con tlanchalagua, cocolmeca, raíz de tejocote, lima y té limón para drenar líquidos retenidos, quemar grasa acumulada y deshinchar el bajo vientre.",
+    "shortDesc": "Cápsulas de herbolaria mexicana con tlanchalagua, cocolmeca, raíz de tejocote, lima y té limón para ayudar a eliminar líquidos retenidos, desinflamar el vientre y acompañar planes de control de peso.",
     "ingredients": "Tlanchalagua (Erythraea stricta, L.), Cocolmeca (Smilax cardifolia, L.), Tejocote (Crataegus mexicana, L.), Lima (Citrus Limetta, L.), Té Limón (Cymbopogon nardus, L.).",
     "serving": "2 cápsulas tres veces al día, antes de los alimentos",
     "timing": "Antes de los alimentos principales (desayuno, comida y cena)",
     "intakeInstructions": "Tomar 2 cápsulas tres veces al día antes de los alimentos, con un vaso de agua natural.",
     "benefits": [
-      "Eliminación de líquidos y ligereza: la tlanchalagua y la cocolmeca ayudan a eliminar el exceso de agua retenida y desinflamar la panza.",
+      "Eliminación de líquidos y ligereza: la tlanchalagua y la cocolmeca ayudan a sacar el exceso de agua retenida y desinflamar el abdomen.",
       "Digestión tradicional de grasas: la raíz de tejocote y la lima apoyan la digestión de comidas condimentadas o con grasa.",
       "Confort digestivo fresco: el té limón asienta el estómago y deja una sensación agradable y desinflamada."
     ],
-    "contraindications": "Contraindicado durante el embarazo, la lactancia y en menores de 18 años. No administrar en personas con insuficiencia renal o cardíaca, arritmias, hipotensión o úlcera gastrointestinal activa sin valoración médica.",
-    "foodInteractions": "Tomar 15 a 20 minutos antes de los alimentos principales acompañado de un vaso completo de agua natural (250 ml), asegurando un adecuado aporte hídrico durante el día debido a sus propiedades diuréticas naturales.",
-    "interactions": "Por sus extractos depurativos y diuréticos (tlanchalagua y raíz de tejocote), puede interactuar con medicamentos antihipertensivos, diuréticos y fármacos cardíacos; se recomienda espaciar la toma al menos 2 horas de otros medicamentos y consultar con su médico o farmacéutico.",
+    "contraindications": "Prohibido en embarazo, lactancia y menores de 18 años. No usar si tiene enfermedad renal o del corazón, arritmias, presión arterial muy baja o úlcera estomacal activa.",
+    "foodInteractions": "Tomar de 15 a 20 minutos antes de las comidas principales con un vaso grande de agua (250 ml) y beber suficiente agua en el día porque ayuda a eliminar líquidos.",
+    "interactions": "Por sus plantas que aumentan la orina y la raíz de tejocote, consultar al médico si toma pastillas para la presión, para orinar o para el corazón; separar al menos 2 horas de otras medicinas.",
     "packageContent": "150 cápsulas (45 g)",
     "researchNote": {
       "focus": "Etnobotánica mexicana depurativa y drenaje de líquidos",
@@ -7577,7 +7577,7 @@ window.manualData.productos = [
     "benefitSummary": "Panax Ginseng Rojo Coreano (2,400 mg) con miel en ampolletas para choque de energía física, vigor y resistencia al agotamiento",
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/09/PANAX-GINSENG.avif",
-    "shortDesc": "Ampolletas bebibles de pura raíz de Panax Ginseng rojo (2,400 mg por vial) endulzado con miel natural. El tónico adaptógeno más potente del mundo para levantar de inmediato a personas con debilidad extrema, decaimiento tras enfermedades o turnos extenuantes de trabajo.",
+    "shortDesc": "Ampolletas bebibles con 2,400 mg de raíz de Panax ginseng rojo y miel natural. Tónico energizante tradicional para levantar el ánimo físico en épocas de cansancio extremo o jornadas muy pesadas.",
     "researchNote": {
       "focus": "Uso tradicional para vitalidad, cansancio y debilidad",
       "sources": [
@@ -7598,7 +7598,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en embarazo, lactancia, menores de 18 años, hipertensión arterial severa no controlada, trastornos hemorrágicos y patologías autoinmunes hiperactivas.",
     "foodInteractions": "Tomar preferentemente por la mañana con el desayuno para obtener energía física y mental durante el día; evitar consumir en la tarde o noche para no provocar insomnio, y moderar el consumo conjunto de café o energizantes.",
-    "interactions": "Consultar con el médico si toma medicamentos antidiabéticos (por riesgo de hipoglucemia), anticoagulantes o antiagregantes plaquetarios (por posible aumento de sangrado), antihipertensivos o antidepresivos inhibidores de la MAO (IMAO).",
+    "interactions": "Consultar al médico si toma pastillas para la diabetes (puede bajar más el azúcar), anticoagulantes o aspirina (por riesgo de sangrado), medicinas para la presión o ciertos antidepresivos (IMAO).",
     "packageContent": "30 ampolletas de 10 ml"
   },
   {
@@ -7614,13 +7614,13 @@ window.manualData.productos = [
     "timing": "Preferentemente en la rutina nocturna. Si se usa de día, acompañar con protector solar.",
     "intakeInstructions": "Aplicar 2 a 4 gotas sobre la zona deseada y masajear suavemente con movimientos circulares hasta la absorción total. Uso exclusivamente tópico. No ingerir.",
     "benefits": [
-      "Regeneración dérmica y atenuación de marcas: su contenido natural de ácidos grasos esenciales y ácido trans-retinoico promueve el recambio celular y suaviza cicatrices.",
-      "Nutrición lipídica profunda: los ácidos linoleico, linolénico y oleico reparan la barrera de humedad en zonas ásperas, estrías recientes y piel desvitalizada.",
-      "Elasticidad y defensa antioxidante: los fitoesteroles y la vitamina E acondicionan la piel madura, preservando su firmeza y flexibilidad sin sensación grasa pesada."
+      "Atenúa marcas y cicatrices cerradas: su contenido natural de vitamina A ácida y ácidos esenciales ayuda a suavizar cicatrices ya sanas y líneas de edad.",
+      "Nutrición profunda: hidrata zonas ásperas, estrías recientes y piel reseca.",
+      "Suavidad y elasticidad: la vitamina E y sus aceites naturales acondicionan la piel madura sin sensación pesada."
     ],
-    "contraindications": "Contraindicado en acné activo severo, rosácea pustulosa o pieles altamente seborreicas. No aplicar sobre heridas abiertas, quemaduras de tercer grado o tejido sin epitelizar.",
+    "contraindications": "No aplicar en acné activo fuerte, rosácea con granitos o piel muy grasa. No usar sobre heridas abiertas, quemaduras recientes ni cicatrices frescas sin cerrar.",
     "foodInteractions": "Al ser un aceite vegetal de uso cosmético tópico externo, no interactúa con los alimentos.",
-    "interactions": "Al ser de aplicación cutánea, no presenta interacciones con medicamentos orales; evitar mezclar simultáneamente en la misma zona con tratamientos tópicos para acné como peróxido de benzoilo o retinoides de prescripción.",
+    "interactions": "De uso externo, no choca con pastillas; evitar untarlo la misma noche junto con cremas recetadas para acné (peróxido de benzoilo o retinol fuerte).",
     "packageContent": "30 ml"
   },
   {
@@ -7640,7 +7640,7 @@ window.manualData.productos = [
       "Desinflamación y movilidad articular: alivia el dolor en articulaciones rígidas y rodillas desgastadas, devolviendo la ligereza al caminar.",
       "Defensas blindadas y energía física: estimula la producción de glóbulos blancos y combate el decaimiento y la fatiga corporal."
     ],
-    "contraindications": "Contraindicado en insuficiencia renal crónica (alto contenido de potasio), hepatopatías (riesgo de toxicidad hepática idiosincrática), embarazo y lactancia. Personas con hipertensión o bajo tratamiento con diuréticos ahorradores de potasio deben consultar a un profesional de la salud.",
+    "contraindications": "Prohibido si tiene enfermedad de riñones (por su alto potasio), problemas del hígado, embarazo o lactancia. Si tiene presión alta o toma pastillas para orinar que retienen potasio, consultar antes al médico.",
     "foodInteractions": "Tomar 30 ml por la mañana preferentemente en ayunas o 30 minutos antes del desayuno; no mezclar en la misma toma con leche ni bebidas lácteas para no entorpecer su asimilación.",
     "interactions": "Por su alto contenido natural de potasio y compuestos bioactivos, consultar al médico si el cliente toma diuréticos ahorradores de potasio (espironolactona), antihipertensivos (losartán, captopril) o anticoagulantes (warfarina); separar al menos 2 horas de suplementos de hierro o calcio.",
     "packageContent": "1 L"
@@ -7653,7 +7653,7 @@ window.manualData.productos = [
     "category": "digestivo",
     "image": "https://investigacioncbg.com/wp-content/uploads/2022/04/curcuma-1.jpg",
     "shortDesc": "Cápsulas de raíces puras de cúrcuma y jengibre para tomar antes de cada comida fuerte: activan los jugos digestivos, previenen náuseas, expulsan gases y evitan la indigestión pesada.",
-    "ingredients": "Polvo de raíz de Cúrcuma (Curcuma longa), Polvo de raíz de Jengibre (Zingiber officinale), excipientes (cápsula vegetal o gelatinosa).",
+    "ingredients": "Polvo de raíz de cúrcuma (Curcuma longa) y polvo de raíz de jengibre (Zingiber officinale) en cápsula.",
     "serving": "3 cápsulas al día (1 antes de cada alimento principal)",
     "timing": "Antes o junto con los alimentos principales que contengan grasas saludables",
     "intakeInstructions": "Tomar 1 cápsula antes del desayuno, comida y cena, con un vaso de agua. Consumir junto con alimentos grasos para mejorar la absorción. No exceder la dosis diaria recomendada.",
@@ -7664,7 +7664,7 @@ window.manualData.productos = [
     ],
     "contraindications": "Contraindicado en embarazo y lactancia. Personas con trastornos de la coagulación o bajo tratamiento con anticoagulantes o aspirina (ácido acetilsalicílico) deben evitar su uso. Consultar en caso de obstrucción biliar o litiasis biliar.",
     "foodInteractions": "Tomar 15 a 20 minutos antes de los alimentos o junto con comidas que aporten grasas saludables para activar la bilis, aliviar pesadez y optimizar la asimilación de los principios activos de la cúrcuma.",
-    "interactions": "La cúrcuma y el jengibre pueden potenciar el efecto de anticoagulantes y antiagregantes plaquetarios (aumentando el riesgo de sangrado), así como de medicamentos antidiabéticos. En personas con tratamientos médicos continuos o fármacos procesados por el hígado, se aconseja separar la toma al menos 2 horas y consultar con su médico o farmacéutico.",
+    "interactions": "La cúrcuma y el jengibre pueden aumentar el riesgo de sangrado con anticoagulantes o aspirina, y bajar un poco más el azúcar con medicinas para la diabetes. Si toma medicamentos diarios procesados por el hígado, consultar al médico y separar 2 horas.",
     "packageContent": "90 cápsulas",
     "researchNote": {
       "focus": "Digestivos carminativos tradicionales",
@@ -7716,8 +7716,8 @@ window.manualData.productos = [
       "Nervios y músculos relajados: el magnesio ayuda a que los nervios funcionen con normalidad sin sobrecargarse ni acumular tensión física."
     ],
     "contraindications": "No usar en menores de 18 años, durante el embarazo o la lactancia, ni en caso de hipersensibilidad a sus ingredientes. Personas con trastornos tiroideos o antecedentes de úlcera deben consultar a un profesional de la salud antes de consumirlo.",
-    "foodInteractions": "Tomar por la mañana o al mediodía con una comida que incluya grasas saludables (como aguacate, nueces o aceite de oliva), lo que maximiza la absorción de los bacósidos de la bacopa y previene molestias gástricas.",
-    "interactions": "Consultar con el médico si se toman fármacos colinérgicos o anticolinérgicos, antidepresivos, ansiolíticos o sedantes. El magnesio puede disminuir la absorción de antibióticos y bifosfonatos; espaciar las tomas al menos 2 a 3 horas.",
+    "foodInteractions": "Tomar por la mañana o al mediodía con una comida que incluya algo de grasa saludable (aguacate, nueces o aceite de oliva) para aprovechar mejor la bacopa y cuidar el estómago.",
+    "interactions": "Consultar al médico si toma medicamentos para la depresión, los nervios, para dormir o tratamientos para la memoria/Alzheimer. Separar al menos 2 horas de antibióticos y medicinas para los huesos.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -7749,7 +7749,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "ingredients": "Por porción de 2 cápsulas (900 mg): extracto seco de Albizia (Albizia julibrissin, 1:1) 300 mg; extracto de raíz de Rhodiola rosea 200 mg, estandarizado al 3 % de salidrósidos (aporta 6 mg); L-teanina 100 mg; bisglicinato de magnesio 300 mg (aporta 42 mg de magnesio elemental). Excipientes: gelatina y agua purificada.",
+    "ingredients": "Por porción de 2 cápsulas (900 mg): extracto seco de Albizia (Albizia julibrissin, 1:1) 300 mg; extracto de raíz de Rhodiola rosea 200 mg, estandarizado al 3% de salidrósidos (aporta 6 mg); L-teanina 100 mg; bisglicinato de magnesio 300 mg (aporta 42 mg de magnesio elemental). Excipientes: gelatina y agua purificada.",
     "serving": "2 cápsulas (900 mg)",
     "timing": "Por la mañana o al mediodía, con alimentos",
     "intakeInstructions": "Tomar 2 cápsulas al día con alimentos, preferentemente acompañados de grasas saludables. Evitar la toma cerca de la hora de dormir. No exceder la porción diaria recomendada.",
@@ -7760,7 +7760,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No usar en menores de 18 años, durante el embarazo o la lactancia, ni en caso de hipersensibilidad a sus ingredientes. Evitar en personas con trastorno bipolar. Consultar a un profesional de la salud si se padece alguna condición médica.",
     "foodInteractions": "Tomar preferentemente por la mañana o con el almuerzo junto a alimentos con grasas saludables (como huevo, aguacate o frutos secos) para favorecer su asimilación y evitar alteraciones del sueño nocturno por su acción vigorizante.",
-    "interactions": "Consultar con el médico antes de combinar con antidepresivos (ISRS, IMAO), medicamentos antihipertensivos (como losartán) o sedantes, por posible potenciación de efectos. Separar al menos 2 horas de antibióticos por el contenido de magnesio.",
+    "interactions": "Consultar al médico antes de combinar con pastillas para la depresión, la presión alta (como losartán) o tranquilizantes; separar al menos 2 horas de antibióticos por el magnesio.",
     "packageContent": "60 cápsulas"
   },
   {
@@ -7771,7 +7771,7 @@ window.manualData.productos = [
     "category": "hormonal",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/10/COHOSH-NEGRO.jpg",
     "shortDesc": "Dúo botánico de cohosh negro e isoflavonas de soya para suprimir bochornos repentinos, eliminar sudores nocturnos y estabilizar el estado de ánimo en la menopausia.",
-    "ingredients": "Por cápsula (500 mg): mezcla de extracto de raíz y rizoma de cohosh negro (Actaea racemosa) e isoflavonas de soja (Glycine max). La ficha no especifica la cantidad individual de cada ingrediente.",
+    "ingredients": "Por cápsula (500 mg): mezcla de extracto de raíz y rizoma de cohosh negro (Actaea racemosa) e isoflavonas de soya (Glycine max).",
     "serving": "3 cápsulas (1,500 mg de mezcla)",
     "timing": "Con alimentos, distribuido durante el día",
     "intakeInstructions": "Tomar 3 cápsulas al día con alimentos y un vaso de agua. No exceder la porción indicada.",
@@ -7783,7 +7783,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No usar durante el embarazo o la lactancia. Personas con antecedentes o enfermedades hepáticas, condiciones sensibles a hormonas, alergia a la soja o bajo tratamiento médico deben consultar a un profesional de la salud antes de consumirlo.",
     "foodInteractions": "Tomar junto con las comidas matutinas o del mediodía con un vaso con agua para favorecer la tolerancia gastrointestinal y la asimilación de los fitoestrógenos y glucósidos triterpénicos.",
-    "interactions": "Por su actividad moduladora sobre receptores estrogénicos, consultar al médico antes de combinar con terapia hormonal de reemplazo, moduladores selectivos de estrógenos (tamoxifeno) o anticonceptivos. Precaución en personas que utilicen medicamentos hepatotóxicos; monitorear la función hepática y espaciar al menos 2 horas de otros tratamientos médicos.",
+    "interactions": "No combinar sin orden médica con terapias hormonales, anticonceptivos o medicamentos como tamoxifeno. Evitar si tiene problemas del hígado o toma medicinas que puedan afectarlo; separar al menos 2 horas de otros tratamientos.",
     "packageContent": "90 cápsulas (45 g)"
   },
   {
@@ -7794,16 +7794,16 @@ window.manualData.productos = [
     "category": "inmune",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/10/GUANABANA.webp",
     "shortDesc": "Extracto líquido de hojas de guanábana (Annona muricata) con vitamina C en presentación de 1 Litro. Concentra acetogeninas botánicas para proteger las células sanas, depurar el organismo y blindar el sistema inmunológico.",
-    "ingredients": "Extracto acuoso de hojas de guanábana (cantidad no especificada), vitamina C (60 mg por 60 mL), agua purificada, ácidos cítrico y tartárico, stevia (12 mg por 60 mL), saborizante de guanábana, dióxido de titanio, color caramelo, benzoato de sodio y sorbato de potasio; según la ficha técnica recibida.",
-    "serving": "30 mL (1 oz) por toma; la ficha recibida indica 2 tomas al día (60 mL al día).",
-    "timing": "Confirmar el horario de consumo en la etiqueta vigente.",
+    "ingredients": "Extracto acuoso de hojas de guanábana, vitamina C (60 mg por cada 60 ml), agua purificada, ácidos cítrico y tartárico, stevia (12 mg por cada 60 ml), saborizante de guanábana, dióxido de titanio, color caramelo, benzoato de sodio y sorbato de potasio.",
+    "serving": "30 ml (1 oz) por toma, 2 veces al día (60 ml diarios)",
+    "timing": "2 veces al día con alimentos (preferentemente mañana y mediodía)",
     "intakeInstructions": "Agitar antes de usar. Tomar 30 mL dos veces al día con los alimentos y refrigerar después de abrir el envase.",
     "yieldInfo": {
       "durationDays": 16.6667,
       "note": "Aprox. 17 días: envase de 1 L con consumo de 60 mL al día (2 tomas de 30 mL)."
     },
     "benefits": [
-      "Acetogeninas de hojas de guanábana para protección celular: aporta compuestos bioactivos que resguardan la estructura celular y neutralizan radicales libres de forma potente.",
+      "Hojas de guanábana para cuidado celular: aporta antioxidantes naturales de la hoja de guanábana que ayudan a proteger las células del desgaste diario.",
       "Doble escudo inmune con Vitamina C: aporta 60 mg por toma para estimular a los glóbulos blancos y blindar al cuerpo frente a agresores externos.",
       "Depuración de la sangre y tejidos: favorece la eliminación de impurezas acumuladas en el cuerpo, combatiendo la sensación de pesadez y fatiga crónica.",
       "Formato bebible de 1 Litro: delicioso sabor endulzado con stevia, listo para tomar en vaso dosificador sin batallar tragando cápsulas o pastillas."
@@ -7813,7 +7813,7 @@ window.manualData.productos = [
     "interactions": "Consultar con el médico si se toman medicamentos antihipertensivos o antidiabéticos, ya que la guanábana puede potenciar el descenso de la presión arterial y de los niveles de glucosa.",
     "researchNote": {
       "focus": "Extracto de hojas de Annona muricata (guanábana) y vitamina C en la protección celular",
-      "text": "Propiedades fitoquímicas de las hojas de guanábana: las hojas de Annona muricata son ricas en alcaloides isoquinolínicos y acetogeninas anonáceas, compuestos ampliamente estudiados en modelos de estrés oxidativo por su capacidad de proteger la integridad celular. La adición de ácido ascórbico proporciona un respaldo antioxidante hidrosoluble adicional que complementa la respuesta defensiva.",
+      "text": "Propiedades fitoquímicas de las hojas de guanábana: las hojas de Annona muricata son ricas en alcaloides isoquinolínicos y acetogeninas anonáceas, compuestos ampliamente estudiados en modelos de estrés oxidativo por su capacidad de proteger la integridad celular. La adición de ácido ascórbico proporciona un respaldo antioxidante soluble en agua adicional que complementa la respuesta defensiva.",
       "sources": [
         {
           "title": "PubMed NIH: fitoquímica y actividad antioxidante de extractos de hojas de Annona muricata",
@@ -7914,7 +7914,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No usar en embarazo ni lactancia por su contenido de vitamina A. Evitar en menores de 18 años, enfermedad hepática o renal grave, historial de piedras en riñón o alergia a colágeno animal o marino. No sumar otros suplementos con vitamina A.",
     "foodInteractions": "Tomar siempre con alimentos que contengan algo de grasa (huevo, aguacate, aceite de oliva o nueces) para aprovechar las vitaminas A, D3 y E y evitar náuseas gástricas por el zinc o los polifenoles del té verde.",
-    "interactions": "Separar de 2 a 4 horas de antibióticos, tratamientos para tiroides (levotiroxina) o medicamentos para huesos por su calcio y zinc. Evitar junto con tratamientos médicos con retinoides y consultar si toma anticoagulantes.",
+    "interactions": "Separar de 2 a 4 horas de antibióticos, pastillas para la tiroides (levotiroxina) o medicinas para los huesos por su calcio y zinc. Evitar junto con tratamientos recetados con vitamina A (retinoides) y consultar si toma anticoagulantes.",
     "researchNote": {
       "focus": "Péptidos de colágeno oral y micronutrientes estructurales para piel, cabello y uñas",
       "text": "Soporte nutricosmético combinado: los péptidos de colágeno hidrolizado cuentan con metaanálisis en hidratación y elasticidad de la piel tras 8 a 12 semanas continuas, acompañados por vitamina C como cofactor directo para formar colágeno, queratina y MSM para la estructura capilar y ungueal, y zinc, selenio y vitaminas A y E en la protección celular.",
@@ -7959,7 +7959,7 @@ window.manualData.productos = [
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EXTRACTO-DE-VALERIANA-1.jpg",
     "shortDesc": "Extracto líquido concentrado en práctico frasco de 120 mL que une raíz de valeriana con vitamina B1. Pensado para personas que no quieren tragar pastillas o desean ajustar fácilmente sus gotas en agua para bajar la tensión del día y conciliar un sueño tranquilo.",
-    "ingredients": "Extracto líquido de raíz de valeriana (Valeriana officinalis) y vitamina B1 (tiamina) en vehículo hidroalcohólico o glicerinado.",
+    "ingredients": "Extracto líquido de raíz de valeriana (Valeriana officinalis) y vitamina B1 (tiamina) en base líquida (con alcohol según presentación).",
     "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer; o antes de cenar y dormir",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua antes de cada comida (con gastritis, tomar después de comer). Para dormir mejor, tomar 20 gotas antes de cenar y 20 a 40 gotas 45 minutos antes de acostarse, sin pasar de 60 gotas al día. Descansar 2 a 3 semanas tras 3 meses continuos.",
@@ -8004,7 +8004,7 @@ window.manualData.productos = [
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/EUZ3.jpg",
     "shortDesc": "Fórmula líquida completa de 5 plantas calmantes tradicionales (pasiflora, tila, lúpulo, 7 azahares y tumbavaquero) en frasco de 120 mL. Recomendada cuando los nervios no dejan dormir, se siente nudo en el estómago por preocupación o se necesita serenidad durante la jornada.",
-    "ingredients": "Extracto líquido de pasiflora, flor de tila, lúpulo, complejo de 7 azahares y raíz de tumbavaquero en vehículo hidroalcohólico o glicerinado.",
+    "ingredients": "Extracto líquido de pasiflora, flor de tila, lúpulo, 7 azahares y raíz de tumbavaquero en base líquida (con alcohol según presentación).",
     "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer; o antes de cenar y acostarse",
     "intakeInstructions": "Agitar suave y diluir 20 gotas en un vaso de agua 15 minutos antes de cada comida (con gastritis, después de comer). Para dormir, tomar 20 gotas antes de cenar y 20 a 40 gotas media hora antes de acostarse, sin pasar de 60 gotas al día. Descansar 2 a 3 semanas tras 3 meses continuos.",
@@ -8058,7 +8058,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ZPT-B.jpg",
     "shortDesc": "Extracto líquido tradicional de 5 plantas muy buscadas para el bienestar cardiovascular (zapote blanco, hoja de olivo, espino blanco, alpiste y valeriana) en frasco de 120 mL. Buena alternativa en gotas para quien no tolera el ajo y quiere apoyar su presión y calma diaria cuando el estrés altera el pulso.",
-    "ingredients": "Extracto líquido de zapote blanco, hojas de olivo, espino blanco, semilla de alpiste y raíz de valeriana en vehículo hidroalcohólico o glicerinado.",
+    "ingredients": "Extracto líquido de zapote blanco, hojas de olivo, espino blanco, semilla de alpiste y raíz de valeriana en base líquida (con alcohol según presentación).",
     "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de desayuno, comida y cena",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua natural antes de cada comida (con gastritis, tomar después de comer), sin pasar de 60 gotas diarias. No sustituye el tratamiento médico de la presión. Descansar 2 a 3 semanas tras 3 meses continuos.",
@@ -8116,7 +8116,7 @@ window.manualData.productos = [
     "category": "nervioso",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/DPRS.jpg",
     "shortDesc": "Extracto líquido en gotas de hierba de San Juan con vitamina B1 en presentación rendidora de 120 mL. Pensado para personas con ánimo decaído, apatía o tristeza leve sin medicamentos recetados que desean un impulso natural constante durante el día.",
-    "ingredients": "Extracto líquido de hierba de San Juan (Hypericum perforatum; impresa en etiqueta como Macrosiphonia hypoleuca) y vitamina B1 (tiamina) en vehículo hidroalcohólico o glicerinado.",
+    "ingredients": "Extracto líquido de hierba de San Juan (Hypericum perforatum / Macrosiphonia hypoleuca) y vitamina B1 (tiamina) en base líquida (con alcohol según presentación).",
     "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de desayuno, comida y cena",
     "intakeInstructions": "Agitar suavemente y diluir 20 gotas en un vaso de agua antes de cada comida (con gastritis, después de comer), sin pasar de 60 gotas diarias. Suele sentirse mejoría gradual tras 2 a 4 semanas de uso constante; tras ciclos de más de 3 meses, ir bajando poco a poco en 2 semanas.",
@@ -8131,7 +8131,7 @@ window.manualData.productos = [
       "Fácil de dosificar en agua: presentación líquida práctica para mantener la constancia diaria."
     ],
     "contraindications": "No usar en embarazo, lactancia, menores de 18 años, trastorno bipolar o depresión severa, ni en personas con trasplantes. Evitar sol directo prolongado sin protector (puede sensibilizar la piel) y suspender 2 semanas antes de cirugías. No reemplaza atención médica.",
-    "foodInteractions": "Diluir siempre en 250 mL de agua antes de comer, o justo después con comida ligera si causa irritación estomacal o por el probable vehículo alcohólico; evitar bebidas alcohólicas.",
+    "foodInteractions": "Diluir siempre en 250 ml de agua antes de comer, o justo después con comida ligera si irrita el estómago; evitar bebidas alcohólicas.",
     "interactions": "PRECAUCIÓN IMPORTANTE CON MEDICAMENTOS: la hierba de San Juan reduce el efecto de muchos fármacos incluso dejando pasar horas entre tomas. No combinar con antidepresivos, triptófano o 5-HTP, anticonceptivos hormonales, anticoagulantes, tratamientos de corazón o inmunosupresores.",
     "researchNote": {
       "focus": "Hypericum perforatum (hierba de San Juan), vitamina B1 e interacciones farmacológicas",
@@ -8169,7 +8169,7 @@ window.manualData.productos = [
     "category": "clinico",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/RNL.jpg",
     "shortDesc": "Mezcla herbolaria líquida en frasco de 120 mL con cuatro plantas clásicas para el cuidado urinario: cola de caballo, enebro, pingüica y hierba del sapo. Práctica opción en gotas para ciclos cortos de limpieza urinaria, arrastre de arenillas leves y alivio de retención de líquidos.",
-    "ingredients": "Extracto líquido de cola de caballo, bayas de enebro, pingüica y hierba del sapo en vehículo hidroalcohólico o glicerinado.",
+    "ingredients": "Extracto líquido de cola de caballo, bayas de enebro, pingüica y hierba del sapo en base líquida (con alcohol según presentación).",
     "serving": "20 gotas por toma; 3 veces al día (máximo 60 gotas al día)",
     "timing": "3 veces al día antes de comer (última toma al menos 3 horas antes de dormir)",
     "intakeInstructions": "Agitar suave y diluir 20 gotas en un vaso con 250 mL de agua antes de cada comida (tomando de 2 a 2.5 litros de agua al día; si irrita el estómago, tomar después de comer). Hacer la última toma mínimo 3 horas antes de dormir y usar solo en ciclos cortos de 7 a 14 días descansando 4 semanas.",
@@ -8246,7 +8246,7 @@ window.manualData.productos = [
     "interactions": "No usar la misma noche junto con otros ácidos exfoliantes, peróxido de benzoilo ni aceites irritantes; si ya usa otros productos renovadores, alternarlos en noches distintas. Indispensable acompañar con protector solar FPS 50+ cada mañana para que las manchas no regresen.",
     "researchNote": {
       "focus": "Retinol, papaína enzimática, manzanilla y verdolaga en renovación facial nocturna",
-      "text": "Renovación epidérmica y calma cutánea en rutina nocturna: las revisiones sobre retinol describen su papel en el recambio celular y el fotoenvejecimiento, complementadas por investigaciones sobre papaína en renovación superficial suave, α-bisabolol de manzanilla frente a rojeces y Portulaca oleracea en defensa antioxidante de la piel.",
+      "text": "Renovación epidérmica y calma cutánea en rutina nocturna: las revisiones sobre retinol describen su papel en el recambio celular y el fotoenvejecimiento, complementadas por investigaciones sobre papaína en renovación superficial suave, alfa-bisabolol de manzanilla frente a rojeces y Portulaca oleracea en defensa antioxidante de la piel.",
       "sources": [
         {
           "title": "PubMed NIH (Kang et al., 2023): retinol en envejecimiento y renovación de la piel",
@@ -8257,7 +8257,7 @@ window.manualData.productos = [
           "url": "https://pubmed.ncbi.nlm.nih.gov/33916114/"
         },
         {
-          "title": "PubMed NIH (Eddin et al., 2022): α-bisabolol de manzanilla frente a irritación e inflamación",
+          "title": "PubMed NIH (Eddin et al., 2022): alfa-bisabolol de manzanilla frente a irritación e inflamación",
           "url": "https://pubmed.ncbi.nlm.nih.gov/35405982/"
         },
         {
@@ -8266,7 +8266,7 @@ window.manualData.productos = [
         }
       ]
     },
-    "packageContent": "60 g (o 50 mL según lote)"
+    "packageContent": "60 g / 50 ml (según presentación)"
   },
   {
     "id": 283,
@@ -8276,7 +8276,7 @@ window.manualData.productos = [
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/SUERO-NUTRITIVO-DIA-SOMAR.jpg",
     "shortDesc": "Suero fluido de textura ultraligera y rápida absorción diseñado para usar cada mañana en rostro, cuello y escote. Con sábila, suero hidratante y vitamina E, quita al momento la sensación de piel seca o tirante, deja el rostro suave antes del maquillaje y suma un primer escudo solar para el día.",
-    "ingredients": "Extracto de sábila (aloe vera), suero glucosado hidratante al 2%, vitamina E y filtro solar UVB (octil metoxinamato) en emulsión fluida ligera.",
+    "ingredients": "Extracto de sábila (aloe vera), suero glucosado hidratante al 2%, vitamina E y filtro solar UVB (octil metoxicinamato) en emulsión fluida ligera.",
     "serving": "Media cucharadita repartida en rostro, cuello y escote",
     "timing": "Por la MAÑANA, 15 a 20 minutos antes de salir o maquillarse (no usar de noche)",
     "intakeInstructions": "Agitar suavemente antes de usar y aplicar por la mañana sobre rostro, cuello y escote limpios evitando los ojos, 15 a 20 minutos antes de salir o maquillarse. En días muy soleados o si estás tratando manchas, aplicar un protector solar FPS 50+ encima para mayor cobertura.",
@@ -8291,7 +8291,7 @@ window.manualData.productos = [
     "interactions": "Se lleva muy bien en la mañana después de tratamientos desmanchadores nocturnos; si se coloca un bloqueador solar encima, preferir uno moderno o mineral.",
     "researchNote": {
       "focus": "Aloe vera, vitamina E tópica y alcance de filtros solares UVB diurnos",
-      "text": "Hidratación y protección antioxidante diurna: las revisiones sobre Aloe barbadensis y vitamina E tópica respaldan su apoyo en retención de humedad y defensa contra radicales libres, mientras estudios clínicos sobre filtros solares subrayan la necesidad de añadir bloqueador UVA/UVB certificado cuando solo existe cobertura UVB.",
+      "text": "Hidratación y protección antioxidante diurna: las revisiones sobre Aloe barbadensis y vitamina E tópica respaldan su apoyo en retención de humedad y defensa contra el desgaste celular diario, mientras estudios clínicos sobre filtros solares subrayan la necesidad de añadir bloqueador UVA/UVB certificado cuando solo existe cobertura UVB.",
       "sources": [
         {
           "title": "PubMed NIH (Sánchez et al., 2020): Aloe vera en hidratación y calma cutánea",
@@ -8363,7 +8363,7 @@ window.manualData.productos = [
     "timing": "Solo de NOCHE (lavar por la mañana y aplicar protector solar FPS 50+)",
     "intakeInstructions": "Uso externo nocturno. Lavar y secar suavemente el rostro antes de dormir y extender una capa fina evitando los ojos (en piel grasa aplicar solo puntual sobre las manchas). Al despertar, lavar la cara suavemente y aplicar protector solar FPS 50+ todos los días.",
     "benefits": [
-      "Tono más parejo y luminoso con suavidad: el arroz y el frijol polilla ayudan a atenuar manchas superficiales sin usar hidroquinona ni retinoides fuertes.",
+      "Tono más parejo y luminoso con suavidad: el arroz y el frijol polilla ayudan a atenuar manchas superficiales sin usar hidroquinona ni retinol.",
       "Alternativa gentil para piel que se irrita fácil: ofrece apoyo renovador nocturno mejor tolerado en rostros sensibles al retinol.",
       "Nutrición que evita la resequedad: el aceite de almendra dulce, la glicerina y la cera de abeja suavizan mientras duermes.",
       "Uso constante sin descamación molesta: pensada para rutinas de mantenimiento nocturno acompañadas siempre de protector solar diario."
@@ -8413,7 +8413,7 @@ window.manualData.productos = [
       "Cuidado tradicional con tepezcohuite y vitamina E: acompaña el cuidado diario de la piel maltratada o deshidratada.",
       "Protección solar básica diurna (FPS 15): ayuda frente a exposición urbana cotidiana; en sol directo prolongado sumar protector solar FPS 50+."
     ],
-    "contraindications": "No aplicar sobre heridas abiertas, cortadas ni quemaduras activas (como indica su envase). No recomendada en rostro graso o con acné porque su base rica puede tapar poros. Evitar en alergia a lanolina, fragancias o conservadores (metilisotiazolinona), así como en embarazo, lactancia y menores de 3 años.",
+    "contraindications": "No aplicar sobre heridas abiertas, cortadas ni quemaduras activas. No recomendada en rostro graso o con acné porque su base rica puede tapar poros. Evitar en alergia a lanolina, fragancias o conservadores cosméticos, y en embarazo, lactancia o menores de 3 años.",
     "foodInteractions": "Producto cosmético de aplicación cutánea externa; no presenta interacción con alimentos.",
     "interactions": "Si se aplica bloqueador solar encima, elegir uno mineral o moderno; evitar colocar sobre piel irritada por exfoliantes o cremas con retinol.",
     "researchNote": {
@@ -8452,10 +8452,10 @@ window.manualData.productos = [
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/CREMA-NUTRITIVA-DAY-CREAM.jpg",
     "shortDesc": "Crema facial nutritiva y rendidora de 120 g diseñada para la rutina de mañana en pieles secas o maduras. Reúne glicerina, colágeno, jalea real, extracto de placenta y vitamina E junto con filtros solares FPS 45+ para dejar el rostro suave, elástico y protegido durante el día.",
-    "ingredients": "Agua destilada, glicerina, base emulsiva emoliente, colágeno, jalea real, extracto de placenta, octil metoxinamato, benzofenona, vitamina E, propilparabeno y fragancia (fórmula de origen animal; no vegana).",
+    "ingredients": "Agua destilada, glicerina, base emulsiva emoliente, colágeno, jalea real, extracto de placenta, octil metoxicinamato, benzofenona, vitamina E, propilparabeno y fragancia (de origen animal; no vegana).",
     "serving": "Cantidad del tamaño de una almendra en rostro y cuello limpios",
     "timing": "Solo de DÍA por la mañana, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 h en sol)",
-    "intakeInstructions": "Aplicar cada mañana sobre rostro y cuello limpios evitando los ojos, 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol). Usar solo de día (aunque la caja diga día y noche) porque incluye filtros solares químicos. En playa o sol fuerte conviene reforzar encima con bloqueador amplio espectro FPS 50+.",
+    "intakeInstructions": "Aplicar cada mañana sobre rostro y cuello limpios evitando los ojos, de 15 a 20 minutos antes de salir (reaplicar cada 3 a 4 horas si hay sol). Usar exclusivamente de día porque incluye filtros solares. En playa o sol fuerte conviene reforzar encima con bloqueador amplio espectro FPS 50+.",
     "benefits": [
       "Hidratación duradera en piel madura o seca: la glicerina, el colágeno y su crema rica devuelven confort y alivian la piel tirante desde la mañana.",
       "Nutrición y suavidad todo el día: la jalea real y el extracto de placenta dejan el rostro más terso, flexible y luminoso.",
@@ -8507,7 +8507,7 @@ window.manualData.productos = [
       "Cuidado botánico de apoyo: contiene tepezcohuite y vitamina E para acompañar la recuperación de piel seca o maltratada.",
       "Fórmula nocturna sin filtro solar: adecuada para sellar la hidratación por la noche sin ingredientes de protección solar."
     ],
-    "contraindications": "No usar sobre heridas abiertas, granos reventados ni quemaduras. Tampoco es apta para piel grasa, acné activo o para quitar manchas oscuras (aunque el envase lo mencione, su fórmula es nutritiva y muy espesa). Evitar en alergia a lanolina, fragancias o conservadores, y en menores de 3 años, embarazo o lactancia.",
+    "contraindications": "No usar sobre heridas abiertas, granos reventados ni quemaduras. Tampoco es apta para piel grasa, acné activo o para quitar manchas oscuras, ya que su fórmula es nutritiva y muy espesa. Evitar en alergia a lanolina, fragancias o conservadores, y en menores de 3 años, embarazo o lactancia.",
     "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
     "interactions": "No aplicar encima de cremas con retinol o ácidos exfoliantes porque su textura espesa puede concentrar la irritación.",
     "researchNote": {
@@ -8553,8 +8553,7 @@ window.manualData.productos = [
     "benefits": [
       "Suavidad inmediata en zonas difíciles: ablanda rápidamente la piel rígida, agrietada o áspera de codos, nudillos, rodillas y cutículas.",
       "Nutrición con omegas 3 y 6: el aceite de germen de trigo aporta ácidos grasos esenciales que reducen la resequedad y la tirantez.",
-      "Doble cuidado antioxidante con vitamina E: combina 20,000 U.I. de vitamina E con los tocoferoles naturales del germen de trigo.",
-      "Fórmula concentrada sin agua: no necesita parabenos ni conservadores líquidos cuando se conserva bien tapado."
+      "Doble cuidado antioxidante con vitamina E: combina 20,000 U.I. de vitamina E con la vitamina E natural del germen de trigo."
     ],
     "contraindications": "Solo uso externo; no ingerir. No recomendado en rostro graso, mixto o con acné (el germen de trigo puede tapar los poros), ni sobre heridas abiertas o cicatrices recién cerradas. Evitar en alergia al trigo, vitamina E o fragancias; en lactancia evitar aplicar cerca del pezón.",
     "foodInteractions": "Producto cosmético de aplicación cutánea externa; no interactúa con alimentos.",
@@ -8591,7 +8590,7 @@ window.manualData.productos = [
     "category": "piel",
     "image": "https://investigacioncbg.com/wp-content/uploads/2026/12/ACEITE-ROSA-MOSQUETA.jpg",
     "shortDesc": "Aceite vegetal puro y sin refinar de la marca Arbora en frasco de vidrio ámbar con gotero (30 mL), libre de perfumes, solventes y rellenos. Su riqueza natural en omegas 3 y 6, vitamina E y trazas naturales de vitamina A ácida ayuda a difuminar cicatrices ya cerradas, estrías, líneas finas y resequedad en piel o puntas del cabello sin sensación grasosa pesada.",
-    "ingredients": "100% aceite puro de semilla de Rosa mosqueta (Rosa rubiginosa / Rosa canina) prensado en frío sin refinar. Rico de forma natural en omega 6, omega 3, omega 9, vitamina E (tocoferoles), carotenoides y trazas naturales de ácido trans-retinoico. Sin fragancia ni excipientes.",
+    "ingredients": "100% aceite puro de semilla de Rosa mosqueta (Rosa rubiginosa / Rosa canina) prensado en frío sin refinar. Rico de forma natural en omega 6, omega 3, omega 9, vitamina E, carotenoides y trazas naturales de vitamina A ácida. Sin fragancia ni ingredientes de relleno.",
     "serving": "Rostro: 2 a 3 gotas; cuero cabelludo seco: 4 a 6 gotas; puntas: 1 gota",
     "timing": "Preferentemente de NOCHE (si se usa de día, proteger con FPS 50+)",
     "intakeInstructions": "Uso tópico en piel y cabello; no ingerir. En el rostro, aplicar 2 a 3 gotas de noche sobre piel limpia y un poco húmeda con masaje suave (si se usa de día, esperar 5 a 10 min antes del bloqueador solar). Para puntas abiertas o resecas frotar 1 gota en la noche; en cuero cabelludo seco masajear 4 a 6 gotas y lavar con shampoo. Evitar tocar la piel con el gotero; usar en 3 a 6 meses tras abrir.",
@@ -8605,7 +8604,7 @@ window.manualData.productos = [
     "foodInteractions": "Producto cosmético de aplicación cutánea y capilar externa; no interactúa con alimentos.",
     "interactions": "No mezclarlo dentro del bloqueador solar en la mano (aplicar separado y esperar unos minutos). Si se usa en rutinas con cremas de retinol o ácidos, alternar noches para evitar irritación.",
     "researchNote": {
-      "focus": "Aceite de rosa mosqueta prensado en frío sin refinar: ácidos ω-3/ω-6, tocoferoles y barrera cutánea",
+      "focus": "Aceite de rosa mosqueta prensado en frío sin refinar: ácidos omega 3 y omega 6, vitamina E y cuidado de la piel",
       "text": "Composición fitoquímica y reparación de barrera: revisiones científicas documentan la riqueza de Rosa rubiginosa y Rosa canina sin refinar en ácidos linoleico y alfa-linolénico, tocoferoles, carotenoides y fitoesteroles, mientras ensayos clínicos y modelos experimentales describen apoyo en cicatrices ya cerradas e hidratación del estrato córneo.",
       "sources": [
         {
@@ -8689,7 +8688,7 @@ window.manualData.productos = [
     ],
     "contraindications": "No aplicar dentro del ojo. Evitar como aceite nocturno si padeces orzuelos frecuentes, perrillas o párpados muy inflamados, y no usar sobre extensiones de pestañas porque el aceite afloja el pegamento. Retirar lentes de contacto antes de aplicar; evitar en alergia al trigo, sábila, mamey o jojoba. Seguro de forma externa en embarazo y lactancia.",
     "foodInteractions": "Producto cosmético de aplicación tópica externa en pestañas; no interactúa con alimentos.",
-    "interactions": "No aplicar al mismo tiempo que gotas o pomadas para los ojos porque el aceite estorba su efecto; ideal primero para desmaquillar y luego limpiar el exceso antes de usar gotas oftálmicas.",
+    "interactions": "No aplicar al mismo tiempo que gotas o pomadas para los ojos porque el aceite estorba su efecto; ideal primero para desmaquillar y luego limpiar el exceso antes de usar gotas para los ojos.",
     "researchNote": {
       "focus": "Aceites vegetales en acondicionamiento ciliar y límite clínico frente a análogos de prostaglandinas",
       "text": "Acondicionamiento cuticular sin estímulo folicular farmacológico: revisiones sobre aceite de jojoba y aceites vegetales ricos en ácidos grasos documentan lubricación, menor fricción y protección de barrera superficial, mientras no existen ensayos clínicos que confirmen alargamiento folicular por aceites botánicos frente a análogos de prostaglandinas; la evaluación europea SCCS respalda la seguridad de BHT dentro de límites cosméticos.",

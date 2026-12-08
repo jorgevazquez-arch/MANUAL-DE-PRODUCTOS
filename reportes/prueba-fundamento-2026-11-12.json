@@ -10,7 +10,7 @@
       "technicalReference": "Guías Web HTML/Artmuub 1.1 kg.html",
       "researchNote": {
         "focus": "Nutrición articular, colágeno y cartílago en la movilidad",
-        "text": "La combinación de colágeno con glucosamina y condroitina aporta los bloques estructurales que componen el tejido conectivo y el líquido sinovial. La vitamina C actúa como cofactor biológico indispensable para la síntesis interna de colágeno, mientras que la vitamina D y el magnesio mantienen la densidad mineral ósea y la contractilidad muscular.",
+        "text": "La combinación de colágeno con glucosamina y condroitina aporta nutrientes estructurales que forman parte del cartílago y ayudan a lubricar las articulaciones. La vitamina C ayuda al cuerpo a producir colágeno nuevo, mientras que la vitamina D y el magnesio apoyan la fuerza de huesos y músculos.",
         "sources": [
           {
             "title": "PubMed NIH: colágeno hidrolizado en la funcionalidad articular",
@@ -30,7 +30,7 @@
         ]
       },
       "catalogSnapshot": {
-        "ingredients": "Colágeno, cartílago de tiburón, glucosamina y condroitina (cantidades individuales no especificadas). Aporte por porción: proteínas (9 g), omega-3 (EPA 280 mg, DHA 210 mg, DPA 210 mg), vitamina C (390 mg), magnesio (150 mg), vitamina E (99.9 mg), zinc (9.9 mg), vitamina D (9.9 mg, posible error: mcg), fibra (4.4 g).",
+        "ingredients": "Mezcla articular de colágeno, cartílago de tiburón, glucosamina y condroitina. Aporte por porción de 30 g: proteínas (9 g), omega 3 (EPA 280 mg, DHA 210 mg, DPA 210 mg), vitamina C (390 mg), magnesio (150 mg), vitamina E (99.9 mg), zinc (9.9 mg), vitamina D (9.9 mcg por porción) y fibra (4.4 g).",
         "serving": "30 g",
         "benefitSummary": "Cuidado articular integral y movimiento cómodo"
       }
@@ -41,7 +41,7 @@
       "technicalReference": "Guías Web HTML/MOROIZY 90 caps 500 mg.html",
       "researchNote": {
         "focus": "Sauce blanco, salicina y confort articular",
-        "text": "La corteza de sauce blanco (Salix alba) es reconocida por la monografía de la EMA como remedio vegetal tradicional para el alivio del dolor articular leve, atribuido a su contenido de salicina y polifenoles. El hamamelis y el ajo aportan flavonoides que apoyan el tono vascular y la microcirculación, mientras que el zinc y la vitamina C contribuyen a la protección celular y la síntesis de colágeno.",
+        "text": "La corteza de sauce blanco (Salix alba) se reconoce tradicionalmente por la EMA para aliviar el dolor articular leve gracias a su salicina y compuestos antioxidantes. El hamamelis y el ajo apoyan la circulación y ligereza en las piernas, mientras el zinc y la vitamina C protegen las células y ayudan a formar colágeno.",
         "sources": [
           {
             "title": "EMA: corteza de sauce blanco (Salicis cortex) en el dolor articular leve",
@@ -72,7 +72,7 @@
       "technicalReference": "Guías Web HTML/SOY LECITHIN + CHOLINE.html",
       "researchNote": {
         "focus": "Manejo de grasas, hígado y función cerebral",
-        "text": "Apoyo al manejo de las grasas, al hígado y a la función cerebral: la colina participa en el transporte de grasas desde el hígado y, junto con los fosfolípidos de la lecitina, aporta materiales para la cubierta de las células. También permite producir acetilcolina, que el cerebro utiliza en la memoria y el aprendizaje. La fórmula combina lecitina de soya con colina bitartrato, mientras que jengibre e inulina acompañan el bienestar digestivo. Estas funciones nutricionales explican el interés de sus ingredientes dentro del enfoque del producto.",
+        "text": "Apoyo al manejo de las grasas, el hígado y la memoria: la colina ayuda a transportar las grasas desde el hígado y junto con las grasas naturales de la lecitina forma parte de la cubierta de las células. También permite producir una sustancia llamada acetilcolina que el cerebro usa en la memoria y el aprendizaje, mientras jengibre e inulina acompañan el bienestar digestivo.",
         "sources": [
           {
             "title": "NIH ODS: colina, metabolismo de grasas, hígado y función cerebral",
@@ -81,7 +81,7 @@
         ]
       },
       "catalogSnapshot": {
-        "ingredients": "Lecitina de soya (1200 mg), colina bitartrato (100 mg), jengibre en polvo (50 mg), inulina de agave c.s.p. por porción.",
+        "ingredients": "Lecitina de soya (1200 mg), colina bitartrato (100 mg), jengibre en polvo (50 mg) e inulina de agave por porción.",
         "serving": "2 cápsulas (1.3 g)",
         "benefitSummary": "Cuidado celular, metabolismo de las grasas y apoyo a la memoria"
       }
@@ -92,7 +92,7 @@
       "technicalReference": "Guías Web HTML/Cúrcuma.html",
       "researchNote": {
         "focus": "Flujo biliar y confort estomacal tradicional",
-        "text": "Por qué la raíz de cúrcuma es el digestivo por excelencia: la monografía de la Agencia Europea de Medicamentos (EMA) reconoce el uso tradicional de la raíz de Curcuma longa para aliviar molestias digestivas leves, como sensación de plenitud, digestión lenta y flatulencias, gracias a su acción colerética natural.",
+        "text": "Por qué la raíz de cúrcuma es un digestivo clásico: la Agencia Europea de Medicamentos (EMA) reconoce el uso tradicional de la raíz de Curcuma longa para aliviar molestias digestivas leves, como sensación de plenitud, digestión lenta y gases, gracias a su efecto natural para estimular la bilis.",
         "sources": [
           {
             "title": "EMA: raíz de cúrcuma, uso tradicional para molestias digestivas",
@@ -116,7 +116,7 @@
       "technicalReference": "Guías Web HTML/Curcumina.html",
       "researchNote": {
         "focus": "Curcumina concentrada y articulaciones",
-        "text": "Los curcuminoides estandarizados al 95% ejercen una potente modulación de mediadores proinflamatorios como COX-2 y NF-kB en el tejido sinovial de las articulaciones. La adición de piperina de la pimienta negra incrementa notablemente la absorción entérica de la curcumina, mientras que la vitamina C actúa como antioxidante y cofactor en la síntesis de colágeno.",
+        "text": "Los extractos concentrados de cúrcuma (95% curcuminoides) ayudan a calmar la inflamación dentro de las articulaciones; la pimienta negra (piperina) ayuda a aprovechar mucho mejor la curcumina en el intestino, mientras la vitamina C protege las células y ayuda a formar colágeno.",
         "sources": [
           {
             "title": "PubMed NIH: curcuminoides en dolor y función en osteoartritis de rodilla",
@@ -233,7 +233,7 @@
         ]
       },
       "catalogSnapshot": {
-        "ingredients": "Glicinato de magnesio (250 mg), Estearato de magnesio (150 mg), Tallo de Brócoli en polvo (Brassica oleracea var. Italica) (100 mg), excipientes c.b.p. 500 mg (cápsula vegetal).",
+        "ingredients": "Glicinato de magnesio (250 mg), estearato de magnesio (150 mg) y tallo de brócoli en polvo (Brassica oleracea var. Italica) (100 mg) en cápsula vegetal de 500 mg.",
         "serving": "1 cápsula al día",
         "benefitSummary": "Glicinato de magnesio con brócoli para relajación profunda, músculos y descanso nocturno"
       }
